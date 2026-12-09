@@ -12,9 +12,10 @@ const AUTO = !root.dataset.county;
 const HOOKS = {amador: 'https://services.leadconnectorhq.com/hooks/heJIxF1DJAJ6rbl9is7u/webhook-trigger/b360c062-f5d3-4cf2-b039-af04251ad14c',
   calaveras: 'https://services.leadconnectorhq.com/hooks/yUKtEgUPBysWPpR43Hpi/webhook-trigger/2bf87668-65f8-4065-97d1-3e7091ff2c26',
   tuolumne: 'https://services.leadconnectorhq.com/hooks/M5ngdr3CmfiYts8mDnQT/webhook-trigger/4fd82b7a-498e-45a6-871d-8213368f14d1'};
-const ROOT_ROUTES = {home:'/',directory:'/directory',business:'/business',towns:'/towns',town:'/town',categories:'/categories',category:'/category',events:'/events',about:'/about',newsletter:'/newsletter',advertise:'/advertise'};
+const ROOT_ROUTES = {home:'/',directory:'/directory',business:'/business',towns:'/towns',town:'/town',categories:'/categories',category:'/type',events:'/events',about:'/about',newsletter:'/newsletter',advertise:'/advertise'};
 const autoCounty = () => { const g = String(window.GCD_COUNTY || '').toLowerCase(); if (HOOKS[g]) return g; const m = location.hostname.match(/amador|calaveras|tuolumne/); return m ? m[0] : 'amador'; };
-const autoPage = () => { const segs = location.pathname.toLowerCase().split('/').filter(Boolean); const hit = segs.reverse().find(x => ROOT_ROUTES[x] && x !== 'home'); return hit || 'home'; };
+const ROUTE_BY_PATH = Object.fromEntries(Object.entries(ROOT_ROUTES).map(([k,v]) => [v.slice(1), k]));
+const autoPage = () => { const segs = location.pathname.toLowerCase().split('/').filter(Boolean); const hit = segs.reverse().find(x => ROUTE_BY_PATH[x] && x !== ''); return (hit && ROUTE_BY_PATH[hit]) || 'home'; };
 const county0 = root.dataset.county || autoCounty();
 const CFG = {
   county: county0,
