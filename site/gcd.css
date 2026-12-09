@@ -603,6 +603,6 @@ html,body,#gcd,#gcd *{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA
 html.gcd-site body{margin:0;background:#faf8f4}
 html.gcd-site #gcd~*:not(script):not(style):not(link):not(.toast):not([data-gcd-keep]){display:none!important}
 /* GHL sets body{overflow-wrap:break-word}; keep the app's own text flow */
-.gcd{overflow-wrap:normal;word-break:normal}
-.gcd .hdr a,.gcd .hdr button,.gcd .brand{white-space:nowrap}
-.gcd a[href^="mailto:"],.gcd .bd p{overflow-wrap:anywhere}
+#gcd,#gcd *{overflow-wrap:normal;word-wrap:normal;word-break:normal}
+#gcd .hdr a,#gcd .hdr button,#gcd .brand{white-space:nowrap}
+#gcd a[href^="mailto:"],#gcd .bd p{overflow-wrap:anywhere}
