@@ -268,7 +268,8 @@ def calaveras_events(today):
         if mon < MON[m.group(1)[:3].lower()]: y += 1
         d = f'{y:04d}-{mon:02d}-{int(m.group(4)):02d}'
         if d < today: continue
-        venue_addr = m.group(3)
+        venue_addr = re.sub(r'^This is a repeating event\s*', '', m.group(3), flags=re.I)
+        venue_addr = re.sub(r'^(january|february|march|april|may|june|july|august|september|october|november|december)?\s*\d{0,2}\s*,?\s*\d{4}\s*', '', venue_addr, flags=re.I)
         if find_town(venue_addr, 'amador') and not find_town(venue_addr, 'calaveras'): continue
         title = H.unescape((og.get('content') if og else '') or '').split(' - ')[0].strip() or x.split(' ' + m.group(1))[0][:90]
         if title.isupper(): title = re.sub(r"\b(\w)(\w*)", lambda k: k.group(1) + k.group(2).lower(), title)
