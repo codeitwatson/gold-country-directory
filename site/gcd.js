@@ -4,16 +4,26 @@
 'use strict';
 const root = document.getElementById('gcd');
 if (!root) return;
+// Auto mode (no data-county on #gcd): one identical snippet on every GHL page. County comes from window.GCD_COUNTY
+// (set once in the website's head tracking code) or the domain; the page comes from the URL path.
+const AUTO = !root.dataset.county;
+const HOOKS = {amador: 'https://services.leadconnectorhq.com/hooks/heJIxF1DJAJ6rbl9is7u/webhook-trigger/b360c062-f5d3-4cf2-b039-af04251ad14c',
+  calaveras: 'https://services.leadconnectorhq.com/hooks/yUKtEgUPBysWPpR43Hpi/webhook-trigger/2bf87668-65f8-4065-97d1-3e7091ff2c26',
+  tuolumne: 'https://services.leadconnectorhq.com/hooks/M5ngdr3CmfiYts8mDnQT/webhook-trigger/4fd82b7a-498e-45a6-871d-8213368f14d1'};
+const ROOT_ROUTES = {home:'/',directory:'/directory',business:'/business',towns:'/towns',town:'/town',categories:'/categories',category:'/category',events:'/events',about:'/about',newsletter:'/newsletter',advertise:'/advertise'};
+const autoCounty = () => { const g = String(window.GCD_COUNTY || '').toLowerCase(); if (HOOKS[g]) return g; const m = location.hostname.match(/amador|calaveras|tuolumne/); return m ? m[0] : 'amador'; };
+const autoPage = () => { const segs = location.pathname.toLowerCase().split('/').filter(Boolean); const hit = segs.reverse().find(x => ROOT_ROUTES[x] && x !== 'home'); return hit || 'home'; };
+const county0 = root.dataset.county || autoCounty();
 const CFG = {
-  county: root.dataset.county || 'amador',
-  page: root.dataset.page || 'home',
-  data: (root.dataset.data || 'data/').replace(/\/?$/, '/'),
+  county: county0,
+  page: root.dataset.page || (AUTO ? autoPage() : 'home'),
+  data: (root.dataset.data || (AUTO ? `https://raw.githubusercontent.com/codeitwatson/gold-country-directory/main/data/${county0}/` : 'data/')).replace(/\/?$/, '/'),
   chrome: root.dataset.chrome || 'full',
-  routes: Object.assign({home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
+  routes: Object.assign(AUTO ? {...ROOT_ROUTES} : {home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
   contact: root.dataset.contact || 'mindy@coremapbuilds.com',
   net: Object.assign({amador: 'https://amadorlocal.com/', calaveras: 'https://calaveraslocal.com/', tuolumne: 'https://tuolumnelocal.com/'}, safeJSON(root.dataset.net) || {}),
   photos: (root.dataset.photos || 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/photos/').replace(/\/?$/, '/'),
-  signup: root.dataset.signup || '',
+  signup: root.dataset.signup || (AUTO ? HOOKS[county0] : ''),
   inquiry: root.dataset.inquiry || '',
   hashMode: root.dataset.params === 'hash'
 };
