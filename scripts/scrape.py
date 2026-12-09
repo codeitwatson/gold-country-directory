@@ -260,7 +260,7 @@ def yosemite_chamber():
             t2 = re.sub(r'^(Call or Text|Phone:?)\s*', '', t).strip()
             if PH.fullmatch(t2): phone = t2; break
         desc = max([t for t in rt[1:] if len(t) > 60], key=len, default='')
-        am = re.search(r'(\d{2,6} [A-Z0-9][\w .\-]{2,40}?(?:,|\s)\s*(?:Groveland|Big Oak Flat|Buck Meadows|Moccasin|Tuolumne|Sonora|Jamestown)\b(?:,? CA)?(?: 9\d{4})?)', desc)
+        am = re.search(r'(\d{2,6} [A-Z0-9][\w .\-]{2,40}?(?:,|\s)\s*(?:Groveland|Big Oak Flat|Buck Meadows|Moccasin|Tuolumne|Sonora|Jamestown)\b(?:,? CA)?(?: 9\d{4})?)', desc, re.I)
         og = soup.select_one('meta[property="og:image"]')
         img = og.get('content', '') if og else ''
         if 'empty-state' in img: img = ''
@@ -309,9 +309,11 @@ def sutter_creek():
         soup = BeautifulSoup(r.text, 'html.parser')
         body = soup.select_one('.post-content') or soup.body
         for t in body(['script', 'style']): t.decompose()
-        for p in body.find_all('p'):
+        ps = body.find_all('p')
+        for i, p in enumerate(ps):
             if not _sc_listing(p): continue
-            name = p.find('strong').get_text(' ', strip=True)
+            name = p.find('strong').get_text(' ', strip=True).strip(' :')
+            if re.match(r'(store |open )?hours|phone|email|address|contact', name, re.I): continue
             lines = [l.strip() for l in p.get_text('\n').split('\n') if l.strip()][1:]
             if name.lower() in seen: continue
             seen.add(name.lower())
@@ -322,7 +324,7 @@ def sutter_creek():
                              and not re.match(r'(Phone|Tel|Email|Fax|www\.)', l, re.I))
             ph = PH.search(p.get_text())
             desc = ''
-            for el in p.find_all_next('p'):
+            for el in ps[i + 1:]:
                 if _sc_listing(el): break
                 t = re.sub(r'\s+', ' ', el.get_text(' ')).strip()
                 if len(t) > 40: desc = (desc + ' ' + t).strip()
