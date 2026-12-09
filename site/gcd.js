@@ -6,6 +6,7 @@ let root = document.getElementById('gcd');
 // Site-wide mode: the website's body tracking code loads this script with window.GCD_COUNTY set; every page gets the app.
 if (!root && window.GCD_COUNTY) { root = document.createElement('div'); root.id = 'gcd'; document.body.prepend(root); document.documentElement.classList.add('gcd-site'); }
 if (!root) return;
+if (!document.getElementById('gcd-wrapfix')) { const st = document.createElement('style'); st.id = 'gcd-wrapfix'; st.textContent = '#gcd,#gcd *{overflow-wrap:normal;word-wrap:normal;word-break:normal}#gcd .hdr a,#gcd .hdr button,#gcd .brand{white-space:nowrap}#gcd a[href^="mailto:"],#gcd .bd p{overflow-wrap:anywhere}'; document.head.appendChild(st); }
 // Auto mode (no data-county on #gcd): one identical snippet on every GHL page. County comes from window.GCD_COUNTY
 // (set once in the website's head tracking code) or the domain; the page comes from the URL path.
 const AUTO = !root.dataset.county;
