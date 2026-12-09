@@ -1,0 +1,44 @@
+name: Monthly full refresh
+on:
+  schedule:
+    - cron: '43 10 1 * *'   # 1st of each month, about 2:43 am Pacific
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: refresh, cancel-in-progress: false }
+jobs:
+  full:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests beautifulsoup4 pillow
+      - name: Scrape business sources
+        run: PYTHONPATH=scripts python scripts/scrape.py businesses
+      - name: Merge, then fetch site icons for new listings
+        run: |
+          PYTHONPATH=scripts python scripts/build_data.py > /dev/null
+          PYTHONPATH=scripts python scripts/scrape.py icons
+      - name: Look up storefront addresses on business websites
+        run: PYTHONPATH=scripts python scripts/scrape.py enrich
+        continue-on-error: true
+      - name: Scrape events
+        run: PYTHONPATH=scripts python scripts/scrape.py events
+        continue-on-error: true
+      - name: Rebuild site data
+        run: |
+          PYTHONPATH=scripts python scripts/build_data.py
+          PYTHONPATH=scripts python scripts/build_public.py
+          PYTHONPATH=scripts python scripts/build_preview.py
+      - name: Commit
+        run: |
+          git config user.name "gcd-bot"
+          git config user.email "gcd-bot@users.noreply.github.com"
+          git add data raw logos preview
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Monthly full refresh $(date -u +%F)"
+          git push
+          for c in amador calaveras; do for f in businesses.json events.json logos.webp sprite.json meta.json; do
+            curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/data/$c/$f" > /dev/null || true; done; done
