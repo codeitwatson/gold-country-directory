@@ -139,7 +139,7 @@ def site_icons():
     reject = set(json.load(open('raw/icon_reject.json'))) if os.path.exists('raw/icon_reject.json') else set()
     have = set(json.load(open('raw/icons_final.json'))) if os.path.exists('raw/icons_final.json') else set()
     doms = set()
-    for c in ['amador', 'calaveras']:
+    for c in ['amador', 'calaveras', 'tuolumne']:
         if not os.path.exists(f'build/{c}.json'): continue
         for r in json.load(open(f'build/{c}.json')):
             if r.get('website') and not r.get('logo'):
@@ -163,6 +163,63 @@ def site_icons():
     json.dump(sorted(have), open('raw/icons_final.json', 'w'))
     print('new site icons', added)
 
+def visit_tuolumne():
+    base = 'https://www.visittuolumne.com'
+    h = get(base + '/list-of-our-partners').text
+    sub = re.search(r'var SubCatPhrase = "([^"]*)"', h).group(1); seed = (re.search(r'var listingseed = "(\d+)"', h) or [0, '1'])[1]
+    by = {}
+    for sc in sub.split(','):
+        r = get(base + '/accountlistajax.php', params={'s': 0, 'limit': 2000, 'SubCatPhrase': sc, 'city': '', 'regions': '', 'seasons': '', 'keyword': '', 'atts': '', 'seed': seed}, delay=0.3)
+        if not r: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        for a in soup.select('a[href*="/account/"]'):
+            u = a['href'].replace(base, '')
+            e = by.setdefault(u, {'cats': set(), 'card': '', 'web': ''}); e['cats'].add(sc)
+            if not e['card']:
+                c = a
+                for _ in range(8):
+                    if c.parent is None or len(c.parent.select('a[href*="/account/"]')) > 2: break
+                    c = c.parent
+                e['card'] = re.sub(r'\s+', ' ', c.get_text(' ')).strip()[:200]
+                e['web'] = next((x['href'] for x in c.select('a[href]') if re.match(r'https?:', x['href']) and 'visittuolumne' not in x['href']), '')
+    out = []
+    for u, e in by.items():
+        r = get(base + u, delay=0.3)
+        if not r or not r.ok: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        for x in soup(['script', 'style', 'noscript', 'nav', 'header', 'footer']): x.decompose()
+        m = soup.select_one('#main-content') or soup.body
+        links = [a.get('href', '') for a in m.select('a[href]')]
+        photo = next((i.get('src', '') for i in m.select('img') if 'liquidweb' in i.get('src', '')), '')
+        out.append({'u': u, 'cats': ','.join(sorted(e['cats'])), 'card': e['card'], 'web': e['web'] or next((l for l in links if re.match(r'https?:', l) and not re.search(r'facebook|instagram|youtube|twitter|tiktok|yelp|tripadvisor|google|pinterest|visittuolumne|liquidweb', l)), ''),
+                    'mail': next((l[7:].split('?')[0] for l in links if l.startswith('mailto:')), ''), 'tel': next((l[4:] for l in links if l.startswith('tel:')), ''), 'photo': photo,
+                    't': re.sub(r'\s+', ' ', m.get_text(' '))[:1300]})
+    print('visit tuolumne', len(out))
+    return out
+
+def tuolumne_chamber():
+    base = 'https://www.tcchamber.com'
+    home = get(base + '/directory').text
+    cats = sorted(set(re.findall(r'href="https://www\.tcchamber\.com/([a-z-]+)"', home)) - {'directory', 'membership', 'about', 'announcements', 'events', 'workshops', 'news', 'donate', 'sponsorship', 'contact', 'ambassadors', 'committees', 'board', 'blog', 'award-nominations', 'projects', 'terms-of-use', 'privacy-policy', 'business-services-1'})
+    seen = {}
+    for c in cats:
+        r = get(f'{base}/{c}', delay=0.5)
+        if not r: continue
+        for a in BeautifulSoup(r.text, 'html.parser').select('a[href]'):
+            if re.search(r'Read More', a.get_text(), re.I): seen.setdefault(urljoin(base, a['href']), []).append(c)
+    out = []
+    for u, cs in seen.items():
+        r = get(u, delay=0.4)
+        if not r or not r.ok: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        og = soup.select_one('meta[property="og:title"]')
+        for x in soup(['script', 'style']): x.decompose()
+        main = soup.select_one('main') or soup.body
+        links = [a.get('href', '') for a in main.select('a[href]') if re.match(r'(https?:|mailto:|tel:)', a.get('href', '')) and not re.search(r'tcchamber|wix', a.get('href', ''))]
+        out.append({'u': u, 'c': ','.join(cs), 'title': og.get('content', '') if og else '', 'img': '', 'links': links[:10], 't': re.sub(r'\s+', ' ', main.get_text(' '))[:1500]})
+    print('tuolumne chamber', len(out))
+    return out
+
 def businesses():
     ch = amador_chamber()
     if len(ch) > 200: json.dump(ch, open('raw/chamber.json', 'w'), ensure_ascii=False); chamber_logos(ch)
@@ -172,6 +229,10 @@ def businesses():
     if len(gc) > 200: json.dump(gc, open('raw/gocalaveras.json', 'w'), ensure_ascii=False)
     kc = calaveras_chamber()
     if len(kc) > 100: json.dump(kc, open('raw/calchamber.json', 'w'), ensure_ascii=False)
+    vt = visit_tuolumne()
+    if len(vt) > 150: json.dump(vt, open('raw/visittuolumne.json', 'w'), ensure_ascii=False)
+    tc = tuolumne_chamber()
+    if len(tc) > 100: json.dump(tc, open('raw/tcchamber.json', 'w'), ensure_ascii=False)
 
 # ------------------------------------------------------------------ address enrichment
 STORE = {'dining', 'drinks', 'wine', 'lodging', 'shopping', 'food', 'attractions', 'wellness', 'pets', 'auto'}
@@ -179,7 +240,7 @@ SKIP = re.compile(r'cabin|cottage|farmhouse|getaway|vacation|bungalow|chalet|ret
 ADDR = re.compile(r'(\d{2,6}\s+(?:[NSEW]\.?\s+)?(?:[A-Z0-9][\w\'.]*\s+){0,4}?(?:(?:State |CA )?(?:Highway|Hwy)\.?\s*\d{1,3}|Street|St|Road|Rd|Avenue|Ave|Drive|Dr|Lane|Ln|Way|Blvd|Court|Ct|Place|Pl)\.?(?:,?\s*(?:Suite|Ste|Unit|#)\s*[\w\-]{1,5})?)[,\s]+([A-Z][a-z]+(?: [A-Z][a-z]+)?),?\s+(?:CA|California)\.?\s+(95\d{3})')
 def enrich():
     found = json.load(open('raw/enrich.json')) if os.path.exists('raw/enrich.json') else {}
-    for c in ['amador', 'calaveras']:
+    for c in ['amador', 'calaveras', 'tuolumne']:
         for r in json.load(open(f'build/{c}.json')):
             if r['cat'] not in STORE or r.get('address') or not r.get('website') or SKIP.search(r['name']) or r['name'] in found: continue
             hit = None
@@ -284,7 +345,7 @@ def events():
     today = datetime.date.today().isoformat()
     horizon = (datetime.date.today() + datetime.timedelta(days=200)).isoformat()
     os.makedirs('build', exist_ok=True)
-    for c, fn in [('amador', amador_events), ('calaveras', calaveras_events)]:
+    for c, fn in [('amador', amador_events), ('calaveras', calaveras_events), ('tuolumne', tuolumne_events)]:
         try:
             ev = fn(today)
         except Exception as e:
@@ -302,3 +363,75 @@ def events():
 
 if __name__ == '__main__':
     {'events': events, 'businesses': businesses, 'icons': site_icons, 'enrich': enrich}[sys.argv[1]]()
+
+# ------------------------------------------------------------------ Tuolumne (Visit Tuolumne County events)
+WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
+def vt_event_rows(title, t, url, web, today, horizon):
+    """Turn one Visit Tuolumne event page into calendar rows. Explicit date lists become one row per date,
+    weekly patterns become one row per matching day inside the horizon, everything else becomes a date range."""
+    import datetime as dt
+    from process import find_town
+    t = re.sub(r'([A-Za-z])(\d{3,})', r'\1 \2', t)
+    g = lambda rx: (re.search(rx, t) or [None, ''])[1].strip()
+    def d(s):
+        try: return dt.datetime.strptime(s.strip(), '%B %d, %Y').date()
+        except Exception: return None
+    st, en = d(g(r'Starts:\s*([A-Za-z]+ \d{1,2}, \d{4})')), d(g(r'Ends:\s*([A-Za-z]+ \d{1,2}, \d{4})'))
+    if not st: return []
+    en = en or st
+    occ = g(r'Occurs:\s*(.*?)\s*Time:')
+    tm = g(r'Time:\s*(.*?)(?:Admission:|Location:)').replace(' - ', ' to ').replace('-', ' to ')
+    loc = g(r'Location:\s*(.*?)(?:Event Type:|View Website|Produced By:|$)')
+    desc = g(r'^Back to Events .*?\s(.*?)\s*Starts:')
+    town = find_town(loc, 'tuolumne') or 'Tuolumne County'
+    venue = re.sub(r'^(Sonora|Columbia|Jamestown|Tuolumne|Groveland|Twain Harte|Mi Wuk/Sugar Pine|Mi-Wuk Village|Pinecrest)', '', loc).strip(' ,') or loc
+    base = {'title': title, 'time': '' if tm.lower() in ('varies', 'days & times vary') else tm, 'venue': venue[:80] or 'See details', 'town': town,
+            'blurb': first_sentences(desc), 'url': web or ('https://www.visittuolumne.com' + url)}
+    lo, hi = max(st, today), min(en, horizon)
+    if hi < lo: return []
+    dates = [dt.datetime.strptime(x, '%m/%d/%Y').date() for x in re.findall(r'\d{2}/\d{2}/\d{4}', occ)]
+    if dates: return [{**base, 'date': x.isoformat()} for x in dates if lo <= x <= hi]
+    days = [i for i, w in enumerate(WD) if re.search(w, occ, re.I)]
+    if days and len(days) < 5:
+        out, x = [], lo
+        while x <= hi:
+            if x.weekday() in days: out.append({**base, 'date': x.isoformat()})
+            x += dt.timedelta(days=1)
+        return out
+    m2 = re.search(r'(First|Second|Third|Fourth) (\w+day) of every', occ, re.I)
+    if m2:
+        n = ['first', 'second', 'third', 'fourth'].index(m2.group(1).lower()); wd = WD.index(m2.group(2).lower()); out = []
+        y, mo = lo.year, lo.month
+        while dt.date(y, mo, 1) <= hi:
+            first = dt.date(y, mo, 1); x = first + dt.timedelta(days=(wd - first.weekday()) % 7 + 7 * n)
+            if lo <= x <= hi: out.append({**base, 'date': x.isoformat()})
+            mo += 1
+            if mo > 12: y, mo = y + 1, 1
+        return out
+    if (en - st).days > 120: return []
+    if (en - st).days <= 1: return [{**base, 'date': st.isoformat(), **({'end': en.isoformat()} if en != st else {})}]
+    return [{**base, 'date': st.isoformat(), 'end': en.isoformat()}]
+
+def tuolumne_events(today):
+    import datetime as dt
+    base = 'https://www.visittuolumne.com'
+    links = []
+    for s in range(0, 400, 10):
+        r = get(f'{base}/events?s={s}', delay=0.4)
+        if not r: break
+        new = [l for l in re.findall(r'href="((?:https://www\.visittuolumne\.com)?/eventdetail/[^"]+)"', r.text)]
+        new = [l.replace(base, '') for l in new if l.replace(base, '') not in links]
+        if not new and s > 40: break
+        links += list(dict.fromkeys(new))
+    tdy = dt.date.fromisoformat(today); horizon = tdy + dt.timedelta(days=200); out = []
+    for u in dict.fromkeys(links):
+        r = get(base + u, delay=0.4)
+        if not r or not r.ok: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        for x in soup(['script', 'style', 'nav', 'header', 'footer']): x.decompose()
+        main = soup.select_one('#main-content') or soup.body
+        h = main.select_one('h1, h2'); t = re.sub(r'\s+', ' ', main.get_text(' '))
+        t = t[t.find('Back to Events'):]
+        web = next((a['href'] for a in main.select('a[href]') if re.match(r'https?:', a['href']) and not re.search(r'visittuolumne|facebook|google', a['href'])), '')
+        out += vt_event_rows(h.get_text(strip=True) if h else '', t, u, web, tdy, horizon)
+    return out

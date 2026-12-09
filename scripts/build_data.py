@@ -166,6 +166,53 @@ def build_calaveras():
         merge_into(store, r)
     return finalize(store, 'calaveras', 'Calaveras County')
 
+# ======================================================== TUOLUMNE
+def build_tuolumne():
+    store = {}
+    vt = json.load(open('raw/visittuolumne.json'))
+    for x in vt:
+        card = clean(x.get('card', '')).replace(' VIEW DETAILS', '').replace(' WEBSITE', '')
+        m = re.search(r'\s(\d{1,6} [A-Z0-9][^,]*,|P\.?O\.? Box[^,]*,|(?:' + '|'.join(TUO_TOWNS + CAL_TOWNS + ['Oakdale', 'Modesto', 'Mariposa']) + r')\s*,\s*CA|\s[A-Z][a-z]+/[A-Z][a-z ]+,\s*CA)', card)
+        name = clean(card[:m.start()] if m else re.split(r'\s-?\d{2,3}\.\d{3,}', x['t'])[0][:80]).strip(' ,')
+        name = re.sub(r'\s+-?\d{2,3}\.\d{3,}.*$', '', name)
+        name = re.sub(r'\s+(P\.?\s?O\.?\s?BOX\s*\d+|CA WEBSITE.*|[A-Z][a-z]+/[A-Z][a-z ]+, CA.*)$', '', name, flags=re.I)
+        if not name or EXCLUDE_NAME.search(name): continue
+        rest = card[m.start():] if m else ''
+        zm = re.search(r'(.*?\b(?:CA|California)\s*(9\d{4})?)', rest)
+        addr_full = zm.group(1).strip() if zm else rest[:80]
+        if TUO_OUT.search(addr_full) or re.search(r'calaveras|murphys|big trees', name, re.I): continue
+        town = find_town(addr_full, 'tuolumne') or find_town(x['t'][:300], 'tuolumne')
+        if not town and not re.search(r'tuolumne', addr_full + name, re.I): continue
+        street = re.match(r'\s*(\d{1,6} [^,]+)', addr_full)
+        ph = PHONE_RE.search(rest)
+        dm = re.search(r'DESCRIPTION (.*?)(?: AMENITIES| Events [A-Z]| Click to View Map|$)', x['t'])
+        desc = re.sub(r'^[A-Z][A-Za-z &/]{2,30}:\s*', '', dm.group(1)) if dm else ''
+        r = rec(name=name, town=town, phone=fmt_phone(x.get('tel') or (ph.group(0) if ph else '')), email=x.get('mail', '') if '@' in x.get('mail', '') else '',
+                website=fmt_web(x.get('web', '')), address=tidy_addr(street.group(1) if street else '', town), desc=clean(desc), src=['Visit Tuolumne County'])
+        r['cat_hint'] = ['vt' + c for c in x.get('cats', '').split(',') if c]
+        merge_into(store, r)
+    tc = json.load(open('raw/tcchamber.json'))
+    for x in tc:
+        name = clean(re.sub(r'\s*\|\s*Tuolumne Chamber.*$', '', x.get('title', '')))
+        if not name or EXCLUDE_NAME.search(name) or re.search(r"^(mcdonald|taco bell|carl.s jr|walmart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway|chevron|shell|arco|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase|us bank)", name, re.I): continue
+        t = x['t'].replace(name, ' ', 1)
+        am = re.search(r'Address:\s*(.*?)(?=Phone Number:|Website:|Email:|Directions|Previous Business|$)', t)
+        addr_full = clean(am.group(1)) if am else ''
+        if TUO_OUT.search(addr_full): continue
+        pm = re.search(r'Phone Number:\s*([\d()\-. ]{10,16})', t)
+        links = x.get('links', [])
+        web = next((l for l in links if re.match(r'https?:', l) and not re.search(r'google\.com/maps|facebook|instagram|yelp|linkedin|twitter|tiktok|youtube', l)), '')
+        em = next((l[7:].split('?')[0] for l in links if l.startswith('mailto:')), '')
+        town = find_town(addr_full, 'tuolumne') or find_town(t[:400], 'tuolumne')
+        street = re.match(r'\s*(\d{1,6} [^,]+)', addr_full)
+        desc = clean(re.split(r'Address:|Phone Number:|Website:', t)[0])
+        desc = re.sub(r'^(.{20,140}?)\1', r'\1', desc)
+        r = rec(name=name, town=town, phone=fmt_phone(pm.group(1) if pm else ''), email=em, website=fmt_web(web),
+                address=tidy_addr(street.group(1) if street else '', town), desc=desc, src=['Tuolumne County Chamber'])
+        r['cat_hint'] = x.get('c', '').split(',')
+        merge_into(store, r)
+    return finalize(store, 'tuolumne', 'Tuolumne County')
+
 ROAD_TOWN = {'amador': [(r'Shenandoah (Rd|Road|School)|Steiner R|Bell R|Upton R|Fiddletown R|Plymouth', 'Plymouth'),
                         (r'Ridge R(oa)?d|Sutter Creek', 'Sutter Creek'), (r'Jackson Gate|Jackson', 'Jackson'),
                         (r'Volcano', 'Volcano'), (r'Ione|Camanche|Buena Vista R', 'Ione'), (r'Pine Grove', 'Pine Grove'),
@@ -173,7 +220,10 @@ ROAD_TOWN = {'amador': [(r'Shenandoah (Rd|Road|School)|Steiner R|Bell R|Upton R|
                         (r'Drytown', 'Drytown'), (r'Kirkwood', 'Kirkwood')],
              'calaveras': [(r'Murphys', 'Murphys'), (r'Angels Camp', 'Angels Camp'), (r'Arnold', 'Arnold'),
                            (r'Valley Springs|Lake Hogan|New Hogan', 'Valley Springs'), (r'Copperopolis|Lake Tulloch', 'Copperopolis'),
-                           (r'San Andreas', 'San Andreas'), (r'Mokelumne Hill|Moke Hill', 'Mokelumne Hill'), (r'West Point', 'West Point')]}
+                           (r'San Andreas', 'San Andreas'), (r'Mokelumne Hill|Moke Hill', 'Mokelumne Hill'), (r'West Point', 'West Point')],
+             'tuolumne': [(r'Mono Way|Washington St|Sonora|Greenley|Stockton St', 'Sonora'), (r'Columbia', 'Columbia'), (r'Jamestown|Main St.*Jamestown', 'Jamestown'),
+                          (r'Twain Harte|Joaquin Gully', 'Twain Harte'), (r'Groveland|Highway 120|Hwy 120|Evergreen', 'Groveland'), (r'Pinecrest|Strawberry|Dodge Ridge', 'Pinecrest'),
+                          (r'Tuolumne Rd|Tuolumne City', 'Tuolumne')]}
 ICONS = set(json.load(open('raw/icons_final.json')))
 ENRICH = json.load(open('raw/enrich.json')) if os.path.exists('raw/enrich.json') else {}
 OVERRIDE = [
@@ -183,7 +233,7 @@ OVERRIDE = [
  (r'^plate 88|plymouth hotel kitchen|saluti', 'dining'), (r'house of mane', 'wellness'), (r'fast gas', 'auto'),
  (r'assembly of god|arts council|visitors center', 'community'), (r'blonde desperado|sophisticated picker|old hotel antiques|general stor', 'shopping'),
  (r'pet resort|canine clipper|bark busters', 'pets'), (r'sanders partnership|daneri mortuary|mother lode monument|cruise planners|above & beyond travel|escapades4you|magically wicked|travel consu', 'pro'),
- (r'^sequoia woods country club$|guitar gods|foothill funhouse', 'attractions'), (r'^ironstone', 'wine'),
+ (r'^sequoia woods country club$|guitar gods|foothill funhouse|marina|whitewater|rafting|railtown|ski|snowplay|stable', 'attractions'), (r'^ironstone', 'wine'),
 ]
 DROP = re.compile(r'(^arnold$|^airport day|turkey trot|lecture series|department of|dept\.? of|environmental health|board of supervisors|public works|^county of|^city of|^lake alpine|mosquito lakes|spicer reservoir|union reservoir|429 too many|business info|visit amador|tractor supply|comcast|t-mobile|us bank|calaveras ranger station)', re.I)
 def merge_domains(store):
@@ -276,7 +326,7 @@ def finalize(store, county, cname):
 
 if __name__ == '__main__':
     os.makedirs('build', exist_ok=True)
-    for county, fn in [('amador', build_amador), ('calaveras', build_calaveras)]:
+    for county, fn in [('amador', build_amador), ('calaveras', build_calaveras), ('tuolumne', build_tuolumne)]:
         rows = fn()
         json.dump(rows, open(f'build/{county}.json', 'w'), ensure_ascii=False, indent=1)
         c = collections.Counter(r['cat'] for r in rows)

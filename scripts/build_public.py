@@ -164,5 +164,5 @@ def build(county):
     print(county, meta)
 
 if __name__ == '__main__':
-    for c in sys.argv[1:] or ['amador', 'calaveras']:
+    for c in sys.argv[1:] or ['amador', 'calaveras', 'tuolumne']:
         build(c)

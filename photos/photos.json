@@ -1,52 +1,530 @@
 [
- ["jackson-main","File:Historic Downtown Jackson, California.JPG","EPoelzl","CC BY-SA 3.0"],
- ["suttercreek-main","File:Sutter Creek Main Street.jpg","Ramkumar Menon","CC BY-SA 4.0"],
- ["suttercreek-inn","File:Sutter Creek Inn.jpg","Ramkumar Menon","CC BY-SA 4.0"],
- ["suttercreek-hs","File:City of Sutter Creek, California LCCN2013633994.tif","Carol M. Highsmith","Public domain"],
- ["suttercreek-pano","File:Main Street Sutter Creek.jpg","MiguelVieira (Flickr)","CC BY 2.0"],
- ["amadorcity-main","File:2009-0724-CA-AmadorCity.jpg","Bobak Ha'Eri","CC BY 3.0"],
- ["amadorcity-imperial","File:2009-0724-CA-AmadorCity-ImperialHotel.jpg","Bobak Ha'Eri","CC BY 3.0"],
- ["shenandoah","File:Shenandoah Valley AVA.jpg","Pf1127","CC BY-SA 4.0"],
- ["plymouth-winery","File:Plymouth winery.JPG","Joeldujsik","Public domain"],
- ["amador-vineyard","File:Vineyard in Amador Valley.jpg","star5112","CC BY-SA 2.0"],
- ["daffodil-hill","File:Daffodil Hill (51104480239).jpg","Erik Drost","CC BY 2.0"],
- ["daffodil-hill-2","File:Daffodil Hill, Volcano, California - panoramio.jpg","Vince Migliore","CC BY 3.0"],
- ["black-chasm","File:Black Chasm Cave 001.jpg","Sgerbic","CC BY-SA 4.0"],
- ["black-chasm-2","File:Black Chasm Cave 004.jpg","Sgerbic","CC BY-SA 4.0"],
- ["tailing-wheel","File:20161031 TailingWheel.jpg","Claudev8","CC BY-SA 4.0"],
- ["kennedy-mine","File:Kennedy Mine--Gold Mine's old machinery closeup.jpg","KarenTeague","CC BY-SA 4.0"],
- ["preston-castle","File:Preston Castle.jpg","Masterenki","CC BY-SA 4.0"],
- ["preston-castle-2","File:Preston Castle (Ione).jpg","There is always more mystery","CC BY-SA 2.0"],
- ["carson-pass","File:Carson Pass, North of Tahoe 8-10 (21601976092).jpg","Don Graham","CC BY-SA 2.0"],
- ["carson-pass-2","File:Carson Pass, Eldorado National Forest 8-10 (14786365087).jpg","inkknife_2000","CC BY-SA 2.0"],
- ["kirkwood","File:Kirkwood Mountain Resort.jpg","Roman Fuchs","CC BY-SA 3.0"],
- ["round-top-lake","File:Round Top Lake, Alpine County.jpg","Tim Berger","CC BY 2.0"],
- ["ironstone","File:Ironstone Vineyards.JPG","Jeffrey Beall","CC BY 3.0"],
- ["murphys-winter","File:Murphys in Winter.jpg","Jakobemerson","CC BY-SA 4.0"],
- ["murphys-banner","File:Murphys Banner.jpg","Jeffrey Beall","CC BY 3.0"],
- ["ironstone-amph","File:Ironstone Amphitheatre.jpg","TaurusEmerald","CC BY-SA 4.0"],
- ["angels-frog-art","File:Jumping frog art at Joe Carley Memorial Firehouse in Angels Camp, California's most famous Gold Rush town LCCN2013634020.tif","Carol M. Highsmith","Public domain"],
- ["lightner-mine","File:Lightner Mine, Angels Camp, California, USA.jpg","Mcgaffey","CC BY-SA 4.0"],
- ["fowler-peak","File:Fowler Peak, Calaveras County - panoramio.jpg","sdold","CC BY-SA 3.0"],
- ["calaveras-cattle","File:Cattle graze along the road in Northern California LCCN2013634006.tif","Carol M. Highsmith","Public domain"],
- ["calaveras-cattle-2","File:Cattle graze along the road in Northern California LCCN2013634005.tif","Carol M. Highsmith","Public domain"],
- ["copperopolis-store","File:2009-0724-CA-052-HonigsbergerStore.jpg","Bobak Ha'Eri","CC BY 3.0"],
- ["copperopolis-armory","File:2009-0724-CA-052-CopperopolisArmory.jpg","Bobak Ha'Eri","CC BY 3.0"],
- ["big-trees","File:US CA SP Calaveras Big Trees Discovery Tree.jpg","Pekon","CC BY-SA 4.0"],
- ["big-trees-2","File:US CA SP Calaveras Big Trees Discovery Tree 2.jpg","Pekon","CC BY-SA 4.0"],
- ["big-trees-3","File:Big Tree Park, человек и природа - how big we are - panoramio.jpg","Vadim Manuylov","CC BY-SA 3.0"],
- ["mercer-caverns","File:Aragonite in Mercer Caverns, Murphys.jpg","Frank Schulenburg","CC BY-SA 4.0"],
- ["mercer-caverns-2","File:Aragonite in Mercer Caverns.jpg","Dave Bunnell","CC BY-SA 4.0"],
- ["new-melones","File:New Melones Lake.jpg","snty-tact","CC BY-SA 3.0"],
- ["new-melones-2","File:New Melones Lake, near Columbia, California LCCN2013634022.tif","Carol M. Highsmith","Public domain"],
- ["frog-jump","File:Frog jumping contest 4.jpg","Frank Schulenburg","CC BY-SA 4.0"],
- ["murphys-hotel-1936","File:Historic American Buildings Survey Wm. H. Knowles, Photographer May 30, 1936 VIEW FROM SOUTHEAST - Mitchler Hotel, Main Street, Murphys, Calaveras County, CA HABS CAL,5-MURPH,2-5.tif","Wm. H. Knowles, HABS","Public domain"],
- ["vines-rocks","File:Vines-rocks (1178883340).jpg","Jon Evans","CC BY 2.0"],
- ["stanislaus-sandbar","File:Middle Fork Stanislaus At Sand Bar Flat - panoramio.jpg","srsmedly","CC BY-SA 3.0"],
- ["stanislaus-camp9","File:Stanislaus River At Camp 9 - panoramio.jpg","srsmedly","CC BY-SA 3.0"],
- ["ebbetts-pass","File:Ebbetts Pass 04 (4894171880).jpg","Tom Hilton","CC BY 2.0"],
- ["ebbetts-pass-2","File:Ebbetts Pass 07.jpg","Tom Hilton","CC BY 2.0"],
- ["ebbetts-pass-3","File:Ebbetts Pass 04.jpg","Tom Hilton","CC BY 2.0"],
- ["valley-springs","File:Valley Springs, California.JPG","Jeffrey Beall","CC BY 3.0"],
- ["mokehill-ioof","File:Historic American Buildings Survey Roger Sturtevant, Photographer Apr. 5, 1934 VIEW FROM SOUTH-WEST - I. O. O. F. Hall, Main Street, Mokelumne Hill, Calaveras County, CA HABS CAL,5-MOKHI,4-1.tif","Roger Sturtevant, HABS","Public domain"]
+ [
+  "jackson-main",
+  "File:Historic Downtown Jackson, California.JPG",
+  "EPoelzl",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "suttercreek-main",
+  "File:Sutter Creek Main Street.jpg",
+  "Ramkumar Menon",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "suttercreek-inn",
+  "File:Sutter Creek Inn.jpg",
+  "Ramkumar Menon",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "suttercreek-hs",
+  "File:City of Sutter Creek, California LCCN2013633994.tif",
+  "Carol M. Highsmith",
+  "Public domain"
+ ],
+ [
+  "suttercreek-pano",
+  "File:Main Street Sutter Creek.jpg",
+  "MiguelVieira (Flickr)",
+  "CC BY 2.0"
+ ],
+ [
+  "amadorcity-main",
+  "File:2009-0724-CA-AmadorCity.jpg",
+  "Bobak Ha'Eri",
+  "CC BY 3.0"
+ ],
+ [
+  "amadorcity-imperial",
+  "File:2009-0724-CA-AmadorCity-ImperialHotel.jpg",
+  "Bobak Ha'Eri",
+  "CC BY 3.0"
+ ],
+ [
+  "shenandoah",
+  "File:Shenandoah Valley AVA.jpg",
+  "Pf1127",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "plymouth-winery",
+  "File:Plymouth winery.JPG",
+  "Joeldujsik",
+  "Public domain"
+ ],
+ [
+  "amador-vineyard",
+  "File:Vineyard in Amador Valley.jpg",
+  "star5112",
+  "CC BY-SA 2.0"
+ ],
+ [
+  "daffodil-hill",
+  "File:Daffodil Hill (51104480239).jpg",
+  "Erik Drost",
+  "CC BY 2.0"
+ ],
+ [
+  "daffodil-hill-2",
+  "File:Daffodil Hill, Volcano, California - panoramio.jpg",
+  "Vince Migliore",
+  "CC BY 3.0"
+ ],
+ [
+  "black-chasm",
+  "File:Black Chasm Cave 001.jpg",
+  "Sgerbic",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "black-chasm-2",
+  "File:Black Chasm Cave 004.jpg",
+  "Sgerbic",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "tailing-wheel",
+  "File:20161031 TailingWheel.jpg",
+  "Claudev8",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "kennedy-mine",
+  "File:Kennedy Mine--Gold Mine's old machinery closeup.jpg",
+  "KarenTeague",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "preston-castle",
+  "File:Preston Castle.jpg",
+  "Masterenki",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "preston-castle-2",
+  "File:Preston Castle (Ione).jpg",
+  "There is always more mystery",
+  "CC BY-SA 2.0"
+ ],
+ [
+  "carson-pass",
+  "File:Carson Pass, North of Tahoe 8-10 (21601976092).jpg",
+  "Don Graham",
+  "CC BY-SA 2.0"
+ ],
+ [
+  "carson-pass-2",
+  "File:Carson Pass, Eldorado National Forest 8-10 (14786365087).jpg",
+  "inkknife_2000",
+  "CC BY-SA 2.0"
+ ],
+ [
+  "kirkwood",
+  "File:Kirkwood Mountain Resort.jpg",
+  "Roman Fuchs",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "round-top-lake",
+  "File:Round Top Lake, Alpine County.jpg",
+  "Tim Berger",
+  "CC BY 2.0"
+ ],
+ [
+  "ironstone",
+  "File:Ironstone Vineyards.JPG",
+  "Jeffrey Beall",
+  "CC BY 3.0"
+ ],
+ [
+  "murphys-winter",
+  "File:Murphys in Winter.jpg",
+  "Jakobemerson",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "murphys-banner",
+  "File:Murphys Banner.jpg",
+  "Jeffrey Beall",
+  "CC BY 3.0"
+ ],
+ [
+  "ironstone-amph",
+  "File:Ironstone Amphitheatre.jpg",
+  "TaurusEmerald",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "angels-frog-art",
+  "File:Jumping frog art at Joe Carley Memorial Firehouse in Angels Camp, California's most famous Gold Rush town LCCN2013634020.tif",
+  "Carol M. Highsmith",
+  "Public domain"
+ ],
+ [
+  "lightner-mine",
+  "File:Lightner Mine, Angels Camp, California, USA.jpg",
+  "Mcgaffey",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "fowler-peak",
+  "File:Fowler Peak, Calaveras County - panoramio.jpg",
+  "sdold",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "calaveras-cattle",
+  "File:Cattle graze along the road in Northern California LCCN2013634006.tif",
+  "Carol M. Highsmith",
+  "Public domain"
+ ],
+ [
+  "calaveras-cattle-2",
+  "File:Cattle graze along the road in Northern California LCCN2013634005.tif",
+  "Carol M. Highsmith",
+  "Public domain"
+ ],
+ [
+  "copperopolis-store",
+  "File:2009-0724-CA-052-HonigsbergerStore.jpg",
+  "Bobak Ha'Eri",
+  "CC BY 3.0"
+ ],
+ [
+  "copperopolis-armory",
+  "File:2009-0724-CA-052-CopperopolisArmory.jpg",
+  "Bobak Ha'Eri",
+  "CC BY 3.0"
+ ],
+ [
+  "big-trees",
+  "File:US CA SP Calaveras Big Trees Discovery Tree.jpg",
+  "Pekon",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "big-trees-2",
+  "File:US CA SP Calaveras Big Trees Discovery Tree 2.jpg",
+  "Pekon",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "big-trees-3",
+  "File:Big Tree Park, человек и природа - how big we are - panoramio.jpg",
+  "Vadim Manuylov",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "mercer-caverns",
+  "File:Aragonite in Mercer Caverns, Murphys.jpg",
+  "Frank Schulenburg",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "mercer-caverns-2",
+  "File:Aragonite in Mercer Caverns.jpg",
+  "Dave Bunnell",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "new-melones",
+  "File:New Melones Lake.jpg",
+  "snty-tact",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "new-melones-2",
+  "File:New Melones Lake, near Columbia, California LCCN2013634022.tif",
+  "Carol M. Highsmith",
+  "Public domain"
+ ],
+ [
+  "frog-jump",
+  "File:Frog jumping contest 4.jpg",
+  "Frank Schulenburg",
+  "CC BY-SA 4.0"
+ ],
+ [
+  "murphys-hotel-1936",
+  "File:Historic American Buildings Survey Wm. H. Knowles, Photographer May 30, 1936 VIEW FROM SOUTHEAST - Mitchler Hotel, Main Street, Murphys, Calaveras County, CA HABS CAL,5-MURPH,2-5.tif",
+  "Wm. H. Knowles, HABS",
+  "Public domain"
+ ],
+ [
+  "vines-rocks",
+  "File:Vines-rocks (1178883340).jpg",
+  "Jon Evans",
+  "CC BY 2.0"
+ ],
+ [
+  "stanislaus-sandbar",
+  "File:Middle Fork Stanislaus At Sand Bar Flat - panoramio.jpg",
+  "srsmedly",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "stanislaus-camp9",
+  "File:Stanislaus River At Camp 9 - panoramio.jpg",
+  "srsmedly",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "ebbetts-pass",
+  "File:Ebbetts Pass 04 (4894171880).jpg",
+  "Tom Hilton",
+  "CC BY 2.0"
+ ],
+ [
+  "ebbetts-pass-2",
+  "File:Ebbetts Pass 07.jpg",
+  "Tom Hilton",
+  "CC BY 2.0"
+ ],
+ [
+  "ebbetts-pass-3",
+  "File:Ebbetts Pass 04.jpg",
+  "Tom Hilton",
+  "CC BY 2.0"
+ ],
+ [
+  "valley-springs",
+  "File:Valley Springs, California.JPG",
+  "Jeffrey Beall",
+  "CC BY 3.0"
+ ],
+ [
+  "mokehill-ioof",
+  "File:Historic American Buildings Survey Roger Sturtevant, Photographer Apr. 5, 1934 VIEW FROM SOUTH-WEST - I. O. O. F. Hall, Main Street, Mokelumne Hill, Calaveras County, CA HABS CAL,5-MOKHI,4-1.tif",
+  "Roger Sturtevant, HABS",
+  "Public domain"
+ ],
+ [
+  "sonora-street",
+  "File:Sonora.JPG",
+  "Thatslegit",
+  "Public domain"
+ ],
+ [
+  "sonora-1970s",
+  "File:CALIFORNIA--SONORA - NARA - 542586.jpg",
+  "Gene Daniels, NARA",
+  "Public domain"
+ ],
+ [
+  "columbia-stage",
+  "File:Columbia stage line2.jpg",
+  "Juicevicki",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "columbia-stage-2",
+  "File:Columbia stage line.jpg",
+  "Juicevicki",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "columbia-fallon",
+  "File:Fallon house.jpg",
+  "Juicevicki",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "columbia-towle",
+  "File:Towle & Levett.JPG",
+  "Juicevicki",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "columbia-holiday",
+  "File:DecorationsatColumbiaStatePark.JPG",
+  "Intothewoods29",
+  "Public domain"
+ ],
+ [
+  "jamestown-main",
+  "File:2009-0724-CA-Jamestown.jpg",
+  "Bobak Ha'Eri",
+  "CC BY 3.0"
+ ],
+ [
+  "jamestown-hotel",
+  "File:Jamestown (California). the Jamestown Hotel.jpg",
+  "Dguendel",
+  "CC BY 4.0"
+ ],
+ [
+  "jamestown-blacksmith",
+  "File:Blacksmith shop Jamestown.jpg",
+  "Cullen328",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "railtown-shop",
+  "File:Sierra Railroad Machine Shop, Jamestown, CA.jpg",
+  "DTParker1000",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "groveland-main",
+  "File:Groveland Historic District-2.jpg",
+  "Almonroth",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "groveland-main-2",
+  "File:Groveland Historic District-3.jpg",
+  "Almonroth",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "groveland-saloon",
+  "File:Groveland Historic District-7.jpg",
+  "Almonroth",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "pinecrest-lake",
+  "File:Pinecrest lake 3.JPG",
+  "SYPulau",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "pinecrest-lake-2",
+  "File:Pinecrest 3.JPG",
+  "SYPulau",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "pinecrest-lake-3",
+  "File:Pinecrest, CA 95364, USA - panoramio.jpg",
+  "Wayne Baker",
+  "CC BY 3.0"
+ ],
+ [
+  "pinecrest-shore",
+  "File:Pinecrest, CA 95364, USA - panoramio (1).jpg",
+  "Wayne Baker",
+  "CC BY 3.0"
+ ],
+ [
+  "sonora-pass",
+  "File:Sonora Pass.jpg",
+  "Eric in SF",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "sonora-pass-sunset",
+  "File:Sonora pass sunset 2.jpg",
+  "A Silly Person from Sonora, CA",
+  "CC BY-SA 2.0"
+ ],
+ [
+  "sonora-pass-2",
+  "File:20040626-1033-0476-SonoraPass-CA.jpg",
+  "H. S. Magnuski",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "hetch-hetchy",
+  "File:Hetch Hetchy Reservoir 02.JPG",
+  "Blake Carroll",
+  "CC0"
+ ],
+ [
+  "hetch-hetchy-2",
+  "File:Hetch Hetchy Reservoir 05.JPG",
+  "Blake Carroll",
+  "CC0"
+ ],
+ [
+  "hetch-hetchy-3",
+  "File:Hetch Hetchy May 2011 001.jpg",
+  "King of Hearts",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "tuolumne-meadows",
+  "File:117.TuolumneRiver.JPG",
+  "Gowittylb",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "rainbow-pools",
+  "File:Rainbow Pools on the South Fork of the Tuolumne River.jpg",
+  "Elaine with Grey Cats",
+  "CC BY-SA 2.0"
+ ],
+ [
+  "tuolumne-meadows-2",
+  "File:Boulders in Tuolumne Meadows.jpg",
+  "Kaitymh",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "tuolumne-river",
+  "File:Tuolumne river-south fork 1.jpeg",
+  "Wikimedia Commons contributor",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "tuolumne-canyon",
+  "File:Distant view up the Grand Canyon of the Tuolumne, Kolana Rock on the right, Smith Peak over it, Hetch Hetchy Dome and Le Conte Point on the left. - panoramio.jpg",
+  "Richard Wood",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "chinese-camp",
+  "File:Chinese Camp-4.jpg",
+  "Almonroth",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "chinese-camp-2",
+  "File:Graveyard in Chinese Camp, a small settlement in Tuolumne County, California LCCN2013634025.tif",
+  "Carol M. Highsmith",
+  "Public domain"
+ ],
+ [
+  "tuolumne-river-2",
+  "File:Tuolumne river-south fork 3.jpeg",
+  "Wikimedia Commons contributor",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "piute-lake",
+  "File:Piute-Lake-Emigrant-CA.jpg",
+  "Hopping",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "huckleberry-lake",
+  "File:Huckleberry Lake Emigrant Wilderness.jpg",
+  "Dcrjsr",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "relief-reservoir",
+  "File:Relief Reservoir Emigrant Wilderness.jpg",
+  "Jane S. Richardson",
+  "CC BY 3.0"
+ ],
+ [
+  "horse-meadow",
+  "File:Horse Meadow Emigrant Wilderness.jpg",
+  "Dcrjsr",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "dodge-ridge",
+  "File:DodgeRidge Grab.jpg",
+  "IanGad",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "strawberry-river",
+  "File:South Fork Stanislaus River in Strawberry 3.jpg",
+  "Mx. Granger",
+  "CC0"
+ ]
 ]

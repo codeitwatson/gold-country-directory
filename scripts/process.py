@@ -69,15 +69,29 @@ OUT_OF_AREA = re.compile(r'\b(Stockton|Sonora|Lodi|Placerville|Camino|Rancho Cor
                          r'Sacramento|Mount Aukum|Mt\. Aukum|Farmington|Columbia|Jamestown|Oakdale|Modesto|Bear Valley|'
                          r'Markleeville|Lincoln|Murrieta|Rancho Murieta|Galt|Twain Harte|Tuolumne|Groveland)\b', re.I)
 
+TUO_TOWNS = ['Mi-Wuk Village', 'Mi Wuk Village', 'Mi-Wuk', 'Mi Wuk', 'Sugar Pine', 'Twain Harte', 'Soulsbyville', 'East Sonora',
+             'Crystal Falls', 'Phoenix Lake', 'Mono Vista', 'Standard', 'Columbia', 'Jamestown', 'Tuolumne City', 'Tuolumne',
+             'Long Barn', 'Cold Springs', 'Pinecrest', 'Strawberry', 'Groveland', 'Big Oak Flat', 'Chinese Camp', 'Moccasin', 'Sonora']
+TUO_ZIP = {'95370': 'Sonora', '95372': 'Soulsbyville', '95373': 'Standard', '95310': 'Columbia', '95327': 'Jamestown',
+           '95379': 'Tuolumne', '95383': 'Twain Harte', '95346': 'Mi-Wuk Village', '95364': 'Pinecrest', '95375': 'Strawberry',
+           '95335': 'Long Barn', '95321': 'Groveland', '95305': 'Big Oak Flat', '95309': 'Chinese Camp', '95347': 'Moccasin'}
+TUO_ALIAS = {'Mi Wuk Village': 'Mi-Wuk Village', 'Mi-Wuk': 'Mi-Wuk Village', 'Mi Wuk': 'Mi-Wuk Village', 'Sugar Pine': 'Mi-Wuk Village',
+             'East Sonora': 'Sonora', 'Crystal Falls': 'Sonora', 'Phoenix Lake': 'Sonora', 'Mono Vista': 'Sonora', 'Standard': 'Sonora',
+             'Tuolumne City': 'Tuolumne', 'Cold Springs': 'Long Barn', 'Strawberry': 'Pinecrest', 'Big Oak Flat': 'Groveland', 'Moccasin': 'Groveland'}
+TUO_OUT = re.compile(r'\b(Stockton|Lodi|Sacramento|Oakdale|Modesto|Turlock|Manteca|Riverbank|Escalon|Merced|Mariposa|Murphys|'
+                     r'Angels Camp|Arnold|San Andreas|Copperopolis|Valley Springs|Jackson|Sutter Creek|Fresno|Knights Ferry|La Grange)\b', re.I)
+COUNTY_TOWNS = {'amador': (AMADOR_TOWNS, AMADOR_ZIP, AMADOR_ALIAS), 'calaveras': (CAL_TOWNS, CAL_ZIP, CAL_ALIAS), 'tuolumne': (TUO_TOWNS, TUO_ZIP, TUO_ALIAS)}
+
 def find_town(text, county):
-    towns, zips, alias = (AMADOR_TOWNS, AMADOR_ZIP, AMADOR_ALIAS) if county == 'amador' else (CAL_TOWNS, CAL_ZIP, CAL_ALIAS)
+    towns, zips, alias = COUNTY_TOWNS[county]
     if not text: return ''
     for z in re.findall(r'\b(9\d{4})\b', text):
         if z in zips:
             t = zips[z]
             return alias.get(t, t)
     for t in towns:
-        if re.search(r'\b' + re.escape(t) + r'\b', text, re.I):
+        tail = r'(?!\s+(County|River|Road|Rd|Meadows|Utilities|Band|Me-Wuk|Park and|Park &|Trails|Memorial|General|Visitors))' if t in ('Tuolumne', 'Sonora', 'Columbia') else ''
+        if re.search(r'\b' + re.escape(t) + r'\b' + tail, text, re.I):
             return alias.get(t, t)
     return ''
 
@@ -142,6 +156,18 @@ SRC_CAT = {
     'animals-veterinary': 'pets', 'banks-financial': 'pro', 'business-associations': 'community',
     'communications-phone': 'pro', 'education': 'community', 'marketing-advertising': 'pro', 'non-profits': 'community',
     'restaurants-food-beverages': 'dining', 'tourism-things-to-do': 'attractions', 'wine-distilleries': 'wine',
+    # Tuolumne County Chamber categories
+    'autoservices': 'auto', 'eat-drink': 'dining', 'gas-stations': 'auto', 'hospitality': 'lodging', 'it-services': 'pro',
+    'legal-services': 'pro', 'non-profit': 'community', 'real-estate-title-mortgage': 'realestate', 'recreation-activities': 'attractions',
+    'shop': 'shopping', 'consumer-services': 'pro', 'county-resources': 'community', 'construction-home-improvement': 'home',
+    'educational-resources': 'community', 'rentals-and-storage': 'home', 'pet-services': 'pets', 'yard-improvements': 'home',
+    # Visit Tuolumne County partner category ids
+    'vt273': 'dining', 'vt729': 'dining', 'vt771': 'dining', 'vt582': 'wine', 'vt261': 'lodging', 'vt262': 'lodging', 'vt268': 'lodging',
+    'vt279': 'lodging', 'vt280': 'lodging', 'vt453': 'lodging', 'vt563': 'lodging', 'vt753': 'lodging', 'vt754': 'lodging',
+    'vt274': 'shopping', 'vt565': 'shopping', 'vt257': 'attractions', 'vt441': 'attractions', 'vt455': 'attractions', 'vt586': 'attractions',
+    'vt733': 'attractions', 'vt433': 'attractions', 'vt730': 'attractions', 'vt277': 'attractions', 'vt439': 'attractions', 'vt461': 'attractions',
+    'vt568': 'attractions', 'vt263': 'events', 'vt282': 'events', 'vt438': 'events', 'vt440': 'events', 'vt466': 'events', 'vt554': 'events',
+    'vt556': 'events', 'vt577': 'events', 'vt588': 'events', 'vt589': 'events', 'vt590': 'events', 'vt591': 'events',
 }
 
 def classify(name, desc, src_cats):
