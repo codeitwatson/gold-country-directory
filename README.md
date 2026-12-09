@@ -57,3 +57,39 @@ python scripts/build_ghl.py
 ```
 
 Contact: mindy@coremapbuilds.com
+
+## Weekly newsletter (Business Spotlight + events)
+
+Every morning the daily refresh rebuilds this week's issue for each county:
+
+- `newsletter/amador/latest.html` and `newsletter/calaveras/latest.html`: the email, ready to paste. From Saturday on it already shows the next week, so on Monday morning `latest.html` is that Monday's issue.
+- `data/<county>/spotlight.json`: the spotlight history the website shows on the Newsletter page.
+
+**Choosing the spotlight business.** By default one is picked automatically: it needs a logo, a real description and a phone or website, and no business repeats until everyone eligible has had a turn. To choose one yourself (for example a business that applied), edit `newsletter/picks.json`:
+
+```json
+{"amador": {"2026-12-14": {"id": "cooper-vineyards", "note": "A short line you wrote about them"}}, "calaveras": {}}
+```
+
+The date is the Monday of the issue. The `id` is the end of the business page link (`?id=cooper-vineyards`).
+
+**Sending it from GHL each Monday**
+
+1. Open `newsletter/<county>/latest.html` on GitHub, click **Raw**, and copy everything.
+2. In GHL go to Marketing, Emails, Campaigns, New, and choose **Custom HTML** (or the HTML block in the builder). Paste.
+3. Send to contacts tagged `newsletter-amador` (or `newsletter-calaveras`). GHL adds its own unsubscribe footer.
+
+**Collecting sign-ups in GHL (one-time set-up)**
+
+1. In GHL, Automation, create a workflow with the trigger **Inbound Webhook**. Copy the webhook URL it shows.
+2. Send one test sign-up from the site after step 3 so GHL can map the fields: `email`, `first_name`, `county`, `type` (`newsletter` or `advertise`), plus `business`, `phone`, `website`, `interest`, `message` from the Advertise form.
+3. Paste the URL into `HOOK = ''` at the top of `scripts/build_ghl.py`, run `python scripts/build_ghl.py`, and re-paste the code blocks (or send the URL to Claude to do it).
+4. Workflow actions: **Create or Update Contact** (email, first name), then **If/Else** on `type`:
+   - newsletter: add tags `newsletter` and `newsletter-amador` or `newsletter-calaveras` (branch on `county`).
+   - advertise: add tag `advertiser`, create an Opportunity or a Task, and send yourself an internal notification with the message.
+
+Until the webhook is set, the sign-up and Advertise forms open the visitor's email app addressed to mindy@coremapbuilds.com, so nothing is lost.
+
+Two new GHL pages per county: `/amador-newsletter`, `/amador-advertise` (and the Calaveras versions). Their code blocks are in `ghl/<county>/newsletter.html` and `advertise.html`.
+
+The links inside the email use `https://YOUR-DOMAIN/...`. Set the real domain in `COUNTY[...]['site']` at the top of `scripts/build_newsletter.py`.

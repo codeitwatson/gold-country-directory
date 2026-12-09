@@ -9,9 +9,11 @@ const CFG = {
   page: root.dataset.page || 'home',
   data: (root.dataset.data || 'data/').replace(/\/?$/, '/'),
   chrome: root.dataset.chrome || 'full',
-  routes: Object.assign({home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html'}, safeJSON(root.dataset.routes) || {}),
+  routes: Object.assign({home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
   contact: root.dataset.contact || 'mindy@coremapbuilds.com',
   photos: (root.dataset.photos || 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/photos/').replace(/\/?$/, '/'),
+  signup: root.dataset.signup || '',
+  inquiry: root.dataset.inquiry || '',
   hashMode: root.dataset.params === 'hash'
 };
 root.classList.add('gcd');
@@ -113,13 +115,14 @@ function param() {
 }
 
 /* data */
-let DATA = [], EVENTS = [], SPRITE = {cols: 20, rows: 1}, META = {};
+let SPOT = [], DATA = [], EVENTS = [], SPRITE = {cols: 20, rows: 1}, META = {};
 const PAL = CFG.county === 'amador' ? ['#6b1734','#b08528','#6f7f4e','#46566b','#8a5a3b','#9c3b54','#5e6b3a','#7a4a2a'] : ['#2f5a3c','#b5763a','#4a6b80','#8a7660','#5b7a3f','#6e5a4a','#3e5f63','#9a5f34'];
 async function load() {
   const j = p => fetch(CFG.data + p, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(p); return r.json() });
   const [b, e, s, m] = await Promise.all([j('businesses.json'), j('events.json').catch(() => []), j('sprite.json').catch(() => ({cols: 20, rows: 1})), j('meta.json').catch(() => ({}))]);
   DATA = b.map(r => ({...r, _s: [r.name, r.town, CATMAP[r.cat]?.[1], r.intro, r.address].join(' ').toLowerCase()}));
   EVENTS = e; SPRITE = s; META = m;
+  SPOT = await j('spotlight.json').catch(() => []);
   CREDITS = await fetch(CFG.photos + 'credits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
 }
 const byId = id => DATA.find(r => r.id === id);
@@ -209,12 +212,12 @@ function legend() {
 function wordmark() { return `<span class="wm"><em>${esc(COUNTY.short)}</em><i></i><b>Local</b></span>`; }
 function header() {
   const n = saved().length; const p = CFG.page;
-  const nav = [['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['about','About']];
+  const nav = [['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['newsletter','Newsletter']];
   const cur = k => (p === k || (k === 'towns' && p === 'town') || (k === 'categories' && p === 'category') || (k === 'directory' && p === 'business')) ? ' aria-current="page"' : '';
   return `<header class="hdr ov"><div class="wrap">
     <a href="${url('home')}" aria-label="${esc(COUNTY.brand)} home">${wordmark()}</a>
     <nav class="nav" aria-label="Main">${nav.map(([k, l]) => `<a href="${url(k)}"${cur(k)}>${l}</a>`).join('')}</nav>
-    <div class="hact"><button class="kpill" type="button" data-pal aria-label="Search">${svg('search', 17)}<span>Search</span><kbd>Ctrl K</kbd></button>
+    <div class="hact"><a class="kpill adv" href="${url('advertise')}"${p === 'advertise' ? ' aria-current="page"' : ''}>Advertise</a><button class="kpill" type="button" data-pal aria-label="Search">${svg('search', 17)}<span>Search</span><kbd>Ctrl K</kbd></button>
     <button class="ibtn" type="button" data-savedopen aria-label="Saved businesses">${svg('heart', 18)}${n ? `<span class="bd">${n}</span>` : ''}</button>
     <button class="ibtn menu" type="button" data-menu aria-label="Menu">${svg('menu', 20)}</button></div></div></header>`;
 }
@@ -225,14 +228,14 @@ function footer() {
       <a class="btn acc sm" style="margin-top:22px" href="${url('about')}#add">Add your business ${svg('arrow', 16, 2)}</a></div>
     <div><h4>Explore</h4><ul><li><a href="${url('directory')}">All businesses</a></li><li><a href="${url('categories')}">Categories</a></li><li><a href="${url('events')}">Events calendar</a></li><li><a href="${url('towns')}">Towns</a></li></ul></div>
     <div><h4>Towns</h4><ul>${towns.map(([t]) => `<li><a href="${url('town', t)}">${esc(t)}</a></li>`).join('')}</ul></div>
-    <div><h4>For businesses</h4><ul><li><a href="${url('about')}#add">Add a listing</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this guide</a></li><li><a href="${url('about')}#photos">Photo credits</a></li></ul></div>
+    <div><h4>For businesses</h4><ul><li><a href="${url('advertise')}">Advertise &amp; spotlights</a></li><li><a href="${url('newsletter')}">The weekly newsletter</a></li><li><a href="${url('about')}#add">Add a listing</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this guide</a></li><li><a href="${url('about')}#photos">Photo credits</a></li></ul></div>
   </div><div class="base"><span>${esc(COUNTY.brand)} &middot; ${DATA.length.toLocaleString()} listings${META.updated ? ' &middot; Updated ' + esc(fmtDate(META.updated)) : ''}</span><span>Built by CoreMap Builds</span></div></div></footer>`;
 }
 function fmtDate(s) { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'}); }
 function frame(inner) {
   return (CFG.chrome === 'none' ? '' : header()) + `<main id="gcdmain">${inner}</main>` + (CFG.chrome === 'none' ? '' : footer()) +
     `<div class="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="sh" data-close></div><div class="bx"><div class="in">${svg('search', 22)}<input type="search" placeholder="Search businesses, towns, categories" aria-label="Search" autocomplete="off"><button class="ibtn" type="button" data-close aria-label="Close">${svg('x', 18)}</button></div><div class="res" role="listbox"></div><div class="ft"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></div></div></div>
-     <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><button class="ibtn" type="button" data-close aria-label="Close menu" style="align-self:flex-end;color:#fff">${svg('x', 18)}</button><h3>${wordmark()}</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['about','About &amp; add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}</div></div>
+     <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><button class="ibtn" type="button" data-close aria-label="Close menu" style="align-self:flex-end;color:#fff">${svg('x', 18)}</button><h3>${wordmark()}</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['newsletter','Newsletter'],['advertise','Advertise'],['about','About &amp; add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}</div></div>
      <div class="drawer" data-dr="saved"><div class="sh" data-close></div><div class="pn"><h3>Saved <em>places</em></h3><div data-savedlist></div></div></div>`;
 }
 const sparks = (n = 26) => `<div class="sparks" aria-hidden="true">${Array.from({length: n}, (_, i) => `<i style="left:${(hashN('x' + i) % 1000) / 10}%;top:${40 + (hashN('y' + i) % 600) / 10}%;animation-duration:${6 + (hashN('d' + i) % 80) / 10}s;animation-delay:-${(hashN('e' + i) % 90) / 10}s"></i>`).join('')}</div>`;
@@ -363,7 +366,7 @@ function business() {
   const hrs = r.hz ? `<table class="hrs">${[1,2,3,4,5,6,0].map(i => `<tr class="${i === d ? 'today' : ''}"><td>${DN[i]}</td><td>${r.hz[i] && r.hz[i].length ? r.hz[i].map(([a, b]) => fmtMin(a) + ' to ' + fmtMin(b)).join(', ') : 'Closed'}</td></tr>`).join('')}</table>` : r.hours ? `<p>${esc(r.hours)}</p>` : `<p class="muted">Hours are not published yet. Call ahead to confirm.</p>`;
   const near = DATA.filter(x => x.id !== r.id && x.town === r.town && r.town !== 'Countywide').sort((a, b) => (b.cat === r.cat) - (a.cat === r.cat) || (b.logo !== undefined) - (a.logo !== undefined)).slice(0, 8);
   const sim = DATA.filter(x => x.id !== r.id && x.cat === r.cat && x.town !== r.town).sort((a, b) => (b.logo !== undefined) - (a.logo !== undefined)).slice(0, 8);
-  const about = (r.about || r.intro || '').split(/(?<=[.!?])\s+(?=[A-Z])/).reduce((a, s) => { const l = a[a.length - 1]; if (l && l.length < 220) a[a.length - 1] = l + ' ' + s; else a.push(s); return a; }, []);
+  const about = (r.about || r.intro || '').replace(/([a-z])\.(?=[A-Z])/g, '$1. ').split(/(?<=[.!?])\s+(?=[A-Z])/).reduce((a, s) => { const l = a[a.length - 1]; if (l && l.length < 220) a[a.length - 1] = l + ' ' + s; else a.push(s); return a; }, []);
   const html = `${pageHero({photo: townPhoto(r.town), room: true, crumbs: [[url('home'), 'Home'], [url('category', r.cat), cat[1]], [url('town', r.town), r.town]], kick: esc(cat[1]), title: esc(r.name), sub: esc(r.intro), meta: `<span>${svg('pin', 15)} ${esc(r.town === 'Countywide' ? 'Serving all of ' + COUNTY.name : r.town)}</span>${o ? openBadge(r) : ''}`})}
     <div class="wrap bwrap"><div class="bcard">${logo(r, 'xl')}<div class="acts">${tel ? `<a class="btn pri" href="tel:+1${tel}">${svg('phone', 18)} Call ${esc(r.phone)}</a>` : ''}${r.website ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener">${svg('web', 18)} Website</a>` : ''}${map ? `<a class="btn" href="${esc(map)}" target="_blank" rel="noopener">${svg('pin', 18)} Directions</a>` : ''}
         <button class="btn" type="button" data-share>${svg('share', 18)} Share</button><button class="btn" type="button" data-save="${esc(r.id)}" aria-pressed="${saved().includes(r.id)}">${svg('heart', 18)} <span data-savelabel>${saved().includes(r.id) ? 'Saved' : 'Save'}</span></button></div></div></div>
@@ -471,6 +474,82 @@ function events() {
   return {html, after};
 }
 
+/* newsletter + advertising */
+const NLNAME = () => `${COUNTY.brand} Weekly`;
+function signupForm(src, big) {
+  const done = store.get('subscribed', false);
+  return `<form class="nlf${big ? ' big' : ''}" data-signup="${esc(src)}"${done ? ' data-done' : ''}><label class="sr" for="nf-${esc(src)}">First name</label><input id="nf-${esc(src)}" name="first_name" autocomplete="given-name" placeholder="First name"><label class="sr" for="ne-${esc(src)}">Email address</label><input id="ne-${esc(src)}" name="email" type="email" required autocomplete="email" placeholder="Email address"><button class="btn acc" type="submit">Subscribe ${svg('arrow', 16, 2)}</button>
+    <p class="nlok" role="status">${svg('mail', 18)} <span>You're on the list. Watch for the ${esc(NLNAME())} on Monday morning.</span></p></form>`;
+}
+function signupBand() {
+  return `<section class="nlb" aria-label="Newsletter sign-up"><div class="wrap"><div class="nlt"><span class="nlic">${svg('mail', 22)}</span><div><span class="kick">Free every Monday</span><h3>The <em>${esc(COUNTY.short)} Local</em> Weekly</h3><p>One local business in the spotlight plus every event happening this week.</p></div></div>${signupForm(CFG.page)}</div></section>`;
+}
+async function sendLead(kind, data) {
+  const ep = kind === 'advertise' ? (CFG.inquiry || CFG.signup) : CFG.signup;
+  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
+  if (ep) { await fetch(ep, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(body).toString()}); return 'sent'; }
+  if (CFG.hashMode) return 'preview';
+  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : 'Newsletter sign-up: ') + (data.business || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
+  return 'mail';
+}
+function thisWeek() {
+  const t = pd(todayPT()); const dow = (t.getDay() + 6) % 7; const mon = new Date(t); mon.setDate(t.getDate() - dow + (dow >= 5 ? 7 : 0));
+  const sun = new Date(mon); sun.setDate(mon.getDate() + 6); const iso = d => d.toLocaleDateString('en-CA');
+  const s = iso(mon), en = iso(sun); const me = new Date(sun.getFullYear(), sun.getMonth() + 1 + (sun.getDate() > 24 ? 1 : 0), 0);
+  const inR = (a, b) => EVENTS.filter(e => e.date <= b && (e.end || e.date) >= a).sort((x, y) => x.date.localeCompare(y.date) || x.title.localeCompare(y.title));
+  return {mon, sun, wk: inR(s, en), later: inR(iso(new Date(sun.getTime() + 864e5)), iso(me)).filter(e => e.date > en).slice(0, 12)};
+}
+function newsletter() {
+  const {mon, sun, wk, later} = thisWeek();
+  const cur = SPOT.find(h => h.week === mon.toLocaleDateString('en-CA')) || SPOT[0];
+  const r = cur && byId(cur.id); const past = SPOT.filter(h => h !== cur).map(h => byId(h.id)).filter(Boolean).slice(0, 8);
+  const fd = d => d.toLocaleString('en-US', {month: 'long', day: 'numeric'});
+  const evRow = e => { const d = pd(e.date) < mon ? mon : pd(e.date); return `<a class="evi" href="${evHref(e)}"><div class="d">${d.getDate()}<small>${esc(d.toLocaleString('en-US', {weekday: 'short'}))}</small></div><div><h3>${esc(e.title)}</h3><p>${esc([e.time, e.venue !== 'See details' ? e.venue : '', e.town].filter(Boolean).join(' · '))}</p></div>${svg('arrow', 20, 1.6)}</a>`; };
+  const html = `${pageHero({photo: PH.events, crumbs: [[url('home'), 'Home'], ['', 'Newsletter']], kick: 'Free every Monday morning', title: `The <em>${esc(COUNTY.short)} Local</em> Weekly`, sub: `One local business in the spotlight, plus every event happening in ${esc(COUNTY.name)} this week and the rest of the month. Free, and one click to unsubscribe.`})}
+    <section class="sec tight"><div class="wrap"><div class="nlcard" data-rv><div><span class="kick">Join your neighbors</span><h2>Get it in your <em>inbox</em></h2><p>Short, local and useful. No spam, ever. We never share your address.</p></div>${signupForm('newsletter', true)}</div></div></section>
+    ${r ? `<section class="sec night grain">${sparks(16)}<div class="wrap"><div class="sh2" data-rv><div><span class="kick">This week's issue &middot; ${esc(fd(mon))} to ${esc(fd(sun))}</span><h2>Business <em>Spotlight</em></h2></div></div>
+      <div class="spot" data-rv>${img(townPhoto(r.town), r.town)}<div class="sb">${logo(r, 'xl')}<span class="cattag">${esc(CATMAP[r.cat][1])} &middot; ${esc(r.town)}</span><h3>${esc(r.name)}</h3>${cur.note ? `<p class="qt">${esc(cur.note)}</p>` : ''}<p>${esc((r.about || r.intro || '').replace(/([a-z])\.(?=[A-Z])/g, '$1. ').slice(0, 420))}${(r.about || '').length > 420 ? '...' : ''}</p>
+        <div class="acts"><a class="btn acc" href="${url('business', r.id)}">See the listing ${svg('arrow', 16, 2)}</a>${r.phone ? `<a class="btn ghost" href="tel:+1${r.phone.replace(/\D/g, '')}">${svg('phone', 16)} ${esc(r.phone)}</a>` : ''}</div></div></div></div></section>` : ''}
+    <section class="sec"><div class="wrap"><div class="nlev">
+      <div data-rv><span class="kick">In this issue</span><h2>This week: <em>${wk.length}</em> things to do</h2><div class="evl lt">${wk.map(evRow).join('') || '<p class="muted">A quiet week. The calendar has what is coming up.</p>'}</div></div>
+      <div data-rv style="--d:120ms"><span class="kick">Also in this issue</span><h2>Later this <em>month</em></h2><div class="evl lt">${later.map(evRow).join('') || '<p class="muted">More events are added every morning.</p>'}</div><a class="lk" style="margin-top:26px" href="${url('events')}">Full events calendar ${svg('arrow', 16, 2)}</a></div></div></div></section>
+    ${past.length ? `<section class="sec alt"><div class="wrap"><div class="sh2" data-rv><div><span class="kick">The archive</span><h2>Past <em>spotlights</em></h2></div></div><div class="rail">${past.map(card).join('')}</div></div></section>` : ''}
+    <section class="cta grain" data-par>${img(PH.cta, '', 2000)}<div class="wrap" data-rv><span class="kick">For local businesses</span><h2>Want to be <em>next</em>?</h2><p>Spotlights are free while the newsletter grows. Tell us about your business and we will add you to the line-up.</p><a class="btn acc" href="${url('advertise')}">Get featured ${svg('arrow', 18, 2)}</a></div></section>`;
+  return {html};
+}
+function advertise() {
+  const t = todayPT(); const nEv = upcomingEvents().length; const towns = townsList().filter(x => x[0] !== 'Countywide').length;
+  const offers = [
+    ['mail', 'Business Spotlight', 'Free during launch', 'Your business leads the weekly newsletter: a written feature, your photo or logo, contact details and a link to your listing, sent to every subscriber.', ['Featured in the Monday email', 'Highlighted on the Newsletter page', 'Kept in the spotlight archive'], true],
+    ['grid', 'Featured Listing', 'Coming soon', 'Appear first in your category and town, with a highlighted card and a photo gallery on your listing page.', ['Top of your category', 'Photo gallery', 'Priority in search'], false],
+    ['cal', 'Event Promotion', 'Coming soon', 'Put your event at the top of the calendar and in the newsletter for the week it happens.', ['Pinned on the events page', 'Included in the newsletter', 'Shown on your town page'], false],
+    ['heart', 'Newsletter Sponsor', 'Coming soon', 'Present an entire issue with your logo, a short message and a link at the top of the email.', ['Logo at the top of the issue', 'Short sponsor message', 'Link to your site'], false]];
+  const html = `${pageHero({photo: PH.cta, crumbs: [[url('home'), 'Home'], ['', 'Advertise']], kick: 'For local businesses', title: `Get your business <em>seen</em>`, sub: `${esc(COUNTY.brand)} is where locals and visitors look for what to do in ${esc(COUNTY.name)}. Every listing is free. Spotlights in the weekly newsletter are free while we grow.`,
+      meta: `<span><b>${DATA.length}</b>listings</span><span><b>${towns}</b>towns</span><span><b>${nEv}</b>upcoming events</span>`})}
+    <section class="sec"><div class="wrap"><div class="sh2" data-rv><div><span class="kick">Ways to be featured</span><h2>Start free. <em>Grow</em> with us.</h2><p>We are building the audience first, so the Business Spotlight costs nothing right now. Paid options will come later, and early partners hear about them first.</p></div></div>
+      <div class="offers">${offers.map(([ic, h, tag, p, li, on], i) => `<article class="offer${on ? ' on' : ''}" data-rv style="--d:${i * 80}ms"><span class="ic">${svg(ic, 22)}</span><span class="tag">${tag}</span><h3>${h}</h3><p>${p}</p><ul>${li.map(x => `<li>${svg('arrow', 14, 2)}${x}</li>`).join('')}</ul>${on ? `<a class="btn acc" href="#apply">Apply for a spotlight</a>` : `<a class="btn" href="#apply">Ask to be notified</a>`}</article>`).join('')}</div></div></section>
+    <section class="sec night grain">${sparks(14)}<div class="wrap"><div class="sh2" data-rv><div><span class="kick">How the spotlight works</span><h2>Three steps to the <em>inbox</em></h2></div></div>
+      <div class="steps">${[['Tell us about you', 'Send the form below with what makes your business worth a visit. Photos are welcome.'], ['We write it up', 'We draft a short, friendly feature and check the details with you before it runs.'], ['Monday morning', 'Your spotlight goes out to every subscriber and stays on the site in the spotlight archive.']].map(([h, p], i) => `<div data-rv style="--d:${i * 100}ms"><b>0${i + 1}</b><h3>${h}</h3><p>${p}</p></div>`).join('')}</div></div></section>
+    <section class="sec" id="apply"><div class="wrap alay" style="padding-top:0;padding-bottom:0">
+      <div class="prose" data-rv><p>Tell us about your business and what you would like to be featured for. We will reply within a few days.</p><p>Every listing on ${esc(COUNTY.brand)} stays free. Advertising never changes the order of search results unless it is clearly marked as featured.</p>
+        <h2>Questions</h2><details class="faq"><summary>Is the spotlight really free?</summary><p>Yes. While the newsletter is growing, Business Spotlights cost nothing. If that changes, we will tell you well before, and there is never any obligation.</p></details>
+        <details class="faq"><summary>Who reads the newsletter?</summary><p>Locals and visitors who signed up on this site to hear about businesses and events in ${esc(COUNTY.name)}.</p></details>
+        <details class="faq"><summary>Do I need to be listed already?</summary><p>No. If you are not in the directory yet, we will add your listing at the same time.</p></details></div>
+      <section class="panel" data-rv><h2>Apply for a <em>spotlight</em></h2><form class="form" data-inquiry>
+        <label>Business name<input name="business" required autocomplete="organization"></label>
+        <div class="row2"><label>Your name<input name="first_name" required autocomplete="name"></label><label>Town<input name="town" list="gcdtowns2"></label></div>
+        <datalist id="gcdtowns2">${townsList().map(x => `<option value="${esc(x[0])}">`).join('')}</datalist>
+        <div class="row2"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
+        <label>Website<input name="website" type="url" placeholder="https://"></label>
+        <fieldset class="ckg"><legend>Interested in</legend>${offers.map(o => `<label class="ck"><input type="checkbox" name="interest" value="${o[1]}"${o[5] ? ' checked' : ''}><span>${o[1]}</span></label>`).join('')}</fieldset>
+        <label>What should people know about your business?<textarea name="message"></textarea></label>
+        <button class="btn pri" type="submit">Send application ${svg('arrow', 16, 2)}</button><p class="note" data-inqok hidden></p></form></section></div></section>`;
+  const after = () => { const f = $('[data-inquiry]'); f.addEventListener('submit', async e => { e.preventDefault(); const fd = new FormData(f); const d = Object.fromEntries(fd.entries()); d.interest = fd.getAll('interest').join(', ');
+    const b = f.querySelector('button[type=submit]'); b.disabled = true; const res = await sendLead('advertise', d).catch(() => 'err'); b.disabled = false;
+    const ok = $('[data-inqok]'); ok.hidden = false; ok.textContent = res === 'err' ? 'Something went wrong. Please email ' + CFG.contact + '.' : res === 'mail' ? 'Opening your email app with the details filled in.' : 'Thank you. We will be in touch within a few days.' + (res === 'preview' ? ' (Preview: connect the GHL webhook to collect these.)' : ''); if (res !== 'err') f.reset(); }); };
+  return {html, after};
+}
+
 function about() {
   const html = `${pageHero({photo: PH.about, short: true, crumbs: [[url('home'), 'Home'], ['', 'About']], kick: 'About the guide', title: `Made for <em>${esc(COUNTY.short)}</em>`, sub: 'A free, independent guide to the businesses and events of ' + esc(COUNTY.name) + ', California.'})}
    <div class="wrap alay"><div class="prose">
@@ -559,6 +638,11 @@ function bindGlobal() {
       const bd = $('[data-savedopen]'); if (bd) bd.innerHTML = svg('heart', 19) + (s.length ? `<span class="bd">${s.length}</span>` : ''); toast(on ? 'Saved' : 'Removed from saved'); }
     if (e.target.closest('[data-share]')) { const data = {title: document.title, url: location.href}; if (navigator.share) navigator.share(data).catch(() => {}); else navigator.clipboard?.writeText(location.href).then(() => toast('Link copied'), () => toast('Copy the address bar to share')); }
   });
+  root.addEventListener('submit', async e => { const f = e.target.closest('[data-signup]'); if (!f) return; e.preventDefault();
+    const d = Object.fromEntries(new FormData(f).entries()); const b = f.querySelector('button'); b.disabled = true;
+    const res = await sendLead('newsletter', d).catch(() => 'err'); b.disabled = false;
+    if (res === 'err') { toast('Could not subscribe. Please try again.'); return; }
+    store.set('subscribed', true); $$('[data-signup]').forEach(x => x.setAttribute('data-done', '')); if (res === 'preview') toast('Preview: connect the GHL webhook to collect sign-ups'); });
   root.addEventListener('submit', e => { const f = e.target.closest('[data-go]'); if (f) { e.preventDefault(); const q = f.querySelector('input').value.trim(); location.href = url('directory') + (q ? (CFG.hashMode ? '#q=' : '?q=') + encodeURIComponent(q) : ''); } });
 }
 function renderSaved() {
@@ -569,10 +653,11 @@ function renderSaved() {
 async function boot() {
   root.innerHTML = `<div class="loading">Loading ${esc(COUNTY.brand)}...</div>`;
   try { await load(); } catch (e) { root.innerHTML = `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>The directory could not load</h3><p>Please refresh the page.</p></div></div>`; return; }
-  const pages = {home, directory, business, towns, town, categories, category, events, about};
+  const pages = {home, directory, business, towns, town, categories, category, events, about, newsletter, advertise};
   const out = (pages[CFG.page] || home)();
   const res = typeof out === 'string' ? {html: out} : out;
   root.innerHTML = frame(res.html);
+  const hero = $('.hero, .phero'); if (hero && CFG.page !== 'newsletter') (CFG.page === 'home' ? $('.tick') || hero : hero).insertAdjacentHTML('afterend', signupBand());
   bindGlobal();
   res.after && res.after();
   if (CFG.page === 'home') document.title = `${COUNTY.brand} | Local businesses and events in ${COUNTY.name}`;

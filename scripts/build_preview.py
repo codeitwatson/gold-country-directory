@@ -1,6 +1,6 @@
 """Static multi-page preview (used for the Claude artifact). Hash-based routing; data bundled next to the pages."""
 import os, shutil, sys, re, json
-PAGES = ['index:home', 'directory:directory', 'business:business', 'towns:towns', 'town:town', 'categories:categories', 'category:category', 'events:events', 'about:about']
+PAGES = ['index:home', 'directory:directory', 'business:business', 'towns:towns', 'town:town', 'categories:categories', 'category:category', 'events:events', 'about:about', 'newsletter:newsletter', 'advertise:advertise']
 TITLES = {'amador': 'Amador Local', 'calaveras': 'Calaveras Local'}
 SEARCH = {'amador': 'A multi-page local business directory for Amador County, California, with search, filters by town and category, business detail pages with hours and contact details, a line-map of towns along Highway 49 and 88, and a monthly events calendar.',
           'calaveras': 'A multi-page local business directory for Calaveras County, California, with search, filters by town and category, business detail pages with hours and contact details, a line-map of towns along Highways 49, 4, 12 and 26, and a monthly events calendar.'}
