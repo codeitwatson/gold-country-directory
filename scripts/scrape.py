@@ -332,13 +332,18 @@ def sutter_creek():
     print('sutter creek', len(out))
     return out
 
+BROWSER = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+           'Accept': 'application/json, text/html;q=0.9, */*;q=0.8'}
+
 def murphys_ba():
     base = 'https://visitmurphys.com'
+    g = lambda u, **k: get(u, headers=BROWSER, **k)
     cats = []
     for pg in range(1, 5):
-        r = get(f'{base}/wp-json/wp/v2/categories?per_page=100&page={pg}')
+        r = g(f'{base}/wp-json/wp/v2/categories?per_page=100&page={pg}')
         if not r or not r.ok: break
-        j = r.json()
+        try: j = r.json()
+        except ValueError: print('murphys non-json', r.status_code, r.text[:120].replace(chr(10), ' ')); break
         if not j: break
         cats += j
     by = {c['id']: c for c in cats}
@@ -351,9 +356,10 @@ def murphys_ba():
     dirs = [c['id'] for c in cats if top(c['id'])]
     posts, seen = [], set()
     for pg in range(1, 15):
-        r = get(f'{base}/wp-json/wp/v2/posts?per_page=100&page={pg}&categories=' + ','.join(map(str, dirs + [root])))
+        r = g(f'{base}/wp-json/wp/v2/posts?per_page=100&page={pg}&categories=' + ','.join(map(str, dirs + [root])))
         if not r or not r.ok: break
-        j = r.json()
+        try: j = r.json()
+        except ValueError: print('murphys non-json', r.status_code, r.text[:120].replace(chr(10), ' ')); break
         if not j: break
         for x in j:
             if x['id'] not in seen: seen.add(x['id']); posts.append(x)
@@ -362,7 +368,7 @@ def murphys_ba():
         name = H.unescape(BeautifulSoup(x['title']['rendered'], 'html.parser').get_text()).strip()
         name = re.sub(r'\s*[-–]\s*(Open Now|Coming Soon|Now Open).*$', '', name, flags=re.I)
         desc = re.sub(r'\s+', ' ', BeautifulSoup(x['content']['rendered'], 'html.parser').get_text(' ')).strip()
-        r = get(x['link'], delay=0.3)
+        r = g(x['link'], delay=0.3)
         addr = phone = web = ''
         if r and r.ok:
             soup = BeautifulSoup(r.text, 'html.parser')
