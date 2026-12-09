@@ -2,7 +2,9 @@
    Works inside GHL custom code blocks (query-string routes) and in static previews (hash routes). */
 (() => {
 'use strict';
-const root = document.getElementById('gcd');
+let root = document.getElementById('gcd');
+// Site-wide mode: the website's body tracking code loads this script with window.GCD_COUNTY set; every page gets the app.
+if (!root && window.GCD_COUNTY) { root = document.createElement('div'); root.id = 'gcd'; document.body.prepend(root); document.documentElement.classList.add('gcd-site'); }
 if (!root) return;
 // Auto mode (no data-county on #gcd): one identical snippet on every GHL page. County comes from window.GCD_COUNTY
 // (set once in the website's head tracking code) or the domain; the page comes from the URL path.
