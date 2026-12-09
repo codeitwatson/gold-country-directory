@@ -31,28 +31,33 @@ Each county is its own GHL website on its own domain:
 | Calaveras | calaveraslocal.com | set in `scripts/build_ghl.py` |
 | Tuolumne | tuolumnelocal.com | set in `scripts/build_ghl.py` |
 
-In each county's GHL site, make these 11 pages (same slugs on all three domains):
+Each county site is set up in **site-wide mode** (live on all three domains):
 
-| Page | Slug |
+- **Website > Settings > Head tracking code:** `ghl/<county>/head-tracking-code.html`
+- **Website > Settings > Body tracking code:** `ghl/<county>/website-body-tracking-code.html` (loads `gcd.css` and `gcd.js` with `window.GCD_COUNTY` set)
+- **Optimize JavaScript:** off (otherwise GHL lazy-loads the app script)
+- **Favicon:** `site/cursors/nugget-64.png` on jsDelivr
+- **Settings > Domains > Manage:** Default Page and 404 Page both set to Home
+
+The website has 11 pages, each a single blank section; the app reads the URL path and draws the right page.
+
+| Page | GHL path |
 |---|---|
-| Home | `/` (the site's home page) |
+| Home | `/welcome` (served at `/` through the domain's Default Page) |
 | Directory | `/directory` |
 | Business detail | `/business` |
 | Towns | `/towns` |
 | Single town | `/town` |
 | Categories | `/categories` |
-| Single category | `/category` |
+| Single category | `/type` (GHL reserves `/category`) |
 | Events | `/events` |
 | About and contact | `/about` |
 | Newsletter | `/newsletter` |
 | Advertise | `/advertise` |
 
-On each page:
+To rebuild a county site: clone an existing county website to the subaccount (Websites > row menu > Clone), then change the name, domain, path, favicon and both tracking codes, turn off Optimize JavaScript, and set the domain's Default Page.
 
-1. Remove GHL's default header and footer sections (the directory draws its own header, footer and navigation).
-2. Add one full-width section with one row and one column, set padding to 0.
-3. Add a **Custom JS/HTML** (code) element and paste the matching file from `ghl/<county>/<page>.html`.
-4. Set the page title and SEO description in GHL page settings.
+After pushing changes to `site/`, purge jsDelivr so the live sites pick them up: open `https://purge.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/site/gcd.js` (and `gcd.css`).
 
 Detail pages use `?id=` in the URL, for example `amadorlocal.com/business?id=cooper-vineyards` or `tuolumnelocal.com/town?id=sonora`.
 
