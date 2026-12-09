@@ -1,0 +1,29 @@
+name: Refresh town chambers
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: refresh, cancel-in-progress: false }
+jobs:
+  chambers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests beautifulsoup4 pillow
+      - run: |
+          PYTHONPATH=scripts python scripts/scrape.py chambers
+          PYTHONPATH=scripts python scripts/build_data.py
+          PYTHONPATH=scripts python scripts/build_public.py
+          python scripts/build_newsletter.py
+          PYTHONPATH=scripts python scripts/build_preview.py
+      - run: |
+          git config user.name "gcd-bot"
+          git config user.email "gcd-bot@users.noreply.github.com"
+          git add logos raw data newsletter preview build || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh town chamber listings"
+          git pull --rebase
+          git push

@@ -236,6 +236,33 @@ OVERRIDE = [
  (r'^sequoia woods country club$|guitar gods|foothill funhouse|marina|whitewater|rafting|railtown|ski|snowplay|stable', 'attractions'), (r'^ironstone', 'wine'),
 ]
 DROP = re.compile(r'(^arnold$|^airport day|turkey trot|lecture series|department of|dept\.? of|environmental health|board of supervisors|public works|^county of|^city of|^lake alpine|mosquito lakes|spicer reservoir|union reservoir|429 too many|business info|visit amador|tractor supply|comcast|t-mobile|us bank|calaveras ranger station)', re.I)
+# ======================================================== town chambers and business associations
+EXTRA = {'amador': [('raw/suttercreek.json', 'Sutter Creek Business & Professional Association')],
+         'calaveras': [('raw/murphysba.json', 'Murphys Business Association'), ('raw/acba.json', 'Angels Camp Business Association')],
+         'tuolumne': [('raw/yosemitechamber.json', 'Yosemite Chamber of Commerce'), ('raw/sonorachamber.json', 'Sonora Chamber of Commerce')]}
+DEFAULT_TOWN = {'raw/suttercreek.json': 'Sutter Creek', 'raw/murphysba.json': 'Murphys', 'raw/acba.json': 'Angels Camp'}
+CHAIN = re.compile(r"^(mcdonald|round table|taco bell|carl.s jr|walmart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway|chevron|shell|arco|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase|us bank|aaa\b)", re.I)
+
+def merge_extra(store, county):
+    for f, src in EXTRA[county]:
+        if not os.path.exists(f): continue
+        for x in json.load(open(f)):
+            name = clean(x.get('name', ''))
+            if not name or EXCLUDE_NAME.search(name) or CHAIN.search(name) or re.search(r'chamber of commerce|visitors? bureau|^visit [a-z]+', name, re.I): continue
+            addr = clean(x.get('addr', ''))
+            town = find_town(x.get('town', '') + ' ' + addr, county)
+            if not town:
+                if addr and re.search(r'\b(CA|California)\b|\d{5}|[A-Z][a-z]+$', addr) and not DEFAULT_TOWN.get(f):
+                    continue  # has an address, and it is outside the county
+                town = find_town(x.get('desc', '')[:500], county) or DEFAULT_TOWN.get(f, '')
+                if not town and county == 'tuolumne' and f.endswith('yosemitechamber.json'): continue
+            street = re.match(r'\s*(\d{1,6} [^,]+)', addr)
+            logo = x.get('logo', '') if x.get('logo') and os.path.exists(f'logos/{county}/{x["logo"]}') else ''
+            r = rec(name=name, town=town, phone=fmt_phone(x.get('phone', '')), email=x.get('email', ''), website=fmt_web(x.get('web', '')),
+                    address=tidy_addr(street.group(1) if street else '', town), desc=clean(x.get('desc', '')), logo=logo, src=[src])
+            r['cat_hint'] = x.get('cats', [])
+            merge_into(store, r)
+
 def merge_domains(store):
     by = {}
     for k, v in list(store.items()):
@@ -261,6 +288,7 @@ def merge_domains(store):
             by[key] = k
 
 def finalize(store, county, cname):
+    merge_extra(store, county)
     merge_domains(store)
     out = []
     os.makedirs(f'logos/{county}', exist_ok=True)

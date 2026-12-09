@@ -14,7 +14,8 @@ Local business directories for **Amador**, **Calaveras** and **Tuolumne** counti
 | Workflow | When | What it does |
 |---|---|---|
 | Daily events refresh | Every day, about 5:17 am Pacific | Pulls new and changed events from Visit Amador, GoCalaveras and Visit Tuolumne County, rebuilds `data/`, commits. |
-| Monthly full refresh | 1st of the month, about 2:43 am Pacific | Re-scrapes all six business sources (Amador Chamber, Visit Amador, GoCalaveras, Calaveras Chamber, Visit Tuolumne County, Tuolumne County Chamber), new logos and site icons, storefront addresses from business websites, events, then rebuilds and commits. |
+| Town chambers refresh | On demand (Actions, Refresh town chambers) | Re-scrapes only the five town chambers and business associations, then rebuilds. The monthly run also includes them. |
+| Monthly full refresh | 1st of the month, about 2:43 am Pacific | Re-scrapes all eleven business sources (Amador Chamber, Sutter Creek Business & Professional Association, Visit Amador, GoCalaveras, Calaveras Chamber, Murphys Business Association, Angels Camp Business Association, Visit Tuolumne County, Tuolumne County Chamber, Sonora Chamber, Yosemite Chamber), new logos and site icons, storefront addresses from business websites, events, then rebuilds and commits. |
 
 Both can be run by hand: **Actions** tab, pick the workflow, **Run workflow**.
 

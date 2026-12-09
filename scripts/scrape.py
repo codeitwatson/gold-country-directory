@@ -220,6 +220,227 @@ def tuolumne_chamber():
     print('tuolumne chamber', len(out))
     return out
 
+# ------------------------------------------------------------------ town chambers and business associations
+# Each returns normalized rows: name, addr, phone, email, web, desc, cats (source-prefixed), img
+PH = re.compile(r'\(?\b[2-9]\d{2}\)?[\s.\-]*\d{3}[\s.\-]*\d{4}\b')
+
+def yosemite_chamber():
+    base = 'https://www.yosemitechamber.org'
+    sm = get(base + '/sitemap.xml')
+    subs = locs(sm.text if sm else '')
+    team = next((u for u in subs if 'dynamic-team' in u), None)
+    orgs = next((u for u in subs if 'dynamic-member-organizations' in u), None)
+    urls = [H.unescape(u) for u in locs(get(team).text)] if team else []
+    cat_of = {}
+    for cu in (locs(get(orgs).text) if orgs else []):
+        r = get(cu, delay=0.4)
+        if not r: continue
+        c = 'yc:' + cu.rstrip('/').split('/')[-1]
+        for a in BeautifulSoup(r.text, 'html.parser').select('a[href*="/team/"]'):
+            cat_of.setdefault(a['href'].split('/team/')[-1], []).append(c)
+    out = []
+    for u in urls:
+        r = get(u, delay=0.4)
+        if not r or not r.ok: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        rt = []
+        for e in soup.select('[data-testid=richTextElement]'):
+            t = re.sub(r'[\s​]+', ' ', e.get_text(' ')).strip()
+            if t and t not in rt: rt.append(t)
+        cut = next((i for i, t in enumerate(rt) if t.startswith('Yosemite | Highway 120')), len(rt))
+        rt = rt[:cut]
+        if not rt: continue
+        name = rt[0]
+        main = soup.select_one('main') or soup.body
+        links = [a.get('href', '') for a in main.select('a[href]')]
+        web = next((l for l in links if l.startswith('http') and not re.search(r'yosemitechamber|wix|facebook|instagram|linkedin', l)), '')
+        email = next((l[7:].split('?')[0] for l in links if l.startswith('mailto:')), '')
+        phone = ''
+        for t in rt[1:5]:
+            t2 = re.sub(r'^(Call or Text|Phone:?)\s*', '', t).strip()
+            if PH.fullmatch(t2): phone = t2; break
+        desc = max([t for t in rt[1:] if len(t) > 60], key=len, default='')
+        am = re.search(r'(\d{2,6} [A-Z0-9][\w .\-]{2,40}?(?:,|\s)\s*(?:Groveland|Big Oak Flat|Buck Meadows|Moccasin|Tuolumne|Sonora|Jamestown)\b(?:,? CA)?(?: 9\d{4})?)', desc)
+        og = soup.select_one('meta[property="og:image"]')
+        img = og.get('content', '') if og else ''
+        if 'empty-state' in img: img = ''
+        slug = u.split('/team/')[-1]
+        out.append({'name': name, 'addr': am.group(1) if am else '', 'phone': phone, 'email': email, 'web': web, 'desc': desc,
+                    'cats': sorted(set(cat_of.get(slug, []) + cat_of.get(quote(slug, safe="'&(),"), []))), 'img': img, 'u': u})
+    print('yosemite chamber', len(out))
+    return out
+
+def sonora_chamber():
+    r = get('https://api.membershipworks.com/v2/directory?_rf=Members&_st=',
+            headers={'X-Org': '31050', 'Origin': 'https://sonorachamber.org', 'Referer': 'https://sonorachamber.org/'})
+    try: users = r.json().get('usr', [])
+    except Exception: users = []
+    out = []
+    for x in users:
+        a = x.get('adr') or {}
+        addr = ', '.join(p for p in [a.get('ad1', ''), a.get('cit', ''), ('CA ' + a.get('zip', '')).strip()] if p)
+        desc = re.sub(r'\s+', ' ', BeautifulSoup(x.get('pfl') or '', 'html.parser').get_text(' ')).strip()
+        out.append({'name': x.get('nam', ''), 'addr': addr, 'town': a.get('cit', ''), 'phone': (x.get('phn') or [''])[0], 'email': '',
+                    'web': x.get('web', ''), 'desc': desc, 'cats': [], 'img': (x.get('lgo') or {}).get('s', '')})
+    print('sonora chamber', len(out))
+    return out
+
+SC_PAGES = {'lodging-hotels-bed-and-breakfast-inns-vacation-rentals-sutter-creek-amador-county': 'lodging',
+            'restaurants-sutter-creek-amador-county-dining': 'dining', 'sutter-creek-amador-county-shopping-antiques': 'shopping',
+            'sutter-creek-amador-county-shop-art-galleries': 'attractions', 'sutter-creek-amador-county-shopping-clothing-stores': 'shopping',
+            'sutter-creek-amador-county-shopping-gifts-home-decor': 'shopping', 'sutter-creek-amador-county-shopping': 'shopping',
+            'wineries-sutter-creek-amador-county-wine-country-tasting-tours': 'wine', 'activities-entertainment-sutter-creek-amador-county': 'attractions',
+            'activities-things-to-do-sutter-creek-amador-county': 'attractions', 'activities-things-to-do-sutter-creek-amador-county-year-round': 'attractions',
+            'sutter-creek-services-beauty-and-health': 'wellness', 'sutter-creek-services-interior-design': 'home',
+            'sutter-creek-services-professional-servies': 'pro', 'sutter-creek-services-real-estate': 'realestate',
+            'sutter-creek-tours-transportation': 'attractions', 'sutter-creek-services-graphic-website-design': 'pro',
+            'sutter-creek-amador-county-conferences-meetings-group-venues': 'events'}
+
+def _sc_listing(p):
+    st = p.find('strong')
+    return bool(st and p.find('br') and len(st.get_text(strip=True)) < 70 and
+                (PH.search(p.get_text()) or re.search(r'\n\s*\d{1,5} \w', p.get_text('\n'))))
+
+def sutter_creek():
+    out, seen = [], set()
+    for slug, cat in SC_PAGES.items():
+        r = get(f'https://suttercreek.org/{slug}/', delay=0.5)
+        if not r or not r.ok: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        body = soup.select_one('.post-content') or soup.body
+        for t in body(['script', 'style']): t.decompose()
+        for p in body.find_all('p'):
+            if not _sc_listing(p): continue
+            name = p.find('strong').get_text(' ', strip=True)
+            lines = [l.strip() for l in p.get_text('\n').split('\n') if l.strip()][1:]
+            if name.lower() in seen: continue
+            seen.add(name.lower())
+            links = [a.get('href', '') for a in p.find_all('a')]
+            web = next((l for l in links if l.startswith('http')), '')
+            email = next((l[7:] for l in links if l.startswith('mailto:')), '')
+            addr = ', '.join(l for l in lines[:2] if not PH.search(l) and '@' not in l and not l.startswith('http')
+                             and not re.match(r'(Phone|Tel|Email|Fax|www\.)', l, re.I))
+            ph = PH.search(p.get_text())
+            desc = ''
+            for el in p.find_all_next('p'):
+                if _sc_listing(el): break
+                t = re.sub(r'\s+', ' ', el.get_text(' ')).strip()
+                if len(t) > 40: desc = (desc + ' ' + t).strip()
+                if len(desc) > 900: break
+            out.append({'name': name, 'addr': addr, 'phone': ph.group(0) if ph else '', 'email': email, 'web': web,
+                        'desc': desc[:1500], 'cats': ['sc:' + cat], 'img': ''})
+    print('sutter creek', len(out))
+    return out
+
+def murphys_ba():
+    base = 'https://visitmurphys.com'
+    cats = []
+    for pg in range(1, 5):
+        r = get(f'{base}/wp-json/wp/v2/categories?per_page=100&page={pg}')
+        if not r or not r.ok: break
+        j = r.json()
+        if not j: break
+        cats += j
+    by = {c['id']: c for c in cats}
+    root = next((c['id'] for c in cats if c['slug'] == 'directory'), None)
+    def top(cid):
+        path = []
+        while cid in by and cid != root:
+            path.append(by[cid]['slug']); cid = by[cid]['parent']
+        return path if (cid == root and path) else None
+    dirs = [c['id'] for c in cats if top(c['id'])]
+    posts, seen = [], set()
+    for pg in range(1, 15):
+        r = get(f'{base}/wp-json/wp/v2/posts?per_page=100&page={pg}&categories=' + ','.join(map(str, dirs + [root])))
+        if not r or not r.ok: break
+        j = r.json()
+        if not j: break
+        for x in j:
+            if x['id'] not in seen: seen.add(x['id']); posts.append(x)
+    out = []
+    for x in posts:
+        name = H.unescape(BeautifulSoup(x['title']['rendered'], 'html.parser').get_text()).strip()
+        name = re.sub(r'\s*[-–]\s*(Open Now|Coming Soon|Now Open).*$', '', name, flags=re.I)
+        desc = re.sub(r'\s+', ' ', BeautifulSoup(x['content']['rendered'], 'html.parser').get_text(' ')).strip()
+        r = get(x['link'], delay=0.3)
+        addr = phone = web = ''
+        if r and r.ok:
+            soup = BeautifulSoup(r.text, 'html.parser')
+            art = soup.select_one('article') or soup.body
+            for t in art(['script', 'style']): t.decompose()
+            txt = re.sub(r'\s+', ' ', art.get_text(' '))
+            head = txt.split(desc[:40])[0] if desc[:40] and desc[:40] in txt else txt[:400]
+            head = head[-400:]
+            am = re.search(r'(\d{1,6} [^,]{3,60}?)\s*,?\s*([A-Z][a-z]+(?: [A-Z][a-z]+)?), CA\s*(9\d{4})?', head)
+            if am: addr = f'{am.group(1).strip()}, {am.group(2)}, CA {am.group(3) or ""}'.strip()
+            pm = PH.search(head); phone = pm.group(0) if pm else ''
+            web = next((a['href'] for a in art.select('a[href]') if a['href'].startswith('http') and 'visitmurphys' not in a['href']
+                        and not re.search(r'facebook|twitter|x\.com|whatsapp|tumblr|pinterest|instagram|google|mailto', a['href'])), '')
+        cs = sorted({'mba:' + top(cid)[-1] for cid in x.get('categories', []) if top(cid)} |
+                    {'mba:' + top(cid)[0] for cid in x.get('categories', []) if top(cid)})
+        out.append({'name': name, 'addr': addr, 'phone': phone, 'email': '', 'web': web, 'desc': desc[:1500], 'cats': cs, 'img': ''})
+    print('murphys business association', len(out))
+    return out
+
+ACBA_PAGES = {'eat': 'dining', 'copy-of-eat': 'drinks', 'copy-of-drink-1': 'pets', 'copy-of-stay': 'shopping', 'copy-of-health-wellness': 'attractions',
+              'copy-of-drink': 'lodging', 'copy-of-eat-1': 'events', 'copy-of-event-resources': 'realestate', 'copy-of-construction-real-estate': 'home',
+              'copy-of-home-services': 'pro', 'copy-of-shop': 'wellness', 'copy-of-play': 'attractions', 'copy-of-arts-entertainment': 'community',
+              'copy-of-stay-1': 'food'}
+
+def angels_camp_ba():
+    base = 'https://www.angelscampbusinessassociation.com'
+    out, seen = [], set()
+    for slug, cat in ACBA_PAGES.items():
+        r = get(f'{base}/{slug}', delay=0.5)
+        if not r or not r.ok: continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        els = soup.select('[data-testid=richTextElement]')
+        for i in range(len(els) - 1):
+            a, b = els[i], els[i + 1]
+            bt = re.sub(r'[​\s]+', ' ', b.get_text(' ')).strip()
+            nm = re.sub(r'[​\s]+', ' ', a.get_text(' ')).strip()
+            ph = PH.search(bt)
+            if not ph or PH.search(nm) or len(nm) > 70 or 'Business Association' in nm or nm.lower() in seen: continue
+            seen.add(nm.lower())
+            lk = a.find('a', href=True) or b.find('a', href=True)
+            web = lk['href'] if lk and lk['href'].startswith('http') and 'angelscampbusiness' not in lk['href'] else ''
+            out.append({'name': nm, 'addr': bt[:ph.start()].strip(' ,'), 'phone': ph.group(0), 'email': '', 'web': web, 'desc': '',
+                        'cats': ['acba:' + cat], 'img': ''})
+    print('angels camp business association', len(out))
+    return out
+
+def row_logos(rows, county, prefix):
+    os.makedirs(f'logos/{county}', exist_ok=True)
+    n = 0
+    for x in rows:
+        if not x.get('img'): continue
+        fn = f"{prefix}-{hashlib.md5(x['name'].encode()).hexdigest()[:10]}.webp"
+        if not os.path.exists(f'logos/{county}/{fn}'):
+            r = get(x['img'].replace('/v1/fill/', '/v1/fit/'), delay=0.1)
+            if not (r and r.ok): continue
+            try:
+                data, size = to_webp(r.content)
+                if min(size) < 40: continue
+                open(f'logos/{county}/{fn}', 'wb').write(data); n += 1
+            except Exception: continue
+        x['logo'] = fn
+    print('new logos', prefix, n)
+
+CHAMBER_SOURCES = [('yosemite_chamber', 'raw/yosemitechamber.json', 60, 'tuolumne', 'yc'), ('sonora_chamber', 'raw/sonorachamber.json', 50, 'tuolumne', 'sn'),
+                   ('sutter_creek', 'raw/suttercreek.json', 30, 'amador', 'sc'), ('murphys_ba', 'raw/murphysba.json', 60, 'calaveras', 'mb'),
+                   ('angels_camp_ba', 'raw/acba.json', 30, 'calaveras', 'ac')]
+
+def chambers():
+    for fn, f, n, county, pre in CHAMBER_SOURCES:
+        try:
+            rows = globals()[fn]()
+            row_logos(rows, county, pre)
+        except Exception as e:
+            print('FAILED', fn, repr(e)); continue
+        if len(rows) >= n: json.dump(rows, open(f, 'w'), ensure_ascii=False, indent=0)
+        else: print('kept previous', f, len(rows))
+
+
 def businesses():
     ch = amador_chamber()
     if len(ch) > 200: json.dump(ch, open('raw/chamber.json', 'w'), ensure_ascii=False); chamber_logos(ch)
@@ -233,6 +454,7 @@ def businesses():
     if len(vt) > 150: json.dump(vt, open('raw/visittuolumne.json', 'w'), ensure_ascii=False)
     tc = tuolumne_chamber()
     if len(tc) > 100: json.dump(tc, open('raw/tcchamber.json', 'w'), ensure_ascii=False)
+    chambers()
 
 # ------------------------------------------------------------------ address enrichment
 STORE = {'dining', 'drinks', 'wine', 'lodging', 'shopping', 'food', 'attractions', 'wellness', 'pets', 'auto'}
@@ -361,8 +583,6 @@ def events():
             json.dump(uniq, open(f'raw/events_{c}.json', 'w'), ensure_ascii=False, indent=0)
         print(c, 'events', len(uniq))
 
-if __name__ == '__main__':
-    {'events': events, 'businesses': businesses, 'icons': site_icons, 'enrich': enrich}[sys.argv[1]]()
 
 # ------------------------------------------------------------------ Tuolumne (Visit Tuolumne County events)
 WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
@@ -435,3 +655,6 @@ def tuolumne_events(today):
         web = next((a['href'] for a in main.select('a[href]') if re.match(r'https?:', a['href']) and not re.search(r'visittuolumne|facebook|google', a['href'])), '')
         out += vt_event_rows(h.get_text(strip=True) if h else '', t, u, web, tdy, horizon)
     return out
+
+if __name__ == '__main__':
+    {'events': events, 'businesses': businesses, 'chambers': chambers, 'icons': site_icons, 'enrich': enrich}[sys.argv[1]]()

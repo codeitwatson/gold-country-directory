@@ -170,6 +170,34 @@ SRC_CAT = {
     'vt556': 'events', 'vt577': 'events', 'vt588': 'events', 'vt589': 'events', 'vt590': 'events', 'vt591': 'events',
 }
 
+# Town chambers and business associations (scrape.py chambers())
+for _k in [c for c, _ in CATS]:
+    SRC_CAT['sc:' + _k] = _k; SRC_CAT['acba:' + _k] = _k
+SRC_CAT.update({
+    'yc:real-estate-%26-property-management': 'realestate', 'yc:real-estate-': 'realestate', 'yc:artists-%26-craftsmen': 'attractions',
+    'yc:food-%26-beverage': 'dining', 'yc:food': 'dining', 'yc:retail-food': 'food', 'yc:clubs-%26-non-profit': 'community', 'yc:retail': 'shopping',
+    'yc:recreation-services': 'attractions', 'yc:lodging': 'lodging', 'yc:stay': 'lodging', 'yc:automotive': 'auto', 'yc:general-services': 'pro',
+    'yc:wellness': 'wellness', 'yc:utilities-': 'home', 'yc:education': 'community', 'yc:arts-%26-entertainment': 'attractions',
+    'yc:community': 'community', 'yc:financial-services': 'pro', 'yc:youth-services': 'community', 'yc:economic-development': 'community',
+    'yc:visitor-services': 'community', 'yc:insurance': 'pro', 'yc:community-service': 'community', 'yc:government-agencies': 'community',
+    'mba:restaurants': 'dining', 'mba:bakeries': 'dining', 'mba:catering': 'events', 'mba:tasting-rooms': 'wine', 'mba:bars': 'drinks',
+    'mba:beer-pub-tap-room': 'drinks', 'mba:coffee-tea-and-other-drinks': 'dining', 'mba:bbs': 'lodging', 'mba:hotel-motel': 'lodging',
+    'mba:vacation-rentals': 'lodging', 'mba:antiques': 'shopping', 'mba:art-galleries': 'attractions', 'mba:clothing': 'shopping',
+    'mba:florists': 'events', 'mba:food': 'food', 'mba:gifts-cards-home-decor': 'shopping', 'mba:home-garden': 'shopping',
+    'mba:sporting-goods': 'shopping', 'mba:toys-kid-stuff': 'shopping', 'mba:activities': 'attractions', 'mba:parks': 'attractions',
+    'mba:tours': 'attractions', 'mba:live-entertainment': 'attractions', 'mba:museums': 'attractions', 'mba:entertainers-musicians': 'events',
+    'mba:event-planning': 'events', 'mba:photography-video': 'events', 'mba:wedding_conference_locations': 'events',
+    'mba:day-spas_salons': 'wellness', 'mba:holistic': 'wellness', 'mba:medical-dental': 'wellness', 'mba:security': 'home', 'mba:storage': 'home',
+    'mba:community_organizations': 'community', 'mba:homeowners-associations': 'community', 'mba:spiritual-and-religious-organizations': 'community',
+    'mba:grooming': 'pets', 'mba:supplies-services': 'pets', 'mba:veterinary': 'pets', 'mba:financial-insurance-services': 'pro',
+    'mba:marketing-internet-services': 'pro', 'mba:music-lessons': 'attractions', 'mba:news-media-outlets': 'pro', 'mba:other-professional-services': 'pro',
+    'mba:building-design': 'home', 'mba:home-repairs': 'home', 'mba:real-estate': 'realestate', 'mba:farms-csas': 'food', 'mba:vineyards': 'wine',
+    'mba:transportation': 'auto', 'mba:eat': 'dining', 'mba:drink': 'drinks', 'mba:shop': 'shopping', 'mba:stay': 'lodging', 'mba:play': 'attractions',
+    'mba:pets': 'pets', 'mba:home-services': 'home', 'mba:professional-services': 'pro', 'mba:real-estate-construction': 'home',
+    'mba:health-wellness': 'wellness', 'mba:organizations': 'community', 'mba:arts-entertainment': 'attractions', 'mba:event-resources': 'events',
+    'mba:agriculture': 'food',
+})
+
 def classify(name, desc, src_cats):
     text = f'{name} {desc}'.lower()
     nm = name.lower()
