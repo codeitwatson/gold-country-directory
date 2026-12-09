@@ -11,18 +11,55 @@ const CFG = {
   chrome: root.dataset.chrome || 'full',
   routes: Object.assign({home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html'}, safeJSON(root.dataset.routes) || {}),
   contact: root.dataset.contact || 'mindy@coremapbuilds.com',
+  photos: (root.dataset.photos || 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/photos/').replace(/\/?$/, '/'),
   hashMode: root.dataset.params === 'hash'
 };
 root.classList.add('gcd');
 root.dataset.county = CFG.county;
 const COUNTY = {
   amador: {name:'Amador County', short:'Amador', brand:'Amador Local', tag:'Wine country, Gold Rush towns and the High Sierra',
-    lede:'The independent guide to the shops, tasting rooms, kitchens, inns and trades of Amador County. Search everything, browse by town, and see what is on this month.',
+    eyebrow:'Amador County &middot; Heart of the Mother Lode',
+    h1:'Wine country with a <em>Gold Rush</em> soul',
+    lede:'The independent guide to the tasting rooms, kitchens, inns, shops and trades of Amador County. Search every listing, wander town by town, and see what is happening this month.',
+    story:['Amador is a string of 1850s main streets along Highway 49, with the Shenandoah Valley vineyards on one side and Highway 88 climbing to the High Sierra on the other.',
+      'This guide gathers every local business we can find into one place, from Plymouth tasting rooms to Jackson diners, Sutter Creek inns and the trades that keep it all running.'],
+    seal:'Est. 1854', road:'Ride <em>Highway 49</em>', roadP:'Highway 49 strings the Gold Rush towns together. Highway 88 climbs from Jackson through Pine Grove and Pioneer to Kirkwood. Tap any stop to see what is there.',
     sugg:['Barbera','Breakfast','Sutter Creek','Antiques','Plumber','Bed and breakfast']},
   calaveras: {name:'Calaveras County', short:'Calaveras', brand:'Calaveras Local', tag:'Big Trees, caverns and Main Street wine towns',
-    lede:'The independent guide to the tasting rooms, cabins, cafes, outfitters and trades of Calaveras County. Search everything, browse by town, and see what is on this month.',
+    eyebrow:'Calaveras County &middot; Home of the Jumping Frog',
+    h1:'Giant sequoias, deep caverns &amp; <em>Main Street</em> magic',
+    lede:'The independent guide to the tasting rooms, cabins, cafes, outfitters and trades of Calaveras County. Search every listing, wander town by town, and see what is happening this month.',
+    story:['Calaveras runs from the oak foothills of Valley Springs and Copperopolis up through Angels Camp and Murphys to the giant sequoias of Arnold and the high country of Ebbetts Pass.',
+      'This guide gathers every local business we can find into one place, from Murphys tasting rooms to Angels Camp diners, mountain cabins and the trades that keep it all running.'],
+    seal:'Est. 1850', road:'Follow <em>Highway 4</em>', roadP:'Highway 49 runs north to south through San Andreas and Angels Camp. Highway 4 climbs east through Murphys and Arnold toward Ebbetts Pass. Tap any stop to see what is there.',
     sugg:['Zinfandel','Cabin','Murphys','Pizza','Caverns','Hiking']}
 }[CFG.county];
+/* photographs (Wikimedia Commons, credited on the About page) */
+const PH = {
+  amador: {hero:[['suttercreek-main','Sutter Creek','Main Street','50% 60%'],['shenandoah','Shenandoah Valley','Vineyards near Plymouth','50% 50%'],['daffodil-hill','Volcano','Daffodil Hill in spring','40% 60%'],['black-chasm','Volcano','Black Chasm Cavern','50% 50%'],['tailing-wheel','Jackson','Kennedy Tailing Wheels','50% 50%'],['carson-pass','Highway 88','Carson Pass','50% 40%'],['preston-castle','Ione','Preston Castle','50% 40%']],
+    towns:{'Jackson':'jackson-main','Sutter Creek':'suttercreek-main','Amador City':'amadorcity-main','Plymouth':'shenandoah','Ione':'preston-castle','Volcano':'daffodil-hill-2','Pine Grove':'carson-pass-2','Pioneer':'round-top-lake','Kirkwood':'kirkwood','Drytown':'plymouth-winery','Fiddletown':'amador-vineyard','River Pines':'amador-vineyard','Countywide':'suttercreek-pano'},
+    cats:{wine:'amador-vineyard',dining:'suttercreek-pano',lodging:'suttercreek-inn',shopping:'amadorcity-imperial',attractions:'black-chasm-2',drinks:'jackson-main',food:'plymouth-winery',events:'shenandoah',realestate:'amadorcity-main',community:'suttercreek-hs',auto:'carson-pass-2',home:'preston-castle-2',pro:'jackson-main',wellness:'round-top-lake',pets:'daffodil-hill'},
+    intro:['suttercreek-inn','amadorcity-imperial'], events:'daffodil-hill', cta:'shenandoah', dir:'suttercreek-pano', towns_:'jackson-main', cats_:'amador-vineyard', about:'tailing-wheel', ev_:'daffodil-hill-2',
+    pool:['shenandoah','suttercreek-main','amador-vineyard','jackson-main','carson-pass']},
+  calaveras: {hero:[['big-trees','Arnold','Calaveras Big Trees','50% 50%'],['murphys-winter','Murphys','Main Street in winter','50% 60%'],['ironstone','Murphys','Vineyards outside town','50% 50%'],['mercer-caverns','Murphys','Mercer Caverns','50% 50%'],['new-melones','Lake country','New Melones Lake','50% 50%'],['ebbetts-pass','Highway 4','Ebbetts Pass','50% 40%'],['angels-frog-art','Angels Camp','Home of the jumping frog','50% 50%']],
+    towns:{'Murphys':'murphys-winter','Angels Camp':'angels-frog-art','San Andreas':'calaveras-cattle','Arnold':'big-trees','Valley Springs':'valley-springs','Copperopolis':'copperopolis-store','Mokelumne Hill':'mokehill-ioof','West Point':'stanislaus-sandbar','Avery':'big-trees-2','Vallecito':'mercer-caverns-2','Mountain Ranch':'fowler-peak','Burson':'calaveras-cattle-2','Wallace':'calaveras-cattle-2','Glencoe':'fowler-peak','Douglas Flat':'vines-rocks','Rail Road Flat':'fowler-peak','Hathaway Pines':'big-trees-3','Milton':'new-melones-2','Countywide':'murphys-banner'},
+    cats:{wine:'ironstone',dining:'murphys-banner',lodging:'murphys-hotel-1936',shopping:'copperopolis-store',attractions:'mercer-caverns',drinks:'murphys-winter',food:'vines-rocks',events:'ironstone-amph',realestate:'calaveras-cattle',community:'mokehill-ioof',auto:'ebbetts-pass-3',home:'copperopolis-armory',pro:'angels-frog-art',wellness:'stanislaus-camp9',pets:'calaveras-cattle-2'},
+    intro:['murphys-hotel-1936','big-trees-3'], events:'ironstone-amph', cta:'ebbetts-pass-2', dir:'murphys-banner', towns_:'murphys-winter', cats_:'ironstone', about:'lightner-mine', ev_:'frog-jump',
+    pool:['murphys-winter','big-trees','new-melones','ironstone','ebbetts-pass']}
+}[CFG.county];
+let CREDITS = {};
+const pimg = (id, w = 900) => `${CFG.photos}${id}-${w}.webp`;
+const hashN = s => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const townPhoto = t => PH.towns[t] || PH.pool[hashN(t) % PH.pool.length];
+const catPhoto = k => PH.cats[k] || PH.pool[hashN(k) % PH.pool.length];
+const img = (id, alt, w = 900, eager = false) => `<img src="${pimg(id, w)}"${w === 2000 ? ` srcset="${pimg(id, 900)} 900w, ${pimg(id, 2000)} 2000w" sizes="100vw"` : ''} alt="${esc(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async">`;
+const credit = id => { const c = CREDITS[id]; return c ? `Photo: ${esc(c.artist)}, ${esc(c.license)}` : ''; };
+function pageHero({photo, crumbs = [], kick = '', title, sub = '', meta = '', short = false, room = false}) {
+  return `<section class="phero${short ? ' short' : ''}${room ? ' room' : ''} grain" data-par>${img(photo, '', 2000, true)}<div class="wrap">
+    ${crumbs.length ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([h, l]) => h ? `<a href="${h}">${esc(l)}</a>` : `<span>${esc(l)}</span>`).join('<span aria-hidden="true">/</span>')}</nav>` : ''}
+    ${kick ? `<span class="kick">${kick}</span>` : ''}<h1>${title}</h1>${sub ? `<p class="sub">${sub}</p>` : ''}${meta ? `<div class="meta">${meta}</div>` : ''}</div>
+    <span class="pc2" data-credit="${photo}">${credit(photo)}</span></section>`;
+}
 const CATS = [
   ['wine','Wineries & Tasting Rooms','Estate wineries, Main Street tasting rooms and wine tours'],
   ['dining','Restaurants & Cafes','Breakfast spots, bakeries, coffee and dinner'],
@@ -83,6 +120,7 @@ async function load() {
   const [b, e, s, m] = await Promise.all([j('businesses.json'), j('events.json').catch(() => []), j('sprite.json').catch(() => ({cols: 20, rows: 1})), j('meta.json').catch(() => ({}))]);
   DATA = b.map(r => ({...r, _s: [r.name, r.town, CATMAP[r.cat]?.[1], r.intro, r.address].join(' ').toLowerCase()}));
   EVENTS = e; SPRITE = s; META = m;
+  CREDITS = await fetch(CFG.photos + 'credits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
 }
 const byId = id => DATA.find(r => r.id === id);
 const townsList = () => Object.entries(DATA.reduce((a, r) => (a[r.town] = (a[r.town] || 0) + 1, a), {})).sort((a, b) => a[0] === 'Countywide' ? 1 : b[0] === 'Countywide' ? -1 : b[1] - a[1]);
@@ -168,62 +206,95 @@ function legend() {
 }
 
 /* chrome */
+function wordmark() { return `<span class="wm"><em>${esc(COUNTY.short)}</em><i></i><b>Local</b></span>`; }
 function header() {
   const n = saved().length; const p = CFG.page;
   const nav = [['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['about','About']];
   const cur = k => (p === k || (k === 'towns' && p === 'town') || (k === 'categories' && p === 'category') || (k === 'directory' && p === 'business')) ? ' aria-current="page"' : '';
-  return `<header class="hdr"><div class="wrap">
-    <a class="logo" href="${url('home')}"><span class="mk">${markSVG()}</span><span>${esc(COUNTY.brand)}<small>${esc(COUNTY.name)}, California</small></span></a>
+  return `<header class="hdr ov"><div class="wrap">
+    <a href="${url('home')}" aria-label="${esc(COUNTY.brand)} home">${wordmark()}</a>
     <nav class="nav" aria-label="Main">${nav.map(([k, l]) => `<a href="${url(k)}"${cur(k)}>${l}</a>`).join('')}</nav>
-    <div class="hact"><button class="kbtn" type="button" data-pal aria-label="Search">${svg('search', 18)}<span>Search ${esc(COUNTY.short)}</span><kbd>Ctrl K</kbd></button>
-    <button class="ibtn" type="button" data-savedopen aria-label="Saved businesses">${svg('heart', 19)}${n ? `<span class="bd">${n}</span>` : ''}</button>
+    <div class="hact"><button class="kpill" type="button" data-pal aria-label="Search">${svg('search', 17)}<span>Search</span><kbd>Ctrl K</kbd></button>
+    <button class="ibtn" type="button" data-savedopen aria-label="Saved businesses">${svg('heart', 18)}${n ? `<span class="bd">${n}</span>` : ''}</button>
     <button class="ibtn menu" type="button" data-menu aria-label="Menu">${svg('menu', 20)}</button></div></div></header>`;
 }
-function markSVG() { return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 19 9 8l4 6 3-4 6 9H2Z" fill="#fff"/><circle cx="17" cy="6" r="2.4" fill="var(--acc)"/></svg>`; }
 function footer() {
-  const towns = townsList().filter(t => t[0] !== 'Countywide').slice(0, 6);
-  return `<footer class="foot"><div class="wrap"><div class="fg2">
-    <div><a class="logo" href="${url('home')}"><span class="mk">${markSVG()}</span><span>${esc(COUNTY.brand)}<small>${esc(COUNTY.tag)}</small></span></a><p style="margin-top:14px;max-width:38ch">An independent, free directory of local businesses and events in ${esc(COUNTY.name)}, California.</p></div>
+  const towns = townsList().filter(t => t[0] !== 'Countywide').slice(0, 7);
+  return `<footer class="foot"><span class="ghostw" aria-hidden="true">${esc(COUNTY.short)}</span><div class="wrap"><div class="fg2">
+    <div>${wordmark()}<p style="margin-top:22px;max-width:36ch">An independent, free guide to the local businesses and events of ${esc(COUNTY.name)}, California. Events refresh daily; the full directory refreshes monthly.</p>
+      <a class="btn acc sm" style="margin-top:22px" href="${url('about')}#add">Add your business ${svg('arrow', 16, 2)}</a></div>
     <div><h4>Explore</h4><ul><li><a href="${url('directory')}">All businesses</a></li><li><a href="${url('categories')}">Categories</a></li><li><a href="${url('events')}">Events calendar</a></li><li><a href="${url('towns')}">Towns</a></li></ul></div>
     <div><h4>Towns</h4><ul>${towns.map(([t]) => `<li><a href="${url('town', t)}">${esc(t)}</a></li>`).join('')}</ul></div>
-    <div><h4>Businesses</h4><ul><li><a href="${url('about')}#add">Add your business</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this directory</a></li></ul></div>
+    <div><h4>For businesses</h4><ul><li><a href="${url('about')}#add">Add a listing</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this guide</a></li><li><a href="${url('about')}#photos">Photo credits</a></li></ul></div>
   </div><div class="base"><span>${esc(COUNTY.brand)} &middot; ${DATA.length.toLocaleString()} listings${META.updated ? ' &middot; Updated ' + esc(fmtDate(META.updated)) : ''}</span><span>Built by CoreMap Builds</span></div></div></footer>`;
 }
 function fmtDate(s) { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'}); }
 function frame(inner) {
   return (CFG.chrome === 'none' ? '' : header()) + `<main id="gcdmain">${inner}</main>` + (CFG.chrome === 'none' ? '' : footer()) +
-    `<div class="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="sh" data-close></div><div class="bx"><div class="in">${svg('search', 20)}<input type="search" placeholder="Search businesses, towns, categories" aria-label="Search" autocomplete="off"><button class="ibtn" type="button" data-close aria-label="Close">${svg('x', 18)}</button></div><div class="res" role="listbox"></div><div class="ft"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></div></div></div>
-     <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><h3>Menu</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['about','About and add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}</div></div>
-     <div class="drawer" data-dr="saved"><div class="sh" data-close></div><div class="pn"><h3>Saved businesses</h3><div data-savedlist></div></div></div>`;
+    `<div class="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="sh" data-close></div><div class="bx"><div class="in">${svg('search', 22)}<input type="search" placeholder="Search businesses, towns, categories" aria-label="Search" autocomplete="off"><button class="ibtn" type="button" data-close aria-label="Close">${svg('x', 18)}</button></div><div class="res" role="listbox"></div><div class="ft"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></div></div></div>
+     <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><button class="ibtn" type="button" data-close aria-label="Close menu" style="align-self:flex-end;color:#fff">${svg('x', 18)}</button><h3>${wordmark()}</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['about','About &amp; add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}</div></div>
+     <div class="drawer" data-dr="saved"><div class="sh" data-close></div><div class="pn"><h3>Saved <em>places</em></h3><div data-savedlist></div></div></div>`;
 }
+const sparks = (n = 26) => `<div class="sparks" aria-hidden="true">${Array.from({length: n}, (_, i) => `<i style="left:${(hashN('x' + i) % 1000) / 10}%;top:${40 + (hashN('y' + i) % 600) / 10}%;animation-duration:${6 + (hashN('d' + i) % 80) / 10}s;animation-delay:-${(hashN('e' + i) % 90) / 10}s"></i>`).join('')}</div>`;
 
 /* pages */
 function home() {
-  const towns = townsList();
-  const upcoming = upcomingEvents().slice(0, 8);
+  const towns = townsList().filter(t => t[0] !== 'Countywide');
+  const upcoming = upcomingEvents();
   const feat = DATA.filter(r => r.logo !== undefined && r.about && r.phone && ['wine','dining','lodging','attractions','shopping','drinks'].includes(r.cat)).sort(() => Math.random() - .5).slice(0, 8);
-  const cats = CATS.map(c => [...c, catCount(c[0])]).filter(c => c[3]);
-  const bigK = 'wine';
-  return `<section class="hero"><div class="wrap hgrid"><div>
-      <span class="eyebrow"><i></i>${esc(COUNTY.tag)}</span>
-      <h1>Find local in ${esc(COUNTY.short)} County</h1>
-      <p class="lede">${esc(COUNTY.lede)}</p>
-      <form class="bigsearch" data-go>${svg('search', 22)}<label class="sr" for="hq">Search</label><input id="hq" name="q" type="search" placeholder="Try ${esc(COUNTY.sugg.slice(0, 3).join(', '))}" autocomplete="off"><button class="btn pri" type="submit">Search</button></form>
-      <div class="sugg">${COUNTY.sugg.map(s => `<a class="chip" href="${url('directory')}${CFG.hashMode ? '#q=' : '?q='}${encodeURIComponent(s)}">${esc(s)}</a>`).join('')}</div>
-      <div class="stats"><div><b>${DATA.length.toLocaleString()}</b>local businesses</div><div><b>${towns.filter(t => t[0] !== 'Countywide').length}</b>towns</div><div><b>${upcomingEvents().length}</b>upcoming events</div></div>
-    </div><div class="mapcard"><div class="mh"><b>Browse by town</b><span>Tap a stop</span></div>${lineMap()}${legend()}</div></div></section>
-    <section class="sec alt"><div class="wrap"><div class="sh2"><div><h2>Explore by category</h2><p>Fifteen plain-language categories, from tasting rooms to tree service.</p></div><a class="lk" href="${url('categories')}">All categories ${svg('arrow', 16, 2)}</a></div>
-      <div class="bento">${cats.slice(0, 7).map((c, i) => `<a class="tile${c[0] === bigK ? ' big' : i === 1 || i === 2 ? ' wide' : ''}" href="${url('category', c[0])}"><span class="ic">${svg(c[0], 24)}</span><span class="ct">${c[3]}</span><div><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p></div>${c[0] === bigK ? tileArt() : ''}</a>`).join('')}</div></div></section>
-    <section class="sec"><div class="wrap"><div class="sh2"><div><h2>Coming up around ${esc(COUNTY.short)}</h2><p>Concerts, winery dinners, theater and holiday traditions.</p></div><a class="lk" href="${url('events')}">Full calendar ${svg('arrow', 16, 2)}</a></div>
-      <div class="rail">${upcoming.map(eventCard).join('') || '<p class="muted">New events are added daily.</p>'}</div></div></section>
-    <section class="sec alt"><div class="wrap"><div class="sh2"><div><h2>Local favorites to start with</h2><p>A rotating mix of places to eat, drink, stay and explore.</p></div><a class="lk" href="${url('directory')}">Browse all ${DATA.length} ${svg('arrow', 16, 2)}</a></div>
+  const cats = CATS.map(c => [...c, catCount(c[0])]).filter(c => c[3]).sort((a, b) => b[3] - a[3]);
+  const photoCats = ['wine', 'dining', 'lodging', 'attractions'];
+  const pc = photoCats.map(k => cats.find(c => c[0] === k)).filter(Boolean);
+  const rest = cats.filter(c => !photoCats.includes(c[0])).slice(0, 8);
+  const openNow = DATA.filter(r => openState(r)?.open).length;
+  const t = todayPT(); const ym = t.slice(0, 7);
+  const thisMonth = upcoming.filter(e => e.date.slice(0, 7) <= ym).length;
+  const H = PH.hero;
+  const tick = [...towns.map(([n]) => n), ...CATS.slice(0, 6).map(c => c[1])];
+  const fe = upcoming.find(e => !e.end || (pd(e.end) - pd(e.date)) / 864e5 <= 3) || upcoming[0];
+  return `<section class="hero grain" aria-label="${esc(COUNTY.name)}">
+      <div class="slides">${H.map(([id, place, cap, o], i) => `<div class="slide${i === 0 ? ' on' : ''}" style="--o:${o}">${img(id, cap + ', ' + place, 2000, i === 0)}</div>`).join('')}</div>
+      <div class="in"><div class="wrap">
+        <div><span class="kick">${COUNTY.eyebrow}</span><h1>${COUNTY.h1}</h1><p class="lede">${esc(COUNTY.lede)}</p>
+          <form class="hs" data-go role="search">${svg('search', 22)}<label class="sr" for="hq">Search the directory</label><input id="hq" name="q" type="search" placeholder="Try ${esc(COUNTY.sugg.slice(0, 3).join(', '))}" autocomplete="off"><button class="btn acc" type="submit">Search</button></form>
+          <div class="qp">${COUNTY.sugg.map(s => `<a href="${url('directory')}${CFG.hashMode ? '#q=' : '?q='}${encodeURIComponent(s)}">${esc(s)}</a>`).join('')}</div></div>
+        <div class="cap" aria-live="polite"><b data-capt>${esc(H[0][2])}</b><span data-capp>${esc(H[0][1])}</span><div class="dots">${H.map((_, i) => `<button type="button" class="${i === 0 ? 'on' : ''}" data-slide="${i}" aria-label="Show photo ${i + 1}"></button>`).join('')}</div></div>
+      </div></div><span class="scue" aria-hidden="true"></span></section>
+    <div class="tick" aria-hidden="true"><div class="tr">${[...tick, ...tick].map(x => `<span>${esc(x)}</span>`).join('')}</div></div>
+
+    <section class="sec"><div class="wrap split">
+      <div data-rv><span class="kick">The local guide</span><h2>Every shop, cellar &amp; <em>Main Street</em> in one place</h2>${COUNTY.story.map(p => `<p>${esc(p)}</p>`).join('')}
+        <div class="nums"><div><b data-count="${DATA.length}">${DATA.length}</b><span>Local listings</span></div><div><b data-count="${towns.length}">${towns.length}</b><span>Towns</span></div><div><b data-count="${openNow}">${openNow}</b><span>Open right now</span></div></div>
+        <div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn pri" href="${url('directory')}">Browse the directory ${svg('arrow', 18, 2)}</a><a class="btn" href="${url('events')}">This month's events</a></div></div>
+      <div class="collage" data-rv style="--d:150ms"><figure class="a">${img(PH.intro[0], '')}</figure><figure class="b">${img(PH.intro[1], '')}</figure><div class="seal">${esc(COUNTY.short)}<b>${esc(COUNTY.seal)}</b></div></div>
+    </div></section>
+
+    <section class="sec night grain" style="padding-bottom:clamp(50px,7vw,100px)">${sparks()}<div class="wrap">
+      <div class="sh2" data-rv><div><span class="kick">Town by town</span><h2>Wander the <em>towns</em></h2><p>${towns.length} towns, each with its own main street. Pick one to see everything that is there.</p></div><div class="rnav"><button type="button" data-rail="-1" aria-label="Previous towns">${svg('chevl', 20)}</button><button type="button" data-rail="1" aria-label="Next towns">${svg('chev', 20)}</button></div></div>
+      <div class="pcs" data-pcs>${towns.map(([tn, n], i) => `<a class="pc" href="${url('town', tn)}">${img(townPhoto(tn), tn)}<span class="no">${String(i + 1).padStart(2, '0')}</span><div class="tx"><h3>${esc(tn)}</h3><div class="ct"><span>${n} listings</span>${svg('arrow', 18, 1.6)}</div></div></a>`).join('')}</div>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <div class="sh2" data-rv><div><span class="kick">What are you after?</span><h2>Eat, drink, stay &amp; <em>explore</em></h2></div><a class="lk" href="${url('categories')}">All categories ${svg('arrow', 16, 2)}</a></div>
+      <div class="mosaic">${pc.map((c, i) => `<a class="mt ph${i > 1 ? ' t' : ''}" href="${url('category', c[0])}" data-rv style="--d:${i * 80}ms">${img(catPhoto(c[0]), '')}<span class="ic">${svg(c[0], 22)}</span><span class="ct">${c[3]}</span><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p></a>`).join('')}
+        ${rest.map((c, i) => `<a class="mt" href="${url('category', c[0])}" data-rv style="--d:${i * 50}ms"><span class="ic">${svg(c[0], 22)}</span><span class="ct">${c[3]}</span><h3>${esc(c[1])}</h3></a>`).join('')}</div>
+    </div></section>
+
+    ${fe ? `<section class="sec night grain">${sparks(18)}<div class="wrap">
+      <div class="sh2" data-rv><div><span class="kick">${esc(pd(t).toLocaleString('en-US', {month: 'long', year: 'numeric'}))}</span><h2>What's on in <em>${esc(COUNTY.short)}</em></h2><p>${thisMonth} events this month, pulled from local calendars every morning.</p></div><a class="lk" href="${url('events')}" style="color:var(--acc2)">Full calendar ${svg('arrow', 16, 2)}</a></div>
+      <div class="evg"><a class="evf" href="${evHref(fe)}" data-rv>${img(PH.events, '')}<div class="bd">${showDate(fe).getDate()}<small>${esc(showDate(fe).toLocaleString('en-US', {weekday: 'long'}) + ' · ' + showDate(fe).toLocaleString('en-US', {month: 'long'}))}</small></div><h3>${esc(fe.title)}</h3><p>${esc(fe.blurb || fe.venue + ', ' + fe.town)}</p></a>
+        <div class="evl" data-rv style="--d:120ms">${upcoming.filter(e => e !== fe).slice(0, 6).map(e => { const d = showDate(e); return `<a class="evi" href="${evHref(e)}"><div class="d">${d.getDate()}<small>${esc(d.toLocaleString('en-US', {month: 'short'}))}</small></div><div><h3>${esc(e.title)}</h3><p>${esc([e.time, e.venue, e.town].filter(Boolean).join(' · '))}</p></div>${svg('arrow', 20, 1.6)}</a>`; }).join('')}</div></div>
+    </div></section>` : ''}
+
+    <section class="sec alt"><div class="wrap">
+      <div class="sh2" data-rv><div><span class="kick">Start here</span><h2>Local <em>favorites</em></h2><p>A rotating handful of places to eat, drink, stay and explore. Refresh for more.</p></div><a class="lk" href="${url('directory')}">Browse all ${DATA.length} ${svg('arrow', 16, 2)}</a></div>
       <div class="rail">${feat.map(card).join('')}</div></div></section>
-    <section class="sec"><div class="wrap"><div class="cta"><div><h2>Own a business in ${esc(COUNTY.short)} County?</h2><p>Listings are free. Add yours, correct your hours, or send us your logo in two minutes.</p></div><a class="btn acc" href="${url('about')}#add">Add or update a listing ${svg('arrow', 18, 2)}</a></div></div></section>`;
-}
-function tileArt() {
-  return CFG.county === 'amador'
-    ? `<svg class="art" viewBox="0 0 300 180" aria-hidden="true"><path d="M0 180V110q60-40 140-20t160-30v120Z" fill="rgba(255,255,255,.10)"/><path d="M0 180v-40q80-30 160-10t140-20v70Z" fill="rgba(255,255,255,.14)"/>${Array.from({length: 9}, (_, i) => `<path d="M${30 + i * 30} 180 L${70 + i * 30} 120" stroke="rgba(255,255,255,.22)" stroke-width="5"/>`).join('')}<circle cx="236" cy="54" r="22" fill="var(--acc)" opacity=".9"/></svg>`
-    : `<svg class="art" viewBox="0 0 300 180" aria-hidden="true"><path d="M0 180V120q70-30 150-10t150-20v90Z" fill="rgba(255,255,255,.12)"/>${[40, 95, 150, 205, 255].map((x, i) => `<g transform="translate(${x} ${150 - i % 2 * 12})"><path d="M-3 30h6V8h-6Z" fill="rgba(255,255,255,.3)"/><path d="M0-70C-8-40-18-12-20 10h40C18-12 8-40 0-70Z" fill="rgba(255,255,255,.2)"/></g>`).join('')}<circle cx="250" cy="40" r="18" fill="var(--acc)" opacity=".9"/></svg>`;
+
+    <section class="sec night grain"><div class="wrap mapwrap">
+      <div data-rv><span class="kick">Getting around</span><h2>${COUNTY.road}</h2><p>${esc(COUNTY.roadP)}</p><div style="margin-top:28px">${legend()}</div></div>
+      <div data-rv style="--d:150ms">${lineMap()}</div></div></section>
+
+    <section class="cta grain" data-par>${img(PH.cta, '', 2000)}<div class="wrap" data-rv><span class="kick">For local businesses</span><h2>Own a business in <em>${esc(COUNTY.short)}</em>?</h2><p>Listings are always free. Add yours, fix your hours, or send us your logo in two minutes.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn acc" href="${url('about')}#add">Add or update a listing ${svg('arrow', 18, 2)}</a><a class="btn ghost" href="${url('about')}">How it works</a></div></div></section>`;
 }
 
 function directory(opts = {}) {
@@ -233,7 +304,7 @@ function directory(opts = {}) {
   const title = opts.title || 'Business directory';
   const sub = opts.sub || `Every listing in ${COUNTY.name}, searchable and filterable. ${DATA.length.toLocaleString()} businesses and organizations.`;
   const towns = townsList(); const cats = CATS.map(c => [c[0], c[1], catCount(c[0])]).filter(c => c[2]);
-  const html = `${opts.head || `<section class="dhead"><div class="wrap"><nav class="crumbs"><a href="${url('home')}">Home</a><span>/</span><span>Directory</span></nav><h1>${esc(title)}</h1><p>${esc(sub)}</p></div></section>`}
+  const html = `${opts.head || pageHero({photo: PH.dir, short: true, crumbs: [[url('home'), 'Home'], ['', 'Directory']], kick: 'The directory', title: 'Every local <em>business</em>', sub: esc(sub)})}
     <div class="wrap dlay"><aside class="side" aria-label="Filters"><div class="sheetbar"><b>Filters</b><button class="ibtn" type="button" data-sheetclose aria-label="Close filters">${svg('x', 18)}</button></div>
       <div class="fg"><h4>Quick filters</h4><label class="tog">Open now<input type="checkbox" data-f="open"></label><label class="tog">Has a website<input type="checkbox" data-f="web"></label><label class="tog">Has a logo<input type="checkbox" data-f="logo"></label></div>
       ${fixed.town ? '' : `<div class="fg"><h4>Town</h4>${towns.map(([t, n]) => `<label class="ck"><input type="checkbox" data-town="${esc(t)}"><span>${esc(t)}</span><b>${n}</b></label>`).join('')}</div>`}
@@ -293,12 +364,11 @@ function business() {
   const near = DATA.filter(x => x.id !== r.id && x.town === r.town && r.town !== 'Countywide').sort((a, b) => (b.cat === r.cat) - (a.cat === r.cat) || (b.logo !== undefined) - (a.logo !== undefined)).slice(0, 8);
   const sim = DATA.filter(x => x.id !== r.id && x.cat === r.cat && x.town !== r.town).sort((a, b) => (b.logo !== undefined) - (a.logo !== undefined)).slice(0, 8);
   const about = (r.about || r.intro || '').split(/(?<=[.!?])\s+(?=[A-Z])/).reduce((a, s) => { const l = a[a.length - 1]; if (l && l.length < 220) a[a.length - 1] = l + ' ' + s; else a.push(s); return a; }, []);
-  const html = `<section class="bhero"><div class="wrap"><nav class="crumbs"><a href="${url('home')}">Home</a><span>/</span><a href="${url('category', r.cat)}">${esc(cat[1])}</a><span>/</span><a href="${url('town', r.town)}">${esc(r.town)}</a></nav>
-      <div class="bh">${logo(r, 'xl')}<div><h1>${esc(r.name)}</h1><div class="meta"><a class="cattag" href="${url('category', r.cat)}">${esc(cat[1])}</a><span>${svg('pin', 16)}</span><a href="${url('town', r.town)}">${esc(r.town)}</a>${o ? openBadge(r) : ''}</div></div></div>
-      <div class="acts">${tel ? `<a class="btn pri" href="tel:+1${tel}">${svg('phone', 18)} Call ${esc(r.phone)}</a>` : ''}${r.website ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener">${svg('web', 18)} Website</a>` : ''}${map ? `<a class="btn" href="${esc(map)}" target="_blank" rel="noopener">${svg('pin', 18)} Directions</a>` : ''}
-        <button class="btn" type="button" data-share>${svg('share', 18)} Share</button><button class="btn" type="button" data-save="${esc(r.id)}" aria-pressed="${saved().includes(r.id)}">${svg('heart', 18)} <span data-savelabel>${saved().includes(r.id) ? 'Saved' : 'Save'}</span></button></div></div></section>
+  const html = `${pageHero({photo: townPhoto(r.town), room: true, crumbs: [[url('home'), 'Home'], [url('category', r.cat), cat[1]], [url('town', r.town), r.town]], kick: esc(cat[1]), title: esc(r.name), sub: esc(r.intro), meta: `<span>${svg('pin', 15)} ${esc(r.town === 'Countywide' ? 'Serving all of ' + COUNTY.name : r.town)}</span>${o ? openBadge(r) : ''}`})}
+    <div class="wrap bwrap"><div class="bcard">${logo(r, 'xl')}<div class="acts">${tel ? `<a class="btn pri" href="tel:+1${tel}">${svg('phone', 18)} Call ${esc(r.phone)}</a>` : ''}${r.website ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener">${svg('web', 18)} Website</a>` : ''}${map ? `<a class="btn" href="${esc(map)}" target="_blank" rel="noopener">${svg('pin', 18)} Directions</a>` : ''}
+        <button class="btn" type="button" data-share>${svg('share', 18)} Share</button><button class="btn" type="button" data-save="${esc(r.id)}" aria-pressed="${saved().includes(r.id)}">${svg('heart', 18)} <span data-savelabel>${saved().includes(r.id) ? 'Saved' : 'Save'}</span></button></div></div></div>
     <div class="wrap blay"><div>
-      <section class="panel about"><h2>About</h2>${about.map(p => `<p>${esc(p)}</p>`).join('')}</section>
+      <section class="panel about"><h2>About <em>${esc(r.name.split(/\s+/).slice(0, 3).join(' '))}</em></h2>${about.map(p => `<p>${esc(p)}</p>`).join('')}</section>
       <section class="panel"><h2>Hours${o ? ' &middot; <span class="muted" style="font:500 15px Inter,sans-serif">' + esc(o.label) + '</span>' : ''}</h2>${hrs}<p class="note">Hours change with the seasons. Please call ahead to confirm.</p></section>
     </div><aside class="sticky"><section class="panel"><h2>Contact</h2><dl class="kv">
         ${r.address ? `<dt>${svg('pin', 20)}</dt><dd><span class="lb">Address</span><a href="${esc(map)}" target="_blank" rel="noopener">${esc(r.address)}</a></dd>` : `<dt>${svg('pin', 20)}</dt><dd><span class="lb">Area</span>${esc(r.town === 'Countywide' ? 'Serves all of ' + COUNTY.name : r.town)}</dd>`}
@@ -309,8 +379,8 @@ function business() {
       ${r.town !== 'Countywide' && MAPS[CFG.county].st[r.town] ? `<section class="panel"><h2>Where it is</h2>${lineMap(r.town, true)}</section>` : ''}
       <section class="panel"><h2>Is this your business?</h2><p class="muted">Update hours, add photos or a logo, or fix details. Listings are free.</p><a class="btn sm" style="margin-top:12px" href="${url('about')}#add">Update this listing</a></section>
     </aside></div>
-    ${near.length ? `<section class="sec alt"><div class="wrap"><div class="sh2"><h2>More in ${esc(r.town)}</h2><a class="lk" href="${url('town', r.town)}">All of ${esc(r.town)} ${svg('arrow', 16, 2)}</a></div><div class="rail">${near.map(card).join('')}</div></div></section>` : ''}
-    ${sim.length ? `<section class="sec"><div class="wrap"><div class="sh2"><h2>Similar ${esc(cat[1].toLowerCase())}</h2><a class="lk" href="${url('category', r.cat)}">See all ${svg('arrow', 16, 2)}</a></div><div class="rail">${sim.map(card).join('')}</div></div></section>` : ''}`;
+    ${near.length ? `<section class="sec alt"><div class="wrap"><div class="sh2"><h2>More in <em>${esc(r.town)}</em></h2><a class="lk" href="${url('town', r.town)}">All of ${esc(r.town)} ${svg('arrow', 16, 2)}</a></div><div class="rail">${near.map(card).join('')}</div></div></section>` : ''}
+    ${sim.length ? `<section class="sec"><div class="wrap"><div class="sh2"><h2>Similar <em>${esc(cat[1].toLowerCase())}</em></h2><a class="lk" href="${url('category', r.cat)}">See all ${svg('arrow', 16, 2)}</a></div><div class="rail">${sim.map(card).join('')}</div></div></section>` : ''}`;
   const after = () => {
     const ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', name: r.name, telephone: r.phone || undefined, email: r.email || undefined, url: r.website || undefined, address: r.address ? {'@type': 'PostalAddress', streetAddress: r.address, addressRegion: 'CA', addressCountry: 'US'} : undefined, description: r.intro};
     const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); root.appendChild(s);
@@ -320,10 +390,9 @@ function business() {
 
 function towns() {
   const ts = townsList();
-  return `<div class="wrap"><nav class="crumbs" style="margin-top:28px"><a href="${url('home')}">Home</a><span>/</span><span>Towns</span></nav>
-   <div class="thead" style="padding-top:0"><div><h1>Towns of ${esc(COUNTY.short)} County</h1><p>From Gold Rush main streets to high-country crossroads. Pick a town to see everything that is there.</p></div><div class="mapcard">${lineMap()}${legend()}</div></div>
-   <div class="tgrid" style="padding-bottom:80px">${ts.map(([t, n]) => { const cs = CATS.map(c => [c[0], DATA.filter(r => r.town === t && r.cat === c[0]).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
-      return `<a class="tc" href="${url('town', t)}"><h3>${esc(t)}</h3><span class="n">${n} listings</span><span class="tops">${cs.slice(0, 3).map(c => esc(CATMAP[c[0]][1].split(/[,&]/)[0].trim())).join(' &middot; ')}</span><span class="bars">${cs.map((c, i) => `<i style="width:${c[1] / n * 100}%;background:${PAL[i % PAL.length]}"></i>`).join('')}</span></a>`; }).join('')}</div></div>`;
+  return `${pageHero({photo: PH.towns_, crumbs: [[url('home'), 'Home'], ['', 'Towns']], kick: 'Town by town', title: `The towns of <em>${esc(COUNTY.short)}</em>`, sub: 'From Gold Rush main streets to high-country crossroads. Pick a town to see everything that is there.'})}
+   <section class="sec tight"><div class="wrap"><div class="tgrid">${ts.map(([t, n], i) => `<a class="pc" href="${url('town', t)}" data-rv style="--d:${(i % 4) * 70}ms">${img(townPhoto(t), t)}<span class="no">${String(i + 1).padStart(2, '0')}</span><div class="tx"><h3>${esc(t)}</h3><div class="ct"><span>${n} listings</span>${svg('arrow', 18, 1.6)}</div></div></a>`).join('')}</div></div></section>
+   <section class="sec night grain"><div class="wrap mapwrap"><div data-rv><span class="kick">Getting around</span><h2>${COUNTY.road}</h2><p>${esc(COUNTY.roadP)}</p><div style="margin-top:28px">${legend()}</div></div><div data-rv>${lineMap()}</div></div></section>`;
 }
 function town() {
   const t = param(); const ts = Object.fromEntries(townsList());
@@ -331,22 +400,23 @@ function town() {
   if (!ts[real]) return {html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Town not found</h3><p><a class="lk" href="${url('towns')}">See all towns</a></p></div></div>`};
   document.title = `${real} businesses | ${COUNTY.brand}`;
   const ev = upcomingEvents().filter(e => e.town === real).slice(0, 6);
-  const head = `<div class="wrap"><nav class="crumbs" style="margin-top:28px"><a href="${url('home')}">Home</a><span>/</span><a href="${url('towns')}">Towns</a><span>/</span><span>${esc(real)}</span></nav>
-    <div class="thead" style="padding-top:0"><div><h1>${esc(real)}</h1><p>${ts[real]} local businesses and organizations${real === 'Countywide' ? ' that serve all of ' + esc(COUNTY.name) + ' or have no public storefront' : ' in and around ' + esc(real)}.${ev.length ? ` ${ev.length} upcoming event${ev.length > 1 ? 's' : ''}.` : ''}</p></div>${real !== 'Countywide' ? `<div class="mapcard">${lineMap(real, true)}</div>` : ''}</div>
-    ${ev.length ? `<div class="rail" style="margin-bottom:28px">${ev.map(eventCard).join('')}</div>` : ''}</div>`;
+  const cs = CATS.map(c => [c, DATA.filter(r => r.town === real && r.cat === c[0]).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const head = `${pageHero({photo: townPhoto(real), crumbs: [[url('home'), 'Home'], [url('towns'), 'Towns'], ['', real]], kick: real === 'Countywide' ? 'Serving the whole county' : esc(COUNTY.name), title: real === 'Countywide' ? 'County<em>wide</em>' : esc(real), sub: real === 'Countywide' ? 'Businesses that serve all of ' + esc(COUNTY.name) + ' or travel to their customers.' : '',
+      meta: `<span><b>${ts[real]}</b>listings</span>${cs.map(([c, n]) => `<span><b>${n}</b>${esc(c[1].split(/[,&]/)[0].trim().toLowerCase())}</span>`).join('')}${ev.length ? `<span><b>${ev.length}</b>upcoming events</span>` : ''}`})}
+    ${ev.length ? `<section class="sec tight alt"><div class="wrap"><div class="sh2" style="margin-bottom:24px"><div><span class="kick">Coming up</span><h2 style="font-size:clamp(32px,3.6vw,52px)">Events in <em>${esc(real)}</em></h2></div><a class="lk" href="${url('events')}">Full calendar ${svg('arrow', 16, 2)}</a></div><div class="rail">${ev.map(eventCard).join('')}</div></div></section>` : ''}`;
   return directory({fixed: {town: real}, head, noURL: true});
 }
 function categories() {
-  const cs = CATS.map(c => [...c, catCount(c[0])]).filter(c => c[3]);
-  return `<div class="wrap"><nav class="crumbs" style="margin-top:28px"><a href="${url('home')}">Home</a><span>/</span><span>Categories</span></nav>
-   <section class="dhead" style="padding-top:0"><h1>Categories</h1><p>Every listing sits in one plain-language category.</p></section>
-   <div class="bento" style="padding-bottom:80px">${cs.map((c, i) => `<a class="tile${i === 0 ? ' big' : ''}" href="${url('category', c[0])}"><span class="ic">${svg(c[0], 24)}</span><span class="ct">${c[3]}</span><div><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p></div>${i === 0 ? tileArt() : ''}</a>`).join('')}</div></div>`;
+  const cs = CATS.map(c => [...c, catCount(c[0])]).filter(c => c[3]).sort((a, b) => b[3] - a[3]);
+  return `${pageHero({photo: PH.cats_, crumbs: [[url('home'), 'Home'], ['', 'Categories']], kick: 'Browse by category', title: 'Eat, drink, stay &amp; <em>explore</em>', sub: 'Every listing sits in one plain-language category, from tasting rooms to tree service.'})}
+   <section class="sec tight"><div class="wrap"><div class="mosaic">${cs.map((c, i) => `<a class="mt ph${i % 3 ? ' t' : ''}" href="${url('category', c[0])}" data-rv style="--d:${(i % 3) * 70}ms">${img(catPhoto(c[0]), '')}<span class="ic">${svg(c[0], 22)}</span><span class="ct">${c[3]}</span><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p></a>`).join('')}</div></div></section>`;
 }
 function category() {
   const k = param(); const c = CATMAP[k];
   if (!c) return {html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Category not found</h3><p><a class="lk" href="${url('categories')}">See all categories</a></p></div></div>`};
   document.title = `${c[1]} in ${COUNTY.name} | ${COUNTY.brand}`;
-  const head = `<section class="dhead"><div class="wrap"><nav class="crumbs"><a href="${url('home')}">Home</a><span>/</span><a href="${url('categories')}">Categories</a><span>/</span><span>${esc(c[1])}</span></nav><div style="display:flex;gap:18px;align-items:center"><span class="tile" style="padding:0;width:64px;height:64px;display:grid;place-items:center;border-radius:18px;background:var(--dom);color:#fff;border:0">${svg(k, 30)}</span><h1>${esc(c[1])}</h1></div><p>${esc(c[2])} across ${esc(COUNTY.name)}. ${catCount(k)} listings.</p></div></section>`;
+  const parts = c[1].split(' & '); const tt = parts.length > 1 ? esc(parts[0]) + ' &amp; <em>' + esc(parts.slice(1).join(' & ')) + '</em>' : '<em>' + esc(c[1]) + '</em>';
+  const head = pageHero({photo: catPhoto(k), crumbs: [[url('home'), 'Home'], [url('categories'), 'Categories'], ['', c[1]]], kick: esc(COUNTY.name), title: tt, sub: esc(c[2]) + ' across ' + esc(COUNTY.name) + '.', meta: `<span><b>${catCount(k)}</b>listings</span><span><b>${new Set(DATA.filter(r => r.cat === k).map(r => r.town)).size}</b>towns</span>`});
   return directory({fixed: {cat: k}, head, noURL: true});
 }
 
@@ -358,14 +428,16 @@ function gcal(e) {
   const ed = end.toISOString().slice(0, 10).replace(/-/g, '');
   return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.title) + '&dates=' + d + '/' + ed + '&details=' + encodeURIComponent((e.time ? e.time + '. ' : '') + (e.blurb || '') + ' ' + (e.url || '')) + '&location=' + encodeURIComponent(e.venue + ', ' + e.town + ', CA');
 }
+const evHref = e => `${url('events')}${CFG.hashMode ? '#' : '?id='}${encodeURIComponent(e.date + '-' + slug(e.title))}`;
+const showDate = e => { const t = todayPT(); return e.date < t ? pd(t) : pd(e.date); };
 function eventCard(e) { const d = pd(e.date); const t = todayPT(); const show = e.date < t ? pd(t) : d;
   return `<a class="ecard" href="${url('events')}${CFG.hashMode ? '#' : '?id='}${encodeURIComponent(e.date + '-' + slug(e.title))}"><span class="dt"><b>${show.getDate()}</b>${show.toLocaleString('en-US', {month: 'short'})}${e.end && e.end > e.date ? ' <span class="muted" style="font-weight:500">to ' + pd(e.end).toLocaleString('en-US', {month: 'short', day: 'numeric'}) + '</span>' : ''}</span><h3>${esc(e.title)}</h3><span class="muted" style="font-size:14px">${esc(e.time || '')}</span><p>${svg('pin', 14)} ${esc(e.venue)}, ${esc(e.town)}</p></a>`; }
 function events() {
   const t = todayPT(); const [ty, tm] = t.split('-').map(Number);
   let cur = new Date(ty, tm - 1, 1); let townF = '';
   const towns = [...new Set(EVENTS.map(e => e.town))].sort();
-  const html = `<section class="dhead"><div class="wrap"><nav class="crumbs"><a href="${url('home')}">Home</a><span>/</span><span>Events</span></nav><h1>Events in ${esc(COUNTY.short)} County</h1><p>Concerts, winery dinners, theater, markets and holiday traditions. Updated daily from local event calendars.</p></div></section>
-    <div class="wrap" style="padding-bottom:80px"><div class="calbar"><h2 data-mt></h2><select class="sel" data-et aria-label="Filter by town"><option value="">All towns</option>${towns.map(x => `<option>${esc(x)}</option>`).join('')}</select><button class="ibtn" type="button" data-pm aria-label="Previous month">${svg('chevl', 18)}</button><button class="btn sm" type="button" data-tm>Today</button><button class="ibtn" type="button" data-nm aria-label="Next month">${svg('chev', 18)}</button></div>
+  const html = `${pageHero({photo: PH.ev_, crumbs: [[url('home'), 'Home'], ['', 'Events']], kick: 'Updated every morning', title: `What's on in <em>${esc(COUNTY.short)}</em>`, sub: 'Concerts, winery dinners, theater, markets and holiday traditions, pulled daily from local event calendars.', meta: `<span><b>${upcomingEvents().length}</b>upcoming events</span>`})}
+    <div class="wrap" style="padding-top:clamp(40px,5vw,70px);padding-bottom:100px"><div class="calbar"><h2 data-mt></h2><select class="sel" data-et aria-label="Filter by town"><option value="">All towns</option>${towns.map(x => `<option>${esc(x)}</option>`).join('')}</select><button class="ibtn" type="button" data-pm aria-label="Previous month">${svg('chevl', 18)}</button><button class="btn sm" type="button" data-tm>Today</button><button class="ibtn" type="button" data-nm aria-label="Next month">${svg('chev', 18)}</button></div>
     <div class="cal" data-cal></div><h2 style="font-size:26px;margin-top:40px" data-agh>Agenda</h2><div class="agenda" data-ag></div><p class="note">Dates and times come from each organizer's public listing. Please confirm with the venue before you go.</p></div>`;
   const after = () => {
     const draw = () => {
@@ -400,7 +472,7 @@ function events() {
 }
 
 function about() {
-  const html = `<section class="dhead"><div class="wrap"><nav class="crumbs"><a href="${url('home')}">Home</a><span>/</span><span>About</span></nav><h1>About ${esc(COUNTY.brand)}</h1><p>A free, independent guide to the businesses and events of ${esc(COUNTY.name)}, California.</p></div></section>
+  const html = `${pageHero({photo: PH.about, short: true, crumbs: [[url('home'), 'Home'], ['', 'About']], kick: 'About the guide', title: `Made for <em>${esc(COUNTY.short)}</em>`, sub: 'A free, independent guide to the businesses and events of ' + esc(COUNTY.name) + ', California.'})}
    <div class="wrap alay"><div class="prose">
      <p>${esc(COUNTY.brand)} brings every local business we can find into one place: wineries and tasting rooms, restaurants, inns and campgrounds, shops, trades, professionals, clubs and nonprofits. Each listing shows what the business has published: hours, phone, email, website and address.</p>
      <p>Listings are compiled from public sources including the county Chamber of Commerce directory and the county visitor bureau, then cleaned, merged and sorted by town and category. Events are pulled from local event calendars every day, and the full directory is refreshed every month.</p>
@@ -409,8 +481,9 @@ function about() {
      <details class="faq"><summary>How current is the information?</summary><p>Events are checked daily and the full directory is refreshed monthly${META.updated ? ', most recently on ' + esc(fmtDate(META.updated)) : ''}. Hours change with the seasons, so call ahead when it matters.</p></details>
      <details class="faq"><summary>Why is my business under Countywide?</summary><p>Businesses that travel to customers or do not publish a storefront address are filed under Countywide. Send your town or address and we will move it.</p></details>
      <details class="faq"><summary>Can I add my logo?</summary><p>Yes. Email a square logo (PNG or JPG) with your business name and we will add it.</p></details>
+     <h2 id="photos">Photo <em>credits</em></h2><p style="font-size:15px">Area photographs come from Wikimedia Commons and are used under their Creative Commons or public domain licenses.</p><ul class="credits" data-credits></ul>
    </div>
-   <section class="panel" id="add"><h2>Add or update a listing</h2><form class="form" data-addform>
+   <section class="panel sticky" id="add"><h2>Add or update a <em>listing</em></h2><form class="form" data-addform>
      <label>Business name<input name="name" required autocomplete="organization"></label>
      <div class="row2"><label>Town<input name="town" list="gcdtowns"></label><label>Category<select name="cat">${CATS.map(c => `<option>${esc(c[1])}</option>`).join('')}</select></label></div>
      <datalist id="gcdtowns">${townsList().map(t => `<option value="${esc(t[0])}">`).join('')}</datalist>
@@ -420,7 +493,8 @@ function about() {
      <label>Your email<input name="email" type="email" required autocomplete="email"></label>
      <button class="btn pri" type="submit">Send to the directory</button>
      <p class="note">This opens an email to ${esc(CFG.contact)} with your details filled in.</p></form></section></div>`;
-  const after = () => { $('[data-addform]').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target); const body = [...f.entries()].map(([k, v]) => `${k}: ${v}`).join('\n');
+  const after = () => { const cl = $('[data-credits]'); if (cl) cl.innerHTML = Object.entries(CREDITS).map(([, c]) => `<li><a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.title.replace(/\.(jpe?g|tif|png)$/i, ''))}</a> by ${esc(c.artist)}, ${esc(c.license)}</li>`).join('');
+    $('[data-addform]').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target); const body = [...f.entries()].map(([k, v]) => `${k}: ${v}`).join('\n');
     location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent('Listing: ' + f.get('name') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(body)}`; toast('Opening your email app'); });
     if (location.hash === '#add') setTimeout(() => $('#add')?.scrollIntoView(), 50); };
   return {html, after};
@@ -428,7 +502,34 @@ function about() {
 
 /* global behaviours */
 function bindGlobal() {
-  const hdr = $('.hdr'); if (hdr) { const f = () => hdr.classList.toggle('sc', scrollY > 8); addEventListener('scroll', f, {passive: true}); f(); }
+  const hdr = $('.hdr'); if (hdr) { const f = () => hdr.classList.toggle('sc', scrollY > 40); addEventListener('scroll', f, {passive: true}); f(); }
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* hero slideshow */
+  const slides = $$('.slide');
+  if (slides.length > 1) {
+    let i = 0, tm;
+    const go = n => { slides[i].classList.remove('on'); i = (n + slides.length) % slides.length; slides[i].classList.add('on');
+      const s = slides[i].querySelector('img'); if (s && s.loading === 'lazy') s.loading = 'eager';
+      $('[data-capt]').textContent = PH.hero[i][2]; $('[data-capp]').textContent = PH.hero[i][1];
+      $$('[data-slide]').forEach((d, k) => { d.classList.remove('on'); if (k === i) { void d.offsetWidth; d.classList.add('on'); } });
+      clearTimeout(tm); if (!still) tm = setTimeout(() => go(i + 1), 7000); };
+    root.addEventListener('click', e => { const d = e.target.closest('[data-slide]'); if (d) go(+d.dataset.slide); });
+    slides.slice(1, 3).forEach(s => { const im = s.querySelector('img'); if (im) im.loading = 'eager'; });
+    if (!still) tm = setTimeout(() => go(1), 7000);
+  }
+  /* reveal on scroll + counters */
+  if ('IntersectionObserver' in window && !still) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target);
+      e.target.querySelectorAll('[data-count]').forEach(el => { const to = +el.dataset.count; const t0 = performance.now();
+        const step = t => { const p = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))).toLocaleString(); if (p < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }); } }), {rootMargin: '0px 0px -8% 0px', threshold: .08});
+    $$('[data-rv]').forEach(el => io.observe(el));
+  } else root.classList.add('norv');
+  /* gentle parallax on photo heroes */
+  const par = $$('[data-par]>img');
+  if (par.length && !still) { let tk = false; const pf = () => { par.forEach(im => { const r = im.parentElement.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) im.style.transform = `translate3d(0,${(-r.top * .18).toFixed(1)}px,0)`; }); tk = false; };
+    addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(pf); } }, {passive: true}); pf(); }
+  /* town carousel arrows */
+  root.addEventListener('click', e => { const b = e.target.closest('[data-rail]'); if (b) { const r = $('[data-pcs]'); r && r.scrollBy({left: +b.dataset.rail * r.clientWidth * .8, behavior: 'smooth'}); } });
   const pal = $('.pal'); const pin = pal.querySelector('input'); const res = pal.querySelector('.res'); let items = [], sel = 0;
   const openPal = () => { pal.classList.add('on'); pin.value = ''; renderPal(); setTimeout(() => pin.focus(), 20); };
   const closePal = () => pal.classList.remove('on');

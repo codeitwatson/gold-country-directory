@@ -12,8 +12,6 @@ for c in ['amador', 'calaveras']:
     routes = json.dumps(paths(c), separators=(',', ':'))
     for p in PAGES:
         open(f'ghl/{c}/{p}.html', 'w').write(f'''<!-- Gold Country Directory: {c} / {p} page. Paste into one full-width Custom Code element. -->
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{CDN}/site/gcd.css">
 <div id="gcd" data-county="{c}" data-page="{p}" data-data="{RAW}/data/{c}/" data-contact="mindy@coremapbuilds.com" data-routes='{routes}'></div>
 <script src="{CDN}/site/gcd.js" defer></script>

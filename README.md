@@ -3,7 +3,8 @@
 Local business directories for **Amador County** and **Calaveras County**, California. Built by CoreMap Builds.
 
 - `data/<county>/`: what the live site reads (businesses, events, logo sprite, meta). Updated automatically.
-- `site/gcd.js`, `site/gcd.css`: the whole front end. One script renders any page into a GHL custom code block.
+- `site/gcd.js`, `site/gcd.css`, `site/fonts/`: the whole front end (fonts are bundled, no Google Fonts needed).
+- `photos/`: area photographs from Wikimedia Commons (list in `photos/photos.json`, credits in `photos/credits.json`, shown on each About page). Add a row to photos.json and push; the "Fetch photos" Action downloads and optimizes it.
 - `ghl/<county>/<page>.html`: paste-ready code for each GHL page.
 - `scripts/`: scrapers and build steps. `raw/` holds scraped source data, `logos/` the downloaded logos.
 - `preview/`: static multi-page preview of each site.
