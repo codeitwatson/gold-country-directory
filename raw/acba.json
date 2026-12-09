@@ -1,0 +1,1298 @@
+[
+{
+"name": "Angels Food Market",
+"addr": "396 N. Main Street Angels Camp",
+"phone": "(209) 736-4243",
+"email": "",
+"web": "https://angelsfoodmarket.org/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Greenhorn Creek Resort Camps Restaurant",
+"addr": "711 McCauley Ranch Road Angels Camp",
+"phone": "(209) 729-8181",
+"email": "",
+"web": "https://www.greenhorncreek.com/campsrestaurant",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Murphys Historic Hotel",
+"addr": "457 Main Street Murphys",
+"phone": "(209) 728-3444",
+"email": "",
+"web": "https://murphyshotel.com/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "The Kilted Viking",
+"addr": "1177 S. Main Street Angels Camp",
+"phone": "(209) 890-3152",
+"email": "",
+"web": "https://www.thekiltedviking.com/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Avellino Italian Market & Wine Bar",
+"addr": "1225 S. Main Street Angels Camp",
+"phone": "(209) 890-3380",
+"email": "",
+"web": "https://avellinoitalianmarket.com/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Miner's Lounge",
+"addr": "1276 S Main Street Angels Camp",
+"phone": "(209) 213-8152",
+"email": "",
+"web": "http://www.minerslounge.bar",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Pickled Porch Cafe",
+"addr": "1192 S. Main Street Angels Camp",
+"phone": "(209) 890-3650",
+"email": "",
+"web": "https://www.facebook.com/thepickledporchcafe/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Clemens Crossing Coffee Shop",
+"addr": "123 Selkirk Road Angels Camp",
+"phone": "(209) 628-0425",
+"email": "",
+"web": "https://www.facebook.com/p/Clemens-Crossing-Coffee-Stop-61595769876015/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Golden Frog Bistro",
+"addr": "730 S. Main Street Angels Camp",
+"phone": "(209) 813-7044",
+"email": "",
+"web": "https://goldenfrog.toast.site/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Mikes Pizza",
+"addr": "294 S. Main Street Angels Camp",
+"phone": "(209) 736-9246",
+"email": "",
+"web": "https://www.angelscampmikespizza.com/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Round Table Pizza",
+"addr": "27 N. Main Street Angels Camp",
+"phone": "(209) 754-5900",
+"email": "",
+"web": "https://www.roundtablepizza.com/?olonwp=JjBtp_vMLk25gkYh_bnoiQ",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "49er Eats",
+"addr": "1104 S. Main Street Angels Camp",
+"phone": "(858) 945-2925",
+"email": "",
+"web": "https://www.facebook.com/p/49er-Eats-61566723930293/",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "McDonald's - Angels Camp",
+"addr": "33 N. Main Street Angels Camp",
+"phone": "(209) 736-9289",
+"email": "",
+"web": "https://www.mcdonalds.com/us/en-us/location/ca/angels-camp/33-north-main-street/32112.html",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "admin@angelscampbusiness.com",
+"addr": "",
+"phone": "(209) 736-1333",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:dining"
+],
+"img": ""
+},
+{
+"name": "Altaville Market",
+"addr": "324 S. Main Street Angels Camp",
+"phone": "(209) 559-6108",
+"email": "",
+"web": "https://nrsgo.com/altavillemarket",
+"desc": "",
+"cats": [
+"acba:drinks"
+],
+"img": ""
+},
+{
+"name": "Prospect 772",
+"addr": "772 Appaloosa Way Angels Camp",
+"phone": "(925) 575-3038",
+"email": "",
+"web": "https://www.prospect772.com/",
+"desc": "",
+"cats": [
+"acba:drinks"
+],
+"img": ""
+},
+{
+"name": "Angels Camp Veterinary Hospital, Inc.",
+"addr": "1997 Deer Creek Road Angels Camp",
+"phone": "(209) 736-0488",
+"email": "",
+"web": "https://angelscampvet.com/",
+"desc": "",
+"cats": [
+"acba:pets"
+],
+"img": ""
+},
+{
+"name": "4 Paws Veterinary Group",
+"addr": "222 S. Main Street Angels Camp",
+"phone": "(209) 444-7297",
+"email": "",
+"web": "https://4pawsvetgroup.com/",
+"desc": "",
+"cats": [
+"acba:pets"
+],
+"img": ""
+},
+{
+"name": "Calaveras Humane Society",
+"addr": "730 S. Main Street Angels Camp",
+"phone": "(209) 813-7044",
+"email": "",
+"web": "https://calaverashumane.org/",
+"desc": "",
+"cats": [
+"acba:pets"
+],
+"img": ""
+},
+{
+"name": "Blooms & Things",
+"addr": "",
+"phone": "209-736-6771",
+"email": "",
+"web": "https://www.bloomsandthings.com/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Paul James Jewelers",
+"addr": "1262 S Main Street Angels Camp",
+"phone": "(209) 736-1550",
+"email": "",
+"web": "https://www.pauljamesjewelers.com/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Turners Wild West",
+"addr": "1235 S Main Street Angels Camp",
+"phone": "(209) 736-4909",
+"email": "",
+"web": "https://www.facebook.com/turnerswildwest/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "JJ's Vintage Mercantile & Consignment",
+"addr": "182 S. Main Street Angels Camp",
+"phone": "(805) 914-8205",
+"email": "",
+"web": "https://www.facebook.com/p/JJs-Vintage-Mercantile-Consignment-61574483174955/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Stories in Stones",
+"addr": "1249 S Main Street Angels Camp",
+"phone": "(209) 736-1300",
+"email": "",
+"web": "https://storiesinstones.us/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Hospice of Amador/Calaveras Thrift Store",
+"addr": "570 N. Main Street Angels Camp",
+"phone": "(209) 736-4830",
+"email": "",
+"web": "https://goldenfrog.toast.site/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Middleton's Furniture and Appliances",
+"addr": "374 N. Main Street Angels Camp",
+"phone": "(209) 736-4617",
+"email": "",
+"web": "https://www.middletonsfurnituresandappliances.com/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "The Discount Barn Hide + Barrel",
+"addr": "301 Demarest Street Angels Camp",
+"phone": "(209) 813-3477",
+"email": "",
+"web": "https://www.facebook.com/hideandbarrel/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Calaveras Lumber",
+"addr": "155 S. Main Street Angels Camp",
+"phone": "(209) 736-4601",
+"email": "",
+"web": "https://www.doitbest.com/calaveras-and-sonora-lumber/",
+"desc": "",
+"cats": [
+"acba:shopping"
+],
+"img": ""
+},
+{
+"name": "Angels Camp Museum",
+"addr": "753 S. Main Street Angels Camp",
+"phone": "(209) 736-0049",
+"email": "",
+"web": "http://gocalaveras.com",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Nate Nathan's Sound Temple",
+"addr": "1283 S. Main Street Angels Camp",
+"phone": "(209) 890-9546",
+"email": "",
+"web": "https://nnsoundtemple.dev-pop.site/",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Minda’s Mahjong and Game Parlor",
+"addr": "1199 S. Main Street Angels Camp",
+"phone": "(209) 559-2253",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Glory Hole Station",
+"addr": "2892 Highway 49 Angels Camp",
+"phone": "(209) 790-4175",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "New Melones Lake Marina",
+"addr": "6503 Glory Hole Road Angels Camp",
+"phone": "(209) 785-3300",
+"email": "",
+"web": "https://newmeloneslakemarina.com/",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Calaveras County Fair & Jumping Frog Jubilee",
+"addr": "2465 Gun Club Road Angels Camp",
+"phone": "(209) 736-2561",
+"email": "",
+"web": "http://www.frogtown.org",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "O.A.R.S.",
+"addr": "2863 Highway 49 Angels Camp",
+"phone": "(209) 736-2597",
+"email": "",
+"web": "https://www.oars.com/",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Miwuk Museum and Cultural Center",
+"addr": "52A South Main Street Angels Camp",
+"phone": "(209) 674-6180",
+"email": "",
+"web": "https://www.miwukmuseum.org/",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "The Burkdall Music Center",
+"addr": "1283 South Main Street Suite C Angels Camp",
+"phone": "(209) 596-9673",
+"email": "",
+"web": "https://burkdallmusic.com/",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Best Western Cedar Inn & Suites",
+"addr": "444 S. Main Street Angels Camp",
+"phone": "(209) 736-4000",
+"email": "",
+"web": "https://www.bestwestern.com/en_US/book/hotel-rooms.05599.html?iata=00170260&%20ssob=PSBM00199G&cid=PSBM00199G:google:Conversion_National_X_US_Google_BW_BW_BR_X_Consolidated_En_District6_Cali_Secondary:best%20western%20cedar%20inn%20%26%20suites&gclsrc=aw.ds&gad_source=1&gad_campaignid=21099255339&gbraid=0AAAAAD-tl1jEJQY1uI6SSwXXtWblaIosr&gclid=CjwKCAjwwJzPBhBREiwAJfHRnWa9_36Ju18poT3uhEZCK-tWCG5GMoDlGgxIU7eVKfxa3qzvWr5L3hoC1uAQAvD_BwE",
+"desc": "",
+"cats": [
+"acba:lodging"
+],
+"img": ""
+},
+{
+"name": "Jumping Frog Motel",
+"addr": "330 Murphys Grade Road Angels Camp",
+"phone": "(209) 736-2191",
+"email": "",
+"web": "https://www.guestreservations.com/jumping-frog-motel/booking?utm_source=google&utm_medium=cpc&utm_campaign=16967391750&gad_source=1&gad_campaignid=16967391750&gbraid=0AAAAADiMQMaiICfI94rKAsXqiIWhQfy9o&gclid=CjwKCAjwwJzPBhBREiwAJfHRnRt51lYYByUjaWD-N50od7V0yVCEsTQIXpWh_10GNEUPsuGjYELxbRoCm2QQAvD_BwE",
+"desc": "",
+"cats": [
+"acba:lodging"
+],
+"img": ""
+},
+{
+"name": "WorldMark at Greenhorn Creek",
+"addr": "123 Selkirk Ranch Road Angels Camp",
+"phone": "(209) 754-3010",
+"email": "",
+"web": "https://worldmark.wyndhamdestinations.com/",
+"desc": "",
+"cats": [
+"acba:lodging"
+],
+"img": ""
+},
+{
+"name": "Wilkinson Portables",
+"addr": "3005 Venture Road, Suite A Placerville",
+"phone": "(530) 456-4476",
+"email": "",
+"web": "https://wilkinsonportables.com/",
+"desc": "",
+"cats": [
+"acba:events"
+],
+"img": ""
+},
+{
+"name": "Calaveras Customs Graphics & Gear",
+"addr": "1277 S. Main Street Angels Camp",
+"phone": "(209) 736-1277",
+"email": "",
+"web": "https://calaverascustoms.net/",
+"desc": "",
+"cats": [
+"acba:events"
+],
+"img": ""
+},
+{
+"name": "Gateway Press",
+"addr": "772 Murphys Creek Road Murphys",
+"phone": "(209) 728-2368",
+"email": "",
+"web": "https://www.gatewaypress.net/",
+"desc": "",
+"cats": [
+"acba:events"
+],
+"img": ""
+},
+{
+"name": "Angels Sewer & Drain",
+"addr": "575 N. Main Street Angels Camp",
+"phone": "(209) 736-0763",
+"email": "",
+"web": "https://www.angelsplumbing1.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Aspen Street Architects",
+"addr": "494 N. Main Street Angels Camp",
+"phone": "(209) 736-0882",
+"email": "",
+"web": "https://aspenstreetarchitects.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Cal-Waste Recovery Systems",
+"addr": "1149 Dunbar Road Arnold",
+"phone": "(209) 795-1532",
+"email": "",
+"web": "https://cal-waste.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Darby Plumbing, Inc",
+"addr": "1192 Hwy 4 - Suite D Douglas Flat",
+"phone": "(209) 728-3151",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Habitat For Humanity Calaveras",
+"addr": "536 N. Main Street Angels Camp",
+"phone": "(209) 890-3848",
+"email": "",
+"web": "http://habitatcalaveras.org",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Matison Roofing",
+"addr": "6787 Tapadero Street Angels Camp",
+"phone": "(209) 785-2666",
+"email": "",
+"web": "https://www.matisonroofingco.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Placer Title Company",
+"addr": "210 S. Main Street Angels Camp",
+"phone": "(209) 736-9553",
+"email": "",
+"web": "https://www.placertitle.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Ebbetts Pass Gas",
+"addr": "992 CA-4 Arnold",
+"phone": "(209) 795-1391",
+"email": "",
+"web": "https://ebbettspassgas.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Angels Sheet Metal",
+"addr": "2502 Gun Club Road Angels Camp",
+"phone": "(209) 736-4541",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Big Horn Mobile Home Park",
+"addr": "314 S. Main Street Angels Camp",
+"phone": "(209) 736-2075",
+"email": "",
+"web": "https://www.mhvillage.com/parks/2446",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Campora Propane",
+"addr": "424 N. Main Street Angels Camp",
+"phone": "(209) 736-0449",
+"email": "",
+"web": "https://campora.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "First American Title Company",
+"addr": "51 N. Main Street Angels Camp",
+"phone": "(209) 736-2578",
+"email": "",
+"web": "https://local.firstam.com/ca/offices/angels-camp",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "JS West Propane",
+"addr": "2892 Hwy 49, Suite 2 Angels Camp",
+"phone": "(209) 736-4799",
+"email": "",
+"web": "http://jswestpropane.com",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Next Home Utica Properties",
+"addr": "230 Big Trees Road Murphys",
+"phone": "(209) 743-0197",
+"email": "",
+"web": "https://www.nexthomeutica.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Tanko Well Drilling",
+"addr": "324 S. Main Street Angels Camp",
+"phone": "(209) 736-2992",
+"email": "",
+"web": "https://tankowelldrilling.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Distinctive Metals",
+"addr": "2502 Gun Club Road Angels Camp",
+"phone": "(209) 736-0911",
+"email": "",
+"web": "https://distinctivemetals.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Anisko's Plumbing",
+"addr": "",
+"phone": "209-770-6404",
+"email": "",
+"web": "https://aniskos.plumbing/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Danielsen Construction & Energy Management",
+"addr": "807 Smith Flat Road Angels Camp",
+"phone": "(209) 728-4921",
+"email": "",
+"web": "https://www.buildhomesgreen.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Gold Electric, Inc.",
+"addr": "51 N. Main Street Angels Camp",
+"phone": "(209) 736-2578",
+"email": "",
+"web": "https://www.goldelectricinc.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "MV Power",
+"addr": "",
+"phone": "209-743-1216",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Pinnell's Carpet One Floor & Home",
+"addr": "263 S. Main Street Angels Camp",
+"phone": "(209) 736-8077",
+"email": "",
+"web": "http://pinnellscarpetone.com",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Signal Service Inc.",
+"addr": "1211 S. Main Street Angels Camp",
+"phone": "(209) 736-4996",
+"email": "",
+"web": "https://signalserviceinc.com/",
+"desc": "",
+"cats": [
+"acba:realestate"
+],
+"img": ""
+},
+{
+"name": "Angels Camp Sinclair Gas Station",
+"addr": "686 South Main Street Angels Camp",
+"phone": "(209) 736-2283",
+"email": "",
+"web": "https://stations.sinclairoil.com/ca/angels-camp/686-south-main-street",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Calaveras Cycle",
+"addr": "273 S. Main Street Angels Camp",
+"phone": "(209) 419-7283",
+"email": "",
+"web": "https://www.calaverascycle.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Edward Jones Tim Oskey",
+"addr": "467 S. Main Street Angels Camp",
+"phone": "(209) 736-9202",
+"email": "",
+"web": "https://www.edwardjones.com/us-en/financial-advisor/tim-oskey",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "HRS Investments",
+"addr": "1894 Six Mile Road Murphys",
+"phone": "(209) 728-1251",
+"email": "",
+"web": "http://www.ironstonevineyards.com",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Sanguinetti & Co. Insurance Brokers",
+"addr": "7337 Pacific Avenue Stockton",
+"phone": "(209) 954-1000",
+"email": "",
+"web": "https://www.sanguinettico.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "State Farm Steve Hayward",
+"addr": "218 S. Main Street Angels Camp",
+"phone": "(209) 736-5910",
+"email": "",
+"web": "http://stevehayward.biz",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Branding Babe Creative Studio",
+"addr": "4217 Cedar Circle Angels Camp",
+"phone": "(209) 840-0962",
+"email": "",
+"web": "http://brandingbabecreativestudio.com",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Angels Express Lube & Car Wash",
+"addr": "572 S. Main Street Angels Camp",
+"phone": "(209) 919-0767",
+"email": "",
+"web": "https://www.angelscampexpress.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Bank of Stockton",
+"addr": "229 S. Main Street Angels Camp",
+"phone": "(209) 557-2239",
+"email": "",
+"web": "https://aniskos.plumbing/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Edwards Jones Sarah Oskey",
+"addr": "1071 S. Main Street Angels Camp",
+"phone": "(209) 736-4552",
+"email": "",
+"web": "https://www.edwardjones.com/us-en/financial-advisor/sarah-oskey",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "H & H Automotive",
+"addr": "314 N. Main Street Angels Camp",
+"phone": "(209) 736-2070",
+"email": "",
+"web": "https://www.facebook.com/p/HH-Automotive-61559812090077/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "H & R Block",
+"addr": "471 S. Main Street Angels Camp",
+"phone": "(209) 736-0474",
+"email": "",
+"web": "https://www.hrblock.com/tax-office-near-me/california/angels-camp/29013/?srsltid=AfmBOooKkrl6NLab-Q6gMCojmNMgOsfgf9E1mPkspbU3dQpJTnF00Lco",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Hwy 49 Mini Storage",
+"addr": "884 Hwy 49 Angels Camp",
+"phone": "(209) 736-4675",
+"email": "",
+"web": "https://hwy49ministorage.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Sabrina Julian Investment Services",
+"addr": "466 A Main Street Murphys",
+"phone": "(209) 890-7491",
+"email": "",
+"web": "https://www.sabrinajulian.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Tribble & Ayala CPA",
+"addr": "571 Stanislaus Avenue, Suite A Angels Camp",
+"phone": "(209) 736-4631",
+"email": "",
+"web": "https://tribbleayala.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Liberty Auto Works",
+"addr": "329 N. Main Street Angels Camp",
+"phone": "(209) 736-4957",
+"email": "",
+"web": "https://www.facebook.com/p/Liberty-Auto-Works-LLC-61579897264453/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Sam Berri Towing",
+"addr": "1138 CA-4 Murphys",
+"phone": "(209) 728-3931",
+"email": "",
+"web": "https://www.samberritowing.com/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "US Bank Angels Camp",
+"addr": "580 S. Main Street Angels Camp",
+"phone": "(209) 736-2531",
+"email": "",
+"web": "https://www.usbank.com/locations/california/angels-camp/580-south-main-st-bank-atm/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Escapades4You with Magically Wicked Vacations",
+"addr": "345 Live Oak Drive Angels Camp",
+"phone": "(805) 622-9575",
+"email": "",
+"web": "https://magicallywicked.vacations/",
+"desc": "",
+"cats": [
+"acba:pro"
+],
+"img": ""
+},
+{
+"name": "Angels Camp Body Shop",
+"addr": "1270 S. Main Street Angels Camp",
+"phone": "(209) 213-9753",
+"email": "",
+"web": "http://www.angelscampbodyshop.com",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Dignity Health - Mark Twain Medical Center",
+"addr": "768 Mountain Ranch Road San Andreas",
+"phone": "(209) 754-2624",
+"email": "",
+"web": "https://locations.dignityhealth.org/dignity-health-mark-twain-medical-center",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Shortie's Barbershop",
+"addr": "1248 S. Main Street Angels Camp",
+"phone": "(209) 559-2585",
+"email": "",
+"web": "https://shortcuts-101407.square.site/",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Chris H. Iwata Angels Camp Optometry",
+"addr": "595 Stanislaus Avenue, Suite C Angels Camp",
+"phone": "(209) 736-0908",
+"email": "",
+"web": "https://www.angelscampoptometry.com/",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "MACT Health Board",
+"addr": "525 Main Street Angels Camp",
+"phone": "(209) 754-6262",
+"email": "",
+"web": "https://www.macthealth.org/",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Veronica's Salon",
+"addr": "1255 Main Street Angels Camp",
+"phone": "(209) 743-4311",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "David Groat, DDS",
+"addr": "571 Stanislaus Avenue, Suite D Angels Camp",
+"phone": "(209) 736-0458",
+"email": "",
+"web": "https://www.drdavidgroatdds.com/",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Reflections Skin Co.",
+"addr": "1195 S. Main Street Angels Camp",
+"phone": "(209) 753-7803",
+"email": "",
+"web": "https://reflectionsskinco.glossgenius.com/",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Ying Li Massage Therapy",
+"addr": "Downtown Angels Camp Angels Camp",
+"phone": "(415) 609-1029",
+"email": "",
+"web": "https://www.massageying.com/",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "McKenzie Garcia, Mobile Spray Tan Artist",
+"addr": "Angels Camp",
+"phone": "(209) 840-0962",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:wellness"
+],
+"img": ""
+},
+{
+"name": "Manzanita Writers Press",
+"addr": "325 Lewis Avenue San Andreas",
+"phone": "(209) 768-9021",
+"email": "",
+"web": "https://manzanita-writers-press.square.site/",
+"desc": "",
+"cats": [
+"acba:attractions"
+],
+"img": ""
+},
+{
+"name": "Angels Camp Museum Foundation",
+"addr": "300 S. Main Street Angels Camp",
+"phone": "(209) 263-1240",
+"email": "",
+"web": "http://www.angelsmuseumfoundation.org",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Libertas Academy",
+"addr": "3710 Whittle Road Angels Camp",
+"phone": "(209) 736-1175",
+"email": "",
+"web": "https://www.thelibertasacademy.org/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Vine & Branch Fellowship",
+"addr": "3710 Whittle Road Angels Camp",
+"phone": "(209) 736-9338",
+"email": "",
+"web": "https://www.vineandbranchfellowship.com/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "City of Angels Camp",
+"addr": "200 Monte Verda Street Suite B Angels Camp",
+"phone": "(209) 736-2181",
+"email": "",
+"web": "https://angelscamp.gov/city-hall/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Altaville Cemetery District",
+"addr": "300 S. Main Street Angels Camp",
+"phone": "(209) 263-1240",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "First Baptist Church",
+"addr": "1555 Depot Road Angels Camp",
+"phone": "(209) 297-1287",
+"email": "",
+"web": "https://fbcac.org/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Sierra Hope",
+"addr": "1248 S. Main Street Angels Camp",
+"phone": "(209) 736-6792",
+"email": "",
+"web": "http://sierrahope.org",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Calaveras Community Foundation",
+"addr": "575 Stanislaus Avenue, Suite B Angels Camp",
+"phone": "(209) 736-1845",
+"email": "",
+"web": "https://calaverascommunityfoundation.org/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Grace Hills Convenant Church",
+"addr": "1270 Suzanne Drive Angels Camp",
+"phone": "(209) 736-7850",
+"email": "",
+"web": "https://gracehillscovenant.org/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Soroptimist International Calaveras",
+"addr": "P.O. Box 696 Angels Camp",
+"phone": "(209) 770-4303",
+"email": "",
+"web": "https://sicalaveras.org/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Hospice of Amador/Calaveras",
+"addr": "570 N. Main Street Angels Camp",
+"phone": "(209) 736-4830",
+"email": "",
+"web": "https://hospiceofamador.org/thrift-stores/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Calaveras County Library",
+"addr": "1299 Gold Hunter Road San Andreas",
+"phone": "(209) 754-6510",
+"email": "",
+"web": "https://library.calaverasgov.us/",
+"desc": "",
+"cats": [
+"acba:community"
+],
+"img": ""
+},
+{
+"name": "Whittle Ranch",
+"addr": "300 S. Main Street Angels Camp",
+"phone": "(209) 996-6994",
+"email": "",
+"web": "",
+"desc": "",
+"cats": [
+"acba:food"
+],
+"img": ""
+}
+]
