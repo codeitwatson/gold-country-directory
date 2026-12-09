@@ -1,0 +1,26 @@
+name: Fetch site icons
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: refresh, cancel-in-progress: false }
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests beautifulsoup4 pillow
+      - run: |
+          PYTHONPATH=scripts python scripts/build_data.py > /dev/null
+          PYTHONPATH=scripts python scripts/scrape.py icons
+      - run: |
+          git config user.name "gcd-bot"
+          git config user.email "gcd-bot@users.noreply.github.com"
+          git add logos raw
+          git diff --cached --quiet && exit 0
+          git commit -m "Fetch site icons"
+          git pull --rebase
+          git push
