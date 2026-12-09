@@ -11,6 +11,7 @@ const CFG = {
   chrome: root.dataset.chrome || 'full',
   routes: Object.assign({home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
   contact: root.dataset.contact || 'mindy@coremapbuilds.com',
+  net: Object.assign({amador: 'https://amadorlocal.com/', calaveras: 'https://calaveraslocal.com/', tuolumne: 'https://tuolumnelocal.com/'}, safeJSON(root.dataset.net) || {}),
   photos: (root.dataset.photos || 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/photos/').replace(/\/?$/, '/'),
   signup: root.dataset.signup || '',
   inquiry: root.dataset.inquiry || '',
@@ -34,8 +35,17 @@ const COUNTY = {
     story:['Calaveras runs from the oak foothills of Valley Springs and Copperopolis up through Angels Camp and Murphys to the giant sequoias of Arnold and the high country of Ebbetts Pass.',
       'This guide gathers every local business we can find into one place, from Murphys tasting rooms to Angels Camp diners, mountain cabins and the trades that keep it all running.'],
     seal:'Est. 1850', road:'Follow <em>Highway 4</em>', roadP:'Highway 49 runs north to south through San Andreas and Angels Camp. Highway 4 climbs east through Murphys and Arnold toward Ebbetts Pass. Tap any stop to see what is there.',
-    sugg:['Zinfandel','Cabin','Murphys','Pizza','Caverns','Hiking']}
+    sugg:['Zinfandel','Cabin','Murphys','Pizza','Caverns','Hiking']},
+  tuolumne: {name:'Tuolumne County', short:'Tuolumne', brand:'Tuolumne Local', tag:'Yosemite gateway, Gold Rush towns and the High Sierra',
+    eyebrow:'Tuolumne County &middot; Gateway to Yosemite',
+    h1:'Gold Rush streets &amp; the road to <em>Yosemite</em>',
+    lede:'The independent guide to the inns, cafes, tasting rooms, outfitters and trades of Tuolumne County. Search every listing, wander town by town, and see what is happening this month.',
+    story:['Tuolumne runs from the Gold Rush streets of Sonora, Columbia and Jamestown up Highway 108 through Twain Harte and Pinecrest to Sonora Pass, and out Highway 120 through Groveland to the edge of Yosemite.',
+      'This guide gathers every local business we can find into one place, from Columbia candy shops to Sonora diners, mountain cabins, rafting outfitters and the trades that keep it all running.'],
+    seal:'Est. 1850', road:'Climb <em>Highway 108</em>', roadP:'Highway 49 links Jamestown, Sonora and Columbia. Highway 108 climbs east through Twain Harte and Pinecrest toward Sonora Pass, and Highway 120 runs through Groveland to Yosemite. Tap any stop to see what is there.',
+    sugg:['Railtown','Pizza','Cabin','Columbia','Rafting','Coffee']}
 }[CFG.county];
+const NET = [['amador', 'Amador', 'Wine country with a Gold Rush soul', 'shenandoah'], ['calaveras', 'Calaveras', 'Giant sequoias, caverns and Main Street wine towns', 'big-trees'], ['tuolumne', 'Tuolumne', 'Gold Rush streets and the road to Yosemite', 'hetch-hetchy']];
 /* photographs (Wikimedia Commons, credited on the About page) */
 const PH = {
   amador: {hero:[['suttercreek-main','Sutter Creek','Main Street','50% 60%'],['shenandoah','Shenandoah Valley','Vineyards near Plymouth','50% 50%'],['daffodil-hill','Volcano','Daffodil Hill in spring','40% 60%'],['black-chasm','Volcano','Black Chasm Cavern','50% 50%'],['tailing-wheel','Jackson','Kennedy Tailing Wheels','50% 50%'],['carson-pass','Highway 88','Carson Pass','50% 40%'],['preston-castle','Ione','Preston Castle','50% 40%']],
@@ -47,7 +57,12 @@ const PH = {
     towns:{'Murphys':'murphys-winter','Angels Camp':'angels-frog-art','San Andreas':'calaveras-cattle','Arnold':'big-trees','Valley Springs':'valley-springs','Copperopolis':'copperopolis-store','Mokelumne Hill':'mokehill-ioof','West Point':'stanislaus-sandbar','Avery':'big-trees-2','Vallecito':'mercer-caverns-2','Mountain Ranch':'fowler-peak','Burson':'calaveras-cattle-2','Wallace':'calaveras-cattle-2','Glencoe':'fowler-peak','Douglas Flat':'vines-rocks','Rail Road Flat':'fowler-peak','Hathaway Pines':'big-trees-3','Milton':'new-melones-2','Countywide':'murphys-banner'},
     cats:{wine:'ironstone',dining:'murphys-banner',lodging:'murphys-hotel-1936',shopping:'copperopolis-store',attractions:'mercer-caverns',drinks:'murphys-winter',food:'vines-rocks',events:'ironstone-amph',realestate:'calaveras-cattle',community:'mokehill-ioof',auto:'ebbetts-pass-3',home:'copperopolis-armory',pro:'angels-frog-art',wellness:'stanislaus-camp9',pets:'calaveras-cattle-2'},
     intro:['murphys-hotel-1936','big-trees-3'], events:'ironstone-amph', cta:'ebbetts-pass-2', dir:'murphys-banner', towns_:'murphys-winter', cats_:'ironstone', about:'lightner-mine', ev_:'frog-jump',
-    pool:['murphys-winter','big-trees','new-melones','ironstone','ebbetts-pass']}
+    pool:['murphys-winter','big-trees','new-melones','ironstone','ebbetts-pass']},
+  tuolumne: {hero:[['columbia-stage','Columbia','Stagecoach on Main Street','50% 55%'],['hetch-hetchy','Yosemite','Hetch Hetchy','50% 50%'],['jamestown-main','Jamestown','Main Street','50% 55%'],['pinecrest-lake','Pinecrest','Pinecrest Lake','50% 50%'],['sonora-pass-sunset','Highway 108','Sonora Pass at sunset','50% 50%'],['groveland-main','Groveland','Main Street','50% 55%'],['tuolumne-meadows','High country','Tuolumne Meadows','50% 50%']],
+    towns:{'Sonora':'sonora-street','Columbia':'columbia-fallon','Jamestown':'jamestown-hotel','Twain Harte':'pinecrest-shore','Groveland':'groveland-main-2','Tuolumne':'strawberry-river','Pinecrest':'pinecrest-lake-2','Mi-Wuk Village':'dodge-ridge','Long Barn':'relief-reservoir','Soulsbyville':'tuolumne-river','Chinese Camp':'chinese-camp','Countywide':'sonora-pass'},
+    cats:{wine:'tuolumne-river-2',dining:'jamestown-main',lodging:'columbia-fallon',shopping:'columbia-towle',attractions:'railtown-shop',drinks:'groveland-saloon',food:'columbia-holiday',events:'pinecrest-lake-3',realestate:'horse-meadow',community:'sonora-1970s',auto:'sonora-pass-2',home:'jamestown-blacksmith',pro:'sonora-street',wellness:'rainbow-pools',pets:'tuolumne-meadows-2'},
+    intro:['columbia-stage-2','pinecrest-lake'], events:'columbia-holiday', cta:'sonora-pass-sunset', dir:'jamestown-main', towns_:'groveland-main', cats_:'columbia-towle', about:'railtown-shop', ev_:'columbia-stage',
+    pool:['hetch-hetchy-2','pinecrest-lake-3','piute-lake','huckleberry-lake','tuolumne-canyon']}
 }[CFG.county];
 let CREDITS = {};
 const pimg = (id, w = 900) => `${CFG.photos}${id}-${w}.webp`;
@@ -116,7 +131,7 @@ function param() {
 
 /* data */
 let SPOT = [], DATA = [], EVENTS = [], SPRITE = {cols: 20, rows: 1}, META = {};
-const PAL = CFG.county === 'amador' ? ['#6b1734','#b08528','#6f7f4e','#46566b','#8a5a3b','#9c3b54','#5e6b3a','#7a4a2a'] : ['#2f5a3c','#b5763a','#4a6b80','#8a7660','#5b7a3f','#6e5a4a','#3e5f63','#9a5f34'];
+const PAL = {amador: ['#6b1734','#b08528','#6f7f4e','#46566b','#8a5a3b','#9c3b54','#5e6b3a','#7a4a2a'], calaveras: ['#2f5a3c','#b5763a','#4a6b80','#8a7660','#5b7a3f','#6e5a4a','#3e5f63','#9a5f34'], tuolumne: ['#24506e','#c56a45','#5e7a4a','#7d6a58','#3d6a7d','#a4573a','#4d5f73','#8b6d3f']}[CFG.county];
 async function load() {
   const j = p => fetch(CFG.data + p, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(p); return r.json() });
   const [b, e, s, m] = await Promise.all([j('businesses.json'), j('events.json').catch(() => []), j('sprite.json').catch(() => ({cols: 20, rows: 1})), j('meta.json').catch(() => ({}))]);
@@ -187,7 +202,14 @@ const MAPS = {
       {id:'26', c:'--line4', pts:[[220,40],[300,40],[340,0]]},
       {id:'MR', c:'--line4', pts:[[220,170],[340,170]]}],
     st:{'Mokelumne Hill':[220,40,'l'],'West Point':[330,10,'r'],'San Andreas':[220,170,'r',0,-16],'Mountain Ranch':[340,170,'r'],'Valley Springs':[70,250,'r'],'Burson':[110,210,'l'],'Angels Camp':[270,230,'b'],'Copperopolis':[110,350,'r'],'Vallecito':[350,230,'b'],'Douglas Flat':[385,230,'t'],'Murphys':[420,230,'b'],'Arnold':[520,130,'t'],'Wallace':[40,290,'r'],'Glencoe':[300,40,'b']},
-    breaks:[]}
+    breaks:[]},
+  tuolumne: {w: 640, h: 420, roads: [
+      {id:'49', c:'--line1', pts:[[190,40],[190,160],[130,240],[130,350]]},
+      {id:'108', c:'--line2', pts:[[190,160],[300,160],[380,110],[450,80],[520,60],[610,40]]},
+      {id:'120', c:'--line3', pts:[[130,350],[260,380],[420,380],[540,380]]},
+      {id:'TR', c:'--line4', pts:[[300,160],[340,240]]}],
+    st:{'Columbia':[190,40,'l'],'Sonora':[190,160,'l'],'Jamestown':[130,240,'l'],'Chinese Camp':[130,350,'l'],'Soulsbyville':[300,160,'b',0,6],'Twain Harte':[380,110,'b'],'Mi-Wuk Village':[450,80,'t'],'Long Barn':[520,60,'b'],'Pinecrest':[610,40,'t'],'Tuolumne':[340,240,'r'],'Groveland':[420,380,'t']},
+    breaks:[[490,380]]}
 };
 function lineMap(hiTown, small) {
   const M = MAPS[CFG.county]; const counts = Object.fromEntries(townsList());
@@ -204,7 +226,7 @@ function lineMap(hiTown, small) {
   return `<svg class="lmap" viewBox="-30 -30 ${M.w + 60} ${M.h + 50}" role="img" aria-label="Map of towns in ${COUNTY.name} along the main highways">${roads}${brk}${sts}</svg>`;
 }
 function legend() {
-  const names = CFG.county === 'amador' ? [['--line1','Highway 49'],['--line2','Highway 88'],['--line3','Highway 104'],['--line4','Local roads']] : [['--line1','Highway 49'],['--line2','Highway 4'],['--line3','Highway 12'],['--line4','Highway 26 and local roads']];
+  const names = {amador: [['--line1','Highway 49'],['--line2','Highway 88'],['--line3','Highway 104'],['--line4','Local roads']], calaveras: [['--line1','Highway 49'],['--line2','Highway 4'],['--line3','Highway 12'],['--line4','Highway 26 and local roads']], tuolumne: [['--line1','Highway 49'],['--line2','Highway 108'],['--line3','Highway 120 to Yosemite'],['--line4','Tuolumne Road']]}[CFG.county];
   return `<div class="legend">${names.map(([c, n]) => `<span><i style="background:var(${c})"></i>${n}</span>`).join('')}<span>Not to scale</span></div>`;
 }
 
@@ -216,6 +238,7 @@ function header() {
   const cur = k => (p === k || (k === 'towns' && p === 'town') || (k === 'categories' && p === 'category') || (k === 'directory' && p === 'business')) ? ' aria-current="page"' : '';
   return `<header class="hdr ov"><div class="wrap">
     <a href="${url('home')}" aria-label="${esc(COUNTY.brand)} home">${wordmark()}</a>
+    <div class="csw"><button class="cswb" type="button" data-csw aria-expanded="false" aria-label="Switch county">${svg('chev', 14, 2.2)}</button><div class="cswp" role="menu"><span class="kick">Gold Country Local</span>${NET.map(([k, n, t]) => `<a role="menuitem" href="${k === CFG.county ? url('home') : CFG.net[k]}"${k === CFG.county ? ' aria-current="page"' : ''}><b>${n}<i>Local</i></b><span>${t}</span></a>`).join('')}</div></div>
     <nav class="nav" aria-label="Main">${nav.map(([k, l]) => `<a href="${url(k)}"${cur(k)}>${l}</a>`).join('')}</nav>
     <div class="hact"><a class="kpill adv" href="${url('advertise')}"${p === 'advertise' ? ' aria-current="page"' : ''}>Advertise</a><button class="kpill" type="button" data-pal aria-label="Search">${svg('search', 17)}<span>Search</span><kbd>Ctrl K</kbd></button>
     <button class="ibtn" type="button" data-savedopen aria-label="Saved businesses">${svg('heart', 18)}${n ? `<span class="bd">${n}</span>` : ''}</button>
@@ -227,7 +250,7 @@ function footer() {
     <div>${wordmark()}<p style="margin-top:22px;max-width:36ch">An independent, free guide to the local businesses and events of ${esc(COUNTY.name)}, California. Events refresh daily; the full directory refreshes monthly.</p>
       <a class="btn acc sm" style="margin-top:22px" href="${url('about')}#add">Add your business ${svg('arrow', 16, 2)}</a></div>
     <div><h4>Explore</h4><ul><li><a href="${url('directory')}">All businesses</a></li><li><a href="${url('categories')}">Categories</a></li><li><a href="${url('events')}">Events calendar</a></li><li><a href="${url('towns')}">Towns</a></li></ul></div>
-    <div><h4>Towns</h4><ul>${towns.map(([t]) => `<li><a href="${url('town', t)}">${esc(t)}</a></li>`).join('')}</ul></div>
+    <div><h4>Towns</h4><ul>${towns.map(([t]) => `<li><a href="${url('town', t)}">${esc(t)}</a></li>`).join('')}</ul><h4 style="margin-top:26px">Gold Country Local</h4><ul>${NET.map(([k, n]) => `<li><a href="${k === CFG.county ? url('home') : CFG.net[k]}">${n} Local${k === CFG.county ? ' (you are here)' : ''}</a></li>`).join('')}</ul></div>
     <div><h4>For businesses</h4><ul><li><a href="${url('advertise')}">Advertise &amp; spotlights</a></li><li><a href="${url('newsletter')}">The weekly newsletter</a></li><li><a href="${url('about')}#add">Add a listing</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this guide</a></li><li><a href="${url('about')}#photos">Photo credits</a></li></ul></div>
   </div><div class="base"><span>${esc(COUNTY.brand)} &middot; ${DATA.length.toLocaleString()} listings${META.updated ? ' &middot; Updated ' + esc(fmtDate(META.updated)) : ''}</span><span>Built by CoreMap Builds</span></div></div></footer>`;
 }
@@ -235,16 +258,25 @@ function fmtDate(s) { const [y, m, d] = s.slice(0, 10).split('-').map(Number); r
 function frame(inner) {
   return (CFG.chrome === 'none' ? '' : header()) + `<main id="gcdmain">${inner}</main>` + (CFG.chrome === 'none' ? '' : footer()) +
     `<div class="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="sh" data-close></div><div class="bx"><div class="in">${svg('search', 22)}<input type="search" placeholder="Search businesses, towns, categories" aria-label="Search" autocomplete="off"><button class="ibtn" type="button" data-close aria-label="Close">${svg('x', 18)}</button></div><div class="res" role="listbox"></div><div class="ft"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></div></div></div>
-     <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><button class="ibtn" type="button" data-close aria-label="Close menu" style="align-self:flex-end;color:#fff">${svg('x', 18)}</button><h3>${wordmark()}</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['newsletter','Newsletter'],['advertise','Advertise'],['about','About &amp; add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}</div></div>
+     <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><button class="ibtn" type="button" data-close aria-label="Close menu" style="align-self:flex-end;color:#fff">${svg('x', 18)}</button><h3>${wordmark()}</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['newsletter','Newsletter'],['advertise','Advertise'],['about','About &amp; add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}<span class="kick" style="margin-top:26px">Next door</span>${NET.filter(n => n[0] !== CFG.county).map(([k, n]) => `<a href="${CFG.net[k]}">${n} Local ${svg('arrow', 18, 1.6)}</a>`).join('')}</div></div>
      <div class="drawer" data-dr="saved"><div class="sh" data-close></div><div class="pn"><h3>Saved <em>places</em></h3><div data-savedlist></div></div></div>`;
 }
 const sparks = (n = 26) => `<div class="sparks" aria-hidden="true">${Array.from({length: n}, (_, i) => `<i style="left:${(hashN('x' + i) % 1000) / 10}%;top:${40 + (hashN('y' + i) % 600) / 10}%;animation-duration:${6 + (hashN('d' + i) % 80) / 10}s;animation-delay:-${(hashN('e' + i) % 90) / 10}s"></i>`).join('')}</div>`;
+
+function nextDoor(h2 = 'Cross the county line') {
+  const n = NET.filter(x => x[0] !== CFG.county);
+  return `<section class="sec nd"><div class="wrap"><div class="sh2" data-rv><div><span class="kick">Gold Country Local</span><h2>${h2.replace(/(line|door)$/, '<em>$1</em>')}</h2><p>${esc(COUNTY.short)}, ${n.map(x => x[1]).join(' and ')} sit side by side, and plenty of us cross between them every day. Each has its own guide.</p></div></div>
+    <div class="ndg">${n.map(([k, nm, t, ph], i) => `<a class="ndc" href="${CFG.net[k]}" data-rv style="--d:${i * 100}ms">${img(ph, nm + ' County')}<div><span class="kick">${nm} County</span><h3>${nm} <em>Local</em></h3><p>${esc(t)}</p><span class="lk">Visit ${nm.toLowerCase()}local.com ${svg('arrow', 16, 2)}</span></div></a>`).join('')}</div></div></section>`;
+}
 
 /* pages */
 function home() {
   const towns = townsList().filter(t => t[0] !== 'Countywide');
   const upcoming = upcomingEvents();
-  const feat = DATA.filter(r => r.logo !== undefined && r.about && r.phone && ['wine','dining','lodging','attractions','shopping','drinks'].includes(r.cat)).sort(() => Math.random() - .5).slice(0, 8);
+  const okCat = r => ['wine','dining','lodging','attractions','shopping','drinks'].includes(r.cat);
+  let feat = DATA.filter(r => r.logo !== undefined && r.about && r.phone && okCat(r));
+  if (feat.length < 8) feat = feat.concat(DATA.filter(r => !feat.includes(r) && (r.about || r.intro || '').length > 120 && r.phone && okCat(r)));
+  feat = feat.sort(() => Math.random() - .5).slice(0, 8);
   const cats = CATS.map(c => [...c, catCount(c[0])]).filter(c => c[3]).sort((a, b) => b[3] - a[3]);
   const photoCats = ['wine', 'dining', 'lodging', 'attractions'];
   const pc = photoCats.map(k => cats.find(c => c[0] === k)).filter(Boolean);
@@ -267,7 +299,7 @@ function home() {
 
     <section class="sec"><div class="wrap split">
       <div data-rv><span class="kick">The local guide</span><h2>Every shop, cellar &amp; <em>Main Street</em> in one place</h2>${COUNTY.story.map(p => `<p>${esc(p)}</p>`).join('')}
-        <div class="nums"><div><b data-count="${DATA.length}">${DATA.length}</b><span>Local listings</span></div><div><b data-count="${towns.length}">${towns.length}</b><span>Towns</span></div><div><b data-count="${openNow}">${openNow}</b><span>Open right now</span></div></div>
+        <div class="nums"><div><b data-count="${DATA.length}">${DATA.length}</b><span>Local listings</span></div><div><b data-count="${towns.length}">${towns.length}</b><span>Towns</span></div>${openNow > 5 ? `<div><b data-count="${openNow}">${openNow}</b><span>Open right now</span></div>` : `<div><b data-count="${upcoming.length}">${upcoming.length}</b><span>Upcoming events</span></div>`}</div>
         <div style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn pri" href="${url('directory')}">Browse the directory ${svg('arrow', 18, 2)}</a><a class="btn" href="${url('events')}">This month's events</a></div></div>
       <div class="collage" data-rv style="--d:150ms"><figure class="a">${img(PH.intro[0], '')}</figure><figure class="b">${img(PH.intro[1], '')}</figure><div class="seal">${esc(COUNTY.short)}<b>${esc(COUNTY.seal)}</b></div></div>
     </div></section>
@@ -297,6 +329,7 @@ function home() {
       <div data-rv><span class="kick">Getting around</span><h2>${COUNTY.road}</h2><p>${esc(COUNTY.roadP)}</p><div style="margin-top:28px">${legend()}</div></div>
       <div data-rv style="--d:150ms">${lineMap()}</div></div></section>
 
+    ${nextDoor()}
     <section class="cta grain" data-par>${img(PH.cta, '', 2000)}<div class="wrap" data-rv><span class="kick">For local businesses</span><h2>Own a business in <em>${esc(COUNTY.short)}</em>?</h2><p>Listings are always free. Add yours, fix your hours, or send us your logo in two minutes.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn acc" href="${url('about')}#add">Add or update a listing ${svg('arrow', 18, 2)}</a><a class="btn ghost" href="${url('about')}">How it works</a></div></div></section>`;
 }
 
@@ -395,7 +428,7 @@ function towns() {
   const ts = townsList();
   return `${pageHero({photo: PH.towns_, crumbs: [[url('home'), 'Home'], ['', 'Towns']], kick: 'Town by town', title: `The towns of <em>${esc(COUNTY.short)}</em>`, sub: 'From Gold Rush main streets to high-country crossroads. Pick a town to see everything that is there.'})}
    <section class="sec tight"><div class="wrap"><div class="tgrid">${ts.map(([t, n], i) => `<a class="pc" href="${url('town', t)}" data-rv style="--d:${(i % 4) * 70}ms">${img(townPhoto(t), t)}<span class="no">${String(i + 1).padStart(2, '0')}</span><div class="tx"><h3>${esc(t)}</h3><div class="ct"><span>${n} listings</span>${svg('arrow', 18, 1.6)}</div></div></a>`).join('')}</div></div></section>
-   <section class="sec night grain"><div class="wrap mapwrap"><div data-rv><span class="kick">Getting around</span><h2>${COUNTY.road}</h2><p>${esc(COUNTY.roadP)}</p><div style="margin-top:28px">${legend()}</div></div><div data-rv>${lineMap()}</div></div></section>`;
+   <section class="sec night grain"><div class="wrap mapwrap"><div data-rv><span class="kick">Getting around</span><h2>${COUNTY.road}</h2><p>${esc(COUNTY.roadP)}</p><div style="margin-top:28px">${legend()}</div></div><div data-rv>${lineMap()}</div></div></section>${nextDoor('Towns next door')}`;
 }
 function town() {
   const t = param(); const ts = Object.fromEntries(townsList());
@@ -441,7 +474,7 @@ function events() {
   const towns = [...new Set(EVENTS.map(e => e.town))].sort();
   const html = `${pageHero({photo: PH.ev_, crumbs: [[url('home'), 'Home'], ['', 'Events']], kick: 'Updated every morning', title: `What's on in <em>${esc(COUNTY.short)}</em>`, sub: 'Concerts, winery dinners, theater, markets and holiday traditions, pulled daily from local event calendars.', meta: `<span><b>${upcomingEvents().length}</b>upcoming events</span>`})}
     <div class="wrap" style="padding-top:clamp(40px,5vw,70px);padding-bottom:100px"><div class="calbar"><h2 data-mt></h2><select class="sel" data-et aria-label="Filter by town"><option value="">All towns</option>${towns.map(x => `<option>${esc(x)}</option>`).join('')}</select><button class="ibtn" type="button" data-pm aria-label="Previous month">${svg('chevl', 18)}</button><button class="btn sm" type="button" data-tm>Today</button><button class="ibtn" type="button" data-nm aria-label="Next month">${svg('chev', 18)}</button></div>
-    <div class="cal" data-cal></div><h2 style="font-size:26px;margin-top:40px" data-agh>Agenda</h2><div class="agenda" data-ag></div><p class="note">Dates and times come from each organizer's public listing. Please confirm with the venue before you go.</p></div>`;
+    <div class="cal" data-cal></div><p class="nbev">Also happening next door: ${NET.filter(n => n[0] !== CFG.county).map(([k, n]) => `<a class="lk" href="${CFG.net[k]}${CFG.hashMode ? '' : 'events'}">${n} events ${svg('arrow', 14, 2)}</a>`).join(' ')}</p><h2 style="font-size:26px;margin-top:40px" data-agh>Agenda</h2><div class="agenda" data-ag></div><p class="note">Dates and times come from each organizer's public listing. Please confirm with the venue before you go.</p></div>`;
   const after = () => {
     const draw = () => {
       const y = cur.getFullYear(), m = cur.getMonth(); const ev = EVENTS.filter(e => !townF || e.town === townF);
@@ -630,6 +663,8 @@ function bindGlobal() {
   addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); pal.classList.contains('on') ? closePal() : openPal(); } else if (e.key === 'Escape') { closePal(); $$('.drawer').forEach(d => d.classList.remove('on')); $('.side')?.classList.remove('sheet'); } else if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); openPal(); } });
   root.addEventListener('click', e => {
     if (e.target.closest('[data-pal]')) openPal();
+    const cs = e.target.closest('[data-csw]'); const pop = $('.csw');
+    if (cs) { const on = !pop.classList.contains('on'); pop.classList.toggle('on', on); cs.setAttribute('aria-expanded', on); } else if (pop && !e.target.closest('.cswp')) { pop.classList.remove('on'); $('[data-csw]')?.setAttribute('aria-expanded', 'false'); }
     if (e.target.closest('[data-close]')) { closePal(); $$('.drawer').forEach(d => d.classList.remove('on')); }
     if (e.target.closest('[data-menu]')) $('[data-dr=menu]').classList.add('on');
     if (e.target.closest('[data-savedopen]')) { renderSaved(); $('[data-dr=saved]').classList.add('on'); }

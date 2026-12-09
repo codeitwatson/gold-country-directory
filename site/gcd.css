@@ -16,6 +16,8 @@
  color-scheme:light;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;min-height:60vh;overflow-x:clip}
 .gcd[data-county=calaveras]{--dom:#2f5a3c;--dom2:#3b6e4a;--domsoft:#ebf1e9;--acc:#c98a4b;--acc2:#ecc18f;--accink:#2a1608;--night:#0e1913;--night2:#16261d;
  --line1:#2f5a3c;--line2:#c98a4b;--line3:#4a6b80;--line4:#8a7660}
+.gcd[data-county=tuolumne]{--dom:#24506e;--dom2:#2e6487;--domsoft:#e8eff4;--acc:#d97b54;--acc2:#f2b394;--accink:#2a1208;--night:#0c1620;--night2:#15232f;
+ --line1:#24506e;--line2:#d97b54;--line3:#6e8b4e;--line4:#8a7a66}
 .gcd *,.gcd *::before,.gcd *::after{box-sizing:border-box;min-width:0}
 .gcd h1,.gcd h2,.gcd h3,.gcd h4,.gcd p,.gcd ul,.gcd ol,.gcd figure,.gcd dl,.gcd dd{margin:0;padding:0}
 .gcd ul,.gcd ol{list-style:none}
@@ -560,3 +562,30 @@
 .gcd .form .ck input{height:18px;width:18px;padding:0}
 
 @media (max-width:700px){.gcd .phero .pc2{display:none}}
+
+/* Gold Country Local network: county switcher, next-door cards */
+.gcd .csw{position:relative;margin-left:-10px}
+.gcd .cswb{width:30px;height:30px;border-radius:50%;border:1px solid color-mix(in srgb,currentColor 28%,transparent);background:transparent;display:grid;place-items:center;cursor:pointer;transform:rotate(90deg);transition:transform .3s var(--ease),background .2s}
+.gcd .cswb:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.gcd .csw.on .cswb{transform:rotate(-90deg)}
+.gcd .cswp{position:absolute;top:calc(100% + 14px);left:-120px;width:330px;background:var(--night);color:#f6efe6;border-radius:20px;padding:18px;box-shadow:0 30px 70px rgba(0,0,0,.45);display:none;flex-direction:column;gap:4px;z-index:70}
+.gcd .csw.on .cswp{display:flex;animation:gcdup .25s var(--ease)}
+.gcd .cswp .kick{margin-bottom:8px;color:var(--acc2)}
+.gcd .cswp a{display:block;padding:12px 14px;border-radius:14px;transition:background .2s}
+.gcd .cswp a:hover{background:rgba(255,255,255,.07)}
+.gcd .cswp a[aria-current]{background:rgba(255,255,255,.1)}
+.gcd .cswp b{display:flex;align-items:baseline;gap:8px;font:italic 400 24px/1 var(--serif)}
+.gcd .cswp b i{font:600 10px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--acc2);font-style:normal}
+.gcd .cswp span:not(.kick){display:block;font-size:13px;color:rgba(246,239,230,.65);margin-top:5px}
+.gcd .ndg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gcd .ndc{position:relative;min-height:440px;border-radius:4px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;background:var(--night)}
+.gcd .ndc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.gcd .ndc::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.82))}
+.gcd .ndc:hover img{transform:scale(1.06)}
+.gcd .ndc>div{position:relative;z-index:2;padding:clamp(22px,3vw,40px)}
+.gcd .ndc .kick{color:#fff;opacity:.85}
+.gcd .ndc h3{font-size:clamp(40px,4.6vw,68px);margin:12px 0 10px}
+.gcd .ndc h3 em{color:#fff;opacity:.9}
+.gcd .ndc p{color:rgba(255,255,255,.82);max-width:40ch;margin-bottom:18px}
+@media (max-width:820px){.gcd .ndg{grid-template-columns:1fr}.gcd .ndc{min-height:360px}}
+.gcd .nbev{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:18px;font-size:14px;color:var(--ink3)}

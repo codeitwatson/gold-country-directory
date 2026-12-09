@@ -1,6 +1,6 @@
 # Gold Country Directory
 
-Local business directories for **Amador County** and **Calaveras County**, California. Built by CoreMap Builds.
+Local business directories for **Amador**, **Calaveras** and **Tuolumne** counties, California: amadorlocal.com, calaveraslocal.com, tuolumnelocal.com. Built by CoreMap Builds.
 
 - `data/<county>/`: what the live site reads (businesses, events, logo sprite, meta). Updated automatically.
 - `site/gcd.js`, `site/gcd.css`, `site/fonts/`: the whole front end (fonts are bundled, no Google Fonts needed).
@@ -13,8 +13,8 @@ Local business directories for **Amador County** and **Calaveras County**, Calif
 
 | Workflow | When | What it does |
 |---|---|---|
-| Daily events refresh | Every day, about 5:17 am Pacific | Pulls new and changed events from Visit Amador and GoCalaveras, rebuilds `data/`, commits. |
-| Monthly full refresh | 1st of the month, about 2:43 am Pacific | Re-scrapes all four business sources (Amador Chamber, Visit Amador, GoCalaveras, Calaveras Chamber), new logos and site icons, storefront addresses from business websites, events, then rebuilds and commits. |
+| Daily events refresh | Every day, about 5:17 am Pacific | Pulls new and changed events from Visit Amador, GoCalaveras and Visit Tuolumne County, rebuilds `data/`, commits. |
+| Monthly full refresh | 1st of the month, about 2:43 am Pacific | Re-scrapes all six business sources (Amador Chamber, Visit Amador, GoCalaveras, Calaveras Chamber, Visit Tuolumne County, Tuolumne County Chamber), new logos and site icons, storefront addresses from business websites, events, then rebuilds and commits. |
 
 Both can be run by hand: **Actions** tab, pick the workflow, **Run workflow**.
 
@@ -22,19 +22,29 @@ If a source site is down or returns too few results, the scraper keeps last mont
 
 ## Installing in GHL
 
-Make 9 pages per county in your GHL website. Default slugs (change them in `scripts/build_ghl.py` and rerun it if yours differ):
+Each county is its own GHL website on its own domain:
 
-| Page | Amador slug | Calaveras slug |
+| County | Domain | GHL webhook (sign-ups and Advertise form) |
 |---|---|---|
-| Home | `/amador` | `/calaveras` |
-| Directory (search and filters) | `/amador-directory` | `/calaveras-directory` |
-| Business detail | `/amador-business` | `/calaveras-business` |
-| Towns | `/amador-towns` | `/calaveras-towns` |
-| Single town | `/amador-town` | `/calaveras-town` |
-| Categories | `/amador-categories` | `/calaveras-categories` |
-| Single category | `/amador-category` | `/calaveras-category` |
-| Events | `/amador-events` | `/calaveras-events` |
-| About and contact | `/amador-about` | `/calaveras-about` |
+| Amador | amadorlocal.com | set in `scripts/build_ghl.py` |
+| Calaveras | calaveraslocal.com | set in `scripts/build_ghl.py` |
+| Tuolumne | tuolumnelocal.com | set in `scripts/build_ghl.py` |
+
+In each county's GHL site, make these 11 pages (same slugs on all three domains):
+
+| Page | Slug |
+|---|---|
+| Home | `/` (the site's home page) |
+| Directory | `/directory` |
+| Business detail | `/business` |
+| Towns | `/towns` |
+| Single town | `/town` |
+| Categories | `/categories` |
+| Single category | `/category` |
+| Events | `/events` |
+| About and contact | `/about` |
+| Newsletter | `/newsletter` |
+| Advertise | `/advertise` |
 
 On each page:
 
@@ -43,7 +53,9 @@ On each page:
 3. Add a **Custom JS/HTML** (code) element and paste the matching file from `ghl/<county>/<page>.html`.
 4. Set the page title and SEO description in GHL page settings.
 
-Detail pages use `?id=` in the URL, for example `/amador-business?id=andis-bakery` or `/amador-town?id=sutter-creek`. GHL passes these through untouched.
+Detail pages use `?id=` in the URL, for example `amadorlocal.com/business?id=cooper-vineyards` or `tuolumnelocal.com/town?id=sonora`.
+
+**The three sites link to each other** (Gold Country Local): a county switcher next to the logo, "Cross the county line" cards on the home and Towns pages, a footer column, "Also happening next door" on the Events page, and the weekly email footer. The domains live in `net` near the top of `site/gcd.js`.
 
 ## Running the build locally
 
@@ -83,13 +95,13 @@ The date is the Monday of the issue. The `id` is the end of the business page li
 
 1. In GHL, Automation, create a workflow with the trigger **Inbound Webhook**. Copy the webhook URL it shows.
 2. Send one test sign-up from the site after step 3 so GHL can map the fields: `email`, `first_name`, `county`, `type` (`newsletter` or `advertise`), plus `business`, `phone`, `website`, `interest`, `message` from the Advertise form.
-3. Paste the URL into `HOOK = ''` at the top of `scripts/build_ghl.py`, run `python scripts/build_ghl.py`, and re-paste the code blocks (or send the URL to Claude to do it).
+3. The three webhook URLs are already in `HOOK` at the top of `scripts/build_ghl.py`, and the code blocks in `ghl/` include them. If a URL changes, update it there and run `python scripts/build_ghl.py`.
 4. Workflow actions: **Create or Update Contact** (email, first name), then **If/Else** on `type`:
    - newsletter: add tags `newsletter` and `newsletter-amador` or `newsletter-calaveras` (branch on `county`).
    - advertise: add tag `advertiser`, create an Opportunity or a Task, and send yourself an internal notification with the message.
 
 Until the webhook is set, the sign-up and Advertise forms open the visitor's email app addressed to mindy@coremapbuilds.com, so nothing is lost.
 
-Two new GHL pages per county: `/amador-newsletter`, `/amador-advertise` (and the Calaveras versions). Their code blocks are in `ghl/<county>/newsletter.html` and `advertise.html`.
 
-The links inside the email use `https://YOUR-DOMAIN/...`. Set the real domain in `COUNTY[...]['site']` at the top of `scripts/build_newsletter.py`.
+
+Links inside the email point to amadorlocal.com, calaveraslocal.com and tuolumnelocal.com (set in `COUNTY` at the top of `scripts/build_newsletter.py`).

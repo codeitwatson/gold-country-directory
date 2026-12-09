@@ -14,9 +14,11 @@ import json, os, re, html, hashlib, datetime as dt
 
 COUNTY = {
     'amador': {'name': 'Amador County', 'brand': 'Amador Local', 'dom': '#6b1734', 'acc': '#d4a23c', 'night': '#1b0c11', 'soft': '#f6ebee',
-               'site': 'https://YOUR-DOMAIN/amador'},
+               'site': 'https://amadorlocal.com'},
     'calaveras': {'name': 'Calaveras County', 'brand': 'Calaveras Local', 'dom': '#2f5a3c', 'acc': '#c98a4b', 'night': '#0e1913', 'soft': '#ebf1e9',
-                  'site': 'https://YOUR-DOMAIN/calaveras'},
+                  'site': 'https://calaveraslocal.com'},
+    'tuolumne': {'name': 'Tuolumne County', 'brand': 'Tuolumne Local', 'dom': '#24506e', 'acc': '#d97b54', 'night': '#0c1620', 'soft': '#e8eff4',
+                 'site': 'https://tuolumnelocal.com'},
 }
 CATN = {'wine': 'Winery & Tasting Room', 'dining': 'Restaurant & Cafe', 'lodging': 'Lodging', 'shopping': 'Shopping', 'attractions': 'Attraction',
         'drinks': 'Brewery & Bar', 'food': 'Specialty Food', 'wellness': 'Health & Wellness', 'home': 'Home & Trade Services',
@@ -29,8 +31,8 @@ e = lambda s: html.escape(str(s or ''), quote=True)
 def monday(d): return d - dt.timedelta(days=d.weekday())
 
 NOTBIZ = re.compile(r'fair|faire|festival|jubilee|show\b|parade|derby|rodeo|association|chamber|committee|council|district|club\b', re.I)
-def eligible(r):
-    return not NOTBIZ.search(r['name']) and r.get('logo') is not None and len(r.get('about') or r.get('intro') or '') >= 160 and (r.get('phone') or r.get('website')) and r['town'] != 'Countywide'
+def eligible(r, need_logo=True):
+    return not NOTBIZ.search(r['name']) and (r.get('logo') is not None or not need_logo) and len(r.get('about') or r.get('intro') or '') >= 160 and (r.get('phone') or r.get('website')) and r['town'] != 'Countywide'
 
 def pick(county, biz, history, week):
     picks = json.load(open('newsletter/picks.json')) if os.path.exists('newsletter/picks.json') else {}
@@ -38,7 +40,7 @@ def pick(county, biz, history, week):
     byid = {r['id']: r for r in biz}
     if manual and manual.get('id') in byid: return byid[manual['id']], manual.get('note', ''), 'chosen'
     used = {h['id'] for h in history}
-    pool = [r for r in biz if eligible(r)]
+    pool = [r for r in biz if eligible(r)] or [r for r in biz if eligible(r, False)]
     fresh = [r for r in pool if r['id'] not in used] or pool
     fresh.sort(key=lambda r: (r['cat'] not in PRIORITY, hashlib.md5((week + r['id']).encode()).hexdigest()))
     return fresh[0], '', 'auto'
@@ -86,6 +88,7 @@ def email_html(c, r, note, wk, mon, sun, this_week, later):
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows(later)}</table></td></tr>""" if later else ''}
 <tr><td style="padding:26px 36px 36px" align="center"><a href="{e(C['site'])}/events" style="display:inline-block;border:1px solid #17120f;color:#17120f;font:700 13px Arial,sans-serif;letter-spacing:.06em;padding:12px 22px;border-radius:99px;text-decoration:none">FULL EVENTS CALENDAR</a></td></tr>
 <tr><td style="background:{C['soft']};padding:22px 36px;font:13px/1.6 Arial,sans-serif;color:#4d4540">Own a business in {e(C['name'])}? <a href="{e(C['site'])}/advertise" style="color:{C['dom']};font-weight:700">Get your business featured</a>. Spotlights are free while we grow.</td></tr>
+<tr><td style="padding:18px 36px 0;font:13px/1.6 Arial,sans-serif;color:#4d4540">Next door: {' &nbsp;·&nbsp; '.join(f'<a href="{e(COUNTY[k]["site"])}" style="color:{C["dom"]};font-weight:700">{e(COUNTY[k]["brand"])}</a>' for k in COUNTY if k != c)}</td></tr>
 <tr><td style="padding:20px 36px 28px;font:12px/1.6 Arial,sans-serif;color:#857b74">You are receiving this because you signed up at {e(C['brand'])}. Event details come from each organizer's public listing; please confirm before you go. You can unsubscribe at any time with the link below.</td></tr>
 </table></td></tr></table></body></html>'''
 
