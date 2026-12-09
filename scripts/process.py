@@ -235,6 +235,13 @@ def first_sentence(desc, name):
     if not d or len(d) < 25:
         return ''
     parts = re.split(r'(?<=[.!?])\s+(?=[A-Z])', d)
+    merged = []
+    for p in parts:  # a 'sentence' ending on a preposition is a source typo: glue it to the next one
+        if merged and re.search(r'\b(along|to|of|with|for|in|at|on|the|and|our|your|a|an)\.$', merged[-1], re.I):
+            merged[-1] = merged[-1][:-1] + ' ' + p
+        else:
+            merged.append(p)
+    parts = merged
     s = ''
     for p in parts:
         p = p.strip()

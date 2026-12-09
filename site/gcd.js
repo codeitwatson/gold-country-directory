@@ -692,7 +692,7 @@ async function boot() {
   const out = (pages[CFG.page] || home)();
   const res = typeof out === 'string' ? {html: out} : out;
   root.innerHTML = frame(res.html);
-  const hero = $('.hero, .phero'); if (hero && CFG.page !== 'newsletter') (CFG.page === 'home' ? $('.tick') || hero : hero).insertAdjacentHTML('afterend', signupBand());
+  const hero = $('.hero, .phero'); if (hero && CFG.page !== 'newsletter') (CFG.page === 'home' ? $('.tick') || hero : CFG.page === 'business' ? $('.bwrap') || hero : hero).insertAdjacentHTML('afterend', signupBand());
   bindGlobal();
   res.after && res.after();
   if (CFG.page === 'home') document.title = `${COUNTY.brand} | Local businesses and events in ${COUNTY.name}`;

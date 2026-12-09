@@ -589,3 +589,5 @@
 .gcd .ndc p{color:rgba(255,255,255,.82);max-width:40ch;margin-bottom:18px}
 @media (max-width:820px){.gcd .ndg{grid-template-columns:1fr}.gcd .ndc{min-height:360px}}
 .gcd .nbev{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:18px;font-size:14px;color:var(--ink3)}
+
+.gcd .bwrap+.nlb{margin-top:34px;border-top:1px solid var(--line)}
