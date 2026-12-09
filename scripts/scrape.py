@@ -240,6 +240,7 @@ def amador_events(today):
         loc = m.group(3) if m.lastindex and m.lastindex >= 3 else ''
         title = (og.get('content') if og else '') or (soup.title.get_text() if soup.title else '')
         title = re.sub(r'\s*[|\-]\s*Visit Amador.*$', '', H.unescape(title)).strip()
+        if title.isupper(): title = title.title()
         desc = (re.search(r'Transcript\s*(.*?)\s*(?:Tags|Items|ADD TO|Facebook)', t) or [None, ''])[1]
         venue = re.sub(r'\s*-\s*\(?\d{3}.*$', '', loc).replace(' US', '').strip()
         out.append({'date': d1, **({'end': d2} if d2 and d2 != d1 else {}), 'time': m.group(2).replace(' - ', ' to ') if m.lastindex and m.lastindex >= 3 else '',
@@ -261,15 +262,17 @@ def calaveras_events(today):
         for t in soup(['nav', 'header', 'footer']): t.decompose()
         main = soup.select_one('.evo_event_content, #evcal_single_event, main, article') or soup.body
         x = text_of(main)
-        m = re.search(r'(january|february|march|april|may|june|july|august|september|october|november|december), (\d{4})\s*(.*?)\s*(\d{1,2})(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\s*(\d{1,2}:\d{2} [ap]m)?\s*(\d{1,2}:\d{2} [ap]m)?', x, re.I)
+        m = re.search(r'(january|february|march|april|may|june|july|august|september|october|november|december)\s*,\s*(\d{4})\s*(.*?)\s*(?<!\d)(\d{1,2})\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)(?![a-z])\s*(\d{1,2}:\d{2}\s*[ap]m)?\s*(\d{1,2}:\d{2}\s*[ap]m)?', x, re.I)
         if not m: continue
         mon = MON[m.group(5).lower()]; y = int(m.group(2))
         if mon < MON[m.group(1)[:3].lower()]: y += 1
         d = f'{y:04d}-{mon:02d}-{int(m.group(4)):02d}'
         if d < today: continue
         venue_addr = m.group(3)
+        if find_town(venue_addr, 'amador') and not find_town(venue_addr, 'calaveras'): continue
         title = H.unescape((og.get('content') if og else '') or '').split(' - ')[0].strip() or x.split(' ' + m.group(1))[0][:90]
-        tm = re.search(r'Time \(\w+\) ([^L]*?)(?:\s+Location|$)', x)
+        if title.isupper(): title = re.sub(r"\b(\w)(\w*)", lambda k: k.group(1) + k.group(2).lower(), title)
+        tm = re.search(r'Time\s*\(\w+\)\s*([^L]*?)(?:\s+Location|$)', x)
         desc = (re.search(r'Event Details\s*(.*?)(?:Event Details|Time \(|$)', x) or [None, ''])[1]
         venue = re.split(r'\d', venue_addr, 1)[0].strip() or venue_addr[:60]
         out.append({'date': d, 'time': (tm.group(1).strip() if tm else (m.group(6) or '') + (' to ' + m.group(7) if m.group(7) else '')).replace(' - ', ' to '),

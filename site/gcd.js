@@ -77,7 +77,7 @@ function param() {
 
 /* data */
 let DATA = [], EVENTS = [], SPRITE = {cols: 20, rows: 1}, META = {};
-const PAL = CFG.county === 'amador' ? ['#6b1734','#8a3a1c','#4c6b2a','#2f5d7a','#6d4a86','#a0662a','#2f6a5a','#3a3a6b'] : ['#17402f','#9a4a2a','#2f5d7a','#5a6b1f','#6b3f7a','#a0662a','#2f6a6a','#4a3a2a'];
+const PAL = CFG.county === 'amador' ? ['#6b1734','#b08528','#6f7f4e','#46566b','#8a5a3b','#9c3b54','#5e6b3a','#7a4a2a'] : ['#2f5a3c','#b5763a','#4a6b80','#8a7660','#5b7a3f','#6e5a4a','#3e5f63','#9a5f34'];
 async function load() {
   const j = p => fetch(CFG.data + p, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(p); return r.json() });
   const [b, e, s, m] = await Promise.all([j('businesses.json'), j('events.json').catch(() => []), j('sprite.json').catch(() => ({cols: 20, rows: 1})), j('meta.json').catch(() => ({}))]);
