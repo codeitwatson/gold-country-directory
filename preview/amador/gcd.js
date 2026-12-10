@@ -2,18 +2,33 @@
    Works inside GHL custom code blocks (query-string routes) and in static previews (hash routes). */
 (() => {
 'use strict';
-const root = document.getElementById('gcd');
+let root = document.getElementById('gcd');
+// Site-wide mode: the website's body tracking code loads this script with window.GCD_COUNTY set; every page gets the app.
+if (!root && window.GCD_COUNTY) { root = document.createElement('div'); root.id = 'gcd'; document.body.prepend(root); document.documentElement.classList.add('gcd-site'); }
 if (!root) return;
+{ const c0 = String(window.GCD_COUNTY || (location.hostname.match(/amador|calaveras|tuolumne/) || [''])[0]).toLowerCase(); if (c0) { const F = 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/site/favicons/' + c0; document.querySelectorAll('link[rel~="icon"],link[rel="apple-touch-icon"]').forEach(l => l.remove()); [['icon', F + '.svg', 'image/svg+xml'], ['icon', F + '-32.png', 'image/png'], ['apple-touch-icon', F + '-180.png', '']].forEach(([r, h, t]) => { const l = document.createElement('link'); l.rel = r; l.href = h; if (t) l.type = t; document.head.appendChild(l); }); } }
+if (!document.getElementById('gcd-wrapfix')) { const st = document.createElement('style'); st.id = 'gcd-wrapfix'; st.textContent = '#gcd,#gcd *{overflow-wrap:normal;word-wrap:normal;word-break:normal}#gcd .hdr a,#gcd .hdr button,#gcd .brand{white-space:nowrap}#gcd a[href^="mailto:"],#gcd .bd p{overflow-wrap:anywhere}'; document.head.appendChild(st); }
+// Auto mode (no data-county on #gcd): one identical snippet on every GHL page. County comes from window.GCD_COUNTY
+// (set once in the website's head tracking code) or the domain; the page comes from the URL path.
+const AUTO = !root.dataset.county;
+const HOOKS = {amador: 'https://services.leadconnectorhq.com/hooks/heJIxF1DJAJ6rbl9is7u/webhook-trigger/b360c062-f5d3-4cf2-b039-af04251ad14c',
+  calaveras: 'https://services.leadconnectorhq.com/hooks/yUKtEgUPBysWPpR43Hpi/webhook-trigger/2bf87668-65f8-4065-97d1-3e7091ff2c26',
+  tuolumne: 'https://services.leadconnectorhq.com/hooks/M5ngdr3CmfiYts8mDnQT/webhook-trigger/4fd82b7a-498e-45a6-871d-8213368f14d1'};
+const ROOT_ROUTES = {home:'/',directory:'/directory',business:'/business',towns:'/towns',town:'/town',categories:'/categories',category:'/type',events:'/events',about:'/about',newsletter:'/newsletter',advertise:'/advertise'};
+const autoCounty = () => { const g = String(window.GCD_COUNTY || '').toLowerCase(); if (HOOKS[g]) return g; const m = location.hostname.match(/amador|calaveras|tuolumne/); return m ? m[0] : 'amador'; };
+const ROUTE_BY_PATH = Object.fromEntries(Object.entries(ROOT_ROUTES).map(([k,v]) => [v.slice(1), k]));
+const autoPage = () => { const segs = location.pathname.toLowerCase().split('/').filter(Boolean); const hit = segs.reverse().find(x => ROUTE_BY_PATH[x] && x !== ''); return (hit && ROUTE_BY_PATH[hit]) || 'home'; };
+const county0 = root.dataset.county || autoCounty();
 const CFG = {
-  county: root.dataset.county || 'amador',
-  page: root.dataset.page || 'home',
-  data: (root.dataset.data || 'data/').replace(/\/?$/, '/'),
+  county: county0,
+  page: root.dataset.page || (AUTO ? autoPage() : 'home'),
+  data: (root.dataset.data || (AUTO ? `https://raw.githubusercontent.com/codeitwatson/gold-country-directory/main/data/${county0}/` : 'data/')).replace(/\/?$/, '/'),
   chrome: root.dataset.chrome || 'full',
-  routes: Object.assign({home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
+  routes: Object.assign(AUTO ? {...ROOT_ROUTES} : {home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
   contact: root.dataset.contact || 'mindy@coremapbuilds.com',
   net: Object.assign({amador: 'https://amadorlocal.com/', calaveras: 'https://calaveraslocal.com/', tuolumne: 'https://tuolumnelocal.com/'}, safeJSON(root.dataset.net) || {}),
   photos: (root.dataset.photos || 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/photos/').replace(/\/?$/, '/'),
-  signup: root.dataset.signup || '',
+  signup: root.dataset.signup || (AUTO ? HOOKS[county0] : ''),
   inquiry: root.dataset.inquiry || '',
   hashMode: root.dataset.params === 'hash'
 };
@@ -587,7 +602,7 @@ function about() {
   const html = `${pageHero({photo: PH.about, short: true, crumbs: [[url('home'), 'Home'], ['', 'About']], kick: 'About the guide', title: `Made for <em>${esc(COUNTY.short)}</em>`, sub: 'A free, independent guide to the businesses and events of ' + esc(COUNTY.name) + ', California.'})}
    <div class="wrap alay"><div class="prose">
      <p>${esc(COUNTY.brand)} brings every local business we can find into one place: wineries and tasting rooms, restaurants, inns and campgrounds, shops, trades, professionals, clubs and nonprofits. Each listing shows what the business has published: hours, phone, email, website and address.</p>
-     <p>Listings are compiled from public sources including the county Chamber of Commerce directory and the county visitor bureau, then cleaned, merged and sorted by town and category. Events are pulled from local event calendars every day, and the full directory is refreshed every month.</p>
+     <p>Listings are compiled from public sources: local chambers of commerce and business associations, the county visitor bureau, California ABC liquor licenses, California Contractors State License Board records and map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors. Everything is cleaned, merged and sorted by town and category. Events are pulled from local event calendars every day, and the full directory is refreshed every month.</p>
      <h2>Questions</h2>
      <details class="faq"><summary>Is it free to be listed?</summary><p>Yes. Every listing is free. Send corrections or a new listing with the form on this page.</p></details>
      <details class="faq"><summary>How current is the information?</summary><p>Events are checked daily and the full directory is refreshed monthly${META.updated ? ', most recently on ' + esc(fmtDate(META.updated)) : ''}. Hours change with the seasons, so call ahead when it matters.</p></details>
