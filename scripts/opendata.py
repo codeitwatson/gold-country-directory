@@ -376,6 +376,10 @@ def google():
                     types = set(p.get('types', []))
                     if types & G_SKIP_TYPES and not types & {'store', 'restaurant', 'lodging'}: continue
                     if not in_county(p, c): continue
+                    if strict is None:
+                        want = set(re.findall(r'[a-z0-9]+', text.lower().rsplit(',', 2)[0].replace("'", ''))) - {'the', 'and', 'inc', 'llc'}
+                        got = set(re.findall(r'[a-z0-9]+', p['displayName']['text'].lower().replace("'", ''))) - {'the', 'and', 'inc', 'llc'}
+                        if not want or len(want & got) / len(want) < 0.6: continue  # a different business
                     (named if strict is None else found)[c][p['id']] = p
                     if strict is None: break  # a name lookup keeps only its best match
                 tok = j.get('nextPageToken')

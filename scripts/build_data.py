@@ -247,10 +247,26 @@ for _c in EXTRA:
 DEFAULT_TOWN = {'raw/suttercreek.json': 'Sutter Creek', 'raw/murphysba.json': 'Murphys', 'raw/acba.json': 'Angels Camp'}
 CHAIN = re.compile(r"^(mcdonald'?s\b|round table|taco bell|carl.s jr|walmart|wal-mart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway$|chevron|shell( gas| station)?$|arco( am ?/?pm)?$|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase( bank)?$|us bank|aaa\b|dollar general|dollar tree|grocery outlet|raley|kfc|pizza hut|domino|little caesar|wendy'?s|arby|sonic drive|denny'?s|dutch bros|tractor supply|big 5|harbor freight|napa auto|the ups store|ups store|fedex|usps|united states postal|t-mobile|circle k|valero|76$|union 76|beacon$|speedway$|holiday station|ampm|am/pm|walgreens|mountain mike|panda express|jamba|baskin|dairy queen|a&w|el pollo loco|chipotle|petco|rent-a-center|aaron'?s|goodwill|h&r block|jackson hewitt|dmv\b|social security)", re.I)
 
+CAT_WORDS = {k: k for k, _ in CATS} | {label.lower(): k for k, label in CATS}
+def manual_rows(county):
+    # listings.csv: businesses added by hand (no public data source has them)
+    import csv
+    if not os.path.exists('listings.csv'): return []
+    out = []
+    for r in csv.DictReader(open('listings.csv', encoding='utf-8')):
+        if not (r.get('name') or '').strip(): continue
+        town = (r.get('town') or '').strip()
+        if not find_town(town, county): continue
+        cat = CAT_WORDS.get((r.get('category') or '').strip().lower(), '')
+        out.append({'name': r['name'].strip(), 'town': town, 'addr': ', '.join(x for x in ((r.get('address') or '').strip(), town) if x),
+                    'phone': r.get('phone', ''), 'web': r.get('website', ''), 'email': r.get('email', ''),
+                    'desc': (r.get('description') or '').strip(), 'cats': ['gcd:' + cat] if cat else []})
+    return out
+
 def merge_extra(store, county):
-    for f, src in EXTRA[county]:
-        if not os.path.exists(f): continue
-        for x in json.load(open(f)):
+    for f, src in [('listings.csv', 'Added by Gold Country Local')] + EXTRA[county]:
+        if f != 'listings.csv' and not os.path.exists(f): continue
+        for x in (manual_rows(county) if f == 'listings.csv' else json.load(open(f))):
             name = clean(x.get('name', ''))
             if not name or EXCLUDE_NAME.search(name) or CHAIN.search(name) or re.search(r'chamber of commerce|visitors? bureau|^visit [a-z]+', name, re.I): continue
             addr = clean(x.get('addr', ''))
@@ -353,6 +369,9 @@ def finalize(store, county, cname):
             if re.search(rx, v['name'], re.I):
                 cat = k
                 break
+        hint = [h for h in v.get('cat_hint', []) if h.startswith('gcd:')]
+        if 'Added by Gold Country Local' in v['src'] and hint:
+            cat = hint[0][4:]  # a hand-added listing keeps the category it was given
         v['cat'] = cat
         intro = first_sentence(v['desc'], v['name'])
         v['intro'] = intro or fallback_intro(v['name'], cat, v['town'], cname)
