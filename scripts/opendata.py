@@ -258,7 +258,10 @@ node(area.c)["place"~"^(city|town|village|hamlet|suburb|locality)$"]["name"];
 out;"""
     for c in COUNTIES:
         rows = []
-        for ep in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'):
+        els = None
+        for ep in ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter']:
+            if els is not None: break
+            time.sleep(10)
             try:
                 r = requests.post(ep, data={'data': q % c.title()}, headers={'User-Agent': 'GoldCountryLocal/1.0 (+https://github.com/codeitwatson/gold-country-directory)', 'Accept': '*/*'}, timeout=400)
                 r.raise_for_status(); els = r.json()['elements']; break

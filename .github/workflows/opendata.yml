@@ -1,6 +1,8 @@
 name: Refresh open business data
 on:
   workflow_dispatch:
+    inputs:
+      source: { description: 'abc, cslb, osm, google or all', default: 'all' }
 permissions:
   contents: write
 concurrency: { group: refresh, cancel-in-progress: false }
@@ -15,7 +17,7 @@ jobs:
       - run: pip install requests beautifulsoup4 pillow
       - name: State licenses, OpenStreetMap and Google Places
         env: { GOOGLE_PLACES_KEY: '${{ secrets.GOOGLE_PLACES_KEY }}' }
-        run: PYTHONPATH=scripts python scripts/opendata.py all
+        run: PYTHONPATH=scripts python scripts/opendata.py ${{ github.event.inputs.source || 'all' }}
       - name: Rebuild site data
         run: |
           PYTHONPATH=scripts python scripts/build_data.py
