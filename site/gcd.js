@@ -305,7 +305,7 @@ function localSpotlight() {
         <p>Know someone who deserves a moment? Tell us about them. A friend, a family member, a coworker, or yourself.</p>
         <div class="lxopen">${svg('star', 16)}<span>${esc(month)}'s ${esc(COUNTY.brand)} is open for nominations</span></div>
         <form class="form lxf" data-nominate novalidate>
-          <div class="row2"><label>Your name <b class="req" aria-hidden="true">*</b><input name="first_name" required autocomplete="name"></label><label>Phone <b class="req" aria-hidden="true">*</b><input name="phone" type="tel" required autocomplete="tel"></label></div>
+          <div class="row2"><label><span>Your name <b class="req" aria-hidden="true">*</b></span><input name="first_name" required autocomplete="name"></label><label><span>Phone <b class="req" aria-hidden="true">*</b></span><input name="phone" type="tel" required autocomplete="tel"></label></div>
           <label>Email<input name="email" type="email" autocomplete="email"></label>
           <label>Who should we feature, and what's the story?<textarea name="story" rows="4" placeholder="Their name, the town, and what makes this month special"></textarea></label>
           <button class="btn pri" type="submit">Nominate a local ${svg('arrow', 16, 2)}</button>
