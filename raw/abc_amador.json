@@ -1,0 +1,2488 @@
+[
+{
+"name": "Cafe Pardee",
+"addr": "4900 Stoney Creek Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kit Carson Lodge",
+"addr": "Silver Lake Northend Unit B, Kit Carson, CA 95644",
+"town": "Kit Carson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Kit Carson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kit Carson Lodge",
+"addr": "Silver Lake Northend Unit a, Kit Carson, CA 95644",
+"town": "Kit Carson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Kit Carson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Buckhorn Liquors",
+"addr": "26590 Hwy 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Montevina Winery",
+"addr": "20680 Shenandoah School Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Amador Cellars",
+"addr": "11093 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Helwig Winery",
+"addr": "21220 Ostrom Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Cooper Vineyards",
+"addr": "21365 Shenandoah School Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Estey Family Vineyard",
+"addr": "21271 Latrobe Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Sanghera Trading Post",
+"addr": "306 Sutter St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Damas Vineyards",
+"addr": "21004 Ostrom Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Fiddletown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Grocery Outlet",
+"addr": "9 S Hwy 49 & 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pokerville Market",
+"addr": "18170 Hwy 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Plymouth.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Vino Noceto",
+"addr": "10901 & 11011 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Baiocchi Wines & Vineyards Baiocchi Baiocchi Win",
+"addr": "95 Boston Alley, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Krissie Vineyards",
+"addr": "10590 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Tkc Vinyards",
+"addr": "Valley Dr N/s 4.7m N/e of, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bellagrace Vineyards",
+"addr": "11125 Courier Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Kit Carson Store",
+"addr": "Silver Lake Northend Unit a, Kit Carson, CA 95644",
+"town": "Kit Carson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Kit Carson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Tanis Vineyards",
+"addr": "13120 Willow Creek Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Ione.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Shenandoah Vineyards",
+"addr": "12300 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bellagrace Vineyards",
+"addr": "22715 Upton Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bellagrace Vineyards",
+"addr": "73 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bellagrace Vineyards",
+"addr": "30 Prospect Dr, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Avio Vineyards",
+"addr": "14520 Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Casino Mine Ranch",
+"addr": "11076 Bell Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Ravens Reach Winery",
+"addr": "14030 Meath Dr, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Wine Tree Farm",
+"addr": "14467 Highway 49, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Amador City.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Schmitz Wines",
+"addr": "17585 State Highway 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Rancho Victoria Vineyard",
+"addr": "16868 & 16920 Greilich Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Morse Wines",
+"addr": "22355 Lawrence Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Youngs Vineyard",
+"addr": "10120 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Red Corral Mini Mart",
+"addr": "22500 Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Rubidoux Ridge Vineyard",
+"addr": "15000 Tyler Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "River Pines Market",
+"addr": "14739 Shenandoah Rd, Plymouth, CA 95675",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Plymouth.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Jon's Pit Stop",
+"addr": "10773 Hwy 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pioneer Mart",
+"addr": "24140 Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Holgate Hill",
+"addr": "14196 Hwy 49, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Amador City.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Four Ponds Estate Winery",
+"addr": "12891 Oakstream Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Dillian Wines",
+"addr": "12140 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Dillian Wines",
+"addr": "12138 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Go Gas Daily Mart",
+"addr": "39 Preston Ave, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Ione.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Day and Night Shell",
+"addr": "30 Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sutter Creek.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Plymouth Trading Post",
+"addr": "18725 N Highway 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Plymouth.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Villa Toscano Winery",
+"addr": "10600 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Miller Wine Works",
+"addr": "33 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Belledor & Belledor Vineyards",
+"addr": "13391 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Plymouth.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Paul J Wines",
+"addr": "10775 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Villegas Family Vineyard",
+"addr": "15401 Barney Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Buena Vista Store and Saloon",
+"addr": "5864 Buena Vista Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Little John Lane",
+"addr": "25330 Little John Ln, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Pioneer.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Sobon Estate",
+"addr": "14430 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Rancho Victoria Weddings",
+"addr": "16870 Greilich Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Amador Station",
+"addr": "27846 Inspiration Dr E, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pardee Marina General Store",
+"addr": "4900 Stoney Creek Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Ione.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Drytown Cellars",
+"addr": "16030 Hwy 49, Drytown, CA 95699",
+"town": "Drytown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Drytown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Binz Wines",
+"addr": "19651 Camino Del Aparicio, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Amador Heights Wine",
+"addr": "15010 Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Andis Wines",
+"addr": "11000 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Deaver Vineyards",
+"addr": "12455 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Half Full Wine Company",
+"addr": "21390 Ostrom Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Four Ponds Estate Winery",
+"addr": "12559 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Plymouth.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pantle Chevron",
+"addr": "349 Preston Ave, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Ione.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Iron Hub Winery & Distillery",
+"addr": "12500 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Gold Country Market",
+"addr": "121 Hanford St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sutter Creek.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Buckhorn T Post",
+"addr": "857 E Hwy 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Cooper Vineyards",
+"addr": "21215 Shenandoah School Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Convergence Vineyards",
+"addr": "14650 Hwy 124, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Belinda & Steves Feed Seed & Supply",
+"addr": "20200 Hwy 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pine Grove.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Jackson AMPM",
+"addr": "10923 State Hwy 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Dobra Zemlja",
+"addr": "12505 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Clos Du Lac Cellars Greenstone Winery",
+"addr": "3151 Hwy 88, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Ione.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Terre Rouge and Easton Wines",
+"addr": "10801 Dickson Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Blue Sky Villa",
+"addr": "10601 Blue Sky Dr, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Ione.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Tressler's Tire and Performance",
+"addr": "115 S State Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pleinair Vineyards",
+"addr": "21090 Ostrom Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Lusso Della Terra",
+"addr": "21390 Ostrom Rd, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "La Mesa Vineyards",
+"addr": "59 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Helwig Winery",
+"addr": "11555 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Amador Brewing Company",
+"addr": "9659 Main St, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Plymouth.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Ione Grocery Market",
+"addr": "313 Preston Ave, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Ione.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Jeff Runquist Wines",
+"addr": "10776 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "The End of Nowhere",
+"addr": "14196 Main St, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Amador City.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Driven Cellars",
+"addr": "12595 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "The Stone Barn",
+"addr": "6525 Old Sacramento Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Casino Mine Ranch",
+"addr": "10690 & 10740 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Terre Rouge and Easton Wines",
+"addr": "10601 Valley Dr, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Meikle Family Vineyards",
+"addr": "19001 Ponderosa Way, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Volcano.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Di Stasio Vineyards and Wines",
+"addr": "10788 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Tabeaux Cellars",
+"addr": "10201 Tabeaud Rd., Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Jackson.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Linsteadt Family Winery",
+"addr": "23200 Upton Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "La Mesa Vineyards",
+"addr": "13200 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Karmere Vineyards & Winery",
+"addr": "11970 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Rabbit's Foot Meadery",
+"addr": "15540 Sutter Creek Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Six Blocks Winery",
+"addr": "14920 Muller Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "L'azienda D'agostini",
+"addr": "12557 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Story Winery",
+"addr": "10525 Bell Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Pioneer Gcm",
+"addr": "26810 Silver Dr, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Amador Brewing Company",
+"addr": "20171 State Highway 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Pine Grove.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Raven's Reach Winery",
+"addr": "20251 Vineyard Ln, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Fiddletown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Sera Fina Cellars",
+"addr": "17000 Latrobe Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Rombauer Vineyards",
+"addr": "12225 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Fraser Family Vineyards",
+"addr": "11210 Bell Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Dvin Vintners",
+"addr": "23400 Upton Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Payless Market",
+"addr": "26560 Hwy 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Bella Piazza Winery",
+"addr": "19900 Shenandoah School Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Kraemer Family Wines Yorba Wines",
+"addr": "51 Hanford St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Wine Tree Farm",
+"addr": "14196 Main St, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Amador City.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "C G Di Arie Vineyard & Winery",
+"addr": "19919 Shenandoah School Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Holgate Hill",
+"addr": "18055 Climax Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Jackson.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Raven's Reach Winery",
+"addr": "83 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Plasses Resort",
+"addr": "30001 Plasse Rd, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Lesser Arts Beer",
+"addr": "13001 Quartz Mountain Rd E, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Sutter Creek.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Scott Harvey Wines",
+"addr": "10851 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Alderese Janet Marie",
+"addr": "15800 Jackson St, Drytown, CA 95699",
+"town": "Drytown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Drytown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Buckhorn Gold Country Market",
+"addr": "26632 Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pioneer.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Nettie James",
+"addr": "13750 Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sutter Creek.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Yorba Wines",
+"addr": "14885 Shake Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bianchini Cellars",
+"addr": "18590 Ponderosa Hills Rd, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Volcano.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Jackson Rancheria General Store",
+"addr": "10690 Dalton Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Borjon Wines & Spirits",
+"addr": "11270 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Casino Mine Ranch",
+"addr": "13608 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Highway 49 Market",
+"addr": "4 Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sutter Creek.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pine Grove Stage Stop",
+"addr": "19766 State Highway 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Pine Grove.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Orlandos",
+"addr": "19394 Highway 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Pine Grove.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Matthew Gibson Winery",
+"addr": "6110 Martin Ln, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Ione.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Cazadd Cellars",
+"addr": "9949 State Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Jackson.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Plaid Aura Wine Company",
+"addr": "11000 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Camanche Blues",
+"addr": "4232 Camanche Pkwy N, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Ione.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Scott Harvey Wines",
+"addr": "79 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sutter Creek.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Timbercreek Lodge",
+"addr": "Kirkwood Meadows Dr Lift 7, Kirkwood, CA 95646",
+"town": "Kirkwood",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Kirkwood.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Highway 49 Market - Plymouth",
+"addr": "17699 Village Dr, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Plymouth.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Cost Less Food Company",
+"addr": "555 S State Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Jackson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Domenico Winery",
+"addr": "11655 Paine Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Ione.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Pizza Plus",
+"addr": "20 Eureka St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kennedy's Pioneer Burger",
+"addr": "22536 State Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pioneer.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Finch Bar",
+"addr": "271 Hanford St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rosebuds Cafe",
+"addr": "26 Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taste Restaurant",
+"addr": "9402 Main St, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Tin Roof Wine Cafe",
+"addr": "36 Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Burke Family Restaurant",
+"addr": "25 W Main St, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gold Country Campground Resort",
+"addr": "13026 Tabeaud Rd, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Bar serving beer in Pine Grove.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Element Bistro",
+"addr": "61 Hanford St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Crush Pizzeria",
+"addr": "9486 Main St, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Baked in Amador",
+"addr": "16154 Main St, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Volcano.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Don Luis Mexican Restaurant",
+"addr": "21 W Main St, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Panda House",
+"addr": "12300 Martell Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rosa's Cocina",
+"addr": "15 Eureka St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Fig Barn",
+"addr": "9506 Main St, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sina's Backroads Cafe",
+"addr": "74 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Laughton Ranch",
+"addr": "90 Clinton Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mountain Mikes Pizza Martell",
+"addr": "11974 State Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gibson's Roadhouse Cafe",
+"addr": "27649 Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pioneer.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Feist Wines",
+"addr": "15950 State Highway 49, Drytown, CA 95669",
+"town": "Drytown",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Drytown.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Jackson Rancheria",
+"addr": "12224 New York Ranch Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Plymouth Hotel",
+"addr": "9356 Main St, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sutter Creek Theatre",
+"addr": "44 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Sutter Creek.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Thai Siam",
+"addr": "12240 Industry Blvd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Round Table Pizza",
+"addr": "12280 Industry Blvd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Plate 88 American Grill and Bar",
+"addr": "24146 State Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pioneer.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Roadside Coffeehouse",
+"addr": "19999 State Highway 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taqueria la Esmeralda",
+"addr": "535 S State Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Frontier Station",
+"addr": "20220 Hwy 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sam Orlando",
+"addr": "19394 Highway 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Saluti's",
+"addr": "140 Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Volcano Union Inn and Pub",
+"addr": "21375 Consolation St, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Volcano.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Jackies Hideaway",
+"addr": "160 Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Full bar in Jackson.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Lone Wolf Restaurant",
+"addr": "12222 New York Ranch Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "National Hotel the",
+"addr": "2 Water St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Camanche Hills Hunting Preserve",
+"addr": "2951 Curran Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Acorn Ridge Casino",
+"addr": "17500 State Highway 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Perko's Cafe",
+"addr": "11988 State Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Hodge Donald Wayne",
+"addr": "12 & 14 E Main St, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Ione.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Hams Station",
+"addr": "34950 Hwy 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pioneer.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Bibs Pizza & Grill",
+"addr": "4099 Camanche Parkway North, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Marlene and Glen's Diner",
+"addr": "18726 State Highway 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Hotel Sutter Lllp",
+"addr": "53 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Ok Corral",
+"addr": "27065 Hwy 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Full bar in Pioneer.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Pizza Factory",
+"addr": "525-1 Hwy 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Highway House Restaurant",
+"addr": "627 S Hwy 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gold Country Lanes",
+"addr": "81 W Ridge Rd, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Big Trees Market",
+"addr": "25020 Shake Ridge Rd, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Volcano.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Ramblehorn",
+"addr": "20153 State Highway 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Laughton's Deli on Main",
+"addr": "145 Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kit Carson Store",
+"addr": "Silver Lake Northend Unit B, Kit Carson, CA 95644",
+"town": "Kit Carson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Kit Carson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Strings Italian Cafe of Jackson",
+"addr": "11976 State Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "A Cooks Station",
+"addr": "31950 Highway 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pioneer.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "D'bad Pizza",
+"addr": "19724 Hwy 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sizemore Country Store",
+"addr": "16146 Main St, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Volcano.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Old Route 49",
+"addr": "14141 Old Route 49, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Amador City.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Lake Amador Resort",
+"addr": "7500 Lake Amador Dr, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Goldpan Saloon & Grill",
+"addr": "835 N Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Amador Post No 108 American Legion",
+"addr": "11401 American Legion Dr, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Licensed caterer in Sutter Creek.",
+"cats": [
+"gcd:events"
+]
+},
+{
+"name": "Giannini's Italian Dinners",
+"addr": "19845 State Hwy 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Oko Sushi & Teriyanki",
+"addr": "12280 Industry Blvd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Toreroz Adolfos",
+"addr": "11968 State Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Moonrise Pizza",
+"addr": "14179 Main St, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Amador City.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Vallarta Grill Jackson",
+"addr": "11310 Prospect Dr, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mel & Fayes Diner",
+"addr": "31 State Hwy 49/88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Las Minas Mexican Restaurant",
+"addr": "20220 Hwy 88, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Cavana's Pub & Grub",
+"addr": "36 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Lake Camanche Cafe",
+"addr": "2000 Camanche Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Ione Chinese Restaurant",
+"addr": "335 Preston Ave, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Harrahs Northern California",
+"addr": "4650 Coal Mine Rd, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "St. George Volcano",
+"addr": "16104 Main St, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Volcano.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taste of Himalaya",
+"addr": "200 S State Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "49er Village RV Resort",
+"addr": "18265 Highway 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Plymouth.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Teresas Place",
+"addr": "1235 Jackson Gate Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Roaring Camp",
+"addr": "Tabeau Rd 3.5m E of, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pine Grove.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Luka's Restaurant",
+"addr": "35 Main St, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rhythm and Brews",
+"addr": "78 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Paisanos Pizzeria",
+"addr": "325 Preston Ave, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Jackson Waffle Shop",
+"addr": "543 S Hwy 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jackson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Les Chinese Restaurant",
+"addr": "24887 Hwy 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pioneer.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Castle Oaks Golf Club",
+"addr": "1000 Castle Oaks Dr, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Church and Main",
+"addr": "13 W Main St, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Blue Stone Public House",
+"addr": "12 W Main St, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Ione.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Simply Bubbles",
+"addr": "35b Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Sutter Creek.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Renwood Winery",
+"addr": "12225 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Buffalo Chips",
+"addr": "76 Main St, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sutter Creek.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Turley Wine Cellars",
+"addr": "11076 Bell Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Wilderotter Vineyard",
+"addr": "19890 Shenandoah School Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "St George Wine Room the",
+"addr": "16112 Main St, Volcano, CA 95689",
+"town": "Volcano",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Volcano.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Buckhorn Lodge",
+"addr": "26638 Hwy 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"desc": "Full bar in Pioneer.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Bantam Cellars",
+"addr": "10851 Shenandoah Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Shenandoah Investment Properties",
+"addr": "12455 Steiner Rd, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Plymouth.",
+"cats": [
+"gcd:wine"
+]
+}
+]

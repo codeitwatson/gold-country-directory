@@ -1,0 +1,2114 @@
+[
+{
+"name": "Toscanos Restaurant",
+"addr": "380 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Black Bart Restaurant",
+"addr": "31 N Main St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in San Andreas.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Treats General Store",
+"addr": "197 St Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in San Andreas.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Tanner Vineyards & Winery",
+"addr": "3856 W Hwy 4, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Tanner Vineyards and Winery",
+"addr": "435 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Hovey Winery",
+"addr": "350 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Chatom Winery",
+"addr": "1969 E Highway 4, Douglas Flat, CA 95247",
+"town": "Douglas Flat",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Douglas Flat.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Hovey Winery",
+"addr": "97 Emerald Creek Dr, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Hatcher Winery",
+"addr": "419 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "My Wines Direct",
+"addr": "1894 6 Mile Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Hatchers Winery",
+"addr": "4667 French Gulch Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Angels Mexican Kitchen",
+"addr": "206 N Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Milliaire Cellars",
+"addr": "3468 Murphys Grade Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Black Sheep Vintners",
+"addr": "3468 Murphys Grade Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Pirate Winemaking Services",
+"addr": "3210 Main St, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Mineral Wines",
+"addr": "769 Dogtown Rd, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Angels Camp.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Kautz Vineyards",
+"addr": "1894 6 Mile Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Newsome Harlow Winery",
+"addr": "403 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Angels Camp Chevron",
+"addr": "686 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Above the Rush Wines",
+"addr": "3210 Main Street Unit B, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Indian Rock Vineyards",
+"addr": "1154 Pennsylvania Gulch Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Frogs Tooth Winery",
+"addr": "380 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Ehrenberg Wines",
+"addr": "8330 Airola Rd, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Lavender Ridge Vineyard",
+"addr": "3030 Hunt Rd, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Copperopolis.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Altaville Food & Liquor",
+"addr": "324 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Mollydooker International",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Moody Ridge",
+"addr": "5468 Mitzpah Dr, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Murphys.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Lazzeri Family Vineyards",
+"addr": "5599 Del Sol Ln, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Pari Mart Gas",
+"addr": "141 St Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in San Andreas.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Asa Retail",
+"addr": "714 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Tulllus Vineyards",
+"addr": "7308 Tapadero St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Angels Camp.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "La Folia Winery",
+"addr": "263 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Boyle Macdonald Wines",
+"addr": "1690 Monge Ranch Rd, Douglas Flat, CA 95251",
+"town": "Douglas Flat",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Douglas Flat.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Sierra Hills Market",
+"addr": "117 E Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Murphys.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Newsome Harlow Winery",
+"addr": "97 Emerald Creek Dr, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Locke Vineyards",
+"addr": "949 Green Meadow Ct, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Villa Vallecito Vineyards",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Asa Retail",
+"addr": "8048 Highway 12, Wallace, CA 95254",
+"town": "Wallace",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Wallace.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "San Andreas Mini Mart",
+"addr": "401 E St Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in San Andreas.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Wilseyville General Store",
+"addr": "4052 Blizzard Mine Rd, Wilseyville, CA 95257",
+"town": "Wilseyville",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Wilseyville.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Camanche South Store",
+"addr": "5908 Pattison, Wallace, CA 95254",
+"town": "Wallace",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Wallace.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Goldvine",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bonick Family Farm",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Murphys Market",
+"addr": "88 W Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Murphys.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Aix Sponsa",
+"addr": "1151 Dogtown Rd, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Sender Market Ace Hardware",
+"addr": "72 S Highway 26, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Valley Springs.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "New Melones Lake Marina",
+"addr": "6503 Glory Hole Rd, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Val Du Vino Winery",
+"addr": "634 French Gulch Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Stevenot Winery",
+"addr": "2849 Highway 4, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Lavender Ridge Vineyard",
+"addr": "425 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Aloria Vineyards",
+"addr": "8055 Airola Rd, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Jazz Cellars",
+"addr": "380 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Milliaire Cellars",
+"addr": "276 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Glory Hole Station",
+"addr": "2892 S Hwy 49, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Bodega Del Sur Winery",
+"addr": "7501 Sheep Ranch Rd, Mountain Ranch, CA 95246",
+"town": "Mountain Ranch",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Mountain Ranch.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "West Point Trading Post",
+"addr": "22663 State Hwy 26, West Point, CA 95255",
+"town": "West Point",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in West Point.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Kcs Korner",
+"addr": "22623 State Hwy 26, West Point, CA 95255",
+"town": "West Point",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in West Point.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Mimosa Royale",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Big Trees Market",
+"addr": "2182 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Arnold.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Fast and Easy Market",
+"addr": "8026 Hwy 49, Mokelumne Hill, CA 95245",
+"town": "Mokelumne Hill",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Mokelumne Hill.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Dutchman Vineyard",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Lovelee Wine",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Miller Wine Works",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Ausa Pacific",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Posterity Ciderworks",
+"addr": "1771 Hwy 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Arnold.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Mgwino Holding",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Catano Winery",
+"addr": "2861 Murray Ridge Rd, San Andreas, CA 95349",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Vina Moda",
+"addr": "4433 Dunn Ln, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Angels Camp.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Valley Springs Chevron",
+"addr": "7 Nove Wy, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Valley Springs.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Vina Moda",
+"addr": "147 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Frogs Tooth Vineyards",
+"addr": "2797 Hunt Rd, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Copperopolis.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Copper Station",
+"addr": "100 Reeds Turnpike, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Copperopolis.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Locke Vineyards",
+"addr": "1969 Hwy 4, Douglas Flat, CA 95229",
+"town": "Douglas Flat",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Douglas Flat.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Railroad Flat General Store",
+"addr": "313 Rail Road Flat Rd, Rail Road Flat, CA 95248",
+"town": "Rail Road Flat",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Rail Road Flat.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Boyle Macdonald Wines",
+"addr": "448 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Valley Springs Mini Mart",
+"addr": "33 S Highway 26, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Valley Springs.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Moke Hill Market",
+"addr": "8085 Highway 26, Mokelumne Hill, CA 95245",
+"town": "Mokelumne Hill",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Mokelumne Hill.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Brice Station Vintners",
+"addr": "3353 E Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Grocery Outlet",
+"addr": "50 Jean St, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Valley Springs.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Allegorie Wines",
+"addr": "634 French Gulch Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Payless Market III",
+"addr": "3505 Spangler Ln, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Copperopolis.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Four Winds Cellars",
+"addr": "219 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Integrity Wines",
+"addr": "4358 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Alzghoul Mohammad Hamdi",
+"addr": "326 E St Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in San Andreas.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Restless Frog",
+"addr": "419 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Locke Vineyards",
+"addr": "973 Cabernet Ct, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bodega Del Sur Winery",
+"addr": "457 Algiers St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Villa Vallecito Vineyards",
+"addr": "263 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Angels Food Market",
+"addr": "396 N Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Waltons Mountain Winery",
+"addr": "383 Bald Mountain Rd, West Point, CA 95255",
+"town": "West Point",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in West Point.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Zippy Mart",
+"addr": "506 E Highway 12, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Valley Springs.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "The Grizzly Bear 3",
+"addr": "8032 Mountain Ranch Rd, Mountain Ranch, CA 95246",
+"town": "Mountain Ranch",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Mountain Ranch.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "The Grizzly Bear 1",
+"addr": "36 N Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Burson Market",
+"addr": "3185 Hwy 12, Burson, CA 95225",
+"town": "Burson",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Burson.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Save Mart 46",
+"addr": "260 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Angels Camp.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Senders Market",
+"addr": "8111 Garabaldi St, Mountain Ranch, CA 95246",
+"town": "Mountain Ranch",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Mountain Ranch.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Village Gas N Mart",
+"addr": "10 Vista Del Lago Dr, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Valley Springs.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Murphys Station",
+"addr": "138 E Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Murphys.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Hatcher Winery",
+"addr": "1969 Highway 4, Douglas Flat, CA 95229",
+"town": "Douglas Flat",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Douglas Flat.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Forlorn Hope Wines",
+"addr": "2690 San Domingo Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Allegorie Wines",
+"addr": "432 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Arroyo Vista",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Grizzly Bear",
+"addr": "1075 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Arnold.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Jazz Cellars",
+"addr": "97 Emerald Creek Dr, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Murphys.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Service Innovations",
+"addr": "670 Sugarbush Ln, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Murphys.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Restless Frog",
+"addr": "1033 Highway 49, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in San Andreas.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Brewgers",
+"addr": "10 Nove Way, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Murphys Pourhouse",
+"addr": "350 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Arroyo Cantina & Mexican Kitchen",
+"addr": "484 E Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Jesus' Restaurant",
+"addr": "260 Jones St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Drifters Bar & Grill at the Marina",
+"addr": "6603 Lake Tulloch Pl, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Los Pinos Restaurant",
+"addr": "3361 Hwy 4, Arnold, CA 95224",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Calaveras Pines",
+"addr": "686 Ridge Rd, Rail Road Flat, CA 95248",
+"town": "Rail Road Flat",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Rail Road Flat.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Shiro Ninja",
+"addr": "260 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Louies Pizza Kitchen",
+"addr": "60 Copper Cove Dr, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pizza Factory 15",
+"addr": "373 W St Charles, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in San Andreas.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Doke Sushi",
+"addr": "403 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Hinterhaus Distilling",
+"addr": "925 Hwy 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Craft distillery in Arnold.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Crusco's",
+"addr": "1240 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gooney's Bar & Grill",
+"addr": "6 N Main St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Full bar in San Andreas.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Sierra House",
+"addr": "1051 Hwy 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Angels Gun Club",
+"addr": "2403 Gun Club Rd, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Club in Angels Camp.",
+"cats": [
+"gcd:community"
+]
+},
+{
+"name": "The Copper Cellar",
+"addr": "310 Town Square Rd, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Copperopolis.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "V Restaurant Bistro & Bar",
+"addr": "402 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Pour House",
+"addr": "48 Copper Cove Dr B, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Full bar in Copperopolis.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Alchemy Cafã",
+"addr": "191 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mi Pueblo Restaurant & Bar",
+"addr": "3505 Spangler Ln, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Mezcal",
+"addr": "126 W St Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in San Andreas.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mikes Pizza",
+"addr": "294 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Cafe Del Lago",
+"addr": "3505 Spangler Ln, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Outer Aisle Food",
+"addr": "164 Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gold Dust Pizza",
+"addr": "131 Town Square Rd, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Arnold Chinese Restaurant",
+"addr": "2182 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "West Point Pizza Plus",
+"addr": "429 Main St, West Point, CA 95255",
+"town": "West Point",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in West Point.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Watering Hole",
+"addr": "223 Big Trees Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Firewood",
+"addr": "416 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Griff's BBQ & Grill",
+"addr": "304 Town Square Rd, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "La Contenta Golf Club",
+"addr": "1653 Hwy 26, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Camp Connell General Store & San Antonio Creek Tap",
+"addr": "4036 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Lube Room Saloon",
+"addr": "3431 Hwy 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Kilted Viking",
+"addr": "1177 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "R and H Family Legacy",
+"addr": "1919 Vista Del Lago Dr, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Murphys Wine Bar & Beer Garden",
+"addr": "472 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taqueria Jarro Viejo",
+"addr": "42 Copper Cove Dr, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Good Friends Chinese Restaurant",
+"addr": "9 California St, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "La Hacienda de Los Velardes",
+"addr": "51 Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "145 Club the",
+"addr": "28 California St, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pickle Patch Deli",
+"addr": "577 W Saint Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in San Andreas.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Golden Frog",
+"addr": "730 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Fusion Grill",
+"addr": "1906 Vista Del Lago Rd, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Branding Iron Saloon",
+"addr": "75 Big Trees Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Hawg Dawgs",
+"addr": "200 Hwy 12, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kalamata Mediterranean Cuisine",
+"addr": "1224 Oak Cir, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Miner's Lounge",
+"addr": "1274-1276 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Full bar in Angels Camp.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "My Bar",
+"addr": "1208 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Full bar in Angels Camp.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Far East Chinese Restaurant",
+"addr": "51 Main St, Angels Camp, CA 95221",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Round Table Pizza",
+"addr": "27 N Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Golf Club at Copper Valley",
+"addr": "1001 Saddle Creek Dr, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Smokehouse",
+"addr": "126 Quail Oaks Rd, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Full bar in Valley Springs.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Greenhorn Creek",
+"addr": "676 McCauley Ranch Rd, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sea Thai House Restaurant",
+"addr": "200 E Highway 12, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Bistro Espresso in the Heart of Arnold",
+"addr": "1225 Oak Circle, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Avellino Italian Wine Bar and Market",
+"addr": "1225 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Forest Meadows Golf Course",
+"addr": "633 Forest Meadows Dr, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Asian Cafe",
+"addr": "64 Mitchler St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Angels Theatre",
+"addr": "1228 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "888 Zhu",
+"addr": "314 E Saint Charles St, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in San Andreas.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Arnold Chevron",
+"addr": "960 Hwy 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rolling Dough Pizza",
+"addr": "1373 Mountain Ranch Rd, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in San Andreas.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Torero",
+"addr": "2869 Hwy 12, Burson, CA 95225",
+"town": "Burson",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Burson.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mystic Saloon the",
+"addr": "4529 State Highway 4, Arnold, CA 95224",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Full bar in Arnold.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Pare Angela",
+"addr": "8085 Highway 26, Mokelumne Hill, CA 95245",
+"town": "Mokelumne Hill",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Mokelumne Hill.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sequoia Woods Country Club",
+"addr": "1000 Cypress Point, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Vaquero Restuarant",
+"addr": "925 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Wendells",
+"addr": "9036 Center St, Mokelumne Hill, CA 95245",
+"town": "Mokelumne Hill",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Mokelumne Hill.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Heart and Soul Country Kitchen",
+"addr": "2182 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pickled Porch Cafe",
+"addr": "1192 S Main St, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Angels Camp.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Red Apple",
+"addr": "4950 E Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Old Corner Saloon",
+"addr": "574 Main St, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Full bar in Copperopolis.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "The House of Pita",
+"addr": "140 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Murphy's Irish Pub",
+"addr": "415 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Murphys Pizza Company",
+"addr": "178 Big Trees Rd, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Grounds",
+"addr": "402 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Bandits",
+"addr": "240 Town Square Rd, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Copperopolis.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Broll Mountain Vineyards",
+"addr": "454 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Murphys.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Mi Tierra Mexican Restaurant",
+"addr": "1900 Vista Del Lago Dr, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sarafinas Italian Kitchen",
+"addr": "794 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Arnold.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Murphys Historic Hotel/murphys Hotel",
+"addr": "457 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Hotel Leger Restaurant & Bar",
+"addr": "8304 Main St, Mokelumne Hill, CA 95245",
+"town": "Mokelumne Hill",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Mokelumne Hill.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Round Table Pizza",
+"addr": "87 S Highway 26, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Valley Springs.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Murphys Grade",
+"addr": "397 Main St, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Murphys.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Villa Vallecito Vineyards",
+"addr": "8330 Airola Rd, Vallecito, CA 95251",
+"town": "Vallecito",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Vallecito.",
+"cats": [
+"gcd:wine"
+]
+}
+]

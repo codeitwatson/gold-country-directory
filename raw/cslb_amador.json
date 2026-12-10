@@ -1,0 +1,4600 @@
+[
+{
+"name": "Perfection Painting Company",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 419-2565",
+"web": "",
+"desc": "State-licensed contractor in Jackson (painting). CSLB license #1001161.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K W Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 304-5080",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #1001224.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Argos Building and Design",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-5127",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1002646.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wolin Excavation",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 217-6675",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering). CSLB license #1005873.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hands on Painting",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 283-9574",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (painting). CSLB license #1006594.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Pump Company",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(530) 363-4360",
+"web": "",
+"desc": "State-licensed contractor in Jackson. CSLB license #1010105.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gideon Fence",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 712-7360",
+"web": "",
+"desc": "State-licensed contractor in Ione (fencing). CSLB license #1013577.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jackson Glass",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 257-0391",
+"web": "",
+"desc": "State-licensed contractor in Jackson (glazing). CSLB license #1013950.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vicari Electric",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(916) 801-9226",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (electrical). CSLB license #1014131.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A Leon Building",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 256-6177",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #1015950.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tanner & Tanner Enterprises",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(530) 719-1200",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #1016167.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Paradise Painting",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 332-0310",
+"web": "",
+"desc": "State-licensed contractor in Ione (painting). CSLB license #1018103.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dirt Wurkz",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-9923",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering). CSLB license #1019942.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Roa's Plumbing",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 479-9587",
+"web": "",
+"desc": "State-licensed contractor in Ione (plumbing). CSLB license #1021382.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Estrada J Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-3983",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1021949.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R B Electric",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 256-1025",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (electrical). CSLB license #1022464.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Thompson Scott Construction",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 256-9694",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #1025983.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B D K W Tubs",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(408) 836-1242",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1026020.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Comfort Solutions",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 340-4063",
+"web": "",
+"desc": "State-licensed contractor in Ione (heating and air conditioning). CSLB license #1026250.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Plumbing",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 223-2204",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (plumbing). CSLB license #1026511.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "L N C Excavating and Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 245-3417",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering, general building, fencing, plumbing). CSLB license #1027515.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fitzgerald Brian Thomas",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 256-5178",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #1027833.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Oneto Tree Service",
+"addr": "Drytown, CA",
+"town": "Drytown",
+"phone": "(209) 304-5623",
+"web": "",
+"desc": "State-licensed contractor in Drytown. CSLB license #1028964.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "I Love My Solar",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(877) 607-6527",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building, electrical, roofing, solar). CSLB license #1028965.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Grau Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-5490",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #1031609.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arete Roofing",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-9913",
+"web": "",
+"desc": "State-licensed contractor in Jackson (roofing). CSLB license #1032511.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hockaday Heating and Air",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 283-4456",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (heating and air conditioning). CSLB license #1032783.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "St Clair Sean Construction",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(707) 689-2848",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (general building). CSLB license #1033520.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Williams Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 418-5959",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1035145.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All Locks and Doors",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(925) 918-7568",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (lock and security equipment). CSLB license #1036880.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zeilers Custom Painting",
+"addr": "Amador City, CA",
+"town": "Amador City",
+"phone": "(916) 601-9687",
+"web": "",
+"desc": "State-licensed contractor in Amador City (painting). CSLB license #1036973.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Paradise Building",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(408) 306-4464",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #1037755.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C B Home Improvements",
+"addr": "Rocklin, CA",
+"town": "Rocklin",
+"phone": "(916) 406-3606",
+"web": "",
+"desc": "State-licensed contractor in Rocklin (general building). CSLB license #1040935.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robinson Masonry",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(916) 666-8944",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (masonry). CSLB license #1042134.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D W Builders",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 825-0883",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1042377.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wright Rich Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-9139",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1044475.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ruiz J Painting",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 217-7070",
+"web": "",
+"desc": "State-licensed contractor in Jackson (painting). CSLB license #1046340.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hall's Electric",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 257-1779",
+"web": "",
+"desc": "State-licensed contractor in Jackson (electrical). CSLB license #1047063.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rlk",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-5666",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #1049307.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Krisman Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 419-0022",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering). CSLB license #1049520.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Green Builders",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 283-8712",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #1051342.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Steele Environmental Services",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-4423",
+"web": "",
+"desc": "State-licensed contractor in Jackson. CSLB license #1057948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Victory Village Builders",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-2286",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1062667.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Quinn Fencing",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(760) 774-2701",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (fencing). CSLB license #1064230.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lopez Landscape Services",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-4372",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (landscaping). CSLB license #1064496.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S R Builder",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(415) 488-3943",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1065943.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brown Woodworks",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 247-5429",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (cabinets and millwork). CSLB license #1069675.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wenske Wiring",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(925) 640-6595",
+"web": "",
+"desc": "State-licensed contractor in Jackson (electrical). CSLB license #1070823.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Top of the Line Roofing",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-3625",
+"web": "",
+"desc": "State-licensed contractor in Jackson (roofing). CSLB license #1071323.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J Vila Builders",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(925) 586-1477",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #1072559.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Capitol Celtic Drywall",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(916) 606-3567",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (drywall). CSLB license #1074617.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Facelift Stucco Exteriors",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 496-1834",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (lathing and plastering). CSLB license #1076441.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tom Watkins Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 273-6297",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1077398.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jamen's Family Plumbing",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 399-0182",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (plumbing). CSLB license #1079955.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ferdani Electric",
+"addr": "Drytown, CA",
+"town": "Drytown",
+"phone": "(209) 304-7030",
+"web": "",
+"desc": "State-licensed contractor in Drytown (electrical). CSLB license #1082971.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Newman & Son's Electric",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 660-3600",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (electrical). CSLB license #1084495.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Tree Service",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 256-1205",
+"web": "",
+"desc": "State-licensed contractor in Ione. CSLB license #1084901.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gideon Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 790-9706",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1087193.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "N6",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 996-2073",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general engineering). CSLB license #1088724.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Painted by Mike",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(916) 494-3686",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (painting). CSLB license #1090202.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calipro Painters",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 304-5256",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (painting). CSLB license #1090341.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Carl H Towne",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(916) 508-7751",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (general building). CSLB license #1091281.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rrt Seamless Gutters",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 781-6001",
+"web": "",
+"desc": "State-licensed contractor in Volcano. CSLB license #1095907.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All Pro Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 283-9153",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #1096458.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Personal Trails",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(707) 999-1115",
+"web": "",
+"desc": "State-licensed contractor in Volcano (earthwork and paving). CSLB license #1096925.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Koertzen George H",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(206) 200-6735",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1097735.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brooks and Done Mechanical",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 742-9899",
+"web": "",
+"desc": "State-licensed contractor in Ione (heating and air conditioning). CSLB license #1097739.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J S Plumbing and Drain",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 304-9536",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (plumbing). CSLB license #1099749.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kirkpatrick Painting",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 770-0712",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (painting). CSLB license #1100597.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Edwards Jeff Flooring",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-8644",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (flooring). CSLB license #1100604.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Flores Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 684-1018",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1101683.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Barron's Flooring & Home",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-0200",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building, flooring, tile). CSLB license #1102117.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Riordan Patrick Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(530) 305-8246",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #1102169.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Maines Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 256-0430",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #1103163.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Phillips Septic Systems",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 256-3066",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (sanitation systems). CSLB license #1103659.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kell Fire Protection Services",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(916) 826-2968",
+"web": "",
+"desc": "State-licensed contractor in Jackson (fire protection). CSLB license #1103729.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K M Land Improvement",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 256-7076",
+"web": "",
+"desc": "State-licensed contractor in Volcano (earthwork and paving). CSLB license #1105485.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Spanish Creek",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 265-6545",
+"web": "",
+"desc": "State-licensed contractor in Ione (fencing). CSLB license #1108907.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Larsson T S Welding Service",
+"addr": "Orangevale, CA",
+"town": "Orangevale",
+"phone": "(279) 289-6893",
+"web": "",
+"desc": "State-licensed contractor in Orangevale (welding). CSLB license #1109028.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D Tile Source",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 790-9673",
+"web": "",
+"desc": "State-licensed contractor in Ione (tile). CSLB license #1110020.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dollman Landscape Amador Yard Maintenance",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 419-0649",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (landscaping). CSLB license #1110097.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tri Phase Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(530) 306-5912",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building, heating and air conditioning, sheet metal). CSLB license #1112321.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pumpco",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 754-1000",
+"web": "",
+"desc": "State-licensed contractor in Volcano. CSLB license #1112887.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Engineering",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(530) 721-7754",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering, electrical). CSLB license #1115434.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Serge's Plumbing",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-2157",
+"web": "",
+"desc": "State-licensed contractor in Ione (plumbing). CSLB license #1116806.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cedar Ridge Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(831) 889-8321",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #1117200.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Access Sewer",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(916) 605-8643",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (sanitation systems). CSLB license #1117639.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mozac Home Renovation & Ideas",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 598-7138",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (residential remodeling). CSLB license #1119239.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rhodes Roofing",
+"addr": "Rocklin, CA",
+"town": "Rocklin",
+"phone": "(916) 715-7295",
+"web": "",
+"desc": "State-licensed contractor in Rocklin (roofing). CSLB license #1119445.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kolstad Norm Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 735-6897",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1120591.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Consult - Design - Construct",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(408) 398-7077",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (general building, electrical). CSLB license #1121657.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West Josh Concrete",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 798-4621",
+"web": "",
+"desc": "State-licensed contractor in Ione (concrete). CSLB license #1123434.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Milovina Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-3965",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering). CSLB license #1124295.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Heartwood Electric",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(218) 390-6355",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (electrical). CSLB license #1125446.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Horn Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(831) 524-3940",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #1125554.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Tuolumne Community Action Agency",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-1485",
+"web": "",
+"desc": "State-licensed contractor in Jackson (residential remodeling). CSLB license #1126999.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amick Electric",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-6915",
+"web": "",
+"desc": "State-licensed contractor in Jackson (electrical). CSLB license #1128748.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Silver Lined Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 273-8332",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #1128991.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rocky's Landscaping",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-4097",
+"web": "",
+"desc": "State-licensed contractor in Ione (landscaping). CSLB license #1129391.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Live Action Engineering",
+"addr": "Amador City, CA",
+"town": "Amador City",
+"phone": "(209) 283-4509",
+"web": "",
+"desc": "State-licensed contractor in Amador City (general engineering). CSLB license #1129802.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lnc Septics",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 781-5327",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (sanitation systems). CSLB license #1130898.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ks Pro Remodeling",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(916) 533-1946",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (residential remodeling). CSLB license #1131625.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "White Donald",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-5488",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (plumbing). CSLB license #1131795.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nian's Construction",
+"addr": "Sacramento, CA",
+"town": "Sacramento",
+"phone": "(415) 867-9467",
+"web": "",
+"desc": "State-licensed contractor in Sacramento (general building). CSLB license #1134526.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arnulfo Almaraz",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 273-9131",
+"web": "",
+"desc": "State-licensed contractor in Jackson (concrete). CSLB license #1135860.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adkins Electric",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 614-5762",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (electrical). CSLB license #1138068.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Reuter Brothers Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 304-3390",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #1138086.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Freedom Electric",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(760) 689-5732",
+"web": "",
+"desc": "State-licensed contractor in Ione (electrical). CSLB license #1139050.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Valtierra Landscape",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 418-4749",
+"web": "",
+"desc": "State-licensed contractor in Jackson (landscaping). CSLB license #1139064.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gold Country Painting",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 273-8479",
+"web": "",
+"desc": "State-licensed contractor in Jackson (painting). CSLB license #1139224.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C B Kelley Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 256-5960",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #1139692.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amazing Air Comfort Solutions",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 283-6299",
+"web": "",
+"desc": "State-licensed contractor in Ione (heating and air conditioning). CSLB license #1142273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tdl Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 897-6989",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #1144905.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hd Remediation",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 519-2238",
+"web": "",
+"desc": "State-licensed contractor in Ione. CSLB license #1147156.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Campbell Forest",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(916) 340-4469",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (tree service). CSLB license #1147278.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Central Sierra Roofing",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 283-3571",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (roofing). CSLB license #1147491.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Blustone Pool Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 332-7800",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (swimming pools). CSLB license #1148261.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Shade Solutions",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 660-0361",
+"web": "",
+"desc": "State-licensed contractor in Pioneer. CSLB license #1155363.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Elite Engineering",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 304-2703",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering). CSLB license #1155673.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tony Scott Electric Company",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 781-5260",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (electrical). CSLB license #1155854.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Roots Tree Service and Property Maintenance",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(925) 413-0976",
+"web": "",
+"desc": "State-licensed contractor in Jackson (tree service). CSLB license #1157388.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Affordable Electrician",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(916) 280-7916",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (electrical). CSLB license #1159159.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Duncan Renovations",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 256-6241",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #1160373.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cut Above Forest Management",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 304-7507",
+"web": "",
+"desc": "State-licensed contractor in Volcano (tree service). CSLB license #1161234.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Deegan Refrigeration Company",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 268-6468",
+"web": "",
+"desc": "State-licensed contractor in Ione (refrigeration). CSLB license #1161490.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tyler Nuckton",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 496-1378",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (plumbing). CSLB license #1161572.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Burgess Paving and Excavating",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-7969",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general engineering). CSLB license #273643.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Simmons Landscape Company",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-3787",
+"web": "",
+"desc": "State-licensed contractor in Jackson (landscaping). CSLB license #282694.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Andrae Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 223-2906",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #284033.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bunfill William a",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-3501",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (parking and highway improvement, painting). CSLB license #293301.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J T L &",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-1245",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building, electrical, plumbing, manufactured housing). CSLB license #294856.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jardine Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-1514",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #318184.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fredrick Mark Pump & Supply",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-3731",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering, water conditioning, well drilling). CSLB license #333800.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anderson Dennis B Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-0023",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building, electrical). CSLB license #347681.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Carter's Quality Roofing",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 267-0345",
+"web": "",
+"desc": "State-licensed contractor in Jackson (roofing). CSLB license #348182.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Waters Backhoe & Dozer Service",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 245-6682",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering, well drilling). CSLB license #357897.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Birge Millwork",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5425",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building, cabinets and millwork). CSLB license #357979.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vinciguerra Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 223-3610",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering, general building, traffic control). CSLB license #358838.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Campbell Terry Lee Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-5575",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #365021.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rlk Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 217-7635",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #370943.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Special T Builders",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 607-1212",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #378519.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hansch Paul Landscaping",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 296-4071",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (landscaping). CSLB license #382992.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stark Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-2884",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #387249.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stonemill Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-5395",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building, glazing). CSLB license #387351.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fischer Construction & Masonry",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-0358",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building, masonry). CSLB license #388409.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kreth",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-2446",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering). CSLB license #390344.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Christian Builders",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-8490",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general engineering, general building). CSLB license #407186.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Watson Wayne",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-4983",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #427254.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Central Sierra Electric Company",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-3363",
+"web": "",
+"desc": "State-licensed contractor in Jackson (low voltage systems, electrical). CSLB license #434207.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Light Air and Space Construction Company",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(408) 640-2899",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering, general building, well drilling). CSLB license #445403.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Donovan Hardwood Floor",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(415) 518-8032",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (flooring). CSLB license #448157.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hawkins Const",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-3364",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #456086.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bramell Paul L Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 304-1333",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #462942.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Emerson Melvin R Jr",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 765-0461",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering, general building). CSLB license #473466.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K C P Kevin Copley Painting",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(408) 679-2869",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (painting). CSLB license #473523.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jakobsen O K Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-4648",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #477487.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Yager Lewis C",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4135",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering). CSLB license #477578.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Volcano Vision",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-7502",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (low voltage systems). CSLB license #484678.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gonsalves John K General Contractor",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-5187",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #486802.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bunfill Dave Blacktop Service",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(888) 926-6197",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (parking and highway improvement, painting). CSLB license #495861.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Humphries Don Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 245-6845",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building, plumbing). CSLB license #498943.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lighthouse Electric",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(360) 565-6936",
+"web": "",
+"desc": "State-licensed contractor in Ione (electrical). CSLB license #499511.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Mechanical",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 245-3850",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering, pipeline, plumbing, sanitation systems). CSLB license #501343.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Harris Dave Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 770-4920",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #508799.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pinnacle Painting",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 217-6322",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (painting). CSLB license #510234.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rich's Carpets",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-9739",
+"web": "",
+"desc": "State-licensed contractor in Ione (flooring). CSLB license #517757.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D D C Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 267-0345",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #519365.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kelley Jeffery S Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-3434",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #520714.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wagner Custom Closets",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5073",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building, cabinets and millwork). CSLB license #521179.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Builders",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 223-0778",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #521699.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Woodworx",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 768-3741",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #528018.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Apex Home Builders",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 806-3027",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #529605.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Quality Tile",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 256-5626",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (tile). CSLB license #533656.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Upchurch Electric",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-2343",
+"web": "",
+"desc": "State-licensed contractor in Ione (electrical). CSLB license #534777.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Marhefka Electric",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-1586",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (electrical). CSLB license #534948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Accents in Tile and Stone",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(925) 998-5017",
+"web": "",
+"desc": "State-licensed contractor in Jackson (tile). CSLB license #535400.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wood Wizard",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-2301",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (cabinets and millwork). CSLB license #546999.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Norman General Building Contractor",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-0177",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #548273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Van de Hei Mike",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-4241",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general engineering). CSLB license #550039.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Village Builders",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 419-0254",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #556265.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "L B Construction",
+"addr": "Amador City, CA",
+"town": "Amador City",
+"phone": "(916) 837-3188",
+"web": "",
+"desc": "State-licensed contractor in Amador City (general building). CSLB license #559689.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ilich Randy",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 245-3295",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #562273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Builders",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 610-6448",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building, electrical). CSLB license #562643.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cwf Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-6188",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #562928.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stewart David Development & Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 649-8984",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #563118.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R P Radmilovic Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 777-9209",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #567898.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kas Landscape Services",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 296-5468",
+"web": "",
+"desc": "State-licensed contractor in Volcano (landscaping). CSLB license #569657.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cowan Rob Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 245-4509",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering). CSLB license #577122.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Door Craft",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4221",
+"web": "",
+"desc": "State-licensed contractor in Ione. CSLB license #580906.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Right Angle Renovation",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 283-3326",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #585155.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mountain Air",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-7497",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (heating and air conditioning). CSLB license #586716.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schafer Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-3645",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering, general building). CSLB license #593535.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Advanced Electric",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 256-1999",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (electrical). CSLB license #593880.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Finesse Floor Covering",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-5950",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (flooring). CSLB license #601440.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hoyt Brian Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 217-7155",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #604387.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Estey Development",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 680-4840",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering, general building). CSLB license #604781.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Machado Plumbing",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 743-8869",
+"web": "",
+"desc": "State-licensed contractor in Jackson (plumbing). CSLB license #607115.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tjpatla Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 608-3822",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #609757.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J C Construction Company",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(916) 591-8960",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #611252.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Elliott Gerald Robert",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-4285",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #615905.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shenandoah Nursery & Landscaping",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 607-3025",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (landscaping). CSLB license #619274.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dal Porto Excavating",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 531-5345",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering). CSLB license #628143.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Whatford Construction",
+"addr": "Kirkwood, CA",
+"town": "Kirkwood",
+"phone": "(209) 258-8800",
+"web": "",
+"desc": "State-licensed contractor in Kirkwood (general building). CSLB license #633745.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adams Tim General Contractor",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 481-8242",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #640261.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Foothill Fire Extinguisher Service",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-6600",
+"web": "",
+"desc": "State-licensed contractor in Ione (fire protection). CSLB license #644805.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Oneto Electric",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 482-8929",
+"web": "",
+"desc": "State-licensed contractor in Jackson (electrical). CSLB license #647399.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J G V Construction Company",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 601-6876",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #647548.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lpgasco",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-1813",
+"web": "",
+"desc": "State-licensed contractor in Jackson (plumbing). CSLB license #650386.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ulm James Richard",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4816",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering, electrical, refrigeration). CSLB license #652051.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jolson Welding",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(530) 633-2933",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (welding). CSLB license #653531.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lyons William a",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-1129",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #654628.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foothill Plumbing & Design",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 781-5189",
+"web": "",
+"desc": "State-licensed contractor in Ione (plumbing). CSLB license #677367.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bryan Enterprises",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(408) 234-4229",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #680238.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J & M Painting",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-4355",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building, painting). CSLB license #680953.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Josse Jim Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 295-4000",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #683470.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "First Choice Tile and Marble",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 596-2557",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (tile). CSLB license #683779.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Roof Roofing",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(408) 655-5843",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (roofing). CSLB license #687568.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Crystal Clean",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 662-0278",
+"web": "",
+"desc": "State-licensed contractor in Jackson (plumbing). CSLB license #691716.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 765-9762",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #694514.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Guadagnolo M",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4002",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering). CSLB license #701154.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rio Vista Electric",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 482-2159",
+"web": "",
+"desc": "State-licensed contractor in Jackson (electrical). CSLB license #704358.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Binns Tom Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 212-1060",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #704403.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Neuner Gary Walter",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(510) 719-8969",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #704617.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Al's Building Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 296-7890",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building, manufactured housing). CSLB license #705795.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Misuraca Pete",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-2541",
+"web": "",
+"desc": "State-licensed contractor in Ione (electrical). CSLB license #707661.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ar Technologies",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 418-5736",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building, concrete). CSLB license #709662.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Heissenbuttel Bill Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-4580",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building, drywall). CSLB license #710036.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Eachron Josh Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 327-0534",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building, glazing). CSLB license #710399.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tremaine's Pump Service",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-0843",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove. CSLB license #710467.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vargas Steven Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-0455",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building, electrical, roofing). CSLB license #711716.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Armstrong Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5474",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #712498.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alpine Air Conditioning and Heating",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-6484",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (heating and air conditioning). CSLB license #714582.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R a S Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(916) 871-3513",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #717931.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sport Hill Trucking",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 482-2216",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #719419.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Johnston Mark C",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 825-4450",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (plumbing). CSLB license #724571.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Van Ness Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4649",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building, roofing). CSLB license #728071.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Electric",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 770-3472",
+"web": "",
+"desc": "State-licensed contractor in Volcano (electrical). CSLB license #731226.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All Sierra Roof Company",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 768-9496",
+"web": "",
+"desc": "State-licensed contractor in Jackson (roofing). CSLB license #732300.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A - Zap Electric",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4966",
+"web": "",
+"desc": "State-licensed contractor in Ione (electrical). CSLB license #732534.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lutz Fredrick",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(510) 504-6984",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #733569.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jones B C Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 327-9952",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #736455.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Emerson Associates",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-2814",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering, general building). CSLB license #736684.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Oneto Thomas a Jr",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 765-6392",
+"web": "",
+"desc": "State-licensed contractor in Jackson (welding). CSLB license #737868.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Griffin Company the",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-1999",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #738985.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fowlers Quality Roofing",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-6502",
+"web": "",
+"desc": "State-licensed contractor in Ione (insulation, roofing). CSLB license #740226.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pacific Drywall",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 296-4867",
+"web": "",
+"desc": "State-licensed contractor in Jackson (drywall). CSLB license #740710.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ford K R Construction",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(530) 416-1405",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #741443.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Duff",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 698-2227",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering, traffic control). CSLB license #742203.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "3 D Plumbing",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-4911",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (plumbing). CSLB license #747474.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Funtanellas & Santos",
+"addr": "Kirkwood, CA",
+"town": "Kirkwood",
+"phone": "(707) 333-7883",
+"web": "",
+"desc": "State-licensed contractor in Kirkwood (flooring). CSLB license #748438.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lodi Painting",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 366-4023",
+"web": "",
+"desc": "State-licensed contractor in Ione (painting). CSLB license #748701.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bunte Brett Steven",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-7951",
+"web": "",
+"desc": "State-licensed contractor in Jackson (painting). CSLB license #751513.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robinson Gary Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 257-1899",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #751628.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sterling Gardens",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(650) 703-3831",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (landscaping). CSLB license #751832.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Williams Jeff - General Contractor",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(831) 818-8659",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #752221.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Minarcin Construction Company",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 418-5314",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #757594.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Elben's Painting Service",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 770-6329",
+"web": "",
+"desc": "State-licensed contractor in Jackson (painting). CSLB license #759336.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Air King",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-2807",
+"web": "",
+"desc": "State-licensed contractor in Ione (heating and air conditioning). CSLB license #760936.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Asphalt Sealcoat Service",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 223-2906",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (parking and highway improvement). CSLB license #762373.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Reis Chris Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-1259",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #763908.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Coey Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 283-3898",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #766502.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pechette Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-6005",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #767016.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Howe S R Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(805) 722-4205",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #768174.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M C P Painters",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(916) 798-9577",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (painting). CSLB license #770244.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lgm Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-3583",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering, general building, solar). CSLB license #773026.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gibi Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 419-0721",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #774760.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Morgan R.d. Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-0735",
+"web": "",
+"desc": "State-licensed contractor in Ione (general engineering). CSLB license #775301.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K & M Plumbing",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(775) 901-8016",
+"web": "",
+"desc": "State-licensed contractor in Volcano (plumbing). CSLB license #775312.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Loggin Logan Tree Service",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-8733",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove. CSLB license #776465.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cazadd Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 217-4252",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #777938.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Konieczka Michael Steven",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 418-8581",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general engineering, general building, concrete). CSLB license #779424.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Budd Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 207-8182",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #780779.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rodman Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 419-0670",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #781163.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Whaling Const",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-2674",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #782951.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Excel Electric",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 257-1840",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building, electrical). CSLB license #791536.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bender's Joe Counter Design",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-6281",
+"web": "",
+"desc": "State-licensed contractor in Jackson (framing and carpentry, cabinets and millwork). CSLB license #795841.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Canyon Country Woodworks",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(916) 257-0463",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (framing and carpentry, cabinets and millwork). CSLB license #795994.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S T H Finish Carpentry",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(916) 837-9793",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (framing and carpentry, cabinets and millwork). CSLB license #796479.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Double Eagle Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 245-6691",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #797449.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Clinton Alan J Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 418-8536",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #797542.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jones Eric T",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(916) 803-7399",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #800441.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A R J Painting",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 295-6707",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (painting). CSLB license #800959.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Diamond View Painting",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 296-4097",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (painting). CSLB license #802219.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lewis Plumbing",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-3884",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building, plumbing). CSLB license #804045.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Perez Robert",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 327-5822",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #804818.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Williams Excavating and Trucking",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-3585",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #806504.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Knight D Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-2022",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #806556.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mr Handyman",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 660-9020",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building, painting, solar). CSLB license #807495.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B H C",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 717-4504",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #809263.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lazar Construction & Builders",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-6627",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #810266.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Earth Shaping Landscapes",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 245-3482",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (landscaping). CSLB license #811291.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Fence Company",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-4577",
+"web": "",
+"desc": "State-licensed contractor in Jackson (fencing). CSLB license #811509.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Keels Richard Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(831) 246-0007",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #811757.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Special Things Sheetmetal",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(408) 421-4258",
+"web": "",
+"desc": "State-licensed contractor in Jackson (sheet metal). CSLB license #814992.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moller Ken Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5575",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #815110.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C J Bradleys Electric",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-5611",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (electrical). CSLB license #818893.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dymond Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 327-6598",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #819005.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Meneely Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-8061",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #823155.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Armstrong & Son Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-1851",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #823209.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K K Enterprise",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 419-0971",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general engineering). CSLB license #824191.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Gee Daniel J",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 295-4588",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #824651.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C J S Buildings",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-1777",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #828305.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mother Lode Builders",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-1064",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #828598.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Real Environmental Products",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 296-7900",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #829246.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brotherton David",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 296-7736",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #830800.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Absolute Mechanical",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-2402",
+"web": "",
+"desc": "State-licensed contractor in Jackson (heating and air conditioning). CSLB license #830920.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dr Tile",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(408) 828-3594",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (tile). CSLB license #831953.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wenke Russ Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(408) 206-3928",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #832496.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garloff Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 256-2153",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #835577.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jennings Construction",
+"addr": "Amador City, CA",
+"town": "Amador City",
+"phone": "(209) 267-1221",
+"web": "",
+"desc": "State-licensed contractor in Amador City (general building). CSLB license #836238.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miguel's Landscaping",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-5694",
+"web": "",
+"desc": "State-licensed contractor in Jackson (landscaping). CSLB license #836575.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "McCurdy Floorcovering",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 332-7395",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (flooring). CSLB license #841926.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R J G",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-6766",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (electrical). CSLB license #848252.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Encino Landscaping",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(408) 690-1643",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (landscaping). CSLB license #853454.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lyman Corporation",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 351-0904",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building, electrical). CSLB license #853476.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sweet Pea Septic",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5010",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (sanitation systems). CSLB license #856949.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R J F General Enginnering Contractor",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 401-8995",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #857229.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fresh Coat",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 660-9020",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building, painting, solar). CSLB license #859046.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Randolph Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 403-1318",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #861684.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shenandoah Excavating",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(916) 956-0641",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (general engineering). CSLB license #864912.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stephens Electric",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 770-1342",
+"web": "",
+"desc": "State-licensed contractor in Jackson (electrical). CSLB license #865208.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nor - Cal Glass",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 588-9993",
+"web": "",
+"desc": "State-licensed contractor in Ione (glazing). CSLB license #868066.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S C Electric",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 256-2545",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (electrical). CSLB license #868174.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Campbell Construction General Engineering",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5998",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering). CSLB license #869042.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pearson's Tree Service",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-3588",
+"web": "",
+"desc": "State-licensed contractor in Pioneer. CSLB license #871104.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Valley Fire Protection",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4464",
+"web": "",
+"desc": "State-licensed contractor in Ione (fire protection). CSLB license #873662.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Aloha Septic & Excavation",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 768-0368",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general engineering, well drilling). CSLB license #873776.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Santinelli David & Associates Well Drilling",
+"addr": "Amador City, CA",
+"town": "Amador City",
+"phone": "(209) 768-0327",
+"web": "",
+"desc": "State-licensed contractor in Amador City (general engineering, well drilling). CSLB license #873781.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Agustin Custom Cabinetry",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-1701",
+"web": "",
+"desc": "State-licensed contractor in Jackson (cabinets and millwork). CSLB license #877467.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mattathais Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 331-3394",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #878647.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Caruso Pacific Construction",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(209) 296-2277",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (general building). CSLB license #879132.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Taylor Landscaping",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-7100",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (landscaping). CSLB license #879167.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stacey Steven",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 419-1876",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (electrical). CSLB license #881546.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Campoy General Contracting",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 304-7083",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #883379.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jay Maki Construction",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(916) 947-8591",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building). CSLB license #883752.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gold Country Glass",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 418-9016",
+"web": "",
+"desc": "State-licensed contractor in Jackson (glazing). CSLB license #884554.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vinciguerra Casey Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 304-5319",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering). CSLB license #885613.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mann's Heating and Air Con",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 256-5111",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (heating and air conditioning). CSLB license #885785.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J Katsma Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 418-8785",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #888798.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gutter Guy the",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 419-2788",
+"web": "",
+"desc": "State-licensed contractor in Ione (sheet metal). CSLB license #889252.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sipes David Michael",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 939-9501",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #891152.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hobbs Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 217-7931",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #891559.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brown's Home Remodeling",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 257-1258",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building, flooring, tile). CSLB license #892227.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Premier Concrete",
+"addr": "Granite Bay, CA",
+"town": "Granite Bay",
+"phone": "(916) 435-8298",
+"web": "",
+"desc": "State-licensed contractor in Granite Bay (concrete). CSLB license #893547.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M B Quality Painting",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 256-5200",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (painting). CSLB license #894034.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dutton Randy Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-4535",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #894127.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J L Builders",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-3323",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #894703.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D Fence Man",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4520",
+"web": "",
+"desc": "State-licensed contractor in Ione (fencing). CSLB license #895025.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hall Construction",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 304-3432",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (general building). CSLB license #895066.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fidel Electric",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(925) 584-7293",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (electrical). CSLB license #895636.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moser David D",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 257-7608",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #898654.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Creach Construction Co",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-1709",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building, landscaping). CSLB license #898826.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Glass Doctor of the Gold Country",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-3101",
+"web": "",
+"desc": "State-licensed contractor in Jackson (glazing). CSLB license #898911.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "7 Bar 7 Fence",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(916) 479-6371",
+"web": "",
+"desc": "State-licensed contractor in Jackson (fencing). CSLB license #899305.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dwell Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(916) 730-3319",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #899630.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Blue Valley Remodeling",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 508-7711",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building, flooring). CSLB license #899796.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "W R P Plumbing",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 781-5849",
+"web": "",
+"desc": "State-licensed contractor in Ione (plumbing). CSLB license #902485.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A C Sealant",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-4531",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (parking and highway improvement). CSLB license #904239.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vukovich Lana",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 770-0111",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #905787.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Denneys Heating",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(831) 601-8762",
+"web": "",
+"desc": "State-licensed contractor in Jackson (heating and air conditioning). CSLB license #905967.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Omaleki Paul Construction",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(650) 678-1058",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building). CSLB license #908343.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All County Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 256-6679",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #909643.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bailey Construction Company",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 256-6510",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general engineering, general building). CSLB license #910263.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S D K Electric",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(408) 691-7922",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (electrical). CSLB license #913930.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Montgomery Back Hoe Service",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 332-7645",
+"web": "",
+"desc": "State-licensed contractor in Ione (earthwork and paving). CSLB license #914849.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Get Er Done Electric",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 419-2262",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (electrical). CSLB license #915014.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Franzi Demolition & Deconstruction",
+"addr": "Fiddletown, CA",
+"town": "Fiddletown",
+"phone": "(415) 388-4500",
+"web": "",
+"desc": "State-licensed contractor in Fiddletown (demolition). CSLB license #918269.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Palmer Excavating",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 663-7349",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering). CSLB license #923530.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jaw Heating & Air",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 223-1152",
+"web": "",
+"desc": "State-licensed contractor in Jackson (heating and air conditioning). CSLB license #929547.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Top Shelf Woodwork",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 417-9082",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (cabinets and millwork). CSLB license #929675.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Griff's Electric",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 327-2901",
+"web": "",
+"desc": "State-licensed contractor in Ione (electrical). CSLB license #930455.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rasmussen Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 614-9339",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #931415.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All American Welding",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-6208",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (welding). CSLB license #934462.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Any & All Builders",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 223-2224",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #937199.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Powell Tom Painting",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 304-8186",
+"web": "",
+"desc": "State-licensed contractor in Ione (painting). CSLB license #937513.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "G M Construction and Project Management",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 660-9020",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building, painting). CSLB license #937723.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Evans Shane",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(530) 919-5595",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #939532.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Trublue",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 660-9020",
+"web": "",
+"desc": "State-licensed contractor in Volcano (general building, solar). CSLB license #941226.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Parkey Christopher L",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 223-2255",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (ornamental metal). CSLB license #945481.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A & M Cooling and Heating",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 256-9115",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (heating and air conditioning, sheet metal). CSLB license #945587.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Four Acres Landscaping",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 418-8428",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (landscaping). CSLB license #947900.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Premier Floor & Tile",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 304-7720",
+"web": "",
+"desc": "State-licensed contractor in Jackson (flooring, tile). CSLB license #948386.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rubini Tree Service",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 223-2056",
+"web": "",
+"desc": "State-licensed contractor in Volcano. CSLB license #948917.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Visser Electric",
+"addr": "Volcano, CA",
+"town": "Volcano",
+"phone": "(209) 256-2140",
+"web": "",
+"desc": "State-licensed contractor in Volcano (electrical). CSLB license #951963.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Scottys Painting",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-5062",
+"web": "",
+"desc": "State-licensed contractor in Jackson (painting). CSLB license #952628.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Enochs Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 419-1902",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #952672.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Outdoor Escapes",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 969-2172",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (landscaping). CSLB license #956962.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ritson Roofing",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 304-2040",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (roofing). CSLB license #957479.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T K Construction",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(209) 598-2208",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (general building). CSLB license #958682.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Reilly Protective Coatings",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 217-6082",
+"web": "",
+"desc": "State-licensed contractor in Ione (parking and highway improvement). CSLB license #960773.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pier & Son Painting",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 274-4474",
+"web": "",
+"desc": "State-licensed contractor in Ione (painting). CSLB license #961271.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Four Seasons",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-3409",
+"web": "",
+"desc": "State-licensed contractor in Jackson (landscaping). CSLB license #964839.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Advanced Hardscapes Concrete",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 802-2333",
+"web": "",
+"desc": "State-licensed contractor in Ione (concrete). CSLB license #965642.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Christman Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 418-5550",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #967103.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Allcom Telecom",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 990-4456",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (low voltage systems). CSLB license #967943.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Flores Landscape",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 418-5416",
+"web": "",
+"desc": "State-licensed contractor in Jackson (landscaping). CSLB license #968208.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tanner & Sons Masonry",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(530) 719-1200",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (masonry). CSLB license #968801.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Koko Roofing",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 223-0990",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (roofing). CSLB license #969093.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Just Repairs Pools",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 396-2277",
+"web": "",
+"desc": "State-licensed contractor in Ione. CSLB license #970206.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Little Electric",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 418-5639",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (electrical). CSLB license #972718.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Industrial Power Solutions",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-5456",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering, general building, electrical). CSLB license #975231.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ide Painting Company",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 532-1921",
+"web": "",
+"desc": "State-licensed contractor in Ione (painting). CSLB license #975287.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J & J Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 535-7777",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general building). CSLB license #975418.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mining Construction",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(209) 267-5672",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (general engineering). CSLB license #976443.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E J F Contract",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(408) 426-0662",
+"web": "",
+"desc": "State-licensed contractor in Ione (flooring). CSLB license #977190.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dsv",
+"addr": "Plymouth, CA",
+"town": "Plymouth",
+"phone": "(916) 302-7070",
+"web": "",
+"desc": "State-licensed contractor in Plymouth (demolition). CSLB license #978726.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hansen Cabinets",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(209) 295-5777",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (cabinets and millwork). CSLB license #982765.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rocking G Builders",
+"addr": "Amador City, CA",
+"town": "Amador City",
+"phone": "(209) 304-9449",
+"web": "",
+"desc": "State-licensed contractor in Amador City (general building). CSLB license #983601.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Romayor Renovations",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 296-7419",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (residential remodeling). CSLB license #983915.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hines Michael Painting",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 256-4587",
+"web": "",
+"desc": "State-licensed contractor in Ione (painting). CSLB license #984519.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S C Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 337-6728",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #988385.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Unique Partitions",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(916) 870-4328",
+"web": "",
+"desc": "State-licensed contractor in Ione (drywall). CSLB license #990655.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Donatelli's Pole Setting",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 256-5456",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general engineering, general building, electrical). CSLB license #992670.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B R S Construction",
+"addr": "Ione, CA",
+"town": "Ione",
+"phone": "(209) 257-9960",
+"web": "",
+"desc": "State-licensed contractor in Ione (general building). CSLB license #993011.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Grady Landscapes",
+"addr": "Sutter Creek, CA",
+"town": "Sutter Creek",
+"phone": "(530) 350-5129",
+"web": "",
+"desc": "State-licensed contractor in Sutter Creek (landscaping). CSLB license #994156.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foy R L",
+"addr": "Jackson, CA",
+"town": "Jackson",
+"phone": "(209) 329-6554",
+"web": "",
+"desc": "State-licensed contractor in Jackson (general building, electrical, solar). CSLB license #994306.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jason Cornell Drywall",
+"addr": "Pine Grove, CA",
+"town": "Pine Grove",
+"phone": "(209) 419-0515",
+"web": "",
+"desc": "State-licensed contractor in Pine Grove (drywall). CSLB license #995317.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Custom Construction",
+"addr": "Pioneer, CA",
+"town": "Pioneer",
+"phone": "(661) 706-5556",
+"web": "",
+"desc": "State-licensed contractor in Pioneer (general building). CSLB license #996231.",
+"cats": [
+"gcd:home"
+]
+}
+]

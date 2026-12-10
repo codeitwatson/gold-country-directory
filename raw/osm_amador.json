@@ -1,0 +1,4370 @@
+[
+{
+"name": "Claypipers Theatre",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4410213,
+"lon": -120.8549373
+},
+{
+"name": "Sutter Creek Theatre",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.39318,
+"lon": -120.8028162
+},
+{
+"name": "Amador County Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://amadorcountyhistoricalsociety.org/index.php/amador-county-museum",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3507668,
+"lon": -120.7731154
+},
+{
+"name": "Shenandoah Valley Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.5449069,
+"lon": -120.7760453
+},
+{
+"name": "Shot Rock Vista Point",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.6247431,
+"lon": -120.1953845
+},
+{
+"name": "Back Roads Coffee House",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon, Tue, Fri 9:01am-3pm; Sat, Sun 8am-3pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.394017,
+"lon": -120.8031052
+},
+{
+"name": "Walmart Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.walmart.com/store/2054-jackson-ca/pharmacy",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3580137,
+"lon": -120.805848
+},
+{
+"name": "Subway",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3434547,
+"lon": -120.7695435
+},
+{
+"name": "Sutter Gold Mine",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4100271,
+"lon": -120.8122599
+},
+{
+"name": "Pizza Factory",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.352628,
+"lon": -120.9331867
+},
+{
+"name": "Shell",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.466182,
+"lon": -120.8546734
+},
+{
+"name": "Community Thrift Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.360663,
+"lon": -120.8202553
+},
+{
+"name": "Bakery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.359216,
+"lon": -120.8214408
+},
+{
+"name": "Buena Vista Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.2937175,
+"lon": -120.9124482
+},
+{
+"name": "Ione Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3529028,
+"lon": -120.935356
+},
+{
+"name": "One Stop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3526631,
+"lon": -120.9360392
+},
+{
+"name": "Caddy's Bar and Grill",
+"addr": "1000 Castle Oaks Drive, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "https://castleoaksgolf.com/restaurant.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3615011,
+"lon": -120.9517676
+},
+{
+"name": "Indian Grinding Rock Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4218967,
+"lon": -120.6433833
+},
+{
+"name": "Shriner Lake Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.5351889,
+"lon": -120.1604684
+},
+{
+"name": "Cook's Station",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.5265239,
+"lon": -120.4334119
+},
+{
+"name": "Bert Lund Memorial Overlook",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.5651783,
+"lon": -120.2661729
+},
+{
+"name": "76",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.4520787,
+"lon": -120.5280386
+},
+{
+"name": "Chew Kee Store",
+"addr": "Fiddletown Road, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "",
+"web": "https://www.fiddletown.info/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.5046712,
+"lon": -120.760097
+},
+{
+"name": "Union Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.4430215,
+"lon": -120.630805
+},
+{
+"name": "Union Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4430946,
+"lon": -120.6307549
+},
+{
+"name": "South Shore Campground",
+"addr": "",
+"town": "",
+"phone": "(877) 444-6777",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78519",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.5336742,
+"lon": -120.243802
+},
+{
+"name": "Pokerville Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4719985,
+"lon": -120.8508113
+},
+{
+"name": "Grocery Outlet",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3470571,
+"lon": -120.7757321
+},
+{
+"name": "Taste",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4810062,
+"lon": -120.848002
+},
+{
+"name": "Ace Hardware",
+"addr": "347 Preston Avenue, Ione, CA 95640",
+"town": "Ione",
+"phone": "(209) 274-2101",
+"web": "",
+"hours": "Mon-Sat 8am-6pm; Sun 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3534563,
+"lon": -120.9367973
+},
+{
+"name": "Plymouth Trading Post",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.481438,
+"lon": -120.8452279
+},
+{
+"name": "Ione Chinese Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3530384,
+"lon": -120.9363939
+},
+{
+"name": "Bear River Group Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78520",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.5344152,
+"lon": -120.2298757
+},
+{
+"name": "Mokelumne Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78531",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4780585,
+"lon": -120.270798
+},
+{
+"name": "White Azalea Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78532",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4855181,
+"lon": -120.262027
+},
+{
+"name": "Ione Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3525639,
+"lon": -120.9349055
+},
+{
+"name": "American River Bank",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3527258,
+"lon": -120.9342526
+},
+{
+"name": "Clark's Corner",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3525301,
+"lon": -120.93347
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3537424,
+"lon": -120.9359378
+},
+{
+"name": "Shell",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3545896,
+"lon": -120.9356834
+},
+{
+"name": "Subway",
+"addr": "321 Preston Avenue, Ione, CA 95640",
+"town": "Ione",
+"phone": "(209) 274-0555",
+"web": "https://restaurants.subway.com/united-states/ca/ione/321-preston-avenue",
+"hours": "8am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3529668,
+"lon": -120.9363075
+},
+{
+"name": "Laundromat",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3528765,
+"lon": -120.9362451
+},
+{
+"name": "Fran and Kathleen's Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3542733,
+"lon": -120.9352512
+},
+{
+"name": "Two Sentinels Girl Scout Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.70464,
+"lon": -120.0835737
+},
+{
+"name": "The Old Schoolhouse, Drytown",
+"addr": "New Chicago Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4397464,
+"lon": -120.8518992
+},
+{
+"name": "Historic Joseph H. Thomas House",
+"addr": "14441 Church Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4196872,
+"lon": -120.8253564
+},
+{
+"name": "Amador 360 Winery",
+"addr": "18950 State Highway 49",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4794375,
+"lon": -120.8466892
+},
+{
+"name": "Helwig Winery",
+"addr": "11555 Shenandoah Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.5310762,
+"lon": -120.8117808
+},
+{
+"name": "Fig Barn",
+"addr": "9506 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4813813,
+"lon": -120.846013
+},
+{
+"name": "Vino Noceto",
+"addr": "11011 Shenandoah Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5217237,
+"lon": -120.8203549
+},
+{
+"name": "Rombauer Vineyards Winery",
+"addr": "12225 Steiner Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5410954,
+"lon": -120.796023
+},
+{
+"name": "Coopers Vineyard",
+"addr": "23165 Shenandoah School Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.511729,
+"lon": -120.8088511
+},
+{
+"name": "24 Bridge Wines",
+"addr": "17585 CA 49",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4637717,
+"lon": -120.857111
+},
+{
+"name": "Sobon Estate Winery",
+"addr": "14430 Shenandoah Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5323697,
+"lon": -120.7550553
+},
+{
+"name": "Borjón Winery",
+"addr": "11270 Shenandoah Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.5268266,
+"lon": -120.8131267
+},
+{
+"name": "Wine Tree Farm",
+"addr": "13941 State Highway 49",
+"town": "",
+"phone": "(209) 787-5694",
+"web": "https://winetreefarm.com/",
+"hours": "Fri-Sun 11am-5pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.419846,
+"lon": -120.8415712
+},
+{
+"name": "Break Even Beermakers",
+"addr": "14141 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.4183678,
+"lon": -120.824339
+},
+{
+"name": "Impound Dam Overlook",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3624696,
+"lon": -120.7734641
+},
+{
+"name": "Ace Hardware",
+"addr": "17705 State Highway 49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "(209) 245-4911",
+"web": "",
+"hours": "Mon-Sat 8am-5pm; Sun 9am-4:30pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.465827,
+"lon": -120.8563011
+},
+{
+"name": "Rosebud's Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3485908,
+"lon": -120.7736043
+},
+{
+"name": "Brickhouse Brews",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3494491,
+"lon": -120.7743607
+},
+{
+"name": "Main Event Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.3489821,
+"lon": -120.7743392
+},
+{
+"name": "D'Agostini & Associates, Inc Real Estate",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.homesandvines.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.4729568,
+"lon": -120.8506978
+},
+{
+"name": "Ione Bank of Miwok Indians",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4727468,
+"lon": -120.8508024
+},
+{
+"name": "Local",
+"addr": "9339 Main Street, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "https://amadorlcoal.org",
+"hours": "Fri-Sun 12pm-6pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4810186,
+"lon": -120.8491943
+},
+{
+"name": "Mace Meadows Mountain Grille",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4552504,
+"lon": -120.5325047
+},
+{
+"name": "Pearl’s",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "http://pearlson88.com",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4916342,
+"lon": -120.5127949
+},
+{
+"name": "Sobon Estate Museum",
+"addr": "14430 Shenandoah Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.5324064,
+"lon": -120.7555111
+},
+{
+"name": "Gold Dust Pizza",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.392897,
+"lon": -120.8019102
+},
+{
+"name": "The Sutter Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3929574,
+"lon": -120.8030395
+},
+{
+"name": "The Cellar Bar & Lounge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.3930751,
+"lon": -120.8030699
+},
+{
+"name": "Sutter Creek Ice Cream Emporium",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3928298,
+"lon": -120.8030217
+},
+{
+"name": "The Sutter Saloon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.393005,
+"lon": -120.8030556
+},
+{
+"name": "Kintaro Ramen",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3926517,
+"lon": -120.8030019
+},
+{
+"name": "Cavana's Pub and Grub",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3929924,
+"lon": -120.8027803
+},
+{
+"name": "Element",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.394908,
+"lon": -120.8037841
+},
+{
+"name": "Plymouth Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.4808359,
+"lon": -120.8487356
+},
+{
+"name": "Amador Vintage Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4811229,
+"lon": -120.8483781
+},
+{
+"name": "Gold Country Lanes",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3763622,
+"lon": -120.8069668
+},
+{
+"name": "Foothill  Guns and Ammo",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3556548,
+"lon": -120.7809417
+},
+{
+"name": "Pardoes Point Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78518",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.5361131,
+"lon": -120.2381851
+},
+{
+"name": "Sugar Pine Point Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78517",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.5466636,
+"lon": -120.240872
+},
+{
+"name": "Seekers Insurance Center, LLC.",
+"addr": "500 South Avenue, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-9100",
+"web": "https://seekersinsurance.com/",
+"hours": "Mon-Fri 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3444117,
+"lon": -120.768439
+},
+{
+"name": "Little Caesars",
+"addr": "11248 Old Mill Lane, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://littlecaesars.com/en-us/store/11447/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3709945,
+"lon": -120.7994672
+},
+{
+"name": "Starbucks",
+"addr": "11248 Old Mill Lane, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-0289",
+"web": "https://www.starbucks.com/store-locator/store/8157/trade-center-dr-hwy-49-ma-11248-old-mill-lane-suite-40-jackson-ca-956429364-",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3711786,
+"lon": -120.7996095
+},
+{
+"name": "Verizon",
+"addr": "11248 Old Mill Lane, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3711108,
+"lon": -120.7995571
+},
+{
+"name": "Anytime Fitness",
+"addr": "11310 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-3636",
+"web": "https://www.anytimefitness.com/gyms/956/jackson-ca-95642/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3714643,
+"lon": -120.7999533
+},
+{
+"name": "Vallarta Grill",
+"addr": "11310 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3712898,
+"lon": -120.8000605
+},
+{
+"name": "Placer Title",
+"addr": "11321 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3716419,
+"lon": -120.8017741
+},
+{
+"name": "NAPA Auto Parts",
+"addr": "460 CA 49, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3796661,
+"lon": -120.8023704
+},
+{
+"name": "South Main Veterinary Hospital",
+"addr": "6 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.3915954,
+"lon": -120.8023861
+},
+{
+"name": "Plymouth Trading Post",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4815337,
+"lon": -120.8453334
+},
+{
+"name": "El Dorado Savings Bank",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4812,
+"lon": -120.8447514
+},
+{
+"name": "Dobra Zemlja Winery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5425477,
+"lon": -120.7840141
+},
+{
+"name": "Imperial Hotel Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4192934,
+"lon": -120.8247582
+},
+{
+"name": "The End of Nowhere",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.419146,
+"lon": -120.8244352
+},
+{
+"name": "3 Fish Studios",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4190331,
+"lon": -120.8243477
+},
+{
+"name": "Kennedy Gold Mine",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.kennedygoldmine.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3677015,
+"lon": -120.7804853
+},
+{
+"name": "Change House Museum and Gift Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3681708,
+"lon": -120.780448
+},
+{
+"name": "Lone Wolf Restaurant & Lounge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3868742,
+"lon": -120.7336395
+},
+{
+"name": "Pacific Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3869138,
+"lon": -120.7339127
+},
+{
+"name": "Margaret’s Cafe and Bakery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3869401,
+"lon": -120.7342154
+},
+{
+"name": "Lusso Della Terra",
+"addr": "21390 Ostrom Road, Fiddletown, CA 95629",
+"town": "Fiddletown",
+"phone": "(209) 226-5969",
+"web": "https://lussodellaterra.com",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5190497,
+"lon": -120.756963
+},
+{
+"name": "Camanche Blues Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sun 7am-9pm",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.2483242,
+"lon": -120.9481887
+},
+{
+"name": "Kit Carson Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.6696059,
+"lon": -120.1162197
+},
+{
+"name": "Roadhouse Coffee",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4132652,
+"lon": -120.6560262
+},
+{
+"name": "Bank of Stockton",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4127958,
+"lon": -120.6576405
+},
+{
+"name": "Volcano Communications",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4129122,
+"lon": -120.6570535
+},
+{
+"name": "88 Burgers",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4134439,
+"lon": -120.658762
+},
+{
+"name": "Giannini's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4134817,
+"lon": -120.6589552
+},
+{
+"name": "Pine Grove Stage Stop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.4134491,
+"lon": -120.6601407
+},
+{
+"name": "Pine Grove Veterinary",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.4132694,
+"lon": -120.656965
+},
+{
+"name": "Red Baron's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4132778,
+"lon": -120.6549345
+},
+{
+"name": "Munnerlyn's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4119055,
+"lon": -120.6529443
+},
+{
+"name": "Graze",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4117037,
+"lon": -120.6527593
+},
+{
+"name": "Hoist House",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.4114641,
+"lon": -120.6525501
+},
+{
+"name": "El Dorado Savings",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4115692,
+"lon": -120.6531804
+},
+{
+"name": "Las Minas",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4102955,
+"lon": -120.6525501
+},
+{
+"name": "Frontier Mini Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.4103649,
+"lon": -120.6521745
+},
+{
+"name": "Belinda & Steve's Feed Seed & supply",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4108315,
+"lon": -120.6525635
+},
+{
+"name": "Star Doughnut",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.412164,
+"lon": -120.6540816
+},
+{
+"name": "Custom Knitting and Gifts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4119139,
+"lon": -120.6538161
+},
+{
+"name": "Jackson TIre Service",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.4123867,
+"lon": -120.6542425
+},
+{
+"name": "Steve's Barber Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.4136919,
+"lon": -120.6596901
+},
+{
+"name": "Brent and Jeff's Upcountry Hardware",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.4135994,
+"lon": -120.661868
+},
+{
+"name": "Reyes Taqueria y Pupuseria",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4133787,
+"lon": -120.662442
+},
+{
+"name": "Pine Grove Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4126705,
+"lon": -120.6669079
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.4128617,
+"lon": -120.6664171
+},
+{
+"name": "Dollar General",
+"addr": "19310 Ridge Road, Pine Grove, CA 95665",
+"town": "Pine Grove",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4128659,
+"lon": -120.6689088
+},
+{
+"name": "Jack Dunn Pumps",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4133456,
+"lon": -120.6648714
+},
+{
+"name": "RE/MAX",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.4135022,
+"lon": -120.6641774
+},
+{
+"name": "Gold Mine Mini Storage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4066623,
+"lon": -120.6473363
+},
+{
+"name": "Joy's Yarn and Gifts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4074083,
+"lon": -120.6492475
+},
+{
+"name": "Amador County Model Railroad Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4072031,
+"lon": -120.6478282
+},
+{
+"name": "Pine Grove Records",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "\"by appointment\"",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4120559,
+"lon": -120.6530904
+},
+{
+"name": "H&R Block",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.4117899,
+"lon": -120.6534887
+},
+{
+"name": "Finese Carpet One",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4133881,
+"lon": -120.6554127
+},
+{
+"name": "Guy's Saw Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.4132263,
+"lon": -120.6563771
+},
+{
+"name": "Farm Fresh Eggs",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3824608,
+"lon": -120.6365996
+},
+{
+"name": "Young’s Payless Market IGA",
+"addr": "26560 CA 88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4430205,
+"lon": -120.5351823
+},
+{
+"name": "Ticket Sales",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.6891791,
+"lon": -120.0747175
+},
+{
+"name": "Snowshoe Bar & Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.6890817,
+"lon": -120.0744044
+},
+{
+"name": "Gold Mine Realty",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.4121019,
+"lon": -120.6540123
+},
+{
+"name": "Frontier Mini Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4103457,
+"lon": -120.652406
+},
+{
+"name": "Pine Grove Stage Stop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.4133329,
+"lon": -120.6601293
+},
+{
+"name": "D' Mean Bean",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4135231,
+"lon": -120.6609742
+},
+{
+"name": "Bella Rose Children's Boutique",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.413458,
+"lon": -120.6618567
+},
+{
+"name": "Amador City Salon",
+"addr": "14204 Keystone Alley, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "(916) 803-2448",
+"web": "https://www.amadorcitysalon.com",
+"hours": "Tue-Wed 10am-5pm; Mon, Thu, Fri 10am-3pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.418985,
+"lon": -120.8242672
+},
+{
+"name": "Jackson Creek Dental Group",
+"addr": "100 French Bar Road, CA 95642",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3425818,
+"lon": -120.7676045
+},
+{
+"name": "Vino Tahoe",
+"addr": "15010 Ridge Road, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(650) 464-9574",
+"web": "https://www.vinotahoe.com",
+"hours": "Sat-Sun 11am-4pm",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4010695,
+"lon": -120.7512524
+},
+{
+"name": "Kit Carson Lodge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.6697176,
+"lon": -120.1162281
+},
+{
+"name": "Mace Meadows Golf Course",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4530965,
+"lon": -120.5359884
+},
+{
+"name": "Black Chasm Cavern",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4324524,
+"lon": -120.6263277
+},
+{
+"name": "Sutter Amador Hospital",
+"addr": "200 Mission Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-7500",
+"web": "https://www.sutterhealth.org/mhlb/find-location/facility/sutter-amador-hospital",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3505839,
+"lon": -120.7645567
+},
+{
+"name": "Strata Court",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3578338,
+"lon": -120.9511847
+},
+{
+"name": "Jackson Rancheria RV Park",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://jacksoncasino.com/rv-park/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3742738,
+"lon": -120.7366389
+},
+{
+"name": "Safeway Fuel Station",
+"addr": "12110 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://local.fuel.safeway.com/safeway/ca/jackson/12270-industry-blvd.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3698198,
+"lon": -120.7987706
+},
+{
+"name": "Safeway",
+"addr": "12110 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-0779",
+"web": "https://local.safeway.com/safeway/ca/jackson/12110-industry-blvd.html",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3682439,
+"lon": -120.8000466
+},
+{
+"name": "PNC Bank",
+"addr": "12200 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3690691,
+"lon": -120.7982837
+},
+{
+"name": "Mueller's Elite Athletic Training Academy",
+"addr": "12180 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3685871,
+"lon": -120.7984027
+},
+{
+"name": "Vextor Boba Tea Lounge",
+"addr": "12240 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.369649,
+"lon": -120.7992833
+},
+{
+"name": "Togo's",
+"addr": "12010 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3694158,
+"lon": -120.8009982
+},
+{
+"name": "OKO Sushi",
+"addr": "12280 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3695634,
+"lon": -120.7998211
+},
+{
+"name": "Achieving Balance Chiropractic",
+"addr": "12150 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3684239,
+"lon": -120.7986341
+},
+{
+"name": "Burger King",
+"addr": "11950 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-3134",
+"web": "https://www.bk.com/store-locator/store/restaurant_1918",
+"hours": "Mon-Sun 6am-11pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3625274,
+"lon": -120.8029977
+},
+{
+"name": "Jackson Rancheria Gas",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3629623,
+"lon": -120.7330463
+},
+{
+"name": "Jackson Rancheria General Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3631837,
+"lon": -120.7326908
+},
+{
+"name": "Preston Castle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://prestoncastle.org/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3611183,
+"lon": -120.9370097
+},
+{
+"name": "Gym",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3479986,
+"lon": -120.9353445
+},
+{
+"name": "McDonald's",
+"addr": "12201 Trade Center Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://www.mcdonalds.com/us/en-us/location/ca/jackson/12201-trade-center-rd/13329.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3710142,
+"lon": -120.7983057
+},
+{
+"name": "Mel & Feyes Diner",
+"addr": "31 Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "5am-10pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3482203,
+"lon": -120.7753632
+},
+{
+"name": "BG's",
+"addr": "31 Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.3480914,
+"lon": -120.7754152
+},
+{
+"name": "Imperial Hotel",
+"addr": "14202 Main Street, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "(209) 267-9172",
+"web": "https://www.imperialhotelamador.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4193643,
+"lon": -120.8248373
+},
+{
+"name": "Amador Whitney Museum",
+"addr": "Main Street, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.418691,
+"lon": -120.8240571
+},
+{
+"name": "Break Even Beermakers",
+"addr": "14141 Old Highway 49, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.418385,
+"lon": -120.8243648
+},
+{
+"name": "Sudsy Buggy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3493885,
+"lon": -120.9320888
+},
+{
+"name": "Chaw'se Regional Indian Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.42468,
+"lon": -120.6415333
+},
+{
+"name": "Meek's Lumber & Hardware",
+"addr": "10422 CA 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3673801,
+"lon": -120.797206
+},
+{
+"name": "Kelly-Moore Paints",
+"addr": "11990 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-1093",
+"web": "https://www.kellymoore.com",
+"hours": "Mon-Fri 6:30am-5pm; Sat 8am-4pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3632238,
+"lon": -120.8000446
+},
+{
+"name": "Sutter Creek Inn",
+"addr": "75 Main Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(209) 267-5606",
+"web": "https://suttercreekinn.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3940958,
+"lon": -120.8035398
+},
+{
+"name": "Scott Harvey Wines Tasting Room",
+"addr": "79 Main Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.3945171,
+"lon": -120.8034155
+},
+{
+"name": "Bella Grace Vineyards",
+"addr": "73 Main Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.3938032,
+"lon": -120.8034674
+},
+{
+"name": "Hanford House Inn",
+"addr": "61 Hanford Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(209) 267-0747",
+"web": "https://www.hanfordhouse.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3947932,
+"lon": -120.8038166
+},
+{
+"name": "The Foxie",
+"addr": "79 Main Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(209) 267-5882",
+"web": "https://www.thefoxie.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3943793,
+"lon": -120.8034879
+},
+{
+"name": "Inn at 161",
+"addr": "161 Hanford Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(209) 267-1039",
+"web": "https://innat161.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.396202,
+"lon": -120.8058066
+},
+{
+"name": "Kiota Inn and Event Center",
+"addr": "271 Hanford Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(209) 267-9177",
+"web": "https://www.choicehotels.com/california/sutter-creek/ascend-hotels/ca839",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3976224,
+"lon": -120.8076358
+},
+{
+"name": "Amador Equine",
+"addr": "206 Hanford Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "https://amadorequine.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.3980875,
+"lon": -120.8069278
+},
+{
+"name": "Monteverde Store Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3943556,
+"lon": -120.8024755
+},
+{
+"name": "Knight Foundry",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://knightfoundry.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3935305,
+"lon": -120.7999656
+},
+{
+"name": "Walmart",
+"addr": "10355 Wicklow Way, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-5384",
+"web": "https://www.walmart.com/store/2054-jackson-ca",
+"hours": "Mon-Sun 7am-11pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3578447,
+"lon": -120.8062105
+},
+{
+"name": "Regal Cinemas Jackson Cinema 4",
+"addr": "201 Vukovich Way, Jackson",
+"town": "Jackson",
+"phone": "",
+"web": "https://www.regmovies.com/theatres/regal-jackson-cinema/1825",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3424129,
+"lon": -120.7654148
+},
+{
+"name": "Story Winery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5482101,
+"lon": -120.8279495
+},
+{
+"name": "Hotel Sutter",
+"addr": "53 Main Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "(209) 267-0242",
+"web": "https://hotelsutter.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3929992,
+"lon": -120.8032554
+},
+{
+"name": "Walgreens",
+"addr": "475 CA 49, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "https://www.walgreens.com/locator/walgreens-475+state+highway+49-sutter+creek-ca-95685/id=12528",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3788711,
+"lon": -120.8031651
+},
+{
+"name": "49er Village CampGround",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.473615,
+"lon": -120.8517708
+},
+{
+"name": "Kwik Serv",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3467705,
+"lon": -120.773348
+},
+{
+"name": "BEST WESTERN Amador Inn",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3466535,
+"lon": -120.772015
+},
+{
+"name": "Wells Fargo",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3480708,
+"lon": -120.7738163
+},
+{
+"name": "The National Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3480288,
+"lon": -120.7732639
+},
+{
+"name": "Bank of America",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3479735,
+"lon": -120.7723335
+},
+{
+"name": "Ham's Station",
+"addr": "34950 CA-88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.5444409,
+"lon": -120.3770875
+},
+{
+"name": "Ione Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3528485,
+"lon": -120.9340398
+},
+{
+"name": "Oak Ridge Inn",
+"addr": "17674 Village Drive, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "(209) 245-4491",
+"web": "https://www.theoakridgeinn.com",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4666163,
+"lon": -120.8539551
+},
+{
+"name": "St George Hotel",
+"addr": "16104 Main Street, CA 95689",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4417469,
+"lon": -120.6305792
+},
+{
+"name": "Black Station Inn",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.5027312,
+"lon": -120.4998608
+},
+{
+"name": "Volcano Union Inn",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4430993,
+"lon": -120.6307853
+},
+{
+"name": "Holiday Inn Express Hotel & Suites Jackson",
+"addr": "101 Clinton Place, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-1500",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3418244,
+"lon": -120.7649658
+},
+{
+"name": "Rodeway Inn",
+"addr": "10708 State Highway 49-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3660294,
+"lon": -120.7898717
+},
+{
+"name": "Jackson Rancheria Casino Resort",
+"addr": "12222 New York Ranch Rd, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(800) 822-9466",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.3863883,
+"lon": -120.7338486
+},
+{
+"name": "The Jackson Lodge",
+"addr": "850 N State Highway 49 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3564919,
+"lon": -120.7806406
+},
+{
+"name": "Tractor Supply Company",
+"addr": "773 South State Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-1507",
+"web": "",
+"hours": "Mon-Sat 8am-9pm; Sun 9am-7pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3408754,
+"lon": -120.7675308
+},
+{
+"name": "Taco Bell",
+"addr": "541 South Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-2975",
+"web": "https://locations.tacobell.com/ca/jackson/541-s-highway-49.html",
+"hours": "7am-12am",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.342822,
+"lon": -120.7679354
+},
+{
+"name": "KFC",
+"addr": "531 Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://locations.kfc.com/ca/jackson/531-highway-49",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3435884,
+"lon": -120.7691111
+},
+{
+"name": "Denny's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3460999,
+"lon": -120.7711421
+},
+{
+"name": "America's Tire",
+"addr": "12230 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3694779,
+"lon": -120.798417
+},
+{
+"name": "Tanis Vineyards Winery",
+"addr": "13120 Willow Creek Road, Ione, CA 95640",
+"town": "Ione",
+"phone": "",
+"web": "http://www.tanisvineyards.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.3995474,
+"lon": -120.9081565
+},
+{
+"name": "Raley's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3393959,
+"lon": -120.7667277
+},
+{
+"name": "Dollar Tree",
+"addr": "11986 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 418-6137",
+"web": "https://www.dollartree.com/locations/ca/jackson/1735/",
+"hours": "Mon-Sat 8am-9pm; Sun 8am-8pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3629178,
+"lon": -120.8003226
+},
+{
+"name": "Save Mart",
+"addr": "11980 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-5945",
+"web": "https://savemart.com/stores/jackson-609/4934",
+"hours": "Mon-Sun 6am-10pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.362303,
+"lon": -120.8014299
+},
+{
+"name": "Foothill Appliance Repair",
+"addr": "11984 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 736-2008",
+"web": "https://www.foothillappliance.com",
+"hours": "Mon-Fri 9am-6pm; Sat 10am-5pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3627432,
+"lon": -120.8008114
+},
+{
+"name": "88 Massage Spa",
+"addr": "11984 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-1044",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3631433,
+"lon": -120.8001678
+},
+{
+"name": "Cricket Wireless",
+"addr": "11984 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-9561",
+"web": "https://www.cricketwireless.com",
+"hours": "Mon-Sat 10am-7pm; Sun 12pm-5pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3628322,
+"lon": -120.8007027
+},
+{
+"name": "Golden Dragon",
+"addr": "11980 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-1476",
+"web": "https://www.goldendragoncatogo.com",
+"hours": "Tue-Sun 11am-8:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.362684,
+"lon": -120.8009797
+},
+{
+"name": "HomeRun Finiancial and Insurance Services",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3626005,
+"lon": -120.8011371
+},
+{
+"name": "Strings Italian Cafe",
+"addr": "11976 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-7874",
+"web": "https://www.jacksonstrings.com",
+"hours": "Tue-Fri 3pm-8pm; Sat-Sun 12pm-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3628953,
+"lon": -120.8025398
+},
+{
+"name": "Perko's Café",
+"addr": "11988 CA-88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-4420",
+"web": "https://www.perkos.com",
+"hours": "Mon-Sun 7am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3634582,
+"lon": -120.8014764
+},
+{
+"name": "Lowe's",
+"addr": "12071 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-6140",
+"web": "https://www.lowes.com/store/ca-jackson/2335",
+"hours": "Mon-Sat 6am-9pm; Sun 7am-8pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3706693,
+"lon": -120.8031452
+},
+{
+"name": "Feed Barn",
+"addr": "12261 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.3708653,
+"lon": -120.8012927
+},
+{
+"name": "Big 5 Sporting Goods",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3619954,
+"lon": -120.8021349
+},
+{
+"name": "El Torero",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3617864,
+"lon": -120.8023765
+},
+{
+"name": "AAA Insurance",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3638852,
+"lon": -120.8006266
+},
+{
+"name": "H&R Block",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3623508,
+"lon": -120.8028897
+},
+{
+"name": "Your Cigarette Source",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3621068,
+"lon": -120.8027159
+},
+{
+"name": "AT&T",
+"addr": "12010 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3692247,
+"lon": -120.8009503
+},
+{
+"name": "House of Hair Razors",
+"addr": "12030 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3691466,
+"lon": -120.8019164
+},
+{
+"name": "Great Clips",
+"addr": "12070 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3683276,
+"lon": -120.8006722
+},
+{
+"name": "Tan Yer Hide",
+"addr": "12070 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3683167,
+"lon": -120.8007425
+},
+{
+"name": "Martell Nails & Spa",
+"addr": "12070 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.368279,
+"lon": -120.8008784
+},
+{
+"name": "Well Read Books",
+"addr": "12070 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3682867,
+"lon": -120.8009488
+},
+{
+"name": "Staples",
+"addr": "12060 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://stores.staples.com/ca/jackson/12060-industry-blvd",
+"hours": "Mon-Fri 9am-8pm; Sat 9am-7pm; Sun 10am-6pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.368126,
+"lon": -120.8011805
+},
+{
+"name": "Petco",
+"addr": "12050 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-0478",
+"web": "https://stores.petco.com/ca/jackson/pet-supplies-jackson-ca-1328.html",
+"hours": "Mon-Sat 9am-8pm; Sun 10am-7pm",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.368033,
+"lon": -120.8017275
+},
+{
+"name": "First American Title Company",
+"addr": "12180 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.368708,
+"lon": -120.7982897
+},
+{
+"name": "Fitzpatrick Physical Therapy",
+"addr": "12150 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3683994,
+"lon": -120.7988209
+},
+{
+"name": "Sabligh Real Estate",
+"addr": "12120 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.3684214,
+"lon": -120.799183
+},
+{
+"name": "Rare Exception Jewelers",
+"addr": "12120 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3684162,
+"lon": -120.7993929
+},
+{
+"name": "Sally Beauty",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3684385,
+"lon": -120.7994647
+},
+{
+"name": "Golden 1 Credit Union",
+"addr": "12120 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3684447,
+"lon": -120.7995572
+},
+{
+"name": "Vermicelli - Vietnamese Cuisine",
+"addr": "12240 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3695816,
+"lon": -120.7992306
+},
+{
+"name": "Thai Siam",
+"addr": "12240 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3695092,
+"lon": -120.7991788
+},
+{
+"name": "Jamba",
+"addr": "12240 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-1668",
+"web": "https://locations.jamba.com/ca/jackson/12240-industry-blvd",
+"hours": "Mon-Sat 7am-7pm; Sun 8am-7pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3694563,
+"lon": -120.7991361
+},
+{
+"name": "Round Table Pizza",
+"addr": "12280 Industry Boulevard, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3696409,
+"lon": -120.7996649
+},
+{
+"name": "A Cut Above",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3628822,
+"lon": -120.8006063
+},
+{
+"name": "Mountain Mike's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3621548,
+"lon": -120.8019631
+},
+{
+"name": "Mission Electronics",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3619152,
+"lon": -120.8022577
+},
+{
+"name": "Jackson Nails",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3618944,
+"lon": -120.8022974
+},
+{
+"name": "Canine Clipper",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.3618734,
+"lon": -120.8023358
+},
+{
+"name": "Cute Closet",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3621404,
+"lon": -120.8027834
+},
+{
+"name": "Edward Jones",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3621646,
+"lon": -120.8028475
+},
+{
+"name": "California Check Cashing Stores",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3621844,
+"lon": -120.8029092
+},
+{
+"name": "Baskin-Robbins",
+"addr": "11960 West Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-5422",
+"web": "https://locations.baskinrobbins.com/ca/jackson/11960-w-highway-88-361183-br",
+"hours": "10am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3623867,
+"lon": -120.8027273
+},
+{
+"name": "Subway",
+"addr": "11960 State Highway 88, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 256-8110",
+"web": "https://restaurants.subway.com/united-states/ca/jackson/11960-state-hwy-88",
+"hours": "9:30am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3624499,
+"lon": -120.8027784
+},
+{
+"name": "AutoZone",
+"addr": "11201 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://www.autozone.com/locations/ca/jackson/11201-prospect-dr.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3700948,
+"lon": -120.8009705
+},
+{
+"name": "Carl's Jr.",
+"addr": "11230 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 257-1938",
+"web": "https://locations.carlsjr.com/ca/jackson/11230-prospect-dr",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.37021,
+"lon": -120.8002697
+},
+{
+"name": "Jack in the Box",
+"addr": "11222 Old Mill Lane, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-7800",
+"web": "https://locations.jackinthebox.com/us/ca/jackson/11222-old-mill-ln",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3707333,
+"lon": -120.7991818
+},
+{
+"name": "Tri County Wildlife Care",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.3698187,
+"lon": -120.7951004
+},
+{
+"name": "Jackson Creek Veterinary Clinic",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.3694878,
+"lon": -120.7954765
+},
+{
+"name": "O'Reilly Auto Parts",
+"addr": "12440 Jackson Gate Road, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "https://locations.oreillyauto.com/ca/jackson/autoparts-3827.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3671292,
+"lon": -120.795301
+},
+{
+"name": "SpeeDee Oil Change & Auto Service",
+"addr": "12470 Jackson Gate Road, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3674659,
+"lon": -120.7949269
+},
+{
+"name": "AA Hair Design",
+"addr": "12500 Jackson Gate Road, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.367643,
+"lon": -120.7946922
+},
+{
+"name": "Glass Doctor of The Gold Country",
+"addr": "10876 CA 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3668488,
+"lon": -120.7949699
+},
+{
+"name": "Arco",
+"addr": "10923 CA 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3672351,
+"lon": -120.7964262
+},
+{
+"name": "ampm",
+"addr": "10923 CA 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3670982,
+"lon": -120.796715
+},
+{
+"name": "Les Schwab Tire Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3661041,
+"lon": -120.7963359
+},
+{
+"name": "Cost Less",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3425936,
+"lon": -120.76911
+},
+{
+"name": "Waffle Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3426096,
+"lon": -120.7682215
+},
+{
+"name": "Holiday Cleaners",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.342393,
+"lon": -120.7685777
+},
+{
+"name": "Benjamin Moore",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.3429266,
+"lon": -120.7693271
+},
+{
+"name": "Cocina Michoacana",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.343006,
+"lon": -120.7694388
+},
+{
+"name": "Star Donuts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3430589,
+"lon": -120.769514
+},
+{
+"name": "Dragon Massage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3431287,
+"lon": -120.7696141
+},
+{
+"name": "Subway",
+"addr": "525 Highway 49, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "(209) 223-1845",
+"web": "https://restaurants.subway.com/united-states/ca/jackson/525-highway-49",
+"hours": "Mon-Thu 9am-8:30pm; Fri 9am-9pm; Sat-Sun 9am-8:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3432183,
+"lon": -120.7696288
+},
+{
+"name": "Golden 1 Credit Union",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3432593,
+"lon": -120.769542
+},
+{
+"name": "Comfort Mattress",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3432594,
+"lon": -120.7696776
+},
+{
+"name": "Affordable Insurance Services",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.3432987,
+"lon": -120.7697336
+},
+{
+"name": "Paisano's Pizzeria",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3434986,
+"lon": -120.7700129
+},
+{
+"name": "Hot Cuts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3434343,
+"lon": -120.7699276
+},
+{
+"name": "CVS Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.cvs.com/store-locator/jackson-ca-pharmacies/515-s-state-highway-49-jackson-ca-95642/storeid=9233",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.343755,
+"lon": -120.7703202
+},
+{
+"name": "Discount Cigarettes Cigars",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3440472,
+"lon": -120.770485
+},
+{
+"name": "Top Nails",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.344082,
+"lon": -120.7705345
+},
+{
+"name": "Amador Vintners Association",
+"addr": "9310 Pacific Street, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4749759,
+"lon": -120.8496574
+},
+{
+"name": "Baiocchi Wines Tasting Room",
+"addr": "82 Main Street, Sutter Creek, CA 95685",
+"town": "Sutter Creek",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.3946853,
+"lon": -120.8030548
+},
+{
+"name": "Convergence Vineyard",
+"addr": "14650 CA-124, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4253537,
+"lon": -120.8742498
+},
+{
+"name": "Convergence Vineyard",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4250027,
+"lon": -120.8745805
+},
+{
+"name": "Deaver Vineyards",
+"addr": "12455 Steiner Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5415741,
+"lon": -120.7920968
+},
+{
+"name": "Driven Cellars",
+"addr": "12595 Steiner Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5381438,
+"lon": -120.7826746
+},
+{
+"name": "Amador Brewing Company",
+"addr": "9659 Main Street, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.4822893,
+"lon": -120.8435133
+},
+{
+"name": "Iron Hub Winery",
+"addr": "12500 Steiner Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5391171,
+"lon": -120.7911215
+},
+{
+"name": "Jeff Runquist Winery",
+"addr": "10776 Shenandoah Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.5167146,
+"lon": -120.8224317
+},
+{
+"name": "Wine Tree Farm & Corinne Wines",
+"addr": "14467 Highway 49, Amador City, CA 95601",
+"town": "Amador City",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4193856,
+"lon": -120.8430618
+},
+{
+"name": "24 BRIX Wines",
+"addr": "17585 CA-49, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4643097,
+"lon": -120.8569856
+},
+{
+"name": "Sera Fina Cellars",
+"addr": "17000 Latrobe Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.4558077,
+"lon": -120.9158837
+},
+{
+"name": "Pine Grove Pizza",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.4134423,
+"lon": -120.6610764
+},
+{
+"name": "WellSpace Health",
+"addr": "11333 Prospect Drive, Jackson, CA 95642",
+"town": "Jackson",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.3718133,
+"lon": -120.8011172
+},
+{
+"name": "76",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3778235,
+"lon": -120.8027853
+},
+{
+"name": "Shell",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.3784304,
+"lon": -120.8020966
+},
+{
+"name": "Jackson Rancheria Casino Resort Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3865098,
+"lon": -120.732181
+},
+{
+"name": "Java Drive",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3652003,
+"lon": -120.7903152
+},
+{
+"name": "Kit Carson Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.6701037,
+"lon": -120.1165618
+},
+{
+"name": "Amador Hotel",
+"addr": "24144 CA-88, Pioneer, CA 95666",
+"town": "Pioneer",
+"phone": "(209) 295-3490",
+"web": "https://www.amadorhotel.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4290144,
+"lon": -120.5814742
+},
+{
+"name": "Vino Noceto",
+"addr": "11011 Shenandoah Road, Plymouth, CA 95669",
+"town": "Plymouth",
+"phone": "",
+"web": "https://www.noceto.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.5216125,
+"lon": -120.8204247
+},
+{
+"name": "Kirkwood Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78527",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.7075454,
+"lon": -120.0875243
+},
+{
+"name": "Silver Lake East Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/eldorado/recarea/?recid=78522",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.6718627,
+"lon": -120.1169753
+}
+]

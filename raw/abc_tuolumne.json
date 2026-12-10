@@ -1,0 +1,1916 @@
+[
+{
+"name": "Historical Iron Door Saloon & Grill",
+"addr": "18761 Main St, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sonora Taproom",
+"addr": "1 E Linoberg St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Diamond Jims Restaurant",
+"addr": "24535 Hwy 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Mi-Wuk Village.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Applebees Neighborhood Grill & Bar",
+"addr": "851 Sanguinetti Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Grocery Outlet",
+"addr": "685 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Sonora Mini Mart",
+"addr": "14290 Tuolumne Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pine Tree Restaurant",
+"addr": "19601 Hess Ave, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sonnys Mini Mart",
+"addr": "24941 Hwy 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Mi-Wuk Village.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Black Oak Casino",
+"addr": "19398 - 19400 Tuolumne Rd North, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Tuolumne.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Twain Harte Market",
+"addr": "18711 Tiffeni Dr, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Twain Harte.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Moccasin Point Marina",
+"addr": "11405 Jacksonville Rd, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jamestown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Bigwood Brew Works",
+"addr": "28 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Inner Sanctum Cellars",
+"addr": "22004 Parrotts Ferry Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sonora.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Mi Wuk General Store",
+"addr": "24561 Hwy 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Mi-Wuk Village.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Firefall Ranch",
+"addr": "24025 Hwy 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Reichs Outpost Cold Springs",
+"addr": "29822 Hwy 108b, Long Barn, CA 95335",
+"town": "Long Barn",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Long Barn.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Asa Retail",
+"addr": "317 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Lovely Day",
+"addr": "20508 Willow Springs Dr, Soulsbyville, CA 95372",
+"town": "Soulsbyville",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Soulsbyville.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Chip's Chevron",
+"addr": "18151 State Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jamestown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Kennedy Meadows Resort & Pack Station",
+"addr": "42421 State Highway 108, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Pinecrest.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Bear Tent Brewing Company",
+"addr": "18145 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Jamestown.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "De la Torre Arriaga Andres",
+"addr": "136 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Don Pedro Market",
+"addr": "3317 State Highway 132, La Grange, CA 95329",
+"town": "La Grange",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in La Grange.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Arco AMPM",
+"addr": "15 Pesce Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Southern Mines Brewing",
+"addr": "20071 State Hwy 108, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Reichs Outpost Sugar Pine",
+"addr": "24269 Hwy 108, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pinecrest Lake Resort",
+"addr": "421 Pinecrest Lake Rd, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pinecrest.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kwik Serv",
+"addr": "14280 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Columbia Market and Deli",
+"addr": "22620 Parrotts Ferry Rd, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Columbia.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Indigenyreserve",
+"addr": "14679 Summers Ln, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Sonora.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Xpress Mart",
+"addr": "18974 Main St, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Restano Way Liquors",
+"addr": "10 E Restano Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Sonora Chevron",
+"addr": "342 W Stockton St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Crystal Falls",
+"addr": "20988 Longeway Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Arthur Michael Vineyards & Winery",
+"addr": "18258 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Jamestown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Lakeridge Inn",
+"addr": "8752 Highway 49, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Gianelli Vineyards",
+"addr": "12581 Algerine Rd, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Jamestown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Bear Creek Station",
+"addr": "19380 Tuolumne Rd N, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Tuolumne.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Pine Mountain Lake Association",
+"addr": "12495 Cassaretto Ct, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Mountain Liquors",
+"addr": "23103 Fuller Rd, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Twain Harte.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Natures Whole Food Depot",
+"addr": "19073 Standard Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Bear Tent Brewing Company",
+"addr": "9784 Bell Mooney Rd, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Jamestown.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Eagle Mart",
+"addr": "17586 Hwy 120, Groveland, CA 95305",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Divine Jamestown",
+"addr": "18195 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Jamestown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Arthur Michael Vineyards & Winery",
+"addr": "14670 State Hwy 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Jamestown.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Around the Horn Brewing Company",
+"addr": "17820 State Hwy 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Groveland.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Liquor Junction",
+"addr": "14709 Mono Wy, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Miners Mart",
+"addr": "17451 Highway 120, Groveland, CA 95305",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Dardanelle Resort",
+"addr": "Highway 108 S/s, Dardanelle, CA 95314",
+"town": "Dardanelle",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Dardanelle.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Yosemite Cellars",
+"addr": "12282 Punchbowl Rd, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Groveland.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "Servente's Market",
+"addr": "62 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Strawberry Store",
+"addr": "28620 Herring Creek Ln, Pinecrest, CA 95375",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Pinecrest.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Kiwik Serv",
+"addr": "18145 State Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jamestown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Houseboat Mighty Mart",
+"addr": "5021 la Grange Rd, La Grange, CA 95329",
+"town": "La Grange",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in La Grange.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Country Mart",
+"addr": "9979 Victoria Way, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jamestown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Save Mart 76",
+"addr": "1045 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Yankee Hill Winery",
+"addr": "Big Hill Rd & Yankee Hill Rd 7/10m, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Licensed winery in Columbia.",
+"cats": [
+"gcd:wine"
+]
+},
+{
+"name": "The Grizzly Bear 2",
+"addr": "22277 Parrotts Ferry Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Arco AMPM",
+"addr": "6921 Obyrnes Ferry Rd, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Jamestown.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Around the Horn Brewing Company",
+"addr": "14993 Camage Ave, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Craft brewery in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Reichs Outpost",
+"addr": "20661 Soulsbyville Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Yosemite Lakes",
+"addr": "31383 Highway 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Hurst Ranch",
+"addr": "17415 State Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Jamestown.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Mar-Vals Main Street Market",
+"addr": "19000 Main St, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Gold Country Gas",
+"addr": "331 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Rodefer Vineyards",
+"addr": "10366 Horseshoe Bend Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Priceco Foods",
+"addr": "13765 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Save Mart 8",
+"addr": "130 W Stockton St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Sonora.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Yosemite Pines RV Park",
+"addr": "20450 Old Hwy 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Market selling beer and wine in Groveland.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Dodge Ridge Ski Resort",
+"addr": "Dodge Ridge Rd 4-3/4m Se of, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pinecrest.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Peppery",
+"addr": "13494 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Branch",
+"addr": "22975 Joaquin Gully Rd, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taqueria Y Mariscos la Esmeralda",
+"addr": "13759 Mono Wy, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mandys Cafe",
+"addr": "22327 Parrotts Ferry Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Horseshoe Lounge",
+"addr": "97 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Full bar in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Mike's Pizza of Sonora",
+"addr": "14721 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Guss Steak House",
+"addr": "1183 Mono Wy, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Priest Station Cafe",
+"addr": "16756 Old Priest Grade Rd, Groveland, CA 95305",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pizza Plus",
+"addr": "18251 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Jamestown.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Sportsman",
+"addr": "90 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Bar serving beer in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "El Jardin Restaurant",
+"addr": "22997 Joaquin Gully, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Leland High Sierra Snowplay",
+"addr": "34033 Leland Meadow Rd, Pinecrest, CA 95375",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pinecrest.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pizza Factory",
+"addr": "18711 Tiffeni Dr, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Blaze Wings",
+"addr": "154 W Stockton St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gk Mongolian BBQ",
+"addr": "1197 Sanguinetti Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Pinecrest Community Lodge",
+"addr": "2 Pinecrest School Road, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Pinecrest.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pine Cone Cafe the",
+"addr": "24556 Hwy 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Mi-Wuk Village.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Jardin",
+"addr": "76 N Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Elevate",
+"addr": "19380 Tuolumne Rd N, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Tuolumne.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pizza Factory",
+"addr": "18583 State Highway 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Black Bomb Entertainment",
+"addr": "12 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Savanna Gardens at the Barn",
+"addr": "21163 Lyons Bald Mountain Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rawhide Saloon the",
+"addr": "18260 State Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Full bar in Jamestown.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Be Wok & Sushi",
+"addr": "764 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Steve's Place",
+"addr": "14551 Tuolumne Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Full bar in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Jimenez Mariana",
+"addr": "20131 CA Hwy 108, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Willow",
+"addr": "18273 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jamestown.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Jack Douglass Saloon",
+"addr": "22718 Main St, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Columbia.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Cocina Michoacana",
+"addr": "14715 Mono Wy, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Twain Harte Creamery",
+"addr": "23074 Fuller Rd, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pinocchio's",
+"addr": "14619 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Chinese Camp Store",
+"addr": "13750 Highway 120 & 49, Chinese Camp, CA 95309",
+"town": "Chinese Camp",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Chinese Camp.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Serventes",
+"addr": "64 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Full bar in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Dodge Ridge Resort",
+"addr": "1 Dodge Ridge Rd, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pinecrest.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Divine Bistro",
+"addr": "736 Mono Wy, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Water Wheel Pizza Parlor & Saloon",
+"addr": "22265 Parrotts Ferry Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Barrow's Cafe & Grill",
+"addr": "824 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rock of Twain Harte the",
+"addr": "23068 Fuller Rd, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taqueria Sonora",
+"addr": "74 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Harte of the Kitchen the",
+"addr": "22966 Joaquin Gully Rd, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Twain Harte.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Evergreen Lodge",
+"addr": "33160 Evergreen Rd, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Ayla Distillery",
+"addr": "21299 Old Sonora Columbia Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Craft distillery in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Tuolumne County Sheriffs Posse",
+"addr": "19130 Rawhide Rd, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Licensed caterer in Jamestown.",
+"cats": [
+"gcd:events"
+]
+},
+{
+"name": "Mean Lews BBQ",
+"addr": "20705 N Sunshine Rd, Soulsbyville, CA 95372",
+"town": "Soulsbyville",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Soulsbyville.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Two Guys Pizza Pies",
+"addr": "18955 Ferretti Rd, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Independent Catering",
+"addr": "13 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Columbia City Hotel Cooperative",
+"addr": "22768 Main St, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Columbia.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Rush Creek Lodge",
+"addr": "34001 CA 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Eds Cocktail Lounge",
+"addr": "23000 Joaquin Gully, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Full bar in Twain Harte.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Escondite de la Torre",
+"addr": "110 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Armory Sonora",
+"addr": "208 S Green St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Loggers",
+"addr": "18388 Bay Ave, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"desc": "Full bar in Tuolumne.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Teleli Golf Club",
+"addr": "17566 Lime Kiln Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Taqueria Barraza",
+"addr": "1071 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Columbia House Restaurant the",
+"addr": "22738 Main St, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Columbia.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Arroyo Cantina & Mexican Kitchen",
+"addr": "126 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mountain Mikes Pizza",
+"addr": "1049 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Willow Wisp Cafe",
+"addr": "1210 Sanguinetti Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sierra Energy",
+"addr": "13791 Mono Wy, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Jamestown Hotel",
+"addr": "18153 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jamestown.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Gateway Tapas and Spirits",
+"addr": "18736 Main St, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Under Canvas Yosemite",
+"addr": "30801 Hardin Flat Rd, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Standard Pour",
+"addr": "19040 Standard Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Diamondback Grill",
+"addr": "93 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Field 5",
+"addr": "18500 Standard Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Ukneada Burrito",
+"addr": "20871 Longeway Rd, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Divine",
+"addr": "20508 Willow Spring Dr, Soulsbyville, CA 95372",
+"town": "Soulsbyville",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Soulsbyville.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Tangled Hearts Cafe",
+"addr": "7589 State Highway 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "The Thirsty Prospector",
+"addr": "131 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Great Wall Restaurant",
+"addr": "13775 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sonora Thai Cuisine",
+"addr": "51 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Eproson House / Eagle Tavern",
+"addr": "22930 Twain Harte Dr, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "New World Wine Company",
+"addr": "18204 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Jamestown.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Stogies Gold Country Lounge",
+"addr": "18202 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Full bar in Jamestown.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Strawberry Inn",
+"addr": "31880 State Hwy 108, Pinecrest, CA 95375",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Pinecrest.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Twain Harte Golf Club",
+"addr": "22909 Meadow Dr, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Round Table Pizza",
+"addr": "13761 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Kobe Japanese Steakhouse",
+"addr": "13761 Mono Way Ste a, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Emberz",
+"addr": "177 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Morelia Mexican Restaurant",
+"addr": "18148 Main St, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jamestown.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pence Farm Sourdough",
+"addr": "123 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Yiannis Grill",
+"addr": "275 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "St Charles Saloon",
+"addr": "22801 Italian Bar Rd, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Columbia.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Black Oak Casino Resort",
+"addr": "19398 - 19400 Tuolumne Rd North, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Tuolumne.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Revive Coffee",
+"addr": "81 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sonora Inn",
+"addr": "160 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "China House of Twain Harte",
+"addr": "22968 Joaquin Gully Rd, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Cocina Michoacana",
+"addr": "770 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Yoshoku",
+"addr": "70 W Stockton St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pine Mountain Lake Country Club",
+"addr": "19228 Pine Mountain Dr, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Columbia Frosty",
+"addr": "22652 Parrotts Ferry Rd, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Columbia.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Chicken Ranch Rancheria Casino",
+"addr": "9100 People of the Mountain Rd, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Jamestown.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Schnoogs Espresso and Smoothie Bar",
+"addr": "1005 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Sierra Cellars",
+"addr": "22968 Meadow Dr, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Beer and wine bar in Twain Harte.",
+"cats": [
+"gcd:drinks"
+]
+},
+{
+"name": "Provisions Taproom",
+"addr": "18767 Main St, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant with a full bar in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Lake Don Pedro Marina",
+"addr": "11500 Bonds Flat Rd, La Grange, CA 95239",
+"town": "La Grange",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in La Grange.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Hong Kong Garden",
+"addr": "267 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mandarin House",
+"addr": "1073 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Sonora.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Mias Brick Oven Pizza & Specialties",
+"addr": "30040 Highway 108, Long Barn, CA 95335",
+"town": "Long Barn",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Long Barn.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Cocina Michoacana",
+"addr": "18730 Main St, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Groveland.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "El Jardin Restaurant",
+"addr": "22758 Parrotts Ferry Rd, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Columbia.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Pf Twain Harte",
+"addr": "18711 Tiffeni Dr, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"desc": "Restaurant serving beer and wine in Twain Harte.",
+"cats": [
+"gcd:dining"
+]
+},
+{
+"name": "Tuolumne Market",
+"addr": "18352 Tuolumne Rd, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"desc": "Market and liquor store in Tuolumne.",
+"cats": [
+"gcd:food"
+]
+},
+{
+"name": "Sportsman the",
+"addr": "90 S Washington St, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"desc": "Bar serving beer in Sonora.",
+"cats": [
+"gcd:drinks"
+]
+}
+]

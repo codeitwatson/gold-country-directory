@@ -1,0 +1,6833 @@
+[
+{
+"name": "Dudney H Asphalt",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 770-3134",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (earthwork and paving). CSLB license #1001386.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hall Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 403-2353",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1002063.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Steven R Moreno",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-6327",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1002210.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Aloha Painting by Kimo",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 352-0131",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (painting). CSLB license #1002841.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J G Wood Floors",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(650) 773-5959",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #1004948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Electric",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 591-7555",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (electrical). CSLB license #1005083.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "L T L Construction Services",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-6194",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1005440.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alley Tree and Landscape",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-6422",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1005909.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robert's Construction",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 352-2947",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building). CSLB license #1006631.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "California Pacific Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-6572",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1006678.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Live Wire Electric",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 586-2426",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (electrical). CSLB license #1007399.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Living Iron Steel Works",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(530) 417-5661",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (ornamental metal, structural steel). CSLB license #1007895.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stone Electric",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 352-0740",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical). CSLB license #1008254.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S H P Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-1801",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1008421.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Slevin Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 288-2386",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1009499.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pacific Development Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(805) 698-5807",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #1009576.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Timbertech Tree",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-7466",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1011105.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foye M C Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 425-3693",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1012123.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M J 2 Landscape",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-6809",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1012486.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lugo's Expert Tree Service",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(510) 706-0802",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne. CSLB license #1013003.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ace Tree Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6226",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1013614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Crook Russell Donald",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-2764",
+"web": "",
+"desc": "State-licensed contractor in Groveland (earthwork and paving). CSLB license #1013749.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Paul T Sutton",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-4349",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1014520.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kyle Dahlin Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-0438",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1015492.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bearden Enterprises",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 532-1700",
+"web": "",
+"desc": "State-licensed contractor in Jamestown. CSLB license #1016082.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Yard Improvements",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 533-8649",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (landscaping). CSLB license #1016150.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schram Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-1496",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1016240.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Crook Logging",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-7716",
+"web": "",
+"desc": "State-licensed contractor in Groveland (earthwork and paving). CSLB license #1017238.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Armstrong Anthony a",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-7511",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #1017610.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Five Claw Maintenance",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-6360",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1017673.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K D F Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(925) 852-7973",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1019061.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sindelar Plumbing",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 532-9169",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (fire protection, plumbing). CSLB license #1019218.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Demassey Painting",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 770-1550",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (painting). CSLB license #1020349.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "County Overhead Door and Gate",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(415) 240-3622",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1020709.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Crauthers Concrete Pumping",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-3216",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1020968.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jmk Roofing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-9230",
+"web": "",
+"desc": "State-licensed contractor in Sonora (roofing). CSLB license #1021761.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Semsen John Landscaping Co",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-6809",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, landscaping). CSLB license #1024425.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Commercial Lighting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 536-4884",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1027041.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lemas Zach Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-8046",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1027228.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alliance Electric",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 559-3964",
+"web": "",
+"desc": "State-licensed contractor in Columbia (electrical). CSLB license #1028446.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Carefree Pool Service",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 728-5279",
+"web": "",
+"desc": "State-licensed contractor in Jamestown. CSLB license #1028689.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Blott Quality Homes",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 591-7249",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1029504.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A M Chase Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 352-6182",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #1031342.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tillman Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-6007",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1031461.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lewellen Excavation",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-8652",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, earthwork and paving). CSLB license #1033554.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dobbs Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-1082",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1034000.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dewey Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(925) 895-9359",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1034097.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Awalt Zach Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 405-0372",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1034162.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mountain Side Landscaping",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 400-1847",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (landscaping). CSLB license #1034953.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Decor",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 509-8700",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1036740.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Finish Line Floor Covering",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(530) 489-8133",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (flooring). CSLB license #1038343.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Maf Builders",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 988-3356",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building). CSLB license #1038435.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kolpack Wes Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6685",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #1038625.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sawyer Tree Management",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-6482",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1039163.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sanchez Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-6506",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1040159.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Desoto Reconstruction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-0888",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1040510.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Millard Sam Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 454-7920",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #1040778.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ignite Gas Appliance Solutions",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 559-1657",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (plumbing). CSLB license #1041084.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Leslie Tree Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 840-1827",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1042933.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-1365",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #1046054.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Morrison Home Improvement",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-6690",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1046694.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Granite Peak Alarm",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 651-0051",
+"web": "",
+"desc": "State-licensed contractor in Sonora (low voltage systems, electrical). CSLB license #1046953.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Yosemite Seamless Gutters",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 300-4711",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village. CSLB license #1048125.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Buds Heating & Air",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 857-0438",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning). CSLB license #1050993.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Easy Street Gravel Road Repair",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 206-6296",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (earthwork and paving). CSLB license #1051086.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alex Awalt Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 338-8560",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1051259.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Real Deal Construction and Remodeling",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 770-0844",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #1051746.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foothill Excavation",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-6625",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1052961.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M.e.t Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-1194",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1052962.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Taylor Robert Masonry",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-3208",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (masonry). CSLB license #1052965.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mohler Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-1071",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1053654.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hedgpeth Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 768-4613",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #1053765.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Smci / Obayashi Joint Venture",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 928-1900",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1053830.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sindelar Tree Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-0124",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1055280.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West Coast Construction & Engineering Services",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 986-3325",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general engineering). CSLB license #1057670.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garber Lumber & Moulding",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-1687",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #1057712.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dominick Adam Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 743-4045",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1059600.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pioneer Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 795-3491",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1059673.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amaze Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 768-5287",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #1060469.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Reel Electric",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 206-1831",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (electrical). CSLB license #1060578.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wacker Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 324-0238",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1060848.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sea Spray Awnings INC a California",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-4315",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1061137.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E H Tile and Stone Countertops",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-6680",
+"web": "",
+"desc": "State-licensed contractor in Columbia (tile). CSLB license #1061275.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Roofxperts",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-7807",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, electrical, roofing, solar). CSLB license #1062195.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lundgren Systems General Engineering",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-4866",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1063347.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Depolo Design & Build",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-1346",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1064499.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Minners Tree Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 591-3747",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1065009.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Di Pinto and Phillips",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 550-1075",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #1065774.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gentis Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6058",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #1066506.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dlp Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 591-3006",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1068291.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Petrey Concrete Pumping",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 743-4373",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1068904.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M a Electric",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 588-3058",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical). CSLB license #1070139.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garrison Electric Company",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 568-7840",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (electrical). CSLB license #1070406.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mohlers Decks and Siding",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-7770",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1071279.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Spartan Welding",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-0910",
+"web": "",
+"desc": "State-licensed contractor in Sonora (welding). CSLB license #1072018.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gold Country Plumbing and Drain",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 916-5818",
+"web": "",
+"desc": "State-licensed contractor in Groveland (plumbing). CSLB license #1072067.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gray Mike Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-5320",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1072866.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Divine Lucas Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 743-9302",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #1074098.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Denali Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(925) 785-5581",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #1074497.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Seldon Matt Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 753-8578",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering, general building). CSLB license #1075535.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Altitude 108 Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 591-3810",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building, heating and air conditioning). CSLB license #1075651.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Longeway Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-9429",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1077611.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fries Timber",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 822-4041",
+"web": "",
+"desc": "State-licensed contractor in Groveland. CSLB license #1078237.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mountain Mann Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-5308",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #1078300.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pacific Mountain Environmental & Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 614-9452",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1078396.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gregston Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 494-3875",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1079102.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Grider Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6761",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1079708.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gallaghers Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 352-8917",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1079810.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "I B Tile",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(925) 331-7378",
+"web": "",
+"desc": "State-licensed contractor in Sonora (tile). CSLB license #1080452.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vann's Mechanical",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-2286",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning). CSLB license #1081005.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garlington Electric",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 768-5465",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (electrical). CSLB license #1081436.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jb Excavation",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 769-8666",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general engineering). CSLB license #1082083.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alderson Fencing",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 532-8283",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (fencing). CSLB license #1082098.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Low Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 694-6785",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1083371.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Strong Painting",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 768-9530",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (painting). CSLB license #1083973.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E B Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-8803",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1084664.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Custom Sheet Metal Mfg",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 226-5036",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (sheet metal). CSLB license #1087823.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rodgers Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 352-9600",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1088205.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Euc Geo",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(350) 750-2205",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1088693.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Weller's Welding & Fabrication",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 694-6121",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building, welding). CSLB license #1088948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cano Rene",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 206-6609",
+"web": "",
+"desc": "State-licensed contractor in Sonora (earthwork and paving, sanitation systems). CSLB license #1089015.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gibson Custom Landscape",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 984-9166",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1089039.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bartels Building",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-6449",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1089410.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rocky's Tree Gear",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-7433",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1090891.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "James Michael Landscaping",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 454-9676",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1092598.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Larsson Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 768-0998",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #1092613.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anderson Isaac",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-1616",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1093213.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Twain Harte Tree Service",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-2254",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte. CSLB license #1093272.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Joel Flooring",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 614-5825",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #1094154.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Werner's Plumbing",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 858-8063",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (plumbing). CSLB license #1094165.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Trew Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 761-2108",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1094773.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wise David N",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 928-4331",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1095446.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "O'reilly T Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-0168",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1095948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "High Sierra Hardwoods",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-2779",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #1096058.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Valadez Tree Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 206-8591",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1097030.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C J Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 662-3345",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1097790.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kc Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 728-5280",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1098602.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Norton Philip Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-2124",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1099168.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Denton Mack Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-5953",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1099598.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "At Your Service Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 801-2275",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #1100930.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mlp Contracting",
+"addr": "Manteca, CA",
+"town": "Manteca",
+"phone": "(209) 647-4663",
+"web": "",
+"desc": "State-licensed contractor in Manteca (general building). CSLB license #1101548.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Plumbing Smith",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 815-7531",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (plumbing). CSLB license #1101987.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cmr Plumbing & Drain",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-9151",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #1102258.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gilliatt Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 770-0131",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #1103461.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T-N-T Excavating",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 743-4213",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering). CSLB license #1104238.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mackey Stacy J Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 225-0900",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1104906.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cal Gold Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-3333",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #1105239.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Standard Sierra Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 591-3975",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1106437.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Capito Constructs",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(435) 414-3020",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1106823.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Seal-N-Build",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 352-9080",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #1108284.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T Chase Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 454-7482",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #1108348.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brand Cabinetry and Millwork the",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(650) 773-0938",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (cabinets and millwork). CSLB license #1108748.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Daniel Carpentry",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-3606",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1108750.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bullfrog Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 996-7232",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1108977.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mastercraft Painting",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(831) 240-5012",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (painting). CSLB license #1109097.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Viking Fences",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 588-3957",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (fencing). CSLB license #1109184.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jesse McCandless Painting Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 677-9566",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1112398.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Caveman Creations Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 402-6665",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1112528.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tanner Neal Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 352-3388",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering). CSLB license #1112890.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dean Stone Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 352-9809",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general engineering). CSLB license #1114980.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S B Landscaping",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 872-1259",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1115125.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Latorre John Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-8091",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, sheet metal). CSLB license #1115497.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Timberline Forest Management",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 352-9340",
+"web": "",
+"desc": "State-licensed contractor in Jamestown. CSLB license #1115647.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anders Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(408) 843-7519",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1116124.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pje Solutions",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-0421",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #1116517.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nick Yates Drywall",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-4619",
+"web": "",
+"desc": "State-licensed contractor in Sonora (drywall). CSLB license #1117542.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gunn Henderson Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 345-9315",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #1117665.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sonora Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(951) 310-2070",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #1117710.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Balance Builder",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(347) 585-7947",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #1118016.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Timber Frames",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(204) 352-2632",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1118051.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ehlers Adam Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 663-0222",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #1118141.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Otto B Plumbing",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 559-8890",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (plumbing). CSLB license #1118765.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lee Family Home Repair",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-5298",
+"web": "",
+"desc": "State-licensed contractor in Sonora (residential remodeling, roofing). CSLB license #1119725.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mad Viking Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 981-4113",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1120189.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bar Ob Enterprises",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 661-6365",
+"web": "",
+"desc": "State-licensed contractor in Sonora (fencing). CSLB license #1120231.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kr Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-7252",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #1121038.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rodriguez Stephen Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 206-6420",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1121586.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vaca Justin Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 591-3952",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1122432.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Seldon Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 753-8578",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering, general building). CSLB license #1123692.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Flora Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(814) 792-5404",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1123971.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hensel Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(707) 483-2321",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1124143.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shelman Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 768-3907",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #1124342.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rodes Mobile Welding a Partnership",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 352-8000",
+"web": "",
+"desc": "State-licensed contractor in Columbia (structural steel). CSLB license #1125295.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Newkirk's Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-6050",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning, plumbing). CSLB license #1125379.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vann Excavating",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-2788",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1127972.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wire Smith Electric",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 588-6102",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical). CSLB license #1131806.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Chappell's Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-8060",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #1133168.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Yoav Arielli",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(818) 430-3011",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1134060.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C S Welding & Fabrication",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 770-6275",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (welding). CSLB license #1134778.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alm Welding and Fabrication",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 559-5924",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (welding). CSLB license #1134794.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "60 Hertz Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(510) 599-6565",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1135441.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Confidence Ridge Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 352-7962",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #1135464.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Walter Canto",
+"addr": "Long Barn, CA",
+"town": "Long Barn",
+"phone": "(209) 770-2977",
+"web": "",
+"desc": "State-licensed contractor in Long Barn (general building). CSLB license #1136142.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Keller Custom Home Services",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-1168",
+"web": "",
+"desc": "State-licensed contractor in Sonora (residential remodeling). CSLB license #1136414.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Smith Pro Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-6112",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1136614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lars Betzenderfer Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-3755",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1136858.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jepsen Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 694-5795",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #1137472.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hammer Hill Handyman",
+"addr": "Turlock, CA",
+"town": "Turlock",
+"phone": "(209) 216-7625",
+"web": "",
+"desc": "State-licensed contractor in Turlock (general building). CSLB license #1138469.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Landscape",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-3083",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1140494.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Allgood Builders",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-7805",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #1143863.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Betz Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 840-3321",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1144210.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mobley Construction Company",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(707) 572-6045",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building, manufactured housing). CSLB license #1144709.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "G K a Electric",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-5199",
+"web": "",
+"desc": "State-licensed contractor in Groveland (electrical). CSLB license #1145419.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jh Construction Services",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 703-0156",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #1145469.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Airworx",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 206-0098",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (heating and air conditioning). CSLB license #1145677.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J F Conlin Building Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-6766",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1146643.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kenway Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 459-9452",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1146696.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Burris Matt Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 200-9711",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #1147912.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J Rivera's Landscaping",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(650) 716-3060",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #1149054.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hughes Prospective Electrical Company",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(707) 334-3817",
+"web": "",
+"desc": "State-licensed contractor in Columbia (electrical). CSLB license #1149158.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ccfg Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-4911",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, electrical, landscaping, traffic control). CSLB license #1149280.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Truckee Tahoe Pro's Roofing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(530) 550-7767",
+"web": "",
+"desc": "State-licensed contractor in Sonora (roofing). CSLB license #1151834.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Halliday Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 770-9916",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #1153381.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Nevada Tint",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-7926",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #1153602.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West Masonry",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-3508",
+"web": "",
+"desc": "State-licensed contractor in Sonora (masonry). CSLB license #1153795.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kourt Graphics",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 484-4043",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #1154753.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ramirez Electrical Services",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-1276",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1155791.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Precision Arbor",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-4069",
+"web": "",
+"desc": "State-licensed contractor in Sonora (tree service). CSLB license #1156189.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Benchmark Building Co",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 206-6863",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #1158165.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big Pine General Engineering Contracting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 694-5397",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #1159786.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Livingstone Earthwerx",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 897-1015",
+"web": "",
+"desc": "State-licensed contractor in Sonora (earthwork and paving). CSLB license #1159805.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kurt Edwards Roofing",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 401-9725",
+"web": "",
+"desc": "State-licensed contractor in Groveland (roofing). CSLB license #1160006.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ladislav Niedziolka",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-9590",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning). CSLB license #1160258.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vazquez R Tree",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 639-0027",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (tree service). CSLB license #1160358.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Legacy Electric & Solar",
+"addr": "Modesto, CA",
+"town": "Modesto",
+"phone": "(209) 262-6230",
+"web": "",
+"desc": "State-licensed contractor in Modesto (electrical). CSLB license #1160529.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Golden Meadows Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 876-0922",
+"web": "",
+"desc": "State-licensed contractor in Sonora (pipeline). CSLB license #1160547.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S&d Utility Co",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-4019",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #1160753.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Trent Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-9167",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #1162560.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Graceco Paint",
+"addr": "Chinese Camp, CA",
+"town": "Chinese Camp",
+"phone": "(209) 591-0879",
+"web": "",
+"desc": "State-licensed contractor in Chinese Camp (painting). CSLB license #1163097.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Abbey Carpet",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-3354",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #1164336.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tk Power",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-2855",
+"web": "",
+"desc": "State-licensed contractor in Columbia (electrical). CSLB license #1164906.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peter Construction Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-6752",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #265488.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Custom Builders",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 352-1990",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #272194.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stevens Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 743-5887",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building, earthwork and paving). CSLB license #275689.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "H L Culpepper Roofing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-0371",
+"web": "",
+"desc": "State-licensed contractor in Sonora (roofing). CSLB license #286887.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kolpack Glenn H",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-5025",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #287112.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sohst Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-5504",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, earthwork and paving, landscaping, masonry). CSLB license #292415.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vaughn Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(530) 441-7359",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #311275.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dunlap Plumbing",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-3477",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (plumbing). CSLB license #312576.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Proctor Jack Heating & Air Conditioning",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 678-8915",
+"web": "",
+"desc": "State-licensed contractor in Groveland (heating and air conditioning). CSLB license #313926.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Harris Ent",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-5859",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #327158.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "P S C Builders",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-0969",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #327241.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ragan Bob Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 613-4341",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #335069.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wilson Jack R Jr",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 968-8474",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building, insulation, drywall). CSLB license #338416.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "California Gold Development",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-3333",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #364660.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Renard G T",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-5100",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building, electrical). CSLB license #368773.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lay Braden Painting",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 213-9013",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (painting). CSLB license #369833.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robert Divine",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-5941",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #371078.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Central",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-7132",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, heating and air conditioning, plumbing, roofing). CSLB license #371489.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lafayette Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 604-6510",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, electrical). CSLB license #375409.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Piziali Edward a Construction",
+"addr": "Chinese Camp, CA",
+"town": "Chinese Camp",
+"phone": "(925) 963-4826",
+"web": "",
+"desc": "State-licensed contractor in Chinese Camp (general building). CSLB license #384129.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baldwin Jex Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-8836",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #388530.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Barry Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-7710",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #390861.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S J N Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-3160",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, manufactured housing). CSLB license #392354.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Parks Construction Company",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(831) 331-6240",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general engineering, general building). CSLB license #392756.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tanko Bros",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-7797",
+"web": "",
+"desc": "State-licensed contractor in Sonora (well drilling). CSLB license #395633.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "The Livengood Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6457",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #397769.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Feriani John Anthony",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-4658",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #397923.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Seamless Gutter Company",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-4833",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, roofing). CSLB license #401395.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pine Mountain Lake Electric",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-6949",
+"web": "",
+"desc": "State-licensed contractor in Groveland (electrical). CSLB license #404081.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stanton Construction Company",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(925) 250-4251",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #404208.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Banks Glass Company",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-4111",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (glazing). CSLB license #414203.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ron Hessler Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-7623",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #414227.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Comphel Heating and Air Conditioning",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-0387",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning). CSLB license #425077.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Canepa and Sons",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-1136",
+"web": "",
+"desc": "State-licensed contractor in Sonora (well drilling). CSLB license #425749.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Weller Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 532-0686",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general engineering, general building). CSLB license #429107.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Iveson Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-6901",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #432534.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Klingberg Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-3488",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #442470.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A'dair to Build Construction Company",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 586-7883",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #443208.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lindahn Enterprises",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(408) 839-8562",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #456230.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hart J Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-1978",
+"web": "",
+"desc": "State-licensed contractor in Sonora (fire protection, heating and air conditioning, plumbing). CSLB license #459194.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Connell Mike Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-4914",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building, concrete, demolition). CSLB license #459611.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Paintmasters",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 200-7712",
+"web": "",
+"desc": "State-licensed contractor in Columbia (painting). CSLB license #460847.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kerr Roofing",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 532-1187",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (roofing). CSLB license #461554.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wayne Waters Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-1010",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning, plumbing). CSLB license #463958.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Davidson Val General Contractor",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 586-7369",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, tile). CSLB license #471167.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wolf Rocky Drywall",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 743-5447",
+"web": "",
+"desc": "State-licensed contractor in Columbia (drywall). CSLB license #473536.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Addis Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-1205",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #482521.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Citadel Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 454-7777",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #485799.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fessenmeyer Builders",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(408) 828-5696",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #492267.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brosnan Jim Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-0843",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #493742.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Holderman Jeff Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-1132",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #497349.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Berchtold Const",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-0232",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general engineering). CSLB license #498841.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jensen Ron Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 484-6024",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #508209.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C L C Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(831) 601-0198",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, electrical). CSLB license #509064.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Boyer Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 586-5010",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #509381.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Perry Doug Excavating",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-0793",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general engineering). CSLB license #513848.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cummings Enterprises",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-4739",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #514944.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R & M Painting",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 216-9307",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (painting). CSLB license #515872.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Silverado Estate Enterprises",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 482-2903",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building, lathing and plastering). CSLB license #526414.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tanko Dennis",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-7797",
+"web": "",
+"desc": "State-licensed contractor in Sonora (well drilling). CSLB license #530534.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A E D Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-1123",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #538140.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Keagy Ken Excavating",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-6205",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #538732.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Prieto's Painting and Decorating",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-1089",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #540353.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Freiwald Robert",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 352-1642",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #540810.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gilliam Michael Lee",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-2969",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #542571.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lennen Associates",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-4642",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, plumbing). CSLB license #546348.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "National Flooring & Supply",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-9333",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #548809.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "G Mitchell & Sons Builders",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(415) 519-4171",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #549331.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Al's Plumbing & Electric",
+"addr": "Pinecrest, CA",
+"town": "Pinecrest",
+"phone": "(209) 559-2700",
+"web": "",
+"desc": "State-licensed contractor in Pinecrest (electrical, plumbing). CSLB license #555102.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Diehl John",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-5232",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, electrical). CSLB license #556206.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dambacher James R Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-4097",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #560922.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lucas Building",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 785-3211",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #561363.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Olsen Excavation & Grading",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-8347",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, earthwork and paving). CSLB license #565297.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Taylor Made Construction",
+"addr": "Pinecrest, CA",
+"town": "Pinecrest",
+"phone": "(209) 965-0569",
+"web": "",
+"desc": "State-licensed contractor in Pinecrest (general building). CSLB license #565855.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "O'connor Dan Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-4751",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #568874.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Manly Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 984-0468",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #571030.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sorini Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 289-8878",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #571236.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Njirich & Sons",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-2268",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #573731.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wonacott Construction Services",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-5596",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #574638.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "East Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 768-5634",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering, general building). CSLB license #576069.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fernandez Frank",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-9288",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (flooring). CSLB license #577465.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Doyle Mechanical",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 768-2762",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (heating and air conditioning). CSLB license #578788.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Clearwater Construction",
+"addr": "Camino, CA",
+"town": "Camino",
+"phone": "(530) 919-0929",
+"web": "",
+"desc": "State-licensed contractor in Camino (general building). CSLB license #579935.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "On the Level Const",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-1768",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #583797.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Graham David Ent",
+"addr": "Long Barn, CA",
+"town": "Long Barn",
+"phone": "(209) 965-3249",
+"web": "",
+"desc": "State-licensed contractor in Long Barn (general engineering, earthwork and paving, demolition, sanitation systems). CSLB license #584684.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R H Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-5566",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #587634.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tidewater Plumbing",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 602-7230",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (plumbing). CSLB license #588497.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Reimers Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-5682",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #590514.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jr's Floor Covering",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-8027",
+"web": "",
+"desc": "State-licensed contractor in Columbia (flooring). CSLB license #591028.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bob's Woodshed",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6855",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, cabinets and millwork). CSLB license #592702.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Davis Clarence Stucco",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(510) 549-9911",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (lathing and plastering). CSLB license #593349.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moyle Paving",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-4268",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering, earthwork and paving). CSLB license #599974.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Trademark Services",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 232-0867",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #600841.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Swanson R Duane Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 586-1052",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #602366.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lovett Excavating",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-0186",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general engineering, general building). CSLB license #605165.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Corrigan Kurt Const",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 822-0442",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering). CSLB license #605549.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Concrete Innovations",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 586-6447",
+"web": "",
+"desc": "State-licensed contractor in Sonora (concrete, swimming pools). CSLB license #606674.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Luther Engineering",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 743-0442",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general engineering, general building). CSLB license #607189.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Caldera Robert Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-2287",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #607403.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sund Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 288-8559",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #607457.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wilsons Backhoe",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-6012",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #613060.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kim Persson Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-6483",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, electrical). CSLB license #615074.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Golden State Paint",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 608-1413",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #617568.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wells Tile",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-4369",
+"web": "",
+"desc": "State-licensed contractor in Groveland (tile). CSLB license #617698.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mr Bathtub",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(650) 871-7893",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #619044.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Massey Tile & Marble",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-7763",
+"web": "",
+"desc": "State-licensed contractor in Sonora (tile). CSLB license #619052.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Simunaci Brenden/simunaci Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 532-8718",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general engineering, general building, earthwork and paving, demolition). CSLB license #619757.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hiatt L R Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 564-9953",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #622673.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mother Lode Tree Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 890-5438",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #623797.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rose Plumbing INC a",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-1002",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (plumbing). CSLB license #626156.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Olberg Del Ray",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 596-1506",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #628573.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dls Custom Builders",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 402-5976",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #628618.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Robert Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(510) 599-2682",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #631216.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alternative Energy",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-9276",
+"web": "",
+"desc": "State-licensed contractor in Sonora (boilers and steam fitting, solar). CSLB license #632507.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dominguez Painting",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-2280",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (painting). CSLB license #633105.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Earl's Precision Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 606-4590",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #635507.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Carter Roofing",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-4212",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (roofing). CSLB license #635983.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zelinsky Enterprises",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 694-6398",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #639468.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "James Dennis a",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-8710",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #640371.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hunt James L Stairs & Millwork",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 768-7172",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #645581.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hicks Joel General Contractor",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-5322",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #646504.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Weaver James Patrick",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-9291",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #647974.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Winkler Sam",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-4846",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #649933.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wivell Homes",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-4486",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #656142.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bulldog Brushing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-6181",
+"web": "",
+"desc": "State-licensed contractor in Sonora (earthwork and paving). CSLB license #657651.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Greenlaw Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 532-7162",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #658397.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fischer Peter Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 728-4755",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #658830.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shadle Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(408) 483-6104",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #659693.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Chapman's Building & Assistance",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-0663",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #667025.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fray Matt Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-3674",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #667642.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fray Mark Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-1579",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #667643.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "De Giobbi Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-1161",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #674353.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hamilton Russell G",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(310) 710-9696",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #679067.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Crow Canyon Construction Company",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(510) 828-1773",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #679927.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Whitlock Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-2996",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #680037.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nugent Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 770-1599",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #680330.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J J C Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 768-2748",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #682429.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cover Joe & Sons",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-4433",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general engineering). CSLB license #682604.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eslinger Carl S",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 743-8584",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (plumbing). CSLB license #682709.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sunset Hills Contracting",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-4910",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #685716.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Instahl",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-8091",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, sheet metal). CSLB license #690553.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pryschuk Vincent Stephen",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 770-1807",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (flooring). CSLB license #692883.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Five Star Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-4529",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #693683.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ramet R a Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-3003",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #695452.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Keegan V Kevin",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(949) 305-8561",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #695543.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big Bear Roofing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-1299",
+"web": "",
+"desc": "State-licensed contractor in Sonora (roofing). CSLB license #695610.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hagstrom Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-7307",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #698193.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kolpack Bonnie",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-5025",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #705053.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Happy Floors",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 566-5052",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #705384.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lorenzen Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 409-4233",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #706031.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Poston Logging",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-2423",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #706812.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Borgen Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(408) 966-5267",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, electrical). CSLB license #707012.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ken's Asphalt",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-0800",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #708310.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Davis Ricky Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-4485",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #708322.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Henricy Installations of California",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(559) 432-3633",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #712080.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mike Poole Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 591-9422",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #712761.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D J Electric",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 765-4111",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (electrical). CSLB license #714550.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pingree Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-7518",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #723700.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "U S Voice & Data",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(925) 765-0995",
+"web": "",
+"desc": "State-licensed contractor in Groveland (low voltage systems, electrical). CSLB license #724054.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Clink Electric",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 532-7743",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (electrical). CSLB license #725575.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tyler Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 768-7354",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #726711.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bottini Building Services",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(925) 963-3458",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #727397.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Flatline Floors",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-1242",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering, general building, concrete). CSLB license #729808.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mac Donald Chris Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-0278",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #735177.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Skelton Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 855-2166",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, plumbing, sheet metal). CSLB license #737009.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kim's Painting & Electrical",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(805) 748-7571",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical, painting). CSLB license #738101.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gentis Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-6615",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #738197.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Silvestro Randy",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 984-6734",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #740231.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Simpson Chris Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-0784",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #741310.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Precision Pump Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-5535",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, well drilling). CSLB license #742031.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Persing Kirk Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-5167",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #742148.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rock Solid Creations",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-1813",
+"web": "",
+"desc": "State-licensed contractor in Groveland (tile). CSLB license #742673.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wallace Jay C",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-3724",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, plumbing). CSLB license #745329.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sloan R a Construction",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 352-0614",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building). CSLB license #748287.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T - N - T Mini Tractor",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-5010",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (earthwork and paving). CSLB license #749418.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Andreetta Ag Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 601-1801",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building, fencing). CSLB license #751086.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pacific Construction Management",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 540-7886",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #753189.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Columbia Concrete Pumping & Supply",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 532-1853",
+"web": "",
+"desc": "State-licensed contractor in Columbia. CSLB license #753349.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Smail Lee Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-8050",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #754605.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tom's Custom Painting and Home Improvements",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 785-8667",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #758453.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Quality Floors & Interiors",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-1627",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #758921.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Weeks Stephen M",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 694-8453",
+"web": "",
+"desc": "State-licensed contractor in Sonora (tile). CSLB license #759711.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "La Forge Plumbing",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(408) 761-5676",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building, plumbing). CSLB license #760921.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Isaac Construction",
+"addr": "Long Barn, CA",
+"town": "Long Barn",
+"phone": "(209) 770-4005",
+"web": "",
+"desc": "State-licensed contractor in Long Barn (general building). CSLB license #761421.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gpf Commercial",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-3664",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (flooring). CSLB license #761682.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Highlander Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-8808",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #764669.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brown-N-Sons Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 206-2400",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #767648.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vintage Builders",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-8416",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #769109.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K & D London Concrete",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-9073",
+"web": "",
+"desc": "State-licensed contractor in Sonora (concrete). CSLB license #777241.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Complete Construction an",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(530) 362-1146",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, electrical). CSLB license #777623.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vaccarezza Steven M",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 559-4894",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #780214.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "King Builders",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 454-9166",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #781299.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adams Samuel Painting",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 694-0217",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (painting). CSLB license #783931.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K Borgnis Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-2330",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #784647.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Buck Larry Electrical Contractor",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 985-2870",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical). CSLB license #784737.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fender Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-3557",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #784738.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Custom Connections a V",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(831) 251-3200",
+"web": "",
+"desc": "State-licensed contractor in Sonora (low voltage systems). CSLB license #785180.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peace of Mind Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-2999",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #786204.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Recon Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(408) 497-7846",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #787109.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Terrazas Pete Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-9394",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #789472.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E C Builders",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-8680",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, plumbing). CSLB license #790273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J F C General Building Contractor",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(650) 444-1844",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #790462.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Scott Richard Lee",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 768-1115",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #791917.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All in One Development",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 532-1521",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #792442.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hurley's Contracting",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 768-1002",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general engineering, framing and carpentry, cabinets and millwork, earthwork and paving). CSLB license #794342.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "California Reforestation",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 586-2115",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #795401.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Upper Deck Painting & Decorating",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-2576",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #795468.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Canaday Enterprises",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 533-5005",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (swimming pools). CSLB license #795590.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Burns Lionel Clinton Jr",
+"addr": "Chinese Camp, CA",
+"town": "Chinese Camp",
+"phone": "(707) 931-8912",
+"web": "",
+"desc": "State-licensed contractor in Chinese Camp (general building). CSLB license #796608.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tucker Steven W",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 743-2181",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #797577.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Two Ton Electric",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 770-4473",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (electrical). CSLB license #798046.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Quality Improvement",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 743-2410",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #798388.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "David Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(408) 781-3332",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #798747.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Russ' Custom Tile Service",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(650) 766-5765",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (tile). CSLB license #801848.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Forest & Land Works",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-9351",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #801997.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Custom Hardwood Floors",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-3432",
+"web": "",
+"desc": "State-licensed contractor in Sonora (flooring). CSLB license #801998.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gilliam Richard Const",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-6305",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #804109.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Straightline Fencing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-1272",
+"web": "",
+"desc": "State-licensed contractor in Sonora (fencing, parking and highway improvement). CSLB license #804179.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dream Maker Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(415) 609-5033",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #804982.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robinson Roofing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-9155",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, roofing). CSLB license #805354.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M & M Home Improvements",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 531-9900",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #805358.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Slaton B J Trucking",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-3132",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (earthwork and paving, demolition). CSLB license #805746.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rodgers Howard Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-4226",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #805990.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Christiansen Rick Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 595-4861",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #807184.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Owens Eric Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 768-9044",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #809550.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T D C Troy Devereux Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 743-7261",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #810783.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Murphy Stephen Construction",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(415) 786-3391",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building). CSLB license #811555.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ginn Robert Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 694-9369",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #812436.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R and R Drywall",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 480-5838",
+"web": "",
+"desc": "State-licensed contractor in Sonora (drywall). CSLB license #813595.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Boone J M and Sons",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-2506",
+"web": "",
+"desc": "State-licensed contractor in Sonora (masonry). CSLB license #814604.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Accent Tile Company",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 459-0260",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (tile). CSLB license #815451.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Selby Cabinet Shoppe",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-5523",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (framing and carpentry, cabinets and millwork). CSLB license #815656.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Betzler Heating & Air Conditioning",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 588-8268",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (heating and air conditioning). CSLB license #815862.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A C Seal Coating",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-8955",
+"web": "",
+"desc": "State-licensed contractor in Sonora (earthwork and paving, parking and highway improvement). CSLB license #816994.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "780 Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(707) 297-2701",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #817193.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peterson Excavation",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 743-6738",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general engineering). CSLB license #818451.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Santay",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(510) 461-0424",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #821637.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nolte Heating and Cooling",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-9773",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (heating and air conditioning). CSLB license #822147.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Coy Sean",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 588-1741",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (painting). CSLB license #822616.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rivera Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 604-9334",
+"web": "",
+"desc": "State-licensed contractor in Sonora (insulation, concrete). CSLB license #823218.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hall Ray Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 533-2114",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #826584.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pioneer Property Services",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 840-0179",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #826657.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alpine Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-5399",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #826720.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Burgess Matt Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-0224",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #826999.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C E O Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 588-8753",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #827589.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Riede Robert J Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-0459",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #828842.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fox Fencing",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 536-9663",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (fencing). CSLB license #829243.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Danskin Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 454-8927",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #829533.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Matt Stone Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 606-9545",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #830064.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A N V Contractors",
+"addr": "Atwater, CA",
+"town": "Atwater",
+"phone": "(209) 358-7641",
+"web": "",
+"desc": "State-licensed contractor in Atwater (general building). CSLB license #831891.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fenger John",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 679-1350",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #834411.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Max Potter Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 609-5243",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #835869.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foust Heat & Air",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 588-0207",
+"web": "",
+"desc": "State-licensed contractor in Columbia (heating and air conditioning). CSLB license #841677.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Grayum Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 840-3680",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #842366.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Porter Painting and Associates",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-0651",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #842460.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Dave Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 996-7271",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #844649.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Plum Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-8962",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, concrete). CSLB license #845995.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rau Roofing",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 840-8271",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (roofing). CSLB license #849764.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Barnes Glynn Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-4761",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #850688.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ambrosia's Chimney Sweep",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 532-4883",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte. CSLB license #850857.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nisbet Richard Construction",
+"addr": "Long Barn, CA",
+"town": "Long Barn",
+"phone": "(209) 814-3291",
+"web": "",
+"desc": "State-licensed contractor in Long Barn (general building). CSLB license #851600.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Griffin John C Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-2396",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #852966.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mng Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 770-2262",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #853146.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "George the Painter",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 298-5880",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, painting). CSLB license #853428.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T R Z",
+"addr": "Pinecrest, CA",
+"town": "Pinecrest",
+"phone": "(209) 986-2355",
+"web": "",
+"desc": "State-licensed contractor in Pinecrest (general building). CSLB license #856195.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "El Dorado Septic Service",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 536-1925",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general engineering). CSLB license #856356.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sonora Tractor Service",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 352-1156",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering). CSLB license #857158.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tommys Window Fashions",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 533-8648",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #858050.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sol Training",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(650) 681-9445",
+"web": "",
+"desc": "State-licensed contractor in Groveland (electrical). CSLB license #858377.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Parker Adam Painting",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 712-0450",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (painting). CSLB license #859360.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lopez Peter Jr",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 752-8162",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #863149.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Timber Scott Contracting",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 768-6615",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village. CSLB license #864939.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Taylor Masonry",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-3207",
+"web": "",
+"desc": "State-licensed contractor in Sonora (masonry). CSLB license #865281.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Motherlode Precision Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-9742",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #865313.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Plumbing and Electric",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-5828",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical, plumbing). CSLB license #866103.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wunder Wood Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 586-5653",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #867543.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "California Comfort",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-3378",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning, refrigeration). CSLB license #867656.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Buck's Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-5455",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #869730.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "James L Brown Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-0770",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #872228.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hobbs Garage Doors",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 602-0276",
+"web": "",
+"desc": "State-licensed contractor in Groveland. CSLB license #872923.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rez Solar & Electric",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 770-0473",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (electrical). CSLB license #873832.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ragan Duane Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 559-9779",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #874188.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Verceles Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-9780",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #874440.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "P H Electric",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 559-1027",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (electrical). CSLB license #875992.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Newman Robert",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 404-8446",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (cabinets and millwork). CSLB license #876465.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kevin Calfee",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 768-2315",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #877119.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kelly Roofing",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 213-8626",
+"web": "",
+"desc": "State-licensed contractor in Columbia (roofing). CSLB license #880428.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R J Summit Electric",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 588-8031",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (electrical). CSLB license #881021.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Henderson Randolph Clinton",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-9995",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #881355.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fray Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-1579",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #881520.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robertson Plumbing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-9172",
+"web": "",
+"desc": "State-licensed contractor in Sonora (plumbing). CSLB license #881579.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Smci",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 988-2282",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, concrete, electrical, demolition). CSLB license #885550.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calvin Building",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 770-0027",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building). CSLB license #886861.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dave's Plumbing",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-3498",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (plumbing). CSLB license #887818.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S & R Painting",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-5608",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (painting). CSLB license #889527.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Quailty First Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-6310",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #890051.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Frantz Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-1013",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #890705.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Royce Davis Custom Painting",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 728-5947",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (painting). CSLB license #891094.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arellano Built General Contractor",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 586-2100",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #891409.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D K Building",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(925) 337-1297",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #891620.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tucker Tile",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 743-8451",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (tile). CSLB license #892387.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B E Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 728-4442",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #894836.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cueto Miguel a",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 409-2786",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building). CSLB license #895952.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Flannery Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 768-3815",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #896637.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Stone",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 694-8284",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building, tile). CSLB license #897332.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Logic Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(831) 238-5560",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #897360.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peak Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-1633",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general engineering). CSLB license #897456.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Daniels Sean",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-0383",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #897627.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Duncan Kenneth",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 605-3137",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #898664.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gookin Excavating",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 770-3745",
+"web": "",
+"desc": "State-licensed contractor in Columbia (earthwork and paving). CSLB license #901107.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Royce Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 559-1502",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #902736.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Max Painting",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(760) 420-8385",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (painting). CSLB license #904598.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wes - Coast Excavation",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-2397",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #905465.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Smith David Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 768-6184",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #907238.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moore Bros Property Development",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 770-7169",
+"web": "",
+"desc": "State-licensed contractor in Groveland (earthwork and paving). CSLB license #910893.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ramsay Construction",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(661) 477-6063",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building). CSLB license #913470.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hourglass Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 928-3090",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #914089.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Down to Earth Engineering",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-7407",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general engineering, plumbing). CSLB license #914395.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Warren Roofing",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 586-3855",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (roofing). CSLB license #914737.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J B Builders",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 352-1495",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #916916.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rosasco Clayton",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-3571",
+"web": "",
+"desc": "State-licensed contractor in Sonora (structural steel). CSLB license #918367.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baughn Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-9735",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #918835.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Neault Electric",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(510) 299-0669",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (electrical). CSLB license #919559.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Walker's Sierra Plumbing Co",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-4069",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (plumbing). CSLB license #920678.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Johanson Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 614-0581",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #920890.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Structure",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 559-1285",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #921062.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Estes Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 591-0783",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #921887.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Macri Frank Aurelio",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 768-1105",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (cabinets and millwork). CSLB license #922212.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mills Eric Drywall",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 770-4003",
+"web": "",
+"desc": "State-licensed contractor in Groveland (drywall). CSLB license #922482.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moyle Excavation",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-4268",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering, earthwork and paving). CSLB license #924722.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mountain Sage Landscapes",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 206-2234",
+"web": "",
+"desc": "State-licensed contractor in Groveland (landscaping). CSLB license #925678.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tri County Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 559-8066",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building, painting). CSLB license #926021.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Industrial Steel Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-2206",
+"web": "",
+"desc": "State-licensed contractor in Sonora (structural steel). CSLB license #926790.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Renovation Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(408) 309-8761",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #927961.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wight Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-5907",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #928520.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sterling Jonathan",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 304-9981",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical). CSLB license #931589.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mountain Methods",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 288-2906",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general engineering, general building). CSLB license #931634.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All Phases Electric",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(619) 977-6860",
+"web": "",
+"desc": "State-licensed contractor in Sonora (electrical). CSLB license #933893.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Allstar Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 768-2478",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building, roofing). CSLB license #935655.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ridgewood Painting",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 596-9466",
+"web": "",
+"desc": "State-licensed contractor in Sonora (painting). CSLB license #937798.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Battle Electric",
+"addr": "Chinese Camp, CA",
+"town": "Chinese Camp",
+"phone": "(209) 352-2663",
+"web": "",
+"desc": "State-licensed contractor in Chinese Camp (electrical). CSLB license #939523.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Divine Matthew Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-0421",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, general building). CSLB license #939550.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Awesome Heating and Air",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 896-6526",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (heating and air conditioning). CSLB license #942882.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wilk Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-3687",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building, flooring). CSLB license #943756.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Algerine West Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 984-1883",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general engineering). CSLB license #944014.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Radzikowski Tomasz",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(925) 565-0216",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (tile). CSLB license #946119.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jones Jesse Tile",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 206-8845",
+"web": "",
+"desc": "State-licensed contractor in Sonora (tile). CSLB license #946573.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baldwin Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 770-3821",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #946925.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zukal Electric",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 743-6206",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (electrical). CSLB license #947376.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Osterhout Construction",
+"addr": "Jamestown, CA",
+"town": "Jamestown",
+"phone": "(209) 768-0352",
+"web": "",
+"desc": "State-licensed contractor in Jamestown (general building, heating and air conditioning). CSLB license #948562.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Granite Building & Development",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-2141",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #949299.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R K Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(805) 404-3573",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #952051.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hardy",
+"addr": "Long Barn, CA",
+"town": "Long Barn",
+"phone": "(209) 206-6498",
+"web": "",
+"desc": "State-licensed contractor in Long Barn (general building, landscaping). CSLB license #953767.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nate's Tree Service",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-2460",
+"web": "",
+"desc": "State-licensed contractor in Sonora (traffic control). CSLB license #953843.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "American Made Masonry",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 770-3206",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building, masonry). CSLB license #956393.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Left Coast Land Clearing",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 536-9174",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering). CSLB license #956460.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Craftsman Home Improvements",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 206-6266",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #956639.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C C F G Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-4911",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, electrical, landscaping, traffic control). CSLB license #959915.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gatewood Heating & Air",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-1473",
+"web": "",
+"desc": "State-licensed contractor in Sonora (heating and air conditioning). CSLB license #961679.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D E N Builders",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 559-8511",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #962334.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Celtic Craftsman a Builders",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 459-2936",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #962605.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "G Seven",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 532-2277",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general engineering, concrete, fencing). CSLB license #962744.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "O J C Construction",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 840-2232",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #964220.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Frediani Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 483-9546",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #971819.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Leed Construction Management",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(619) 495-0318",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general engineering, general building, electrical, painting). CSLB license #972703.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sawyer Zak Construction",
+"addr": "Columbia, CA",
+"town": "Columbia",
+"phone": "(209) 535-3938",
+"web": "",
+"desc": "State-licensed contractor in Columbia (general building). CSLB license #973204.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bisset Erik Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 986-3170",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #973982.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kramer Design & Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 588-8321",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #976168.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ronning Roofing",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-6842",
+"web": "",
+"desc": "State-licensed contractor in Groveland (roofing). CSLB license #976739.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Western Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-0044",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #979763.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J S Drywall",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-3626",
+"web": "",
+"desc": "State-licensed contractor in Sonora (drywall). CSLB license #980807.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Radetich Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 352-4176",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #981515.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "James Roberson Construction",
+"addr": "Tuolumne, CA",
+"town": "Tuolumne",
+"phone": "(209) 743-8039",
+"web": "",
+"desc": "State-licensed contractor in Tuolumne (general building). CSLB license #981533.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Optimized Plumbing & Piping",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-9821",
+"web": "",
+"desc": "State-licensed contractor in Sonora (boilers and steam fitting, heating and air conditioning, plumbing). CSLB license #982621.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Millays Complete Construction",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-6107",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #982878.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Green's Drywall",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 352-7687",
+"web": "",
+"desc": "State-licensed contractor in Sonora (drywall). CSLB license #983856.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Solomon's Gardens",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 533-9425",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (landscaping). CSLB license #985042.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sewell Ron Const",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 768-2687",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #987332.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Progressive Resolutions",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(510) 396-3995",
+"web": "",
+"desc": "State-licensed contractor in Sonora (general building). CSLB license #988381.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mathis Marc",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 743-2807",
+"web": "",
+"desc": "State-licensed contractor in Sonora (concrete). CSLB license #988978.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dickerson Construction",
+"addr": "Soulsbyville, CA",
+"town": "Soulsbyville",
+"phone": "(209) 591-7425",
+"web": "",
+"desc": "State-licensed contractor in Soulsbyville (general building). CSLB license #989351.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R & R Mountain Enterprises",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 962-7407",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general engineering, general building, plumbing). CSLB license #991183.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Richardson Aaron Construction",
+"addr": "Twain Harte, CA",
+"town": "Twain Harte",
+"phone": "(209) 353-6078",
+"web": "",
+"desc": "State-licensed contractor in Twain Harte (general building). CSLB license #991426.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bay Area Homes",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(510) 304-7959",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building, manufactured housing). CSLB license #996180.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Green Element Design",
+"addr": "Mi-Wuk Village, CA",
+"town": "Mi-Wuk Village",
+"phone": "(209) 586-3993",
+"web": "",
+"desc": "State-licensed contractor in Mi-Wuk Village (general building, electrical). CSLB license #996263.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Raine Rodney Gardner",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(209) 595-8029",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #996948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "L T Energy Construction Solutions",
+"addr": "Groveland, CA",
+"town": "Groveland",
+"phone": "(415) 334-8075",
+"web": "",
+"desc": "State-licensed contractor in Groveland (general building). CSLB license #997123.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Winters Cleaning and Stove Works",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 970-0536",
+"web": "",
+"desc": "State-licensed contractor in Sonora. CSLB license #997959.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jbs Landscape",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 536-1145",
+"web": "",
+"desc": "State-licensed contractor in Sonora (landscaping). CSLB license #998368.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shepherd's Style Tile",
+"addr": "Sonora, CA",
+"town": "Sonora",
+"phone": "(209) 559-2814",
+"web": "",
+"desc": "State-licensed contractor in Sonora (tile). CSLB license #999517.",
+"cats": [
+"gcd:home"
+]
+}
+]

@@ -1,0 +1,3404 @@
+[
+{
+"name": "Metropolitan Cultural Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1974187,
+"lon": -120.680765
+},
+{
+"name": "Black Bart Playhouse",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1356735,
+"lon": -120.4637198
+},
+{
+"name": "Calaveras County Historical Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.calaverascohistorical.com/index1.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1967166,
+"lon": -120.6806385
+},
+{
+"name": "Mercer Caverns",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1511736,
+"lon": -120.478089
+},
+{
+"name": "California Caverns",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.202532,
+"lon": -120.5090756
+},
+{
+"name": "Food Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0860538,
+"lon": -120.5658153
+},
+{
+"name": "Stanislaus View",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2804034,
+"lon": -120.293125
+},
+{
+"name": "Sugar Pine Environmental Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2742972,
+"lon": -120.3017726
+},
+{
+"name": "Lone Snag",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2819362,
+"lon": -120.290679
+},
+{
+"name": "Hells Kitchen Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4101729,
+"lon": -120.082205
+},
+{
+"name": "Sender's Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.2284773,
+"lon": -120.5408459
+},
+{
+"name": "Country Feed and More",
+"addr": "833 Highway 49, San Andreaas, CA 95249",
+"town": "San Andreaas",
+"phone": "(209) 754-9100",
+"web": "",
+"hours": "Mon-Fri 9am-5:30pm,  Sat 9am-4pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1855405,
+"lon": -120.6695251
+},
+{
+"name": "Rite Aid",
+"addr": "230 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-4623",
+"web": "https://www.riteaid.com/locations/ca/angels-camp/230-south-main-street.html",
+"hours": "8am-10pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0792929,
+"lon": -120.5562715
+},
+{
+"name": "Angels Nails",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0789361,
+"lon": -120.555947
+},
+{
+"name": "Angels Camp Medical Clinic",
+"addr": "222 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-0813",
+"web": "https://locations.dignityhealth.org/angels-camp-medical-clinic-angels-camp-ca",
+"hours": "Mon-Fri 8am-5pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.079521,
+"lon": -120.556523
+},
+{
+"name": "Rolling Dough Pizza",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0789762,
+"lon": -120.5559765
+},
+{
+"name": "Save Mart",
+"addr": "260 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-4519",
+"web": "https://www.savemart.com/stores#/4914",
+"hours": "6am-11pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0786638,
+"lon": -120.55566
+},
+{
+"name": "Frosty",
+"addr": "290 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://www.facebook.com/Frosty95222/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0792634,
+"lon": -120.554742
+},
+{
+"name": "Sierra Nevada Logging Museum",
+"addr": "2148 Dunbar Road, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 795-6782",
+"web": "https://www.sierraloggingmuseum.org/",
+"hours": "Thu-Sun 12pm-4pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.265755,
+"lon": -120.3441539
+},
+{
+"name": "Snowshoe Brewing Company",
+"addr": "2050 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 795-2272",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2423881,
+"lon": -120.361702
+},
+{
+"name": "Big Meadow Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4168615,
+"lon": -120.1067961
+},
+{
+"name": "Wa Ka Luu Hep Yoo (Wild River) Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3235227,
+"lon": -120.2149229
+},
+{
+"name": "Big Stump",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2776061,
+"lon": -120.3066045
+},
+{
+"name": "Hell's Kitchen Vista Point",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4227854,
+"lon": -120.0837391
+},
+{
+"name": "Camp Connell General Store",
+"addr": "4036 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3098829,
+"lon": -120.2770425
+},
+{
+"name": "Dorrington Hotel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.301019,
+"lon": -120.2771625
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.2563186,
+"lon": -120.3495758
+},
+{
+"name": "Hillbillies Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1367197,
+"lon": -120.4571242
+},
+{
+"name": "Gold Country Roasters",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "7:30am-2:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1368224,
+"lon": -120.4598688
+},
+{
+"name": "Loco Oso",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1375568,
+"lon": -120.458852
+},
+{
+"name": "Dollar Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1393,
+"lon": -120.455513
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1343591,
+"lon": -120.4560383
+},
+{
+"name": "Mother Lode Veterinary Clinic",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 38.1303271,
+"lon": -120.4543048
+},
+{
+"name": "Auld's Cabinets",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.11514,
+"lon": -120.4537078
+},
+{
+"name": "First American Title",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0819256,
+"lon": -120.5610763
+},
+{
+"name": "Shell",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0830066,
+"lon": -120.55921
+},
+{
+"name": "McDonald's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.mcdonalds.com/us/en-us/location/ca/angels-camp/33-north-main-street/32112.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0828653,
+"lon": -120.5599697
+},
+{
+"name": "CVS Pharmacy",
+"addr": "41 North Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://www.cvs.com/store-locator/angels-camp-ca-pharmacies/41-n-main-st-angels-camp-ca-95222/storeid=9539",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0824477,
+"lon": -120.5606473
+},
+{
+"name": "Shell",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9735552,
+"lon": -120.651253
+},
+{
+"name": "Arnold's Clothing & Boot Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2548549,
+"lon": -120.3525961
+},
+{
+"name": "Ace Hardware",
+"addr": "981 Blagen Road, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 795-1331",
+"web": "",
+"hours": "Mon-Sat 7am-6pm; Sun 8:30am-5:30pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.2566929,
+"lon": -120.3488903
+},
+{
+"name": "Bristol's Ranch House Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2558402,
+"lon": -120.3494312
+},
+{
+"name": "Sarafina's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.257004,
+"lon": -120.3462739
+},
+{
+"name": "Bear's Lair",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2569767,
+"lon": -120.3467613
+},
+{
+"name": "Big Bear Drywall",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1915826,
+"lon": -120.3658798
+},
+{
+"name": "Sierra Hills Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1378861,
+"lon": -120.457094
+},
+{
+"name": "Sierra Hills Natural Foods",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Fri 7am-8pm; Sat-Sun 8am-8pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.13822,
+"lon": -120.4574172
+},
+{
+"name": "Murphys Pizza Co.",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sat 11am-9pm; Sun 3pm-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1384826,
+"lon": -120.4574234
+},
+{
+"name": "El Dorado Savings Bank",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1391368,
+"lon": -120.4555387
+},
+{
+"name": "Flip'd Out",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1385284,
+"lon": -120.4562613
+},
+{
+"name": "Shell",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1382629,
+"lon": -120.4562956
+},
+{
+"name": "Giant Burger",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2569295,
+"lon": -120.3469381
+},
+{
+"name": "El Vaquero",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2562757,
+"lon": -120.3488324
+},
+{
+"name": "Timeless Gallery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2558776,
+"lon": -120.3504371
+},
+{
+"name": "Antique Boutique",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2557302,
+"lon": -120.3504147
+},
+{
+"name": "Sierra Trading Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.2557184,
+"lon": -120.3504493
+},
+{
+"name": "JJ's Dive Bar and Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.2557037,
+"lon": -120.3504725
+},
+{
+"name": "Bank of America",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.2553707,
+"lon": -120.3516737
+},
+{
+"name": "The Grizzly Bear",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.2552029,
+"lon": -120.3515756
+},
+{
+"name": "El Dorado Savings Bank",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.2538897,
+"lon": -120.3545048
+},
+{
+"name": "Kwik Serv",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.2532669,
+"lon": -120.3547538
+},
+{
+"name": "Meadow View Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.253222,
+"lon": -120.3547983
+},
+{
+"name": "Dollar General",
+"addr": "1799, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "https://www.dollargeneral.com/store-directory/ca/arnold/16311",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2458882,
+"lon": -120.3595662
+},
+{
+"name": "American Carpet",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2316878,
+"lon": -120.3680194
+},
+{
+"name": "Saul Plumbing",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.2222208,
+"lon": -120.3688736
+},
+{
+"name": "Coop's Coffee House",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2052023,
+"lon": -120.3692077
+},
+{
+"name": "Avery Saloon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.2043025,
+"lon": -120.3694242
+},
+{
+"name": "Daves Pit Stop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.2041903,
+"lon": -120.3695434
+},
+{
+"name": "Glory Recreation Area",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0079448,
+"lon": -120.539938
+},
+{
+"name": "Acorn Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1759219,
+"lon": -120.7941761
+},
+{
+"name": "Lube Room Saloon",
+"addr": "3431 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.3014766,
+"lon": -120.2771473
+},
+{
+"name": "Arnold Chinese Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Tue-Thu 11am-8:30pm; Fri-Sat 11am-9pm; Sun 11am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2394229,
+"lon": -120.3641774
+},
+{
+"name": "Pizza Factory",
+"addr": "2182 CA-4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 890-3401",
+"web": "https://www.pizzafactory.com",
+"hours": "Sun-Thu 11am-8pm; Fri-Sat 11am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2400484,
+"lon": -120.3634176
+},
+{
+"name": "Big Trees Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sun 8am-8pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.23972,
+"lon": -120.3639232
+},
+{
+"name": "Subway",
+"addr": "2182 Highway 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 795-4966",
+"web": "https://restaurants.subway.com/united-states/ca/arnold/2182-hwy-4",
+"hours": "9am-7pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.2393546,
+"lon": -120.3642709
+},
+{
+"name": "Meadowmont Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Fri 9:30am-6pm; Sat 10am-2pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.24023,
+"lon": -120.363302
+},
+{
+"name": "Equipe Hut",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4504719,
+"lon": -120.0533879
+},
+{
+"name": "Bjornloppet Hut",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4444014,
+"lon": -120.037955
+},
+{
+"name": "Young's Payless IGA",
+"addr": "3505 Spangler Lane, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "(209) 785-5100",
+"web": "https://www.youngspaylessiga.com/",
+"hours": "Mon-Sun 7am-9pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.938171,
+"lon": -120.604447
+},
+{
+"name": "Starbucks",
+"addr": "27 North Main Street, Frog Jump Plaza, CA 95222",
+"town": "Frog Jump Plaza",
+"phone": "(209) 736-1297",
+"web": "https://www.starbucks.com/store-locator/store/16704/hwy-4-hwy-49-angels-camp-27-n-main-street-a-angels-camp-ca-952229332-us",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0821524,
+"lon": -120.5599452
+},
+{
+"name": "Bank of Stockton",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0800234,
+"lon": -120.5542846
+},
+{
+"name": "Cascabel Restaurant",
+"addr": "South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 890-7336",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0690208,
+"lon": -120.539933
+},
+{
+"name": "Angels Creek Restaurant",
+"addr": "1246 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 736-2941",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0690668,
+"lon": -120.5399802
+},
+{
+"name": "State Farm",
+"addr": "218 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://www.statefarm.com/agent/us/ca/angels-camp/steve-hayward-0zc242lk000",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0797474,
+"lon": -120.5555221
+},
+{
+"name": "Mike's Pizza Pasta & Ribs",
+"addr": "294 South Main Street",
+"town": "",
+"phone": "",
+"web": "https://www.angelscampmikespizza.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.079083,
+"lon": -120.5543974
+},
+{
+"name": "20th Century Collectibles",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0689644,
+"lon": -120.5398887
+},
+{
+"name": "76",
+"addr": "1036 Feather Drive, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "https://www.76.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9390303,
+"lon": -120.607858
+},
+{
+"name": "Calaveras Big Trees State Park Visitor Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "http://parks.ca.gov/?page_id=26515",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2788112,
+"lon": -120.307513
+},
+{
+"name": "Campfire Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2782243,
+"lon": -120.3073525
+},
+{
+"name": "Ironstone Vineyards",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1202457,
+"lon": -120.4701078
+},
+{
+"name": "Gold Strike Village Campers",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2223509,
+"lon": -120.6954951
+},
+{
+"name": "Pizza Factory",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1985261,
+"lon": -120.6885263
+},
+{
+"name": "Renegade Winery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3019382,
+"lon": -120.7061332
+},
+{
+"name": "Horse Gulch Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://usfs-public.box.com/shared/static/6gnfqv6g8c7djept0o9473pahzfeqpwo.pdf",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4421961,
+"lon": -120.1469375
+},
+{
+"name": "San Antonio Falls Overlook",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2565931,
+"lon": -120.3865631
+},
+{
+"name": "Top of the World",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2398779,
+"lon": -120.3875993
+},
+{
+"name": "Mi Pueblo",
+"addr": "3505 Spangler Lane, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "(209) 785-3335",
+"web": "https://www.mipueblocopper.com/",
+"hours": "Mon-Sun 10am-8:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9382451,
+"lon": -120.6038854
+},
+{
+"name": "Lake Tulloch Ace Hardware",
+"addr": "3505 Spangler Lane, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "(209) 785-9500",
+"web": "https://www.acehardware.com/store-details/16813",
+"hours": "Mon-Fri 7am-7pm; Sat-Sun 7am-6pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9380247,
+"lon": -120.6037582
+},
+{
+"name": "Gingerbread House",
+"addr": "2756 El Dorado Drive, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "https://www.vacasa.com/unit.php?UnitID=38262",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2423936,
+"lon": -120.348454
+},
+{
+"name": "Bandit's Restaurant and Bar",
+"addr": "240 Town Square Road, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "(209) 728-2880",
+"web": "https://www.yelp.com/biz/bandits-restaurant-and-bar-copperopolis",
+"hours": "Mon-Sun 7am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9724776,
+"lon": -120.6525632
+},
+{
+"name": "Sierra Embroldery Works",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0857929,
+"lon": -120.5646919
+},
+{
+"name": "Verizon",
+"addr": "",
+"town": "",
+"phone": "(209) 736-1121",
+"web": "",
+"hours": "Mon-Sat 9am-7pm; Sun 11am-5pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.086026,
+"lon": -120.5656428
+},
+{
+"name": "Olde Iron Fitness",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0857914,
+"lon": -120.5645717
+},
+{
+"name": "Trifilo Garden Center",
+"addr": "88 W Highway 4, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "(209) 822-3460",
+"web": "https://trifilogardencenter.com",
+"hours": "Wed-Sun 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.1343793,
+"lon": -120.4567019
+},
+{
+"name": "Murphys School of Music",
+"addr": "265 Tom Bell Road, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "(209) 813-0696",
+"web": "https://murphysschoolofmusic.com",
+"hours": "Mon-Fri 11am-5pm,  Sat 11am-2pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1392923,
+"lon": -120.4549551
+},
+{
+"name": "BearStopper LLC",
+"addr": "1720 Maple Street, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 890-3345",
+"web": "https://bearstopper.com",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.2546044,
+"lon": -120.3517543
+},
+{
+"name": "CC Electrical",
+"addr": "8116 State Rte 26, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "(209) 603-4605",
+"web": "https://ccelectrical24.com",
+"hours": "Tue-Fri 8am-5pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.1171754,
+"lon": -120.895469
+},
+{
+"name": "Hotel Leger Restaurant and Saloon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3010628,
+"lon": -120.7058452
+},
+{
+"name": "Moke A Java",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3013588,
+"lon": -120.7057972
+},
+{
+"name": "Moke Hill Nuts and Gifts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.3013536,
+"lon": -120.7057053
+},
+{
+"name": "Whoopsie Daisy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.301137,
+"lon": -120.7060197
+},
+{
+"name": "Arts Council",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1965909,
+"lon": -120.6806852
+},
+{
+"name": "Gooney's Bar & Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1963496,
+"lon": -120.6807737
+},
+{
+"name": "Bonnie's Inn Motel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1983542,
+"lon": -120.6867255
+},
+{
+"name": "Calaveras Customs",
+"addr": "1277 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-1277",
+"web": "https://calaverascustoms.net/",
+"hours": "Mon-Fri 10am-5:30pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.0687502,
+"lon": -120.5394046
+},
+{
+"name": "Miner's Lounge",
+"addr": "1276 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 890-3259",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.068723,
+"lon": -120.5396934
+},
+{
+"name": "My Bar",
+"addr": "1208 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 890-3119",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.0695414,
+"lon": -120.5404488
+},
+{
+"name": "Angels Camp Body Shop",
+"addr": "1270 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 213-9753",
+"web": "https://angelscampbodyshop.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0687728,
+"lon": -120.5397327
+},
+{
+"name": "Paul James Jewelers",
+"addr": "1262 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-1550",
+"web": "https://www.pauljamesjewelers.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0688438,
+"lon": -120.5397887
+},
+{
+"name": "Red's Hair Salon",
+"addr": "1260 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 772-1706",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0689084,
+"lon": -120.5398397
+},
+{
+"name": "The Salon",
+"addr": "1255 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0690875,
+"lon": -120.5396648
+},
+{
+"name": "Jonnie The Label",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0690213,
+"lon": -120.5396167
+},
+{
+"name": "Lemon Tree Bakery & Coffee Shop",
+"addr": "1257 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-9511",
+"web": "https://lemon-tree-bakery-coffee-shop.business.site/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.06906,
+"lon": -120.5396492
+},
+{
+"name": "Stories in Stones",
+"addr": "1469 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://storiesinstones.us/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0691575,
+"lon": -120.5397239
+},
+{
+"name": "NextHome",
+"addr": "1239 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 989-1436",
+"web": "https://www.nexthomeutica.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.0692794,
+"lon": -120.5398053
+},
+{
+"name": "Turners Wild West",
+"addr": "1235 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 736-4909",
+"web": "https://www.turnerswildwest.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0693658,
+"lon": -120.5398526
+},
+{
+"name": "Mingos on Main",
+"addr": "1183 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 822-3448",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0700204,
+"lon": -120.5405377
+},
+{
+"name": "The Quarry Downtown",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0700903,
+"lon": -120.5406218
+},
+{
+"name": "Liberty Vista Point",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.4093183,
+"lon": -120.1369503
+},
+{
+"name": "Moaning Caverns Adventure Park",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://moaningcaverns.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0688897,
+"lon": -120.4660793
+},
+{
+"name": "Bear Valley Bicycles",
+"addr": "",
+"town": "",
+"phone": "(209) 897-0326",
+"web": "https://www.bearvalleybicycles.com/",
+"hours": "Tue-Sun 10am-5pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2551963,
+"lon": -120.3523868
+},
+{
+"name": "Sierra",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0755657,
+"lon": -120.5468975
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0757813,
+"lon": -120.547417
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0719393,
+"lon": -120.5418774
+},
+{
+"name": "RE/MAX",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.1374115,
+"lon": -120.4646171
+},
+{
+"name": "Nancy's Jewelry, Gifts, and Boutique",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1378016,
+"lon": -120.4654485
+},
+{
+"name": "Bathroom Machineries",
+"addr": "495 Main Street",
+"town": "",
+"phone": "(209) 728-2031",
+"web": "https://deabath.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1376773,
+"lon": -120.4660766
+},
+{
+"name": "Marisolio Tasting Bar",
+"addr": "488 Main Street",
+"town": "",
+"phone": "(209) 728-8853",
+"web": "https://marisolio.com/",
+"hours": "Mon, Wed-Sun 10am-5pm; Tue 12pm-5pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.137886,
+"lon": -120.4658186
+},
+{
+"name": "Pop the Bubbly",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.1378123,
+"lon": -120.4655787
+},
+{
+"name": "Aria Bakery & Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1378079,
+"lon": -120.4652986
+},
+{
+"name": "Sierra Nevada Adventure Co.",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1377752,
+"lon": -120.4649917
+},
+{
+"name": "Firewood",
+"addr": "",
+"town": "",
+"phone": "(209) 728-3248",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.137739,
+"lon": -120.4645438
+},
+{
+"name": "Creative Cookware",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.137742,
+"lon": -120.4641215
+},
+{
+"name": "Murphys Irish Pub",
+"addr": "415 Main Street",
+"town": "",
+"phone": "(209) 890-3350",
+"web": "https://goirishinmurphys.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.1375162,
+"lon": -120.4642355
+},
+{
+"name": "Ebbetts Pass Accounting",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1383882,
+"lon": -120.4575123
+},
+{
+"name": "Edward Jones",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1383959,
+"lon": -120.4574578
+},
+{
+"name": "Sierra Family Wealth",
+"addr": "",
+"town": "",
+"phone": "(209) 454-1777",
+"web": "",
+"hours": "Mon-Fri 8am-4:30pm; Sat-Sun closed",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1384828,
+"lon": -120.4572989
+},
+{
+"name": "Maisie Blue",
+"addr": "66 Scott Street",
+"town": "",
+"phone": "(209) 728-8261",
+"web": "https://www.maisieblue.com",
+"hours": "11am-4pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1370745,
+"lon": -120.4597351
+},
+{
+"name": "Alchemy",
+"addr": "191 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.137166,
+"lon": -120.4597363
+},
+{
+"name": "Bruce Calderwood",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.136822,
+"lon": -120.459501
+},
+{
+"name": "Salon 66",
+"addr": "66 Scott Street",
+"town": "",
+"phone": "(209) 728-1966",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.1369971,
+"lon": -120.459757
+},
+{
+"name": "Murphys Pokey",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1370737,
+"lon": -120.4644706
+},
+{
+"name": "Serendipity",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1374155,
+"lon": -120.4630828
+},
+{
+"name": "Local Artisan Collective",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1373766,
+"lon": -120.4631458
+},
+{
+"name": "Murphys Grade CBD N Oyster Joint",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1374884,
+"lon": -120.4638283
+},
+{
+"name": "Cedar Creek Realty",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.1375127,
+"lon": -120.4641585
+},
+{
+"name": "Lavender Ridge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.1375283,
+"lon": -120.4643971
+},
+{
+"name": "Knights of the Long Ash",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1374872,
+"lon": -120.464501
+},
+{
+"name": "Murphys Hotel Restaurant",
+"addr": "457 Main Street",
+"town": "",
+"phone": "",
+"web": "https://murphyshotel.com/",
+"hours": "Mon-Thu, Sun 8am-3pm, 5pm-8:30pm; Fri-Sat 8am-3pm, 5pm-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1374101,
+"lon": -120.465044
+},
+{
+"name": "Murphys Hotel Saloon",
+"addr": "457 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Thu, Sun 11am-10pm; Fri-Sat 10am-11pm",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.1375445,
+"lon": -120.4649502
+},
+{
+"name": "Nelson's Candies",
+"addr": "384 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1376954,
+"lon": -120.463703
+},
+{
+"name": "Toscano's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1376855,
+"lon": -120.4635649
+},
+{
+"name": "Nelson's Candies",
+"addr": "384 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1376954,
+"lon": -120.463703
+},
+{
+"name": "Toscano's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1376855,
+"lon": -120.4635649
+},
+{
+"name": "Old Corner",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9776912,
+"lon": -120.6380583
+},
+{
+"name": "Round Table Pizza",
+"addr": "Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1910869,
+"lon": -120.8273404
+},
+{
+"name": "CVS Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.1915436,
+"lon": -120.8257416
+},
+{
+"name": "Subway",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1916541,
+"lon": -120.8253081
+},
+{
+"name": "H&R Block",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1917202,
+"lon": -120.8251263
+},
+{
+"name": "Starbucks",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1918289,
+"lon": -120.8248273
+},
+{
+"name": "Mar-Val",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1916683,
+"lon": -120.8271457
+},
+{
+"name": "Columbia",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.190463,
+"lon": -120.8275291
+},
+{
+"name": "Sender's Market Ace Hardware",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.1902706,
+"lon": -120.8283549
+},
+{
+"name": "Alaveras Enterprise",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.196511,
+"lon": -120.6809256
+},
+{
+"name": "Michael Weisberg",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.196475,
+"lon": -120.6807036
+},
+{
+"name": "Brew'gers",
+"addr": "10 Nove Way, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.1881432,
+"lon": -120.8256261
+},
+{
+"name": "Miwuk Museum & Cultural Center",
+"addr": "52A South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 674-6180",
+"web": "https://www.miwukmuseum.org/",
+"hours": "Tue-Sat 9am-4pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0816452,
+"lon": -120.5582893
+},
+{
+"name": "Dollar General Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0778524,
+"lon": -120.5527077
+},
+{
+"name": "Bear Valley Bicycles",
+"addr": "2182 Highway 4, CA 95223",
+"town": "",
+"phone": "(209) 897-0326",
+"web": "https://www.bearvalleybicycles.com/",
+"hours": "Wed-Sun 10am-5pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2405706,
+"lon": -120.3630843
+},
+{
+"name": "Meadowmont Golf Course",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.251744,
+"lon": -120.3581575
+},
+{
+"name": "Oak Hollow Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2731142,
+"lon": -120.2907015
+},
+{
+"name": "Sequoia Woods Country Club and Golf Course",
+"addr": "1000 Cyress Point Drive, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "(209) 795-1000",
+"web": "https://www.sequoiawoods.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2544192,
+"lon": -120.3285422
+},
+{
+"name": "la Contenta Lakes Golf",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1804802,
+"lon": -120.8214295
+},
+{
+"name": "WorldMark Angels Camp",
+"addr": "123 Selkirk Ranch Road, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0701342,
+"lon": -120.5548682
+},
+{
+"name": "Taco Bell",
+"addr": "200 South Main, Angels Camp, CA 95221",
+"town": "Angels Camp",
+"phone": "(209) 736-4455",
+"web": "https://locations.tacobell.com/ca/angels-camp/200-s-main.html",
+"hours": "7am-12am",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0799217,
+"lon": -120.5557676
+},
+{
+"name": "Milliaire Winery",
+"addr": "276 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1375896,
+"lon": -120.4614913
+},
+{
+"name": "Hotel Leger",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3011585,
+"lon": -120.7057368
+},
+{
+"name": "Angels Camp RV & Camping Resort",
+"addr": "3069 Highway 49 South, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://angelscamprv.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0437341,
+"lon": -120.5222386
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0756531,
+"lon": -120.547431
+},
+{
+"name": "Food Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0721882,
+"lon": -120.5419249
+},
+{
+"name": "Mark Twain Medical Center",
+"addr": "768 Mountain Ranch Road, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "(209) 754-3521",
+"web": "https://www.dignityhealth.org/central-california/locations/marktwainmedical",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.1902364,
+"lon": -120.6700457
+},
+{
+"name": "Arnold Meadowmont Lodge",
+"addr": "2011 HWY 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2425023,
+"lon": -120.3605416
+},
+{
+"name": "Ebbetts Pass Sporting Goods",
+"addr": "909 HWY 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "https://www.ebbettspasssportinggoods.com/",
+"hours": "Sun-Thu 8:30am-5pm; Fri 8:30am-5:30pm; Sat 8am-6pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.2562122,
+"lon": -120.3479437
+},
+{
+"name": "Timberline Lodge",
+"addr": "890 HWY 4, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.256711,
+"lon": -120.3481463
+},
+{
+"name": "The Warming Hut",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.279264,
+"lon": -120.3074131
+},
+{
+"name": "The Dorrington Hotel",
+"addr": "3431 Ebbetts Pass Hwy, Arnold, CA 95223",
+"town": "Arnold",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3010549,
+"lon": -120.2771458
+},
+{
+"name": "The Victoria Inn",
+"addr": "402 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1379489,
+"lon": -120.4641535
+},
+{
+"name": "Chatom and School Street Winery",
+"addr": "1969 HWY 4;CA-4, VALLECITO;Vallecito, CA 95251",
+"town": "VALLECITO;Vallecito",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.10849,
+"lon": -120.4611033
+},
+{
+"name": "Indian Rock Vineyards",
+"addr": "1154 Pennsylvania Gulch Road, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1299256,
+"lon": -120.4379081
+},
+{
+"name": "Black Sheep Winery",
+"addr": "221 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1371344,
+"lon": -120.4604523
+},
+{
+"name": "Bodega Del Sur Winery Inc",
+"addr": "457 South Algiers Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1372282,
+"lon": -120.4645486
+},
+{
+"name": "Murphys Inn Motel",
+"addr": "76 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1372348,
+"lon": -120.4572842
+},
+{
+"name": "JoMa's Artisan Ice Cream",
+"addr": "386 Main Street",
+"town": "",
+"phone": "(209) 728-8655",
+"web": "https://jomasicecream.com/",
+"hours": "12pm-6pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1377698,
+"lon": -120.4637412
+},
+{
+"name": "Murphys Village Toy Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1378585,
+"lon": -120.463873
+},
+{
+"name": "Allegorie",
+"addr": "432 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1378282,
+"lon": -120.4647664
+},
+{
+"name": "Hovey Winery Tasting Room",
+"addr": "350 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1379222,
+"lon": -120.4629978
+},
+{
+"name": "Val Du Vino",
+"addr": "692 French Gulch Road, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1382596,
+"lon": -120.4687757
+},
+{
+"name": "Treetop House",
+"addr": "661 Algiers Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1404509,
+"lon": -120.4636384
+},
+{
+"name": "Century 21",
+"addr": "1301 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://www.century21.com/real-estate-office/profile/sierra-properties-40000929",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.0684934,
+"lon": -120.5389953
+},
+{
+"name": "Angels Camp Museum",
+"addr": "753 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 736-2963",
+"web": "https://www.gocalaveras.com/business/attractions/angels-camp-museum-gift-shop/",
+"hours": "Mon-Sun 10am-4pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0756774,
+"lon": -120.5457583
+},
+{
+"name": "Blooms and Things",
+"addr": "479 South Main Street, Angels Camp",
+"town": "Angels Camp",
+"phone": "(209) 736-6771",
+"web": "https://www.bloomsandthings.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0777834,
+"lon": -120.5508095
+},
+{
+"name": "Mechanics Bank",
+"addr": "501 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.077784,
+"lon": -120.5504358
+},
+{
+"name": "Day-O Coffee",
+"addr": "301 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0795447,
+"lon": -120.5537898
+},
+{
+"name": "Pickled Porch Cafe",
+"addr": "1192 South Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 890-3650",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0696332,
+"lon": -120.5406703
+},
+{
+"name": "O'Reilly Auto Parts",
+"addr": "740 Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "https://locations.oreillyauto.com/ca/angelscamp/autoparts-3509.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0747975,
+"lon": -120.5455855
+},
+{
+"name": "Angels Inn",
+"addr": "720 Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 890-7265",
+"web": "https://angelsinnca.com",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0752001,
+"lon": -120.5466782
+},
+{
+"name": "U.S. Bank",
+"addr": "580 Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0766933,
+"lon": -120.5497249
+},
+{
+"name": "Best Western Cedar Inn & Suites",
+"addr": "444 Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0774956,
+"lon": -120.5518101
+},
+{
+"name": "Black Bart Motel",
+"addr": "35 Main Street, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1968459,
+"lon": -120.6808737
+},
+{
+"name": "NAPA Auto Parts",
+"addr": "265 East Saint Charles Street, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1931137,
+"lon": -120.6763375
+},
+{
+"name": "Wells Fargo",
+"addr": "169 East Saint Charles Street, San Andreas, CA 95249",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1946759,
+"lon": -120.6778872
+},
+{
+"name": "O'Reilly Auto Parts",
+"addr": "Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "https://locations.oreillyauto.com/ca/valleysprings/autoparts-4755.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1894213,
+"lon": -120.8267719
+},
+{
+"name": "Burger King",
+"addr": "200 Highway 12, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "(209) 772-2800",
+"web": "https://www.bk.com/store-locator/store/restaurant_5103",
+"hours": "6am-10pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1918634,
+"lon": -120.8262045
+},
+{
+"name": "Taco Bell",
+"addr": "202 W HWY 12, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "(209) 772-3288",
+"web": "https://locations.tacobell.com/ca/valley-springs/200-e--hwy-12.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1923231,
+"lon": -120.8257612
+},
+{
+"name": "Ironstone Amphitheatre",
+"addr": "1894 Six Mile Road, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1211233,
+"lon": -120.4695181
+},
+{
+"name": "Stanislaus River Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14861",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4213822,
+"lon": -120.0481191
+},
+{
+"name": "Angels 5 Theatre",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://cinemawest.com/location?house_id=7609",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0691906,
+"lon": -120.5403909
+},
+{
+"name": "Day-O",
+"addr": "Cosmic Court, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "(209) 785-1116",
+"web": "https://dayoespresso.com/",
+"hours": "Mon-Sat 6am-4pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9357156,
+"lon": -120.6039729
+},
+{
+"name": "Tamarack Lodge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4388785,
+"lon": -120.0759037
+},
+{
+"name": "Murphys Historic Hotel",
+"addr": "457 Main Street",
+"town": "",
+"phone": "",
+"web": "https://murphyshotel.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.137465,
+"lon": -120.4650066
+},
+{
+"name": "Travelodge Angels Camp CA",
+"addr": "600 South Main Street, Angels Camp, CA 95221",
+"town": "Angels Camp",
+"phone": "(209) 736-5004",
+"web": "https://www.wyndhamhotels.com/travelodge/angels-camp-california/travelodge-angels-camp-ca/overview",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0874987,
+"lon": -120.5694353
+},
+{
+"name": "Tractor Supply Company",
+"addr": "407 North Main Street, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "(209) 736-6727",
+"web": "",
+"hours": "Mon-Sat 8am-9pm; Sun 9am-7pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0849429,
+"lon": -120.5662942
+},
+{
+"name": "AutoZone",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.autozone.com/locations/ca/valley-springs/117-s-hwy-26.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1897725,
+"lon": -120.828166
+},
+{
+"name": "Dollar General",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.dollargeneral.com/store-directory/ca/valley-springs/17118",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.189354,
+"lon": -120.8279734
+},
+{
+"name": "Grocery Outlet",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1899887,
+"lon": -120.8259933
+},
+{
+"name": "Broll Mountain Vineyards",
+"addr": "454 Main Street, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 38.1378394,
+"lon": -120.4651319
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1831856,
+"lon": -120.8900979
+},
+{
+"name": "Oak Knoll Campground",
+"addr": "2321 South Petersburg Road, Valley Springs, CA 95252",
+"town": "Valley Springs",
+"phone": "",
+"web": "https://www.spk.usace.army.mil/Missions/Recreation/New-Hogan-Lake/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1805532,
+"lon": -120.7917236
+},
+{
+"name": "Camp Wolfeboro",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4110542,
+"lon": -120.0772351
+},
+{
+"name": "Jumping Frog Motel",
+"addr": "330 Murphys Grade Road, Angels Camp, CA 95222",
+"town": "Angels Camp",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0798469,
+"lon": -120.5535447
+},
+{
+"name": "Copper Valley Golf Club",
+"addr": "1001 Saddle Creek Drive, Copperopolis, CA 95228",
+"town": "Copperopolis",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9170825,
+"lon": -120.6424416
+},
+{
+"name": "Dollar General Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0778491,
+"lon": -120.5526784
+},
+{
+"name": "Forest Meadows Golf Course",
+"addr": "633 Forest Meadows Drive, Murphys, CA 95247",
+"town": "Murphys",
+"phone": "(209) 728-3439",
+"web": "https://www.forestmeadowsgolf.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1615274,
+"lon": -120.4100626
+}
+]

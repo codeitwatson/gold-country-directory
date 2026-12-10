@@ -1,0 +1,7317 @@
+[
+{
+"name": "Protouch Painting",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 418-9640",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (painting). CSLB license #1000918.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anrey Plumbing",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 743-9571",
+"web": "",
+"desc": "State-licensed contractor in Murphys (plumbing). CSLB license #1001490.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Spring Creek Water Gardens and Landscape",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-2766",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (landscaping, swimming pools). CSLB license #1001731.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jefferson Danny Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(951) 440-2474",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #1003670.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eco Fire Sprinklers",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-5522",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (fire protection). CSLB license #1004513.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J & R Painting Company",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-5231",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1004652.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Oliver Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 601-0956",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1004824.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Classic Drywall",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(650) 452-4080",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (drywall). CSLB license #1005350.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Collins Masonry Company",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 423-1290",
+"web": "",
+"desc": "State-licensed contractor in Arnold (masonry). CSLB license #1005357.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R J R Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 649-5898",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1007603.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dillashaw Wood Flooring",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 768-3673",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (flooring). CSLB license #1007865.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Clark Fencing",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 297-1644",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (fencing). CSLB license #1008622.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zimmerman's Outdoor Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 559-2227",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1009414.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dirt Dynasty",
+"addr": "Farmington, CA",
+"town": "Farmington",
+"phone": "(209) 623-1141",
+"web": "",
+"desc": "State-licensed contractor in Farmington (general engineering). CSLB license #1009473.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E R Design and Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 304-2234",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1009638.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Murphys Heating and Air Conditioning",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 769-9910",
+"web": "",
+"desc": "State-licensed contractor in Murphys (heating and air conditioning). CSLB license #1010686.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Link Kenny Construction",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-4744",
+"web": "",
+"desc": "State-licensed contractor in West Point (general building). CSLB license #1011698.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "McGinnis Matt Restoration",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(909) 772-3533",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #1011976.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lopes Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-4750",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1012786.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Consolidated Engineering",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 752-5366",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1013580.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "True Ceilings",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(925) 640-0473",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (insulation). CSLB license #1013624.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adam's Asphalt",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 540-7496",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general engineering). CSLB license #1015782.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Seamless Fire Protection",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(408) 544-0589",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (fire protection). CSLB license #1016978.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R & M Water Well Drilling & Pumps",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-2757",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (well drilling). CSLB license #1017078.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C Yorks Plumbing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 539-0551",
+"web": "",
+"desc": "State-licensed contractor in Arnold (plumbing). CSLB license #1020272.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Helton Robert Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 768-2826",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #1020971.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bloomica Landscaping",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 207-3785",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (landscaping). CSLB license #1023198.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ogren Robert",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 747-4482",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (cabinets and millwork). CSLB license #1023651.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Chess Mountain Tree Services",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 890-7584",
+"web": "",
+"desc": "State-licensed contractor in Arnold. CSLB license #1024628.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "San Patricio Construction",
+"addr": "Farmington, CA",
+"town": "Farmington",
+"phone": "(915) 487-2325",
+"web": "",
+"desc": "State-licensed contractor in Farmington (general building). CSLB license #1025193.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mast & Sons Plumbing",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 663-5043",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #1027861.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Prest Construction",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 728-2569",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general building). CSLB license #1028757.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller James Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 278-8372",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1028985.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J R H General Engineering",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 828-9365",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general engineering). CSLB license #1032385.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Electrified",
+"addr": "Sacramento, CA",
+"town": "Sacramento",
+"phone": "(209) 419-4952",
+"web": "",
+"desc": "State-licensed contractor in Sacramento (electrical). CSLB license #1032889.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tamarack",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 552-9756",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general engineering, general building). CSLB license #1036115.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kelly Lynn Cleaning",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 747-5305",
+"web": "",
+"desc": "State-licensed contractor in Burson. CSLB license #1036370.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "McIntosh Matt Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 329-3393",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #1036555.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Houle Construction and Excavation",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-7016",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #1037352.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Costa Quality Works",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 606-3924",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1037595.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Clear Cut Painting",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 628-1042",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (painting). CSLB license #1038971.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sampson Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-5344",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1039695.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amtuca Overhead Garage Doors",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 268-6347",
+"web": "",
+"desc": "State-licensed contractor in San Andreas. CSLB license #1040344.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J D Building Solutions",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(916) 417-7658",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1040513.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Killip Pump Repair",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 256-1158",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (electrical, plumbing). CSLB license #1041182.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D R M",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 324-0272",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering). CSLB license #1041248.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jeff Nolan Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 419-1067",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #1041977.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robinson Brothers Excavating",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-4337",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1043244.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Precision Decks",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 470-2287",
+"web": "",
+"desc": "State-licensed contractor in Murphys. CSLB license #1045538.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Harper Ryan",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 649-5534",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (fencing). CSLB license #1046508.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "American Tile Cleaning & Hard Surface Restoration",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 419-2251",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #1046687.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(650) 759-6874",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1047085.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Energy Lane",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 912-9267",
+"web": "",
+"desc": "State-licensed contractor in Wallace (electrical). CSLB license #1049466.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adriani Paul Solar Installer",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(650) 224-0063",
+"web": "",
+"desc": "State-licensed contractor in Murphys (solar). CSLB license #1049928.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cornerstone Steel Fabrication",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 728-4126",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (structural steel). CSLB license #1050576.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Prime Floorz",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(925) 302-3495",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (flooring). CSLB license #1051219.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brown Jesse Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(408) 316-6109",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1051686.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baker Lawrence",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-1511",
+"web": "",
+"desc": "State-licensed contractor in Murphys (drywall). CSLB license #1052695.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cv Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(831) 594-3904",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering, general building). CSLB license #1052805.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zimmerman's Lawn and Landscape",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 559-7149",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (landscaping). CSLB license #1053041.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Metal Mike Steel Building Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 608-5986",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1053192.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rf Electric Services",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 283-3413",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1054290.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Speed Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 770-4717",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1054375.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calvo Technology Systems",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 624-9538",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (low voltage systems). CSLB license #1054394.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A Z Flooring",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 898-1295",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (flooring). CSLB license #1055014.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Theis Rickey Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 840-4550",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1055403.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bearden Tim Construction",
+"addr": "Menifee, CA",
+"town": "Menifee",
+"phone": "(951) 442-4854",
+"web": "",
+"desc": "State-licensed contractor in Menifee (general building). CSLB license #1057438.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M a D Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 304-4138",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1060818.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bay Grab Bar",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(510) 714-0800",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp. CSLB license #1062187.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C C Electrical",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 603-4605",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, electrical). CSLB license #1062313.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Philip's Paradise Landscaping",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 754-1468",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (landscaping). CSLB license #1063199.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Medina's Landscaping Maintenance",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 728-7202",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (landscaping). CSLB license #1063273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Unique Innovation Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 470-0733",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, tile). CSLB license #1064753.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Aire Serv of Stockton",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 920-5777",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (heating and air conditioning). CSLB license #1064857.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Waterman Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(831) 588-9343",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #1065303.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Contreras Plumbing a Partnership",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 813-5673",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (plumbing). CSLB license #1065444.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Muller Michael Painting",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 566-5981",
+"web": "",
+"desc": "State-licensed contractor in Murphys (painting). CSLB license #1066228.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "One Chance Metal Works",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 724-8227",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (ornamental metal). CSLB license #1067026.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peffer's Tree Service",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 401-7189",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp. CSLB license #1067410.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Chalmers",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(408) 655-2016",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1067795.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Motherlode Roofing",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 840-9802",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (roofing). CSLB license #1067873.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kevin's Tree Service",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-8733",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis. CSLB license #1067925.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Herring Paving Company",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 609-6058",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (earthwork and paving). CSLB license #1068318.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schar Custom Homes and Remodeling",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(925) 324-0004",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1068333.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arthur Electrical",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 450-8197",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (electrical). CSLB license #1068380.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C Lee Tree Service",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 418-3328",
+"web": "",
+"desc": "State-licensed contractor in West Point (tree service). CSLB license #1069828.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Costa Weslei General Contractor",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 749-5144",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1072099.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Terrell Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 327-7928",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1072488.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ebert Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 405-0577",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1072541.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mustane John E Contracting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 708-2588",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1073629.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Integrated Nicol Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #1074198.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Morefield Douglas",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 784-9872",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #1074556.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bond Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 584-4557",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1075679.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cole Specialty Construction and Drywall",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 505-1997",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (drywall). CSLB license #1076099.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ohlsen Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 740-1158",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1076487.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E G C Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 304-9365",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #1077333.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adams Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 814-7654",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #1077345.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Adams Construction",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 217-6315",
+"web": "",
+"desc": "State-licensed contractor in Burson (general engineering, general building, manufactured housing, swimming pools). CSLB license #1077880.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Broussard Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 445-9352",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1078181.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "San Filippo Construction",
+"addr": "Rail Road Flat, CA",
+"town": "Rail Road Flat",
+"phone": "(650) 339-0577",
+"web": "",
+"desc": "State-licensed contractor in Rail Road Flat (general building). CSLB license #1078416.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Coast to Country Construction",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(650) 576-9648",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #1078658.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vetcomm Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(858) 900-4146",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1079308.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Decoste Septics",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 770-3833",
+"web": "",
+"desc": "State-licensed contractor in Murphys (plumbing). CSLB license #1079393.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Griffith Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 768-1088",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering). CSLB license #1080054.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Osorio's Renovation",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(916) 474-1899",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building, cabinets and millwork, glazing). CSLB license #1080428.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arias Tree Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 684-0684",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #1081017.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Hibernation",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-4339",
+"web": "",
+"desc": "State-licensed contractor in Arnold. CSLB license #1081282.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B W C Construction",
+"addr": "Wilseyville, CA",
+"town": "Wilseyville",
+"phone": "(323) 796-9313",
+"web": "",
+"desc": "State-licensed contractor in Wilseyville (general building). CSLB license #1081614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lucido Drilling",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 584-1141",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #1082273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "2nd Generation Fencing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 923-3080",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (fencing). CSLB license #1082970.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Way Up Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 630-1542",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1083903.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Suazo Floor Cover",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 321-5562",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (flooring). CSLB license #1084052.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West B Treepro",
+"addr": "Rail Road Flat, CA",
+"town": "Rail Road Flat",
+"phone": "(209) 273-9794",
+"web": "",
+"desc": "State-licensed contractor in Rail Road Flat (tree service). CSLB license #1084457.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tj-Mec Construction Services",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(650) 714-2464",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1085062.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garcia Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-7396",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1086796.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Top Less Tree Care",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 604-3137",
+"web": "",
+"desc": "State-licensed contractor in Murphys. CSLB license #1087980.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Saul Ben",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 840-2139",
+"web": "",
+"desc": "State-licensed contractor in Arnold (cabinets and millwork). CSLB license #1089176.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rusk Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-8512",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1089187.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anisko's Plumbing",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 770-6404",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (plumbing). CSLB license #1090134.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Prescott Industrial Services",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 743-7769",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering). CSLB license #1091091.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wydner Rg",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 327-2363",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1091496.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stevens Clifford",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-9435",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1091768.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Crandell Engineering",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 303-6110",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1092995.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Asap Asphalt Sealing & Patching",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 770-8937",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (earthwork and paving). CSLB license #1093742.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Paint Pro",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-5686",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1094271.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sequoia Electric",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(831) 278-1850",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #1094796.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cole Br Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(408) 640-8587",
+"web": "",
+"desc": "State-licensed contractor in Murphys (residential remodeling). CSLB license #1095163.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Tool Time Carpentry",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(408) 693-7831",
+"web": "",
+"desc": "State-licensed contractor in Arnold (framing and carpentry). CSLB license #1095503.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hanshaw Floors",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 272-9336",
+"web": "",
+"desc": "State-licensed contractor in Arnold (flooring). CSLB license #1095691.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Roughstock Contruction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 694-6939",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering, general building). CSLB license #1096000.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gilbeau Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 743-8365",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1096259.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Washington Flats Home and Land Services",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(626) 506-8341",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #1096845.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Venom Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 750-4622",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1099000.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cmr Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 389-7080",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #1099910.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bledsoe Plumbing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 286-9848",
+"web": "",
+"desc": "State-licensed contractor in Arnold (plumbing). CSLB license #1100827.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R Sutton Enterprises",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 736-4597",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general engineering). CSLB license #1101339.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gamma Concrete",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 277-3600",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (concrete, reinforcing steel). CSLB license #1101369.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ardent Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-2397",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1105122.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zac's Tree Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 598-5157",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (tree service). CSLB license #1105416.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arcflash Electric",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 559-0583",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (electrical). CSLB license #1106352.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Timber Operations",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-8758",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #1107756.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Steele Tech Solutions",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 736-7070",
+"web": "",
+"desc": "State-licensed contractor in Arnold (low voltage systems). CSLB license #1108258.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E P B Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 817-3965",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #1108349.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cm Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(916) 995-2508",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1108572.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Soulier Sanitation",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 736-5781",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering, sanitation systems). CSLB license #1108891.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jk Shower Doors & Windows",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 256-2203",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (glazing). CSLB license #1109955.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Daley John",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 769-1548",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (drywall). CSLB license #1110585.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Motherlode Fire Protection",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 728-7692",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (electrical, fire protection). CSLB license #1112105.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Forsyth Home Improvements",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-7912",
+"web": "",
+"desc": "State-licensed contractor in Arnold (residential remodeling). CSLB license #1112367.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Willis Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 754-9638",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1113387.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Copperopolis Drip Werks",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 305-4020",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (landscaping). CSLB license #1113662.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brockett Plumbing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 728-3210",
+"web": "",
+"desc": "State-licensed contractor in Arnold (fire protection, plumbing). CSLB license #1114794.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ac Electric & Custom Design Lighting",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 382-6303",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (electrical). CSLB license #1114926.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dandv Construction",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(916) 305-9386",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #1115251.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amador Engineering",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 969-7860",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1115895.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Angel Roofing",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 479-6005",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (roofing). CSLB license #1116189.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mast Duane",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 400-4396",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #1117211.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arley Building",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(714) 308-6499",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #1117642.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Speaker & Sons Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(916) 704-5471",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #1117683.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Close Chad Masonry",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(916) 320-8735",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (masonry). CSLB license #1117952.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vetta Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 984-6731",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1118347.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A M D Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-4879",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #1118552.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rancho Tree Care of California",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 663-8841",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (tree service). CSLB license #1118779.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rice Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-4092",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1119190.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jlf Heating and Air",
+"addr": "Glencoe, CA",
+"town": "Glencoe",
+"phone": "(209) 293-4274",
+"web": "",
+"desc": "State-licensed contractor in Glencoe (heating and air conditioning). CSLB license #1119708.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B & B Kitchen Cabinets",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 785-3764",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (cabinets and millwork). CSLB license #1120034.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brighter Electric Services",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 606-3714",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (electrical). CSLB license #1120586.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eagle Automotive Equipment IV",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 292-1268",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch. CSLB license #1120904.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Glass King",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 783-2454",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (glazing). CSLB license #1121267.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Canyon View Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 613-4240",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1121343.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nor Cal Electric",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 660-9006",
+"web": "",
+"desc": "State-licensed contractor in West Point (electrical). CSLB license #1122126.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Power One Painting",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 622-8364",
+"web": "",
+"desc": "State-licensed contractor in Burson (painting). CSLB license #1123142.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jarnagin Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-7509",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1123312.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tip Top Tree Service",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 454-6525",
+"web": "",
+"desc": "State-licensed contractor in Murphys (tree service). CSLB license #1123337.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Simmons-Tressler Civil Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 256-1136",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering). CSLB license #1123482.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gold Sierra Roofing My Malagon",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 609-6361",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (roofing). CSLB license #1123857.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lone Pine Tree Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 371-7873",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (tree service). CSLB license #1124540.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Valley Oaks",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 382-4059",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1125480.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zimmerman's Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 743-2191",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1127594.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Central Foothill Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 437-2682",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1128061.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fries Timothy M",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 335-6972",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #1129577.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Inada Construction",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(310) 251-2853",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #1129929.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Felix Custom Painting",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 332-0590",
+"web": "",
+"desc": "State-licensed contractor in Wallace (painting). CSLB license #1130133.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "California Forestry Alliance",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 686-5678",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (tree service). CSLB license #1130258.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shepherd Services",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(669) 800-9455",
+"web": "",
+"desc": "State-licensed contractor in Arnold (heating and air conditioning, plumbing). CSLB license #1130430.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Handymatt Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(925) 497-6800",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1130553.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dyken Framing Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 352-0197",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (framing and carpentry). CSLB license #1130614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Galvan Tree Service",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-0029",
+"web": "",
+"desc": "State-licensed contractor in Arnold (tree service). CSLB license #1130628.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "American Millwright Services",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 421-9997",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1131514.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mast Plumbing Services",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #1133882.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Copeland Jeff Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-3746",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #1133984.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Solar Works",
+"addr": "Wilseyville, CA",
+"town": "Wilseyville",
+"phone": "(530) 691-2272",
+"web": "",
+"desc": "State-licensed contractor in Wilseyville (solar). CSLB license #1135205.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moore Electrical Services",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 688-4280",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1135854.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bay Area Drilling & Associates",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 584-1141",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #1135873.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lumin Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 817-4584",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering). CSLB license #1140311.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gold Country Building and Dirt Work",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 639-2695",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #1140363.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Perez Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 273-9897",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1141096.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "High Country Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 431-9060",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building, residential remodeling). CSLB license #1141212.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kelly Greg Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 559-2678",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #1141623.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rigmaiden Construction",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 770-2718",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general building). CSLB license #1142217.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Naipo Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(408) 449-1908",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #1142294.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ryan's Plumbing",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 993-8244",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #1142617.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jr Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 756-1318",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #1143226.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tree Frog Timber",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(510) 630-9062",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (tree service). CSLB license #1143737.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D-B Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 662-0347",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1144060.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Level Up Electrical",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 743-2918",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (electrical). CSLB license #1144492.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Drew's Land Clearing",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 293-4532",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (tree service). CSLB license #1146260.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ziehlke Excavation",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 743-8493",
+"web": "",
+"desc": "State-licensed contractor in Murphys (earthwork and paving). CSLB license #1146299.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Contreras Plumbing",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 813-5673",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (plumbing). CSLB license #1147223.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ranchero Plumbing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(650) 922-4159",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #1148591.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "David Kent Wood",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-2029",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #1148896.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Three Pines Tree Service",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 335-6655",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (tree service). CSLB license #1149457.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Evergreen Handyman",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 265-6780",
+"web": "",
+"desc": "State-licensed contractor in Arnold (residential remodeling). CSLB license #1150329.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D & D Landscaping",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 559-5260",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (landscaping). CSLB license #1150584.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J Roberts Engineering",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 817-6001",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #1152399.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Quintana's General Contractor",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(916) 416-6803",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1153234.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Constant Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 431-9164",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #1153628.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Motherlode Plumbing",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(831) 515-2562",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (plumbing). CSLB license #1154593.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Citybright Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 775-3530",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #1154971.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nickel Electric",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 738-9050",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (electrical). CSLB license #1155683.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Morse Refrigeration",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 419-2345",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (refrigeration). CSLB license #1156696.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Krause Fabrication",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 754-9636",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (welding). CSLB license #1156823.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Timothy Jones",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-2261",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #1158169.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wagner & Sons Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 625-5567",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1158813.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Iris Build",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 818-5565",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building). CSLB license #1159093.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hdz Drywall",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 501-9790",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (drywall). CSLB license #1159616.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hugo's Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 531-4701",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1159931.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Souza & Sons Heating and Cooling",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 346-6210",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (heating and air conditioning). CSLB license #1161691.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sagebrush Ranch Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 608-9120",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #1164453.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big Trees Electric",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(678) 896-3775",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #1164712.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Emerson K W",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-3839",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering). CSLB license #225085.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Briski Well Drilling",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-3394",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (earthwork and paving, sanitation systems, well drilling). CSLB license #237647.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lee-Way Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-4192",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #279329.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bartlett Eldie Construction",
+"addr": "Wilseyville, CA",
+"town": "Wilseyville",
+"phone": "(209) 293-3133",
+"web": "",
+"desc": "State-licensed contractor in Wilseyville (general building). CSLB license #295755.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "American Custom Homes",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(925) 290-5974",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #305749.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Gene P",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 728-2396",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #309968.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Clain Company",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 763-5274",
+"web": "",
+"desc": "State-licensed contractor in Wallace (signs). CSLB license #312727.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Highfill Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-2500",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #313054.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cort Hellenthal Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(831) 252-9496",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #331141.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fuller Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 389-0729",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #339868.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Distinctive Metals, Angels Heating & Air Conditioning",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-4541",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (insulation, heating and air conditioning, sheet metal, structural steel). CSLB license #341424.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Polimeno Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 456-0443",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #343487.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hitchcock David",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 743-2681",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #348069.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mtw Concrete Company",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 963-4820",
+"web": "",
+"desc": "State-licensed contractor in Arnold (concrete). CSLB license #350450.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Whittle Electric",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-0465",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (electrical). CSLB license #360028.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Deets & Son Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 815-4520",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #361188.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bear Construction Company",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(408) 770-1441",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #362386.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Watts John Construction",
+"addr": "Bear Valley, CA",
+"town": "Bear Valley",
+"phone": "(209) 753-6226",
+"web": "",
+"desc": "State-licensed contractor in Bear Valley (general building). CSLB license #363665.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sarott Construction Company",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(925) 381-9714",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering). CSLB license #371020.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Douglas Mobile Home Service",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-8973",
+"web": "",
+"desc": "State-licensed contractor in Murphys (manufactured housing). CSLB license #372965.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Deplitch William General Contractor",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2666",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #375004.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hertzig John W",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 286-1234",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general engineering, general building, earthwork and paving). CSLB license #377783.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Matison Roofing",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 785-2666",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (roofing). CSLB license #378555.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Arnold Electrical",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2529",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #379264.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Vandehey Painting and Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(951) 288-3581",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building, painting). CSLB license #392956.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ebbetts Pass Plumbing and Heating",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2468",
+"web": "",
+"desc": "State-licensed contractor in Arnold (boilers and steam fitting, heating and air conditioning, plumbing, sanitation systems). CSLB license #394099.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Home Center a",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 288-9584",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general building). CSLB license #400252.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West Construction",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 479-9378",
+"web": "",
+"desc": "State-licensed contractor in Burson (general building, drywall, painting). CSLB license #403500.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Woody's Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(559) 760-1217",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #405106.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Carr Gene Jr",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-2578",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #409922.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fillmore Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-6899",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #410567.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Blue Water Builders",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 337-3337",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #415299.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "American Building Concept",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-2464",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #418140.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nelson Andy Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-5529",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #421544.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tanko Well Drilling",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-2992",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (well drilling). CSLB license #423959.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pro-Tech Builders",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 981-6255",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #427524.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Cain Construction",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 603-3331",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building). CSLB license #428379.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Metro Painting",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(916) 690-8855",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (painting). CSLB license #432982.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Young Const",
+"addr": "Wilseyville, CA",
+"town": "Wilseyville",
+"phone": "(209) 293-1111",
+"web": "",
+"desc": "State-licensed contractor in Wilseyville (general building). CSLB license #434693.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jordan a L Guy",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 663-5536",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering). CSLB license #440518.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Reece Vince Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-3297",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #441040.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Saville Chris General Contractor",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2298",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #445900.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Canton Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-4506",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #446599.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T N T Plastering",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 836-1158",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (lathing and plastering). CSLB license #450275.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Todeschini Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 770-1014",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #455277.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Better Floor Systems",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(925) 639-1007",
+"web": "",
+"desc": "State-licensed contractor in Wallace (flooring). CSLB license #458126.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Fred Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 890-5133",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering, general building). CSLB license #458167.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hensley Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-0500",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #459195.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Coggins Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-3092",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #460178.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sol Sierra",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-3554",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building, electrical). CSLB license #460718.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Winfield Grading",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 404-5722",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (earthwork and paving). CSLB license #462758.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "T R Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 406-1774",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, fencing). CSLB license #465523.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Newsom Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 404-6710",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #466975.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bales Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-4898",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #467881.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Distinctive Homes by Rapetti",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-1269",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #469627.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fowler David Edward",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(415) 259-9791",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building, electrical). CSLB license #470546.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Grizzly Construction and Plumbing",
+"addr": "Bear Valley, CA",
+"town": "Bear Valley",
+"phone": "(209) 844-6257",
+"web": "",
+"desc": "State-licensed contractor in Bear Valley (general building, plumbing). CSLB license #473585.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Accuarate Excavating",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-7077",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #474413.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "High Country Builders",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 754-4689",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general engineering, general building, concrete). CSLB license #475511.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S a Bullock Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 639-7252",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #478943.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dc Engineering",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 923-1494",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering, general building, electrical, plumbing). CSLB license #481444.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mitterwald Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-2126",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building, reinforcing steel). CSLB license #484107.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pinnell's Carpet One",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-8077",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, flooring, tile). CSLB license #485812.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mills Plumbing",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 736-4320",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (plumbing). CSLB license #486388.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gaylord Michael",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(808) 262-7563",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #487339.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garrett's Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 403-7735",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #489167.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bridges Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-4809",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #494222.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dillashaw Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 743-8079",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #494473.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Scibelli Wood Works",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-3247",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building, cabinets and millwork). CSLB license #495117.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alpine Tile and Stoneworks",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-3100",
+"web": "",
+"desc": "State-licensed contractor in Murphys (tile). CSLB license #498142.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bay Area Welding and Maintenance",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 233-3485",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (welding). CSLB license #499501.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sellick Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-0236",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #499574.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pargett R a Engineering",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 754-3966",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general engineering, demolition). CSLB license #499752.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mother Lode Building",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 770-4786",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, masonry). CSLB license #509392.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "John Shandel Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(775) 340-4384",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (earthwork and paving). CSLB license #513075.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Telephone Company",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-2211",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (low voltage systems). CSLB license #520183.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All American Cabinet & Fixture",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 327-5974",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (cabinets and millwork). CSLB license #521496.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stephens Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-3154",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering, general building, boilers and steam fitting, heating and air conditioning). CSLB license #522540.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Senn Joseph W Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-6166",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general engineering, general building). CSLB license #526977.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "All Phase Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 304-0698",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #527961.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Darby Plumbing",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-3151",
+"web": "",
+"desc": "State-licensed contractor in Murphys (plumbing). CSLB license #530747.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R M Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 481-5559",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #531772.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Garringer Painting Contractors",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-0158",
+"web": "",
+"desc": "State-licensed contractor in Murphys (painting). CSLB license #532303.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Redenbaugh Scott Construction",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 595-5699",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #532798.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Saul Plumbing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2740",
+"web": "",
+"desc": "State-licensed contractor in Arnold (plumbing). CSLB license #539632.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Frog Hollow Green Group INC the",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-0924",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (landscaping). CSLB license #543400.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baker R C Construction & Trenching",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(510) 300-5000",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #551840.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gold Electric",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-3371",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #554744.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rosenquist Michael Richard",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 470-2375",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #555154.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Case Construction Company",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-5449",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #560303.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hard Rock Landscaping",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(707) 763-7148",
+"web": "",
+"desc": "State-licensed contractor in Arnold (landscaping). CSLB license #564186.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wilson Jim Excavation",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 768-3909",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering). CSLB license #564359.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Croll John Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(510) 909-3883",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #566381.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Carlson Tile Services",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 728-2341",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (tile). CSLB license #567502.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Home Painting Solutions",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(925) 813-8293",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (painting). CSLB license #570696.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Corky Graham Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(707) 592-7076",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #577174.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Electek",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 890-5670",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (electrical). CSLB license #579607.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Richard Gould",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(925) 519-3109",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #583204.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ruggaber Drywall",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 481-3491",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (drywall). CSLB license #583236.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sun Valley Heating & Air Conditioning",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(925) 254-8810",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (heating and air conditioning). CSLB license #584558.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cooper General Engineering",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-5475",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #587042.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "P M Huston Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 747-2374",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #588629.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Brasil Painting & Decorating",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(408) 499-3348",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (painting). CSLB license #591265.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Top Quality Insulation & Fireplaces",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-2501",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (insulation). CSLB license #591798.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amestoy Stephen Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 481-2310",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, cabinets and millwork). CSLB license #592282.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jordan a Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 728-0930",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #592344.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Austin's Concrete & Asphalt Cutting",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 551-0200",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis. CSLB license #594360.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rodr Company the",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 404-7648",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #596736.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hayes J Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 482-5046",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #599162.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Greer Scott Stucco",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 286-1433",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (lathing and plastering). CSLB license #599325.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Inks Richard L Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 840-1203",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #599565.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Affordable Overhead Door",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 556-8334",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #599891.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kroeck Reimund, Roofing Contractor",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(916) 531-1990",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (roofing). CSLB license #600349.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Comprehensive Construction Services",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 603-5373",
+"web": "",
+"desc": "State-licensed contractor in Burson (general engineering, general building). CSLB license #601089.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Danielsen Construction and Energy Management",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 728-4921",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, insulation, boilers and steam fitting, heating and air conditioning). CSLB license #602470.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "G & B Compactor Services",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 649-3510",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #604208.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J C S Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 304-7560",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #606208.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dollar J G & Assoicates",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-5191",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering, general building). CSLB license #606944.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Confidence Construction Company",
+"addr": "Bear Valley, CA",
+"town": "Bear Valley",
+"phone": "(209) 753-6462",
+"web": "",
+"desc": "State-licensed contractor in Bear Valley (general building). CSLB license #607641.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Alteristic Painting and Decorating",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 981-3326",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, painting). CSLB license #611084.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bayless Electrical Technology",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 786-6446",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (low voltage systems, electrical). CSLB license #611402.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Murphy Pat Plumbing and Backhoe",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-4277",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #612409.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Churchill Richard Roberts",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 763-2972",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #612659.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Allen's Jeff Backhoe Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 786-2633",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #614883.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Avey Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-0295",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #615422.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schock Bob Construction",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 304-3577",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #617849.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cristo Enterprises",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 795-0208",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #618027.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Floors by Jeff",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 443-4144",
+"web": "",
+"desc": "State-licensed contractor in Wallace (flooring). CSLB license #621005.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Highland Construction Company",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-5810",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #624804.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Galla Scott",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 728-1644",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #624987.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Westside Tile & Stone",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(831) 737-9656",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (tile). CSLB license #625144.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nelson Carpets",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-1691",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (flooring). CSLB license #626255.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Marks Steven James",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 770-0397",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building, electrical). CSLB license #626589.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shelby Masonry",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 612-4672",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (masonry). CSLB license #627856.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Smith S J Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(408) 410-2105",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #630598.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peri Street Welding",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-2690",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (welding). CSLB license #632214.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Signal Service",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-4996",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (low voltage systems, electrical). CSLB license #634458.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "General Engineering Tectonics",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 481-9080",
+"web": "",
+"desc": "State-licensed contractor in Burson (general engineering, general building, cabinets and millwork, flooring). CSLB license #641630.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Taylor Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 304-0678",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #641929.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shrader Randy Excavating",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(408) 499-6990",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering, general building). CSLB license #644155.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Briski Dale Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-4619",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering). CSLB license #645206.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Old School Hardwood Floor",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 736-8042",
+"web": "",
+"desc": "State-licensed contractor in Murphys (flooring). CSLB license #647588.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dolin David Roofing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-9850",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (roofing). CSLB license #648269.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "P & D Builders",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2935",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building, plumbing). CSLB license #650633.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schoettgen Bradley Gene",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 753-6223",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #652460.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Terrain Landscape & Garden Service",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-1466",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (landscaping). CSLB license #652816.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Metildi Electric",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(916) 337-6744",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #653920.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big 'c' Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(925) 354-1470",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building, plumbing). CSLB license #657557.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Marty's Do-It-For-Ya",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 890-0393",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #661066.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Myers S J Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-8197",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #663504.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rancour John",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(408) 813-1587",
+"web": "",
+"desc": "State-licensed contractor in Murphys (drywall). CSLB license #665072.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Good Dennis James",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-1557",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #667850.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fox Security & Communications",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(650) 631-7297",
+"web": "",
+"desc": "State-licensed contractor in Arnold (low voltage systems, electrical). CSLB license #669741.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bob Noble and Son's",
+"addr": "Wilseyville, CA",
+"town": "Wilseyville",
+"phone": "(209) 293-7009",
+"web": "",
+"desc": "State-licensed contractor in Wilseyville (general engineering). CSLB license #670055.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big Valley Electric",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 986-3550",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering, general building, electrical). CSLB license #676395.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Butterworth Dale Pools",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-9616",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (swimming pools). CSLB license #677672.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cabinetsnmore",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-3200",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building, cabinets and millwork, signs). CSLB license #679354.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Aireserv of Gold Country",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 920-5777",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (heating and air conditioning). CSLB license #680746.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jarvis Painting and Decorating",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 345-0000",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #683500.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Collum Larry Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-6972",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #687499.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Livanos Landscaping",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 743-3770",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (landscaping). CSLB license #688617.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lester Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 519-5134",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #689931.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Michael Dell'orto",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 304-0159",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general engineering). CSLB license #691158.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kempf Hubertus",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(415) 936-9540",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general building). CSLB license #692709.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Paulden Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 380-5316",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #694366.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "R G Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(408) 472-8541",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #696318.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hunter Mark Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(650) 465-9157",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #697872.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moncada Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 743-2271",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering, general building). CSLB license #700425.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Blakey Michael",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(831) 750-0048",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #702177.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Canyon Plumbing Company",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(510) 621-8237",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (plumbing). CSLB license #703165.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fine Line Construction and Design",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 810-4124",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general building, tile). CSLB license #705264.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Keith's Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 786-4045",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (painting). CSLB license #705465.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anderson William R Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 481-5635",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, earthwork and paving). CSLB license #706379.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Womack Jeff Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 402-7204",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #706740.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dymond T Construction",
+"addr": "Wilseyville, CA",
+"town": "Wilseyville",
+"phone": "(209) 401-5389",
+"web": "",
+"desc": "State-licensed contractor in Wilseyville (general building). CSLB license #708132.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Clements Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(916) 627-0982",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #708998.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Shores Painting",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(650) 738-0387",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, painting). CSLB license #709402.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lakeside Builder",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-2334",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #711496.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hensley Homes",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 327-7410",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #712836.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Summit Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-1526",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #713275.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cisco Fire Sprinklers",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-2643",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building, fire protection). CSLB license #715741.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eagle Automotive Equipment",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 331-0134",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch. CSLB license #715895.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller a W Enterprises",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-2600",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building, flooring). CSLB license #716276.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anderson David Const",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 304-1936",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #716334.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peffer Russell J Plumbing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-4551",
+"web": "",
+"desc": "State-licensed contractor in Arnold (plumbing). CSLB license #719676.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sunset Tree Service",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(650) 868-0595",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (landscaping). CSLB license #719925.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hardy Greg Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(207) 785-2601",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #721309.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lagares Steve Backhoe Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 393-7420",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #722415.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tiscornia Cole Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 471-0826",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering, general building, concrete). CSLB license #724509.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fairway Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-4323",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #733842.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Murphys Cabinet Company",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 404-6494",
+"web": "",
+"desc": "State-licensed contractor in Murphys (cabinets and millwork). CSLB license #734486.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tubb Martin",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 642-3670",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #734625.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Overmier Clifford E",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-1577",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #738491.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Campbell Dave Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-9985",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #740289.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Scott Parris Roofing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2073",
+"web": "",
+"desc": "State-licensed contractor in Arnold (roofing). CSLB license #740594.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rock Solid Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-0935",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering). CSLB license #744045.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bianchi Frank Metal Works",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 283-4154",
+"web": "",
+"desc": "State-licensed contractor in West Point (welding). CSLB license #744356.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pinney Chris Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(510) 614-5527",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #744438.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Camp 9 Builders",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(408) 600-4854",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #745830.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hancock's Mountain Masonry",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-1807",
+"web": "",
+"desc": "State-licensed contractor in Arnold (masonry). CSLB license #747150.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bartel",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-2660",
+"web": "",
+"desc": "State-licensed contractor in Murphys (cabinets and millwork). CSLB license #747814.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baker Mike",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 376-4390",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #749600.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Todd Monges Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 584-4389",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #752778.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Classic Design Fine Cabinetry",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-3652",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (cabinets and millwork). CSLB license #753068.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Have Dump Will Travel",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(510) 504-6707",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis. CSLB license #753912.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "California Roofing",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 609-4677",
+"web": "",
+"desc": "State-licensed contractor in Wallace (roofing). CSLB license #754143.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Baymiller Mark",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 969-1148",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #754376.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eads Fire Protection",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 401-4037",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (fire protection). CSLB license #758942.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bear Valley Plumbing & Building",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 686-4053",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, plumbing). CSLB license #759896.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Just - N - Time Painting",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(408) 483-7704",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (painting). CSLB license #760265.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Craig Builders",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(510) 693-3991",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #761929.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Green Grass",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(408) 432-9000",
+"web": "",
+"desc": "State-licensed contractor in Arnold (landscaping). CSLB license #763414.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ams.net",
+"addr": "Livermore, CA",
+"town": "Livermore",
+"phone": "(925) 518-1104",
+"web": "",
+"desc": "State-licensed contractor in Livermore (low voltage systems, electrical). CSLB license #763508.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "49er Rooter and Drain Service",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(831) 818-0519",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (plumbing). CSLB license #764163.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "The Man Roofing Repair & Consultation",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(916) 224-2003",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (roofing). CSLB license #764827.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Al-Ruosan Ahmad S",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 483-0154",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building). CSLB license #765050.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Suburban Designs Landscaping",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(650) 400-3336",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (landscaping). CSLB license #765296.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Perry Co Design & Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(925) 640-2109",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #765948.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Air Kind HVAC",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 715-0500",
+"web": "",
+"desc": "State-licensed contractor in Burson (general building, heating and air conditioning). CSLB license #767197.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cain Construction",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 753-7301",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #769404.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calderon Paul",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(714) 624-6152",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp. CSLB license #769620.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Floor - Tec",
+"addr": "Rail Road Flat, CA",
+"town": "Rail Road Flat",
+"phone": "(209) 495-7309",
+"web": "",
+"desc": "State-licensed contractor in Rail Road Flat (flooring). CSLB license #769750.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Masonry Unlimited",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 603-7170",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (masonry). CSLB license #770140.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hockett Mike Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 419-1437",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #771819.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Westbay Roofing",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(650) 921-0080",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (roofing). CSLB license #771903.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bay City",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(408) 313-4465",
+"web": "",
+"desc": "State-licensed contractor in Murphys (insulation, painting). CSLB license #772631.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bolin Builders",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-2280",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #774453.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gates Concrete Construction",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 763-1057",
+"web": "",
+"desc": "State-licensed contractor in Burson (general building, concrete). CSLB license #776221.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rolleri Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 606-2974",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering, general building). CSLB license #778218.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ramage Builders",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-4777",
+"web": "",
+"desc": "State-licensed contractor in West Point (framing and carpentry, cabinets and millwork). CSLB license #779614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K J M Enterprises",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(916) 716-0823",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (earthwork and paving). CSLB license #780610.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mann James Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 601-4094",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #782196.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J E G Development",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 602-6833",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #782285.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Creative Pool/spa Service and Repair",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 525-4868",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (swimming pools). CSLB license #782907.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nilscraft Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-5549",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #783040.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Loomis Drywall",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-4740",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (drywall). CSLB license #784322.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big Trees Home Improvement",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-7213",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #785351.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Freddie Electric",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2220",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #789961.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-0848",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #790594.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Truman Ron Heating and Air Conditioning",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-9421",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (heating and air conditioning). CSLB license #790864.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sheehauls Excavation",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(925) 382-4741",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general engineering). CSLB license #792754.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Amestoy Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 483-4855",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, cabinets and millwork). CSLB license #794129.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "M K N Enterprises",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-8815",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #795111.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Water Filtration",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 736-2186",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (water conditioning). CSLB license #796318.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Concrete N More",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(408) 398-4122",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (concrete). CSLB license #796947.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Pranes Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 605-0678",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #797193.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Angels Sewer & Drain",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-0763",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (pipeline, plumbing, sanitation systems). CSLB license #798432.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Archer Building Company",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(916) 941-6767",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #798907.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dunn Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 768-9763",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #799011.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Custom Roof Crafters",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 456-1734",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (roofing). CSLB license #799096.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gardina Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 419-0375",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #800549.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nordvik Designs",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(510) 719-9114",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #800859.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wilson Electrical and Data",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-9198",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (low voltage systems, electrical). CSLB license #801124.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gaspers Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 601-1171",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #801873.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Forrest Painting",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-7919",
+"web": "",
+"desc": "State-licensed contractor in West Point (painting). CSLB license #802737.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miles Excavation",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 772-2849",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general engineering). CSLB license #803997.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gambi Disposal",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-3130",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering, demolition, landscaping). CSLB license #805130.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Payne S C Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 770-0924",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #805729.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Bride Scott Painting",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 754-3576",
+"web": "",
+"desc": "State-licensed contractor in West Point (painting). CSLB license #805874.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wagner Pete Jr",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-0652",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #806097.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Peterson Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-8878",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #806835.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Puccinelli Miles Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-3083",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #807196.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ribeira Mike Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 728-5003",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #808235.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Beyond the Barn",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 200-3970",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (ornamental metal). CSLB license #809370.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miller Matt Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-0223",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #812106.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stone Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 642-5298",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #813709.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eggers Bob",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(925) 872-1963",
+"web": "",
+"desc": "State-licensed contractor in Burson (general building, heating and air conditioning). CSLB license #814257.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tatum Craig Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-3778",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #816312.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Storage Material Installation Specialist",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-1535",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #818873.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Johnson Michael Advanced Contracting",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 770-6266",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building, painting). CSLB license #819240.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bolton C Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 559-1213",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #819374.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Todd and Sons Electric",
+"addr": "Glencoe, CA",
+"town": "Glencoe",
+"phone": "(209) 660-0897",
+"web": "",
+"desc": "State-licensed contractor in Glencoe (electrical). CSLB license #819383.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Miles Mark Well Drilling",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-8212",
+"web": "",
+"desc": "State-licensed contractor in Murphys (well drilling). CSLB license #821778.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "New Image Siding & Decking",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 743-4077",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis. CSLB license #822053.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Allen Chris Builders",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 969-6966",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #822496.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wiebe Electric",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 736-9980",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (electrical). CSLB license #822704.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Advanced Contracted Engineering",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 256-7726",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #823997.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Farris J Construction",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 810-2570",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building). CSLB license #824239.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Maximum Power",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 824-2741",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (electrical). CSLB license #824411.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Thompson Terry L Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-2407",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #826083.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schuler Jon",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(770) 361-9450",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #826227.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sticks",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(916) 947-6033",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (cabinets and millwork). CSLB license #827256.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Allen John Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-3799",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering, general building). CSLB license #827686.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Built by Kennedy",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 605-7949",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #828786.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Snider Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2847",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #830029.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wildfire Safety Solutions",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 662-1836",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #832527.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Robert Wilson Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-9320",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #833411.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Master Craftsman and Carpentry",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 382-8097",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #834798.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Frazier Excavation",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 765-5339",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general engineering). CSLB license #836508.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bolin Roofing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-1809",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (roofing). CSLB license #836701.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Paragon Flooring",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 346-6299",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (flooring). CSLB license #837203.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Angels Electric",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-9338",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #837565.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "D K R Design Group",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 663-9313",
+"web": "",
+"desc": "State-licensed contractor in Arnold (landscaping). CSLB license #837735.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Terriberry Electric",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(650) 255-2910",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #838620.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Beyettes Tree Care",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 747-5449",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #839328.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Proper Pruning Service",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-9494",
+"web": "",
+"desc": "State-licensed contractor in Murphys. CSLB license #840509.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West Coast Construction & Electrical",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 918-4102",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #841354.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mc Tague Excavating",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-7642",
+"web": "",
+"desc": "State-licensed contractor in Arnold (earthwork and paving, sanitation systems). CSLB license #841591.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stuebner Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 603-5036",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #844271.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jarman J Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 483-5243",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #844780.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Renaissance Remodeling",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 795-2502",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #846474.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Medina Joe Tile",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 594-0699",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing, tile). CSLB license #848980.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lynch Martin Bf",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 304-7595",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general engineering, earthwork and paving). CSLB license #850330.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lenihan John",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(650) 921-6669",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #850892.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "American Wood Scapes",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(505) 659-7468",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (flooring). CSLB license #851287.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J P Welding",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(661) 332-9899",
+"web": "",
+"desc": "State-licensed contractor in Wallace (welding). CSLB license #851614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Raymond Mechanical Services",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 774-6958",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (heating and air conditioning). CSLB license #852830.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Patio Covers Plus",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(423) 721-8747",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #853130.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Burton Tile & Marble",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 770-0683",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (tile). CSLB license #853352.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kannarr Elevator and Construction",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-4569",
+"web": "",
+"desc": "State-licensed contractor in West Point (general building, elevators). CSLB license #853601.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Zig - Zag Electric",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(650) 307-4085",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #855611.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jones Scott Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 606-6406",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #856237.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Abbey Water Well Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 887-2990",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #857484.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cloward Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 419-3993",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #857699.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Metal & More",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-0301",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #858081.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Air Solutions Heating & Cooling",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 832-2844",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (heating and air conditioning). CSLB license #858170.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sharp Designs",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 988-0447",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (cabinets and millwork). CSLB license #858957.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rcs Painting",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 661-6444",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (painting). CSLB license #861042.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Whittle Construction Services",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 483-0303",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering). CSLB license #861461.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Loving Touch Design & Remodeling",
+"addr": "Mountain Ranch, CA",
+"town": "Mountain Ranch",
+"phone": "(209) 872-1084",
+"web": "",
+"desc": "State-licensed contractor in Mountain Ranch (general building). CSLB license #861555.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Norcal Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 813-5969",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, landscaping). CSLB license #862096.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rebel Paint Co II",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 610-4113",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #865411.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wallace Jesse Contracting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 768-9807",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #866054.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mid Matthews Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 484-4788",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #866078.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ayers David Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 649-8068",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #868878.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cyncon Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 404-1227",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #868970.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Schenkerberg Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 329-3725",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #875202.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C D K Electric",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(925) 409-0346",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #875426.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Phil Murphy Roofing",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 770-1598",
+"web": "",
+"desc": "State-licensed contractor in Murphys (roofing). CSLB license #876492.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Tractor Works",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-3949",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #877533.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Turner Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 480-1659",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, electrical). CSLB license #878852.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Next Level Plastering",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 200-1906",
+"web": "",
+"desc": "State-licensed contractor in Burson (lathing and plastering). CSLB license #879180.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Wilbur Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(208) 559-1869",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #881517.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Withers Mechanical",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 470-2047",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (boilers and steam fitting, plumbing). CSLB license #881527.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "San Lorenzo Tile",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(510) 278-2522",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (tile). CSLB license #881554.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lewis Custom Building",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(415) 225-3133",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #881737.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Morotti Chad Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 662-5748",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #881802.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bruce's Tree Service",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 770-7175",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #883630.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Speyer James W",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(925) 250-8416",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (earthwork and paving). CSLB license #884569.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Air One H V a C Systems",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(925) 207-5005",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (heating and air conditioning). CSLB license #886080.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Big Bear Drywall",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-1511",
+"web": "",
+"desc": "State-licensed contractor in Murphys (drywall). CSLB license #887535.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mountain Valley Glass",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-7982",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (glazing). CSLB license #887953.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Concrete Pumping",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 559-4918",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (concrete). CSLB license #888188.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fisk Demolition",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 323-8999",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (demolition). CSLB license #888353.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Eads Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 401-3772",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building, fire protection). CSLB license #888429.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Routh Dan Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 552-5419",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #892334.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Finish Line Design",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(408) 612-2968",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #893203.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Aces Painting and Fine Finishes",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 728-8464",
+"web": "",
+"desc": "State-licensed contractor in Murphys (painting). CSLB license #898405.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sue's Custom Gardens",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 890-6013",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (landscaping). CSLB license #899727.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "True Value Garage Door Services",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 275-2278",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis. CSLB license #899839.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Leonard M a Construction",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 763-5531",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building). CSLB license #900277.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J Meeks Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 304-0959",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #900724.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Christopher's Electrical",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 712-8136",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #900761.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hanford Bartlett Jay",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 415-7757",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering, well drilling). CSLB license #900980.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cesario Jim Painting",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(805) 406-0298",
+"web": "",
+"desc": "State-licensed contractor in Murphys (painting). CSLB license #901125.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Jasper Curtis",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 768-6032",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (plumbing). CSLB license #901174.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Heggen Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 471-3241",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering, general building). CSLB license #901441.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Castle Cabinetry",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(925) 490-6269",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (cabinets and millwork, painting). CSLB license #903667.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ballou Electric",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 814-0662",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #905939.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Warner Ron Plumbing",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 423-9275",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (plumbing). CSLB license #908201.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gill - Foster Mikel Jon",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(925) 325-3728",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (flooring). CSLB license #908316.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Holman Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 406-7668",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #909864.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "E and C Innovations",
+"addr": "Roseville, CA",
+"town": "Roseville",
+"phone": "(916) 847-5908",
+"web": "",
+"desc": "State-licensed contractor in Roseville (general building). CSLB license #910736.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Next Level Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 620-0107",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #911995.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "McGuire B G Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 365-3385",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #914500.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Homes Are Us",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 559-9138",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #918983.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kardas Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 277-8023",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #919335.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Raw Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 897-0734",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building). CSLB license #920412.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foothill Sanitary Septic",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-6160",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (sanitation systems). CSLB license #922331.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Gamma Rebar",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 277-3600",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (concrete, reinforcing steel). CSLB license #924483.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Springman Sierra Builders",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-2465",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #924882.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "J C M Concrete & Framing",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 401-8453",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, framing and carpentry, concrete). CSLB license #926976.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bernasconi Construction",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 559-4207",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, masonry). CSLB license #927433.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Barker Company",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(650) 434-5113",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #927905.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Iceman Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(925) 321-6975",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #928795.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Los Angeles Drywall",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(714) 486-6948",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building, drywall, lathing and plastering). CSLB license #929178.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Breen Painting",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 588-3931",
+"web": "",
+"desc": "State-licensed contractor in Arnold (painting). CSLB license #932188.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bayview Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 897-1200",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, landscaping). CSLB license #934273.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Chaney Construction",
+"addr": "Wallace, CA",
+"town": "Wallace",
+"phone": "(209) 327-1126",
+"web": "",
+"desc": "State-licensed contractor in Wallace (general building). CSLB license #935454.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Uniquity Builders",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-9200",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, electrical). CSLB license #944223.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Martens Dave Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 770-3309",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #945058.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "S & S Electric",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(650) 630-4801",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (electrical). CSLB license #945976.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bay Hill Builders",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 876-6369",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #946369.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Freedom Energy",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 712-1787",
+"web": "",
+"desc": "State-licensed contractor in Murphys (electrical). CSLB license #947048.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sks Energy",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(209) 603-0267",
+"web": "",
+"desc": "State-licensed contractor in Burson (electrical, solar). CSLB license #947207.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Buhler Company the",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 338-7595",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #947887.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Nelson Mike - Stone Mason",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-1688",
+"web": "",
+"desc": "State-licensed contractor in Murphys (masonry). CSLB license #948115.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A-1 Land Management",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-6786",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp. CSLB license #951857.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "West Coast Air Conditioning",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 598-8889",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, heating and air conditioning, landscaping, sheet metal). CSLB license #952030.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Foothill Pump Service",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 754-3855",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general engineering). CSLB license #953788.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Johnston R Construction",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 772-1238",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general engineering). CSLB license #954037.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "F X F Construction",
+"addr": "Mokelumne Hill, CA",
+"town": "Mokelumne Hill",
+"phone": "(209) 481-8187",
+"web": "",
+"desc": "State-licensed contractor in Mokelumne Hill (general building). CSLB license #954125.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bedrock Excavating",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-3184",
+"web": "",
+"desc": "State-licensed contractor in West Point (general engineering). CSLB license #961492.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Mainline Plumbing Enterprises",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(650) 580-2315",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (plumbing). CSLB license #962419.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Maul Electric",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 404-0260",
+"web": "",
+"desc": "State-licensed contractor in Arnold (electrical). CSLB license #963326.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "K and D Electric",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 256-0895",
+"web": "",
+"desc": "State-licensed contractor in West Point (electrical). CSLB license #965120.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Bales Judd Construction",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 769-4599",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #965614.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Dayton Todd",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(510) 610-5203",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis. CSLB license #966102.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rolleri Excavation",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-9409",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general engineering). CSLB license #967882.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Roland Jason H",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 768-8733",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #969582.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Delta Pools",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 993-1228",
+"web": "",
+"desc": "State-licensed contractor in Arnold (swimming pools). CSLB license #969646.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Calaveras Tree Care",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 404-4341",
+"web": "",
+"desc": "State-licensed contractor in Murphys. CSLB license #972157.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Lindsay David Beardmore",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(510) 290-8286",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #972167.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Stivers Construction",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-3229",
+"web": "",
+"desc": "State-licensed contractor in West Point (general building). CSLB license #972374.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Valley Roots Renovations",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 592-5075",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #973301.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Boucke Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 840-0465",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #974920.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Kline Forrest",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(415) 260-3480",
+"web": "",
+"desc": "State-licensed contractor in Murphys (landscaping). CSLB license #976397.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Home Energy Solutions",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 768-5012",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #977036.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A & a Builders",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 217-7975",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, concrete). CSLB license #977421.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Handgis Construction Company",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 728-7747",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building). CSLB license #977915.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Accurate Estimates",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-7700",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #978657.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sierra Power Systems",
+"addr": "Vallecito, CA",
+"town": "Vallecito",
+"phone": "(209) 770-9240",
+"web": "",
+"desc": "State-licensed contractor in Vallecito (general building, electrical). CSLB license #978674.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Losoya John Construction",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 785-8873",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #979001.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Afford-A-Door",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 327-8585",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs. CSLB license #980892.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sanchez Quality Performance HVAC",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 584-4419",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (heating and air conditioning). CSLB license #981818.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Grant Painting",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 743-8058",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (painting). CSLB license #981966.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Anderson Construction",
+"addr": "West Point, CA",
+"town": "West Point",
+"phone": "(209) 293-3399",
+"web": "",
+"desc": "State-licensed contractor in West Point (general building). CSLB license #982200.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Moore Custom Drywall",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 604-9331",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (drywall). CSLB license #982262.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Element Building Solutions",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(831) 359-0006",
+"web": "",
+"desc": "State-licensed contractor in Murphys (general building). CSLB license #983725.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Best Septic",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(650) 888-7769",
+"web": "",
+"desc": "State-licensed contractor in Murphys (sanitation systems). CSLB license #984169.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Cook Construction",
+"addr": "Burson, CA",
+"town": "Burson",
+"phone": "(916) 997-7201",
+"web": "",
+"desc": "State-licensed contractor in Burson (general building). CSLB license #984352.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "C P C Construction Services",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(510) 614-5527",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (general building). CSLB license #985259.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Hillsdale Home Service Company",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 304-9771",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #986336.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Star Dog Custom Painting",
+"addr": "Murphys, CA",
+"town": "Murphys",
+"phone": "(209) 588-6777",
+"web": "",
+"desc": "State-licensed contractor in Murphys (painting). CSLB license #987165.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Blue Dot Plumbing",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(209) 840-8281",
+"web": "",
+"desc": "State-licensed contractor in Arnold (plumbing). CSLB license #987357.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Fuller Construction",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(209) 256-6754",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (general building). CSLB license #987774.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Sunnycal Solar",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 464-6100",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (general building, solar). CSLB license #990589.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "B R I Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(925) 963-2622",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general building). CSLB license #991536.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Coldani Insulation & Garage Doors",
+"addr": "Valley Springs, CA",
+"town": "Valley Springs",
+"phone": "(209) 256-2345",
+"web": "",
+"desc": "State-licensed contractor in Valley Springs (insulation). CSLB license #994091.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Ctk Grinding",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 736-7437",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (welding). CSLB license #994210.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Top - Notch Construction",
+"addr": "Arnold, CA",
+"town": "Arnold",
+"phone": "(831) 419-0457",
+"web": "",
+"desc": "State-licensed contractor in Arnold (general engineering, general building). CSLB license #994244.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Payton Jim Plumbing",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(209) 629-9227",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (plumbing). CSLB license #994400.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "A a a a Painting",
+"addr": "Angels Camp, CA",
+"town": "Angels Camp",
+"phone": "(530) 798-3343",
+"web": "",
+"desc": "State-licensed contractor in Angels Camp (general building, painting). CSLB license #995757.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Performance Based Heating and Air",
+"addr": "Copperopolis, CA",
+"town": "Copperopolis",
+"phone": "(209) 550-1444",
+"web": "",
+"desc": "State-licensed contractor in Copperopolis (heating and air conditioning). CSLB license #998841.",
+"cats": [
+"gcd:home"
+]
+},
+{
+"name": "Rutledge Security Systems",
+"addr": "San Andreas, CA",
+"town": "San Andreas",
+"phone": "(855) 952-8045",
+"web": "",
+"desc": "State-licensed contractor in San Andreas (electrical). CSLB license #999765.",
+"cats": [
+"gcd:home"
+]
+}
+]

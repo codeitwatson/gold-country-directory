@@ -1,0 +1,7366 @@
+[
+{
+"name": "Kennedy Meadows",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3113321,
+"lon": -119.7459916
+},
+{
+"name": "Iron Door Saloon",
+"addr": "18761 Main Street, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.8391496,
+"lon": -120.2298112
+},
+{
+"name": "Lembert Dome",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8819863,
+"lon": -119.3469716
+},
+{
+"name": "Me-Wuk Cultural Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0292455,
+"lon": -120.3855181
+},
+{
+"name": "Tuolumne County Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://tchistory.org/",
+"hours": "Tue-Fri 10am-4pm; Wed 1pm-4pm; Sat 10am-3:30pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.983807,
+"lon": -120.3856232
+},
+{
+"name": "Wapama Falls",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9634648,
+"lon": -119.7659639
+},
+{
+"name": "Gold Street Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0344746,
+"lon": -120.4031407
+},
+{
+"name": "Columbia Mercantile",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0357375,
+"lon": -120.4004094
+},
+{
+"name": "Columbia Kate's Teahouse",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0346901,
+"lon": -120.3998147
+},
+{
+"name": "The Rock of Twain Harte",
+"addr": "",
+"town": "",
+"phone": "(209) 586-2080",
+"web": "https://www.rockoftwainharte.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0399192,
+"lon": -120.231201
+},
+{
+"name": "Banny's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9357792,
+"lon": -120.3727613
+},
+{
+"name": "Twain Harte Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0399728,
+"lon": -120.2248706
+},
+{
+"name": "China House of Twain Harte",
+"addr": "",
+"town": "",
+"phone": "(209) 586-1045",
+"web": "http://www.chinahousetwainharte.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0386715,
+"lon": -120.229784
+},
+{
+"name": "The Sportsman Coffee Shop",
+"addr": "22978 Joaquin Gully Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-5448",
+"web": "",
+"hours": "Mon-Sun 7am-2pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0387994,
+"lon": -120.229799
+},
+{
+"name": "El Jardin Mexican Restaurant",
+"addr": "22997 Joaquin Gully Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0389316,
+"lon": -120.229494
+},
+{
+"name": "7-Eleven",
+"addr": "22950 Joaquin Gulley, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-1157",
+"web": "https://www.7-eleven.com/locations/ca/twain-harte/22950-joaquin-gulley-26688",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0382736,
+"lon": -120.2299722
+},
+{
+"name": "Twain Harte Pharmacy",
+"addr": "22629 Twain Harte Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "https://twainhartepharmacy.com/",
+"hours": "Mon-Fri 9am-5:30pm,  Sat 10am-2pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0323074,
+"lon": -120.232449
+},
+{
+"name": "Lookout Point",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8999797,
+"lon": -119.8291498
+},
+{
+"name": "Tunnel Tree",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.7684567,
+"lon": -119.8057124
+},
+{
+"name": "Crabtree Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1766258,
+"lon": -119.9065883
+},
+{
+"name": "The Red Barn",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9903606,
+"lon": -120.462229
+},
+{
+"name": "Douglass Saloon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.0343732,
+"lon": -120.4011227
+},
+{
+"name": "Donnell Vista",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=15073",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3423646,
+"lon": -119.925598
+},
+{
+"name": "Dana Campfire Circle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8731175,
+"lon": -119.3542128
+},
+{
+"name": "CVS Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.cvs.com/store-locator/sonora-ca-pharmacies/13763-mono-way-sonora-ca-95370/storeid=9208",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9739524,
+"lon": -120.342145
+},
+{
+"name": "Mill Creek Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3020155,
+"lon": -119.9432359
+},
+{
+"name": "Last Chance Saloon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.3111131,
+"lon": -119.745478
+},
+{
+"name": "Kennedy Meadows Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.3113373,
+"lon": -119.7461002
+},
+{
+"name": "Tuolumne Meadows Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8743563,
+"lon": -119.3568343
+},
+{
+"name": "Tuolumne Meadows Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8742758,
+"lon": -119.3569685
+},
+{
+"name": "Chipmunk Flat Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3241945,
+"lon": -119.6933228
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0746054,
+"lon": -120.1723985
+},
+{
+"name": "Sheep Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2200419,
+"lon": -119.7050532
+},
+{
+"name": "Piute Lake Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1616829,
+"lon": -119.8123888
+},
+{
+"name": "Hull Creek Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14983",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0939,
+"lon": -120.0422
+},
+{
+"name": "Lake Eleanor Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9847574,
+"lon": -119.8752618
+},
+{
+"name": "Locals Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.187269,
+"lon": -119.9430836
+},
+{
+"name": "Tuolumne Meadows Stable",
+"addr": "",
+"town": "",
+"phone": "(209) 372-8427",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8773436,
+"lon": -119.3450919
+},
+{
+"name": "Kennedy Meadows Restaurant",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.3112511,
+"lon": -119.7459731
+},
+{
+"name": "Strawberry Inn",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1996167,
+"lon": -120.0044099
+},
+{
+"name": "Strawberry Inn",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.1997305,
+"lon": -120.0043118
+},
+{
+"name": "Woods Creek Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9537876,
+"lon": -120.4251388
+},
+{
+"name": "Hopping Rabbit Farm",
+"addr": "5799 Cuneo Road, Coulterville, CA 95311",
+"town": "Coulterville",
+"phone": "",
+"web": "",
+"hours": "Thu 3pm-6pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.7745466,
+"lon": -120.1852702
+},
+{
+"name": "Beardsley Dam Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2120132,
+"lon": -120.0755748
+},
+{
+"name": "Brightman Flat Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3529859,
+"lon": -119.8502559
+},
+{
+"name": "Herring Creek Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2442908,
+"lon": -119.9326522
+},
+{
+"name": "Trail of the Gargoyles",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.2491954,
+"lon": -119.9435009
+},
+{
+"name": "Herring Creek Reservoir Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2493782,
+"lon": -119.935246
+},
+{
+"name": "Columns of the Giants",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3363244,
+"lon": -119.8041917
+},
+{
+"name": "Niagara Creek Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3236685,
+"lon": -119.9175257
+},
+{
+"name": "River Ranch Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9933518,
+"lon": -120.1816448
+},
+{
+"name": "Columns of the Giants Viewpoint",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.336653,
+"lon": -119.8048527
+},
+{
+"name": "White Wolf Lodge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8696071,
+"lon": -119.6491175
+},
+{
+"name": "The Peppery Gar & Brill",
+"addr": "13494 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-9033",
+"web": "https://www.thepeppery.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9760062,
+"lon": -120.3496872
+},
+{
+"name": "Yosemite Pines RV Reort & Family Lodging",
+"addr": "20450 Old State Route 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "https://www.yosemitepinesrv.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.825966,
+"lon": -120.1955855
+},
+{
+"name": "Dodge Ridge Ski Area",
+"addr": "1 Dodge Ridge Road, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1895321,
+"lon": -119.9560353
+},
+{
+"name": "Subway",
+"addr": "665 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 694-0307",
+"web": "https://restaurants.subway.com/united-states/ca/sonora/665-s-washington-st",
+"hours": "8am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9763864,
+"lon": -120.379735
+},
+{
+"name": "O'Reilly Auto Parts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://locations.oreillyauto.com/ca/sonora/autoparts-2813.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9754783,
+"lon": -120.378999
+},
+{
+"name": "Grocery Outlet",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9755488,
+"lon": -120.378671
+},
+{
+"name": "Safeway",
+"addr": "1291 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-7810",
+"web": "https://local.safeway.com/safeway/ca/sonora/1291-sanguinetti-rd.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9737519,
+"lon": -120.3620445
+},
+{
+"name": "Pines Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14939",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8184258,
+"lon": -120.095082
+},
+{
+"name": "Mountain Sage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8377136,
+"lon": -120.2322044
+},
+{
+"name": "Reich's Outpost",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9974956,
+"lon": -120.268715
+},
+{
+"name": "Mr Stor-All Mini Storage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9998882,
+"lon": -120.268866
+},
+{
+"name": "South Fork Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/camping-cabins/recarea/?recid=14935",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8375651,
+"lon": -120.0450818
+},
+{
+"name": "Lumsden Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14929",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.838407,
+"lon": -120.051129
+},
+{
+"name": "Lumsden Bridge Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/camping-cabins/recarea/?recid=14931",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8474899,
+"lon": -120.033213
+},
+{
+"name": "Cherry Valley Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9870573,
+"lon": -119.91755
+},
+{
+"name": "Pine Valley Horse Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.173139,
+"lon": -119.9128338
+},
+{
+"name": "Gargoyles",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.245259,
+"lon": -119.9483804
+},
+{
+"name": "Conness Campfire Circle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8714684,
+"lon": -119.3618609
+},
+{
+"name": "Miner's Motel",
+"addr": "Jamestown",
+"town": "Jamestown",
+"phone": "(209) 532-7850",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9631745,
+"lon": -120.4041502
+},
+{
+"name": "Viewpoint for Giant Sequoias",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.7687137,
+"lon": -119.8069377
+},
+{
+"name": "Sierra",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9559407,
+"lon": -120.423401
+},
+{
+"name": "Mandy' Breakfast House",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0272937,
+"lon": -120.406011
+},
+{
+"name": "R&L Mini Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0273049,
+"lon": -120.4056947
+},
+{
+"name": "Kwik Serv",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0271105,
+"lon": -120.4057207
+},
+{
+"name": "Panda Express",
+"addr": "1031 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-9819",
+"web": "https://www.pandaexpress.com/locations/ca/sonora/2365",
+"hours": "Mon-Fri 9:30am-9pm; Sat 10am-9pm; Sun 9:30am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9736867,
+"lon": -120.3649798
+},
+{
+"name": "Chinese Camp Store",
+"addr": "13750 Highway 120, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "https://www.facebook.com/Chinese-Camp-Store-600940963279055/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8730241,
+"lon": -120.4327996
+},
+{
+"name": "Disappearing Meadows",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8782081,
+"lon": -119.2812927
+},
+{
+"name": "Valero",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.8158045,
+"lon": -119.939187
+},
+{
+"name": "Mar-Val's Main Street Market",
+"addr": "Main Street, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8403301,
+"lon": -120.224262
+},
+{
+"name": "Rush Creek Lodge General Store & Gift Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sun 6:30am-11:59pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8126032,
+"lon": -119.8808965
+},
+{
+"name": "Tavern",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.8125423,
+"lon": -119.8818119
+},
+{
+"name": "The Restaurant at Rush Creek",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sun 7am-10pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8127021,
+"lon": -119.881758
+},
+{
+"name": "Around The Horn Brewing Company",
+"addr": "17820 Highway 120, Groveland, CA 95305",
+"town": "Groveland",
+"phone": "(209) 436-9919",
+"web": "https://www.aroundthehornbeer.com/",
+"hours": "Thu-Mon 9am-9pm",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.8273008,
+"lon": -120.252287
+},
+{
+"name": "Miner's Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8224008,
+"lon": -120.2607457
+},
+{
+"name": "The Claim Jumper Outpost",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.8240351,
+"lon": -120.2574431
+},
+{
+"name": "Kwik Serv",
+"addr": "Groveland",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.8225434,
+"lon": -120.2607938
+},
+{
+"name": "South Lake Tulloch R.V. Campground & Marina",
+"addr": "14448 Tulloch Road, Jamestown, CA 95427",
+"town": "Jamestown",
+"phone": "(209) 881-0107",
+"web": "https://www.laketullochcampground.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8852851,
+"lon": -120.5951105
+},
+{
+"name": "Two Guys Pizza Pies",
+"addr": "Ferretti Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sun 11am-10pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8421747,
+"lon": -120.2243773
+},
+{
+"name": "Yosemite International Hostel",
+"addr": "18605 Main Street",
+"town": "",
+"phone": "(209) 962-0365",
+"web": "",
+"hours": "Mon-Sun 10am-10pm",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8373883,
+"lon": -120.2335275
+},
+{
+"name": "Tangled Hearts Bakery",
+"addr": "24000 Casa Loma Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8177758,
+"lon": -120.1093333
+},
+{
+"name": "Fun Cabin Rentals",
+"addr": "22743 Bret Harte Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(925) 963-2857",
+"web": "https://www.funcabinrentals.com/",
+"hours": "Mon-Sun 9am-6pm",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0345551,
+"lon": -120.235962
+},
+{
+"name": "Bear Creek Station",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9712981,
+"lon": -120.2390819
+},
+{
+"name": "Tuolumne City Memorial Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://tuolumnemuseum.wordpress.com/",
+"hours": "Sat-Sun 1pm-4pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9615102,
+"lon": -120.235873
+},
+{
+"name": "Revive Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9620866,
+"lon": -120.237573
+},
+{
+"name": "Heisler #2 Steam Engine",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9607626,
+"lon": -120.2376755
+},
+{
+"name": "Tuolumne MeWuk Indian Health Center",
+"addr": "",
+"town": "",
+"phone": "(209) 928-5400",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9653177,
+"lon": -120.2403656
+},
+{
+"name": "Cocina Michoacana",
+"addr": "18730 Main Street",
+"town": "",
+"phone": "(209) 962-6651",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8389904,
+"lon": -120.230434
+},
+{
+"name": "Save Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9746122,
+"lon": -120.365691
+},
+{
+"name": "Sonora Wash and Dry",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9760565,
+"lon": -120.369263
+},
+{
+"name": "Barrow's Cafe & Grill",
+"addr": "824 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-2718",
+"web": "https://www.facebook.com/barrowscafe/",
+"hours": "Mon-Sun 7am-3pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9743137,
+"lon": -120.370691
+},
+{
+"name": "Cocina Michocana",
+"addr": "770 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-3841",
+"web": "",
+"hours": "Mon-Sun 11am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9759526,
+"lon": -120.3694049
+},
+{
+"name": "Kennedy Meadows Pack Station",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.3118479,
+"lon": -119.7454312
+},
+{
+"name": "Don Pedro Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.6847751,
+"lon": -120.3303046
+},
+{
+"name": "Sierra Forest Glen Bed and Breakfast",
+"addr": "24713 State Highway 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0677982,
+"lon": -120.180736
+},
+{
+"name": "High Country Sports Arena",
+"addr": "18960 Waylon Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "http://www.highcountrysportsarena.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9660015,
+"lon": -120.32307
+},
+{
+"name": "Jamestown Museum",
+"addr": "18212 Main Street, CA 95327",
+"town": "",
+"phone": "",
+"web": "https://jamestownhistoricalsociety.org/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9533974,
+"lon": -120.4233131
+},
+{
+"name": "Jamestown Branch Jail",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9536019,
+"lon": -120.4234956
+},
+{
+"name": "Veterans Memorial Military Museum",
+"addr": "9 North Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "https://www.sonoraca.com/downtown-sonora/museums/veterans-memorial-military-museum/",
+"hours": "Mon-Fri 10am-2pm; Sat 11am-3pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9855837,
+"lon": -120.3832621
+},
+{
+"name": "Railtown 1897 State Historic Park",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.950937,
+"lon": -120.4178514
+},
+{
+"name": "Jamestown Mercantile Antique",
+"addr": "18255 Main Street, CA 95327",
+"town": "",
+"phone": "(209) 984-5148",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9538733,
+"lon": -120.4224446
+},
+{
+"name": "Dorothy Jane's - Past to Present",
+"addr": "CA 95327",
+"town": "",
+"phone": "(209) 984-1915",
+"web": "",
+"hours": "Thu-Mon 10:30am-5pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9545373,
+"lon": -120.4227885
+},
+{
+"name": "Willow Steakhouse and",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.thewillowsteakhouse.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9542055,
+"lon": -120.4224633
+},
+{
+"name": "Legends - Books and Antiques",
+"addr": "CA 95370",
+"town": "",
+"phone": "(209) 532-8120",
+"web": "",
+"hours": "Mon-Sun 11am-5pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9837109,
+"lon": -120.3819948
+},
+{
+"name": "Nest & Nook",
+"addr": "143 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "https://www.nestandnookhome.com",
+"hours": "Wed-Sat 10:30am-5pm; Sun 11am-3pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9835203,
+"lon": -120.3820403
+},
+{
+"name": "Antiques Etcetera",
+"addr": "CA 95370",
+"town": "",
+"phone": "(209) 532-9544",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9849613,
+"lon": -120.3832408
+},
+{
+"name": "Colored by",
+"addr": "CA 95327",
+"town": "",
+"phone": "(925) 344-2347",
+"web": "",
+"hours": "Tue-Thu 8:30am-7pm; Fri 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9540635,
+"lon": -120.4225862
+},
+{
+"name": "Yosemite Fudge Lady",
+"addr": "CA 95327",
+"town": "",
+"phone": "(209) 984-4346",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9543164,
+"lon": -120.4227699
+},
+{
+"name": "Stogies Gold Country Lounge",
+"addr": "18202, CA 95327",
+"town": "",
+"phone": "(209) 984-0584",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9530211,
+"lon": -120.4232702
+},
+{
+"name": "Diamondback Grill",
+"addr": "CA 95370",
+"town": "",
+"phone": "(209) 532-6661",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9842289,
+"lon": -120.3822349
+},
+{
+"name": "Time Travelers Antiques and More",
+"addr": "CA 95327",
+"town": "",
+"phone": "(209) 984-6551",
+"web": "",
+"hours": "Mon-Sun 10am-5pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9519659,
+"lon": -120.4239285
+},
+{
+"name": "Terry's Sew & Vac Clip and Cut Salon",
+"addr": "CA 95327",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9518631,
+"lon": -120.4239892
+},
+{
+"name": "Telele Business Office",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0201265,
+"lon": -120.3206538
+},
+{
+"name": "Inigeny Reserve",
+"addr": "14679 Summers Ln, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-9463",
+"web": "https://indigenyreserve.com/",
+"hours": "Mon-Wed 10am-4pm; Thu-Sun 10am-5pm",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.01186,
+"lon": -120.3200649
+},
+{
+"name": "Pinecrest General Store",
+"addr": "",
+"town": "",
+"phone": "(209) 965-3411",
+"web": "https://pinecrestlakeresort.com/pinecrest-lake-resort/general-store/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1919432,
+"lon": -119.9967018
+},
+{
+"name": "Lake Don Pedro Owner's Association",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://ldpoa.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.7179522,
+"lon": -120.4452827
+},
+{
+"name": "Columbia Airport Campground",
+"addr": "",
+"town": "",
+"phone": "(209) 533-5685",
+"web": "https://www.tuolumnecounty.ca.gov/705/Columbia-Airport-Campground",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0324298,
+"lon": -120.4169248
+},
+{
+"name": "Wendy's",
+"addr": "13050 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-0023",
+"web": "https://locations.wendys.com/united-states/ca/sonora/13050-mono-way",
+"hours": "8am-10pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9763706,
+"lon": -120.3599389
+},
+{
+"name": "Waterwheel Falls viewpoint",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9280913,
+"lon": -119.4589601
+},
+{
+"name": "Hetch Hetchy Viewpoint",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9112802,
+"lon": -119.6357583
+},
+{
+"name": "Serendipity",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8389043,
+"lon": -120.2302525
+},
+{
+"name": "Priest Station Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8139503,
+"lon": -120.2726176
+},
+{
+"name": "Claim Jumper Outpost",
+"addr": "17586 Highway 120",
+"town": "",
+"phone": "(209) 962-7153",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8241086,
+"lon": -120.257524
+},
+{
+"name": "Groveland veterinary clinic",
+"addr": "",
+"town": "",
+"phone": "(209) 962-7058",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 37.8388027,
+"lon": -120.230167
+},
+{
+"name": "Evergreen Lodge General Store & Gift Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.evergreenlodge.com/yosemite-dining/general-store-gift-shop/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8756553,
+"lon": -119.8581878
+},
+{
+"name": "Yosemite Riverside Inn",
+"addr": "11399 Cherry Lake Road",
+"town": "",
+"phone": "(209) 962-7408",
+"web": "https://yosemiteriversideinn.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8289969,
+"lon": -120.0042667
+},
+{
+"name": "Subway",
+"addr": "13757 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-2011",
+"web": "https://restaurants.subway.com/united-states/ca/sonora/13757-mono-way",
+"hours": "7am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9748161,
+"lon": -120.3437503
+},
+{
+"name": "Beauty Nails II",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9747446,
+"lon": -120.3437622
+},
+{
+"name": "Kathy's Miracle Cleaners",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9746158,
+"lon": -120.3437961
+},
+{
+"name": "Money Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9741996,
+"lon": -120.3440198
+},
+{
+"name": "Taqueria La Esmeralda",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "9am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9741509,
+"lon": -120.3437826
+},
+{
+"name": "Kohl's",
+"addr": "13777 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-2805",
+"web": "https://www.kohls.com/stores/ca/sonora-1404.shtml",
+"hours": "Mon-Thu 9am-8pm; Fri-Sat 9am-9pm; Sun 9am-8pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9759836,
+"lon": -120.3418115
+},
+{
+"name": "TJ Maxx",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9751769,
+"lon": -120.3407631
+},
+{
+"name": "Round Table Pizza",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9743029,
+"lon": -120.3430401
+},
+{
+"name": "Kathy Bosch Chiropractic",
+"addr": "19515 Village Drive, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-4330",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9765978,
+"lon": -120.3203673
+},
+{
+"name": "Dusty's Den",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 37.9765183,
+"lon": -120.3208725
+},
+{
+"name": "NAPA Auto Parts",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9764423,
+"lon": -120.3228671
+},
+{
+"name": "Big 5 Sporting Goods",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9737281,
+"lon": -120.3644784
+},
+{
+"name": "PetSmart",
+"addr": "1131 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-4786",
+"web": "https://www.petsmart.com/stores/us/ca/sonora-store2218.html",
+"hours": "Mon-Sat 9am-9pm; Sun 10am-7pm",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 37.9721893,
+"lon": -120.3643136
+},
+{
+"name": "Big Lots",
+"addr": "1141 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-1810",
+"web": "https://local.biglots.com/ca/sonora/1141-sanguinetti-rd",
+"hours": "Mon-Sat 9am-9pm; Sun 10am-9pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9722544,
+"lon": -120.3640587
+},
+{
+"name": "Jamba",
+"addr": "1191 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-4458",
+"web": "https://locations.jamba.com/ca/sonora/1191-sanguinetti-rd",
+"hours": "Mon-Thu 8am-8pm; Fri-Sat 8am-9pm; Sun 8am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9725885,
+"lon": -120.3627575
+},
+{
+"name": "GameStop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.gamestop.com/store/us/ca/sonora/3991/sonora-crossroads-gamestop",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9731424,
+"lon": -120.3622905
+},
+{
+"name": "The Haps Boba Tea",
+"addr": "18752 Cedar Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 677-3079",
+"web": "https://www.thehapsboba.com/",
+"hours": "Wed-Sun 11am-6pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0388301,
+"lon": -120.2295532
+},
+{
+"name": "Twain Harte Chiropractic",
+"addr": "22940 Joaquin Gully Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-4441",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0381705,
+"lon": -120.2300287
+},
+{
+"name": "Twain Harte Liquor",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0392943,
+"lon": -120.2300913
+},
+{
+"name": "Ed's Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.039248,
+"lon": -120.229989
+},
+{
+"name": "Coldwell Banker",
+"addr": "23003 Joaquin Gully Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-5200",
+"web": "https://www.coldwellbanker.com/coldwell-banker-twain-harte-10903c",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.0392667,
+"lon": -120.2296039
+},
+{
+"name": "Twain Harte Wash and Dry",
+"addr": "23045 Joaquin Gully Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-1990",
+"web": "",
+"hours": "Mon-Sun 7am-9pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0401985,
+"lon": -120.2295712
+},
+{
+"name": "Pizza Factory",
+"addr": "18711 Tiffeni Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 677-3497",
+"web": "https://www.pizzafactory.com/twainharte/",
+"hours": "Mon-Sun 11am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0399775,
+"lon": -120.2252297
+},
+{
+"name": "Reich's Outpost Deli",
+"addr": "20661 Soulsbyville Road, Soulsbyville",
+"town": "Soulsbyville",
+"phone": "(209) 532-9010",
+"web": "https://www.outpostdeli.com/",
+"hours": "Mon-Fri 4am-7pm; Sat 5am-7pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9975691,
+"lon": -120.2685913
+},
+{
+"name": "Kolpack Construction",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9874781,
+"lon": -120.2823897
+},
+{
+"name": "ampm",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9770525,
+"lon": -120.3163252
+},
+{
+"name": "McDonald's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.mcdonalds.com/us/en-us/location/ca/sonora/14895-mono-way/25269.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9772121,
+"lon": -120.3163288
+},
+{
+"name": "Arco",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9771184,
+"lon": -120.3166685
+},
+{
+"name": "Friends Real Estate Services",
+"addr": "19524 Hillsdale Drive, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 728-6900",
+"web": "https://www.friendsrealestateservices.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 37.977168,
+"lon": -120.3253026
+},
+{
+"name": "Frontier Property Management",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.977137,
+"lon": -120.3250303
+},
+{
+"name": "Fidelity National Title",
+"addr": "19520 Hillsdale Drive, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 288-6040",
+"web": "https://www.fnttuolumne.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9773526,
+"lon": -120.3249789
+},
+{
+"name": "Sonora Blueprint and Copy",
+"addr": "19515 Village Drive, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-5223",
+"web": "https://sonorablueprint.com/",
+"hours": "Mon-Thu 8am-5pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9765409,
+"lon": -120.3204342
+},
+{
+"name": "Ross",
+"addr": "1025 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-1849",
+"web": "",
+"hours": "Mon-Sat 9am-8:30pm; Sun 9:30am-9pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9747872,
+"lon": -120.3664454
+},
+{
+"name": "Schnoog's Cafe & Espresso",
+"addr": "",
+"town": "",
+"phone": "(209) 533-2486",
+"web": "https://schnoogs.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9750345,
+"lon": -120.3668712
+},
+{
+"name": "Mountain Mike's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9748357,
+"lon": -120.3651962
+},
+{
+"name": "Verizon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9749682,
+"lon": -120.3649469
+},
+{
+"name": "Dollar Tree",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9747249,
+"lon": -120.3713488
+},
+{
+"name": "Wilco",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.975235,
+"lon": -120.3704805
+},
+{
+"name": "Harbor Freight Tools",
+"addr": "760 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 454-5758",
+"web": "https://www.harborfreight.com/storelocator/760-mono-way-sonora-95370?number=3189",
+"hours": "Mon-Sat 8am-8pm; Sun 9am-6pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9754447,
+"lon": -120.370136
+},
+{
+"name": "Starbucks",
+"addr": "133 Old Wards Ferry Road, Sonora Crossroads, CA 95370",
+"town": "Sonora Crossroads",
+"phone": "(209) 536-1779",
+"web": "https://www.starbucks.com/store-locator/store/9342/sonora-crossroads-sonora-133-old-wards-ferry-road-sonora-ca-953707822-us",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9728023,
+"lon": -120.3671495
+},
+{
+"name": "AT&T",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9728039,
+"lon": -120.3673946
+},
+{
+"name": "Pinnochio's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9744569,
+"lon": -120.3715217
+},
+{
+"name": "Rawhide Quality Meats",
+"addr": "18256 Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-3609",
+"web": "",
+"hours": "Mon-Fri 10am-5pm; Sat 10am-2pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9534705,
+"lon": -120.4251454
+},
+{
+"name": "Shave Ice",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0396484,
+"lon": -120.230428
+},
+{
+"name": "AAA Insurance",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9738376,
+"lon": -120.3641212
+},
+{
+"name": "GK Mongolian",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9726951,
+"lon": -120.3626757
+},
+{
+"name": "Martin Appraisals",
+"addr": "",
+"town": "",
+"phone": "(209) 532-8501",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9732848,
+"lon": -120.3593596
+},
+{
+"name": "T-Five Martin Properties",
+"addr": "13037 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-8501",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9733292,
+"lon": -120.359368
+},
+{
+"name": "Sierra Resource Management",
+"addr": "13031 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 984-1146",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9733935,
+"lon": -120.3593799
+},
+{
+"name": "Papa Murphy's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9733032,
+"lon": -120.362199
+},
+{
+"name": "Sally Beauty",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9732392,
+"lon": -120.3622326
+},
+{
+"name": "Round Table Pizza",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.roundtablepizza.com/",
+"hours": "Closed",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9831444,
+"lon": -120.3852597
+},
+{
+"name": "Be Wok and Sushi",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9756304,
+"lon": -120.3698315
+},
+{
+"name": "Domino's",
+"addr": "1031 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 694-4400",
+"web": "https://pizza.dominos.com/california/sonora/1031-c-sanguinetti-road",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9737385,
+"lon": -120.365112
+},
+{
+"name": "T-Mobile",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.t-mobile.com/stores/bd/t-mobile-sonora-ca-95370-5619",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9738332,
+"lon": -120.3651286
+},
+{
+"name": "Strings Italian",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9744099,
+"lon": -120.343348
+},
+{
+"name": "Dollar Tree",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.dollartree.com/locations/ca/sonora/2122/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9746406,
+"lon": -120.3406527
+},
+{
+"name": "Dodge City Vintage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9869304,
+"lon": -120.2833059
+},
+{
+"name": "Century 21",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.0381086,
+"lon": -120.2301996
+},
+{
+"name": "Hatchet's Throw House",
+"addr": "18711 Tiffeni Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 677-3299",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.040139,
+"lon": -120.22442
+},
+{
+"name": "Rim of the World",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=80018",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8219796,
+"lon": -120.0392031
+},
+{
+"name": "The Restaurant at Evergreen Lodge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.875816,
+"lon": -119.858055
+},
+{
+"name": "Rich and Sal's Sport Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "http://www.richandsalssportshop.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1921171,
+"lon": -119.9964157
+},
+{
+"name": "The Steam Donkey",
+"addr": "",
+"town": "",
+"phone": "(209) 965-3117",
+"web": "https://pinecrestlakeresort.com/restaurant/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1921946,
+"lon": -119.996261
+},
+{
+"name": "The Serene Bean",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.instagram.com/theserenebean",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1921485,
+"lon": -119.996326
+},
+{
+"name": "Wallace T Stuart Optometrist",
+"addr": "48 South Stewart Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-5421",
+"web": "https://wallacestuart.com",
+"hours": "Mon-Thu 10am-5pm; Fri 10am-12pm",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9854425,
+"lon": -120.3822504
+},
+{
+"name": "The Pine Cone Cafe",
+"addr": "24556 State Highway 108, Mi-Wuk Village",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "https://www.facebook.com/thepineconecafemiwuk/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.067628,
+"lon": -120.1884672
+},
+{
+"name": "D Circle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1822012,
+"lon": -120.005433
+},
+{
+"name": "C Circle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1820516,
+"lon": -120.004256
+},
+{
+"name": "B Circle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1823447,
+"lon": -120.002515
+},
+{
+"name": "A Circle",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1823592,
+"lon": -120.00179
+},
+{
+"name": "Long Barn Lodge",
+"addr": "25957 Long Barn Road, Long Barn, CA 95335",
+"town": "Long Barn",
+"phone": "(209) 586-3533",
+"web": "https://thelongbarnlodge.com",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0912924,
+"lon": -120.1365123
+},
+{
+"name": "Snyder Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3719131,
+"lon": -120.0622216
+},
+{
+"name": "Firefall Ranch at Yosemite",
+"addr": "24025 Highway 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "(209) 379-6820",
+"web": "https://www.firefallranch.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8146448,
+"lon": -120.1091179
+},
+{
+"name": "Sonora Thai Cuisine",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9847892,
+"lon": -120.3827896
+},
+{
+"name": "Revive Coffee",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Fri 7am-3pm; Sat 7am-5pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9843664,
+"lon": -120.3824941
+},
+{
+"name": "The Independent Wine Co.",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Wed-Sat 4:30pm-8pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9851974,
+"lon": -120.3830738
+},
+{
+"name": "Kasza Creations",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9854827,
+"lon": -120.3828937
+},
+{
+"name": "Washington Street Sandwich Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9863363,
+"lon": -120.3839593
+},
+{
+"name": "El Jardín",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9862037,
+"lon": -120.3841957
+},
+{
+"name": "Nox Sonora",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9861053,
+"lon": -120.383778
+},
+{
+"name": "Altitude Sport Performance",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9869165,
+"lon": -120.3847021
+},
+{
+"name": "Sonora Brewing Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9848956,
+"lon": -120.3831786
+},
+{
+"name": "Amala Detox and Tea Lounge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Wed-Mon 11am-5pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9850073,
+"lon": -120.3829516
+},
+{
+"name": "Heart Rock Coffee Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9853387,
+"lon": -120.3832015
+},
+{
+"name": "Downtown Shoes",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9852283,
+"lon": -120.3834178
+},
+{
+"name": "The Candy Vault",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9847575,
+"lon": -120.383072
+},
+{
+"name": "Fittin' Pretty",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9846435,
+"lon": -120.3829714
+},
+{
+"name": "Servente's Saloon",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9845078,
+"lon": -120.3828755
+},
+{
+"name": "The Bridal Loft",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9847047,
+"lon": -120.3827322
+},
+{
+"name": "Sonora Taqueria",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Sun 10am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9844097,
+"lon": -120.3828158
+},
+{
+"name": "Sierra Outdoor Outfitter",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9845646,
+"lon": -120.3826403
+},
+{
+"name": "The Union Democrat",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9842341,
+"lon": -120.3827053
+},
+{
+"name": "Sonora Fly Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9843184,
+"lon": -120.3827526
+},
+{
+"name": "Zane's Iron Horse Lounge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9841289,
+"lon": -120.3822928
+},
+{
+"name": "Little Roots Toy Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9839394,
+"lon": -120.3824683
+},
+{
+"name": "Flappy's Pizza Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9837873,
+"lon": -120.382098
+},
+{
+"name": "Escondite De La Torre",
+"addr": "100 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 694-7074",
+"web": "",
+"hours": "Thu-Tue 7am-2pm, 7pm-2am",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9838495,
+"lon": -120.3824069
+},
+{
+"name": "El Arroyo",
+"addr": "126 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9836144,
+"lon": -120.3823472
+},
+{
+"name": "The Office Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9833778,
+"lon": -120.382077
+},
+{
+"name": "Bagel Bin",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9834539,
+"lon": -120.3823244
+},
+{
+"name": "Sierra Nevada Adventure Co.",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.983086,
+"lon": -120.3820278
+},
+{
+"name": "Emberz",
+"addr": "177 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "https://www.emberzzz.com/restaurant",
+"hours": "Sun-Thu 11:30am-9pm; Fri-Sat 11:30am-10pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9830016,
+"lon": -120.3819892
+},
+{
+"name": "Hong Kong Garden",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9816211,
+"lon": -120.3819612
+},
+{
+"name": "Yianni's Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Mon-Thu 8am-8pm; Fri, Sat 8am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9814966,
+"lon": -120.3819261
+},
+{
+"name": "The UPS Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9731941,
+"lon": -120.3622641
+},
+{
+"name": "PhoneSmart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9731646,
+"lon": -120.3622712
+},
+{
+"name": "Day-O",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.955717,
+"lon": -120.4238439
+},
+{
+"name": "Diamond Gulch Camp",
+"addr": "19322 Rolfe Road, CA 95321",
+"town": "",
+"phone": "",
+"web": "https://www.hipcamp.com/en-US/land/california-diamond-gulch-nelhzzp2",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.856637,
+"lon": -120.2404911
+},
+{
+"name": "Black Oak Lanes",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9735756,
+"lon": -120.2387063
+},
+{
+"name": "Priest Station Cabins",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://prieststation.com/cabins/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8140197,
+"lon": -120.2728934
+},
+{
+"name": "PML True Value",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.8270927,
+"lon": -120.2512078
+},
+{
+"name": "Pizza Factory",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8371298,
+"lon": -120.234019
+},
+{
+"name": "Groveland Pharmacy",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.8380924,
+"lon": -120.2327851
+},
+{
+"name": "Yosemite Gateway Carwash",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.8396023,
+"lon": -120.2297134
+},
+{
+"name": "Sierra Flying Fish Company",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.839182,
+"lon": -120.2297518
+},
+{
+"name": "Iron Door Grill",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8390955,
+"lon": -120.2299139
+},
+{
+"name": "Top of the Trail",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8390474,
+"lon": -120.2300277
+},
+{
+"name": "Adventist Health",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.837652,
+"lon": -120.2314933
+},
+{
+"name": "The Grove Mercantile",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8379866,
+"lon": -120.2310322
+},
+{
+"name": "The Grove Mercantile Ice Cream Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8380142,
+"lon": -120.2309763
+},
+{
+"name": "Kevin and Randi's Old Fashioned Meat Market",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8381246,
+"lon": -120.2314327
+},
+{
+"name": "Motherlode Made Makers Market Gift Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8385461,
+"lon": -120.2313578
+},
+{
+"name": "Xpress Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8401149,
+"lon": -120.225044
+},
+{
+"name": "Hungry Bear Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8400731,
+"lon": -120.2248151
+},
+{
+"name": "Pool Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.8122976,
+"lon": -119.8814452
+},
+{
+"name": "Rush Creek Spa",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.812643,
+"lon": -119.8819636
+},
+{
+"name": "Evergreen Lodge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8758593,
+"lon": -119.8579518
+},
+{
+"name": "Tavern",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.8758954,
+"lon": -119.8581799
+},
+{
+"name": "Pool Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.8764323,
+"lon": -119.8596034
+},
+{
+"name": "Helping Hands Thrift Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8389549,
+"lon": -120.2305025
+},
+{
+"name": "Charlotte's Tavern",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Thu-Sun 4pm-8:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8390407,
+"lon": -120.230354
+},
+{
+"name": "Trail Less Traveled",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.838899,
+"lon": -120.230039
+},
+{
+"name": "Berkeley Tuolumne Camp Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8110337,
+"lon": -119.9325328
+},
+{
+"name": "Black Oak Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9735364,
+"lon": -120.2398191
+},
+{
+"name": "Seven Sisters",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9735385,
+"lon": -120.2396984
+},
+{
+"name": "The Charlie",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9735427,
+"lon": -120.239567
+},
+{
+"name": "Jumping Coyote",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9733545,
+"lon": -120.2387033
+},
+{
+"name": "Turnback",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9734328,
+"lon": -120.2388347
+},
+{
+"name": "Willow Creek Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9737097,
+"lon": -120.2397896
+},
+{
+"name": "Manzanita Bar",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9737267,
+"lon": -120.2395589
+},
+{
+"name": "Willow Creek Lounge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9740119,
+"lon": -120.2394793
+},
+{
+"name": "Goodness Cafe",
+"addr": "230 North Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 432-3854",
+"web": "https://www.yelp.com/biz/goodness-cafe-sonora#location-and-hours",
+"hours": "Mon-Sat 7:30am-2:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9884657,
+"lon": -120.3847533
+},
+{
+"name": "Pence Farm Sourdough",
+"addr": "147 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 288-2132",
+"web": "https://www.pencefarm.com/",
+"hours": "Wed-Sun 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9832222,
+"lon": -120.382034
+},
+{
+"name": "Covers Apple Ranch",
+"addr": "19211 Cherokee Road East, Tuolumne, CA 95370",
+"town": "Tuolumne",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9683083,
+"lon": -120.2609677
+},
+{
+"name": "Historic Fallon House Theater",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.sierrarep.org/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0335475,
+"lon": -120.4018107
+},
+{
+"name": "Fallon House",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0335713,
+"lon": -120.4017546
+},
+{
+"name": "Columbia Market and Deli",
+"addr": "22620 Parrotts Ferry Rd., Columbia, CA 95310",
+"town": "Columbia",
+"phone": "(209) 532-7511",
+"web": "",
+"hours": "Mon-Sun 7am-8pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0325055,
+"lon": -120.4052803
+},
+{
+"name": "What Cheer Salon",
+"addr": "22768 Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "Wed-Sun 11am+",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.0352679,
+"lon": -120.4008804
+},
+{
+"name": "Columbia City Hotel Restaurant",
+"addr": "22768 Main Street, Columbia, CA 95370",
+"town": "Columbia",
+"phone": "",
+"web": "https://columbiacityhotelrestaurant.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0352022,
+"lon": -120.4009475
+},
+{
+"name": "Columbia Kates",
+"addr": "11256 State Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "https://www.columbiakates.com/columbia-kates-bakery/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0346388,
+"lon": -120.4000781
+},
+{
+"name": "Wellness FX",
+"addr": "21810 Phoenix Lake Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(925) 765-3010",
+"web": "https://wfxsonora.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0184974,
+"lon": -120.2794261
+},
+{
+"name": "Shield Storage - 20828 Longeway Road",
+"addr": "20828 Longeway Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 432-8051",
+"web": "",
+"hours": "Mon-Fri 9am-6pm; Sat 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9998598,
+"lon": -120.2685651
+},
+{
+"name": "Shield Storage - 15045 Camage Ave",
+"addr": "15045 Camage Avenue, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-6200",
+"web": "",
+"hours": "Mon-Fri 9am-6pm; Sat 9am-5pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9605147,
+"lon": -120.3125429
+},
+{
+"name": "Cold Springs Realty",
+"addr": "29820 State Highway 108, Long Barn, CA 95355",
+"town": "Long Barn",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.1615805,
+"lon": -120.0569494
+},
+{
+"name": "Reich's Outpost",
+"addr": "24269 State Highway 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0618636,
+"lon": -120.1985663
+},
+{
+"name": "The Armory",
+"addr": "208 S Green St",
+"town": "",
+"phone": "",
+"web": "https://www.armorysonora.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9821901,
+"lon": -120.382538
+},
+{
+"name": "Jamestown Veterinary Hospital",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pets"
+],
+"lat": 37.9431543,
+"lon": -120.4303898
+},
+{
+"name": "Stock Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.173821,
+"lon": -119.5954908
+},
+{
+"name": "The Clever Crow",
+"addr": "18701 Tiffeni Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 677-3160",
+"web": "https://www.clevercrowthrift.com/",
+"hours": "Thu-Mon 11am-5pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0393891,
+"lon": -120.2252912
+},
+{
+"name": "Columbia Stage Line and Stable",
+"addr": "22708 Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "(209) 768-0043",
+"web": "https://www.horsesincolumbia.com/",
+"hours": "Fri-Sun 10:30am-4:30pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0341966,
+"lon": -120.4010817
+},
+{
+"name": "Pinecrest Art Gallery",
+"addr": "421 Pinecrest Lake Road, Pinecrest, CA 95364",
+"town": "Pinecrest",
+"phone": "(209) 965-3800",
+"web": "http://www.thepinecresthub.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1923058,
+"lon": -119.9953835
+},
+{
+"name": "The Pinecrest Hub",
+"addr": "",
+"town": "",
+"phone": "(209) 985-2077",
+"web": "https://www.instagram.com/thepinecresthub/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1923123,
+"lon": -119.9957375
+},
+{
+"name": "Canyon Rim",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.888601,
+"lon": -119.8572369
+},
+{
+"name": "Lakeside Cafe",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8496251,
+"lon": -120.2000433
+},
+{
+"name": "Marina Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8495422,
+"lon": -120.1999343
+},
+{
+"name": "Groveland Museum",
+"addr": "18990 Hwy 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "https://grovelandmuseum.org/",
+"hours": "Thu-Sun 10am-2pm",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8404385,
+"lon": -120.2256452
+},
+{
+"name": "Groveland Motel",
+"addr": "18933 Main Street, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "(209) 962-7865",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.839754,
+"lon": -120.2255146
+},
+{
+"name": "Cover's Apple Rancg",
+"addr": "",
+"town": "",
+"phone": "(209) 928-4689",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9688166,
+"lon": -120.2606891
+},
+{
+"name": "Baker Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.323732,
+"lon": -119.7535373
+},
+{
+"name": "Deadman Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3175477,
+"lon": -119.7493671
+},
+{
+"name": "Fraser Flat Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.16954,
+"lon": -120.0713759
+},
+{
+"name": "Walmart Supercenter",
+"addr": "1101 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-2617",
+"web": "https://www.walmart.com/store/2030-sonora-ca",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9717067,
+"lon": -120.3656774
+},
+{
+"name": "Rite Aid",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.riteaid.com/locations/ca/sonora/855-mono-way.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9748472,
+"lon": -120.3678057
+},
+{
+"name": "Amos Screen Printing & Embroidery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9754317,
+"lon": -120.3440789
+},
+{
+"name": "The Habit Burger Grill",
+"addr": "13783 Mono Way",
+"town": "",
+"phone": "(209) 454-2080",
+"web": "https://www.habitburger.com/locations/sonora-dt/",
+"hours": "Mon-Sun 10:30am-9:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9759642,
+"lon": -120.3431182
+},
+{
+"name": "Applebee's",
+"addr": "851 Sanguinetti Road, CA 95370",
+"town": "",
+"phone": "(209) 533-9670",
+"web": "https://restaurants.applebees.com/en-us/ca/sonora/851-sanguinetti-road-96035",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9736722,
+"lon": -120.3673998
+},
+{
+"name": "Togo's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9752343,
+"lon": -120.3435876
+},
+{
+"name": "AutoZone",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.autozone.com/locations/ca/sonora/1091-sanguinetti-rd.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9738944,
+"lon": -120.363723
+},
+{
+"name": "Jack in the Box",
+"addr": "13751 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-2900",
+"web": "https://locations.jackinthebox.com/us/ca/sonora/13751-mono-way",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9755279,
+"lon": -120.3434648
+},
+{
+"name": "Delta Blood Bank",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9742792,
+"lon": -120.3680002
+},
+{
+"name": "Diana J. White Cancer Institute",
+"addr": "900 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-6940",
+"web": "https://www.adventisthealth.org/locations/diana-j-white-cancer-institute-4341/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9765353,
+"lon": -120.368378
+},
+{
+"name": "Regal Sonora Stadium 10",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.regmovies.com/theatres/regal-sonora/1826",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9737128,
+"lon": -120.3663269
+},
+{
+"name": "Starbucks",
+"addr": "13781 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-8831",
+"web": "https://www.starbucks.com/store-locator/store/1022904/the-junction-sonora-13781-mono-way-sonora-ca-953708813-us",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9757213,
+"lon": -120.3428741
+},
+{
+"name": "Wells Fargo",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.97485,
+"lon": -120.3698424
+},
+{
+"name": "Taco Bell",
+"addr": "13770 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-4244",
+"web": "https://locations.tacobell.com/ca/sonora/13770-mono-way.html",
+"hours": "6:30am-2am",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9763397,
+"lon": -120.3442544
+},
+{
+"name": "Carl's Jr.",
+"addr": "1075 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-8857",
+"web": "https://locations.carlsjr.com/ca/sonora/1075-mono-way",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9755956,
+"lon": -120.3649832
+},
+{
+"name": "PNC Bank",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9750061,
+"lon": -120.3436718
+},
+{
+"name": "KFC",
+"addr": "1001 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "https://locations.kfc.com/ca/sonora/1001-mono-way",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9755081,
+"lon": -120.3669982
+},
+{
+"name": "San José Family Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/family-camp-at-yosemite",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8284185,
+"lon": -120.007446
+},
+{
+"name": "Trading Post",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.7020395,
+"lon": -120.4046335
+},
+{
+"name": "Houseboat Marina",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.7046734,
+"lon": -120.4120106
+},
+{
+"name": "Pinecrest Lake Marina",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://pinecrestlakeresort.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1936202,
+"lon": -119.9915654
+},
+{
+"name": "Staples",
+"addr": "1171 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "https://stores.staples.com/ca/sonora/1171-sanguinetti-rd",
+"hours": "Mon-Fri 8am-8pm; Sat 9am-6pm; Sun 10am-6pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9722501,
+"lon": -120.3632932
+},
+{
+"name": "National Hotel",
+"addr": "18183 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(800) 894-3446",
+"web": "https://www.national-hotel.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9526366,
+"lon": -120.4229973
+},
+{
+"name": "Jamestown Railtown Motel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9539219,
+"lon": -120.4221163
+},
+{
+"name": "Jamestown Trading Co.",
+"addr": "18207 Main Street",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9530987,
+"lon": -120.4228507
+},
+{
+"name": "DD's Antiques n Such",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9531997,
+"lon": -120.4227973
+},
+{
+"name": "Americas Best Value Inn & Suites - Royal Carriage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9536459,
+"lon": -120.4225725
+},
+{
+"name": "Barendregt's Grocery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9528838,
+"lon": -120.4228794
+},
+{
+"name": "Jamestown Hotel and Restaurant",
+"addr": "18153 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-3902",
+"web": "https://www.thejamestownhotel.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9521015,
+"lon": -120.4233977
+},
+{
+"name": "Chevron",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9522627,
+"lon": -120.4244176
+},
+{
+"name": "Kwik Serve",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9516852,
+"lon": -120.4242057
+},
+{
+"name": "Morelia",
+"addr": "18148 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-1432",
+"web": "http://moreliamexicanrestaurantjamestown.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9521215,
+"lon": -120.4238739
+},
+{
+"name": "Gianelli Vineyards Wine Tasting Room",
+"addr": "18158 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-1500",
+"web": "https://gianellivineyards.com/tasting-room/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wine"
+],
+"lat": 37.9523036,
+"lon": -120.4237777
+},
+{
+"name": "Terry’s Sew and Vac",
+"addr": "18138 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-4433",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9519358,
+"lon": -120.4239621
+},
+{
+"name": "The Emporium Antiques and Espresso",
+"addr": "18180 Main Street, CA 95327",
+"town": "",
+"phone": "(716) 489-3034",
+"web": "https://www.jamestownemporium.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9527451,
+"lon": -120.4234804
+},
+{
+"name": "Gold Prospecting Adventures",
+"addr": "",
+"town": "",
+"phone": "(209) 984-4653",
+"web": "https://goldprospecting.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9525364,
+"lon": -120.4235498
+},
+{
+"name": "Pinecrest Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/camping-cabins/recarea/?recid=15047&actid=29",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1893488,
+"lon": -119.9948846
+},
+{
+"name": "Save Mart",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9833652,
+"lon": -120.3842222
+},
+{
+"name": "Eureka Valley Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=15029",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3401636,
+"lon": -119.7909857
+},
+{
+"name": "Pigeon Flat Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/outdoorlearning/recarea/?recid=15045&actid=29",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3399902,
+"lon": -119.8018808
+},
+{
+"name": "Dardanelle Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3416016,
+"lon": -119.8329918
+},
+{
+"name": "Boulder Flat Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3543322,
+"lon": -119.861458
+},
+{
+"name": "Fence Creek Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3668691,
+"lon": -119.8701772
+},
+{
+"name": "Clark Fork Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.3954285,
+"lon": -119.8013846
+},
+{
+"name": "Cascade Creek Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2798583,
+"lon": -119.9722199
+},
+{
+"name": "Twain Harte Golf Course",
+"addr": "22909 Meadow Lane, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-3131",
+"web": "https://www.twainhartegolf.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0352226,
+"lon": -120.2341614
+},
+{
+"name": "Spicer Meadow Campground",
+"addr": "Spicer Reservoir Road",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.408512,
+"lon": -119.9971282
+},
+{
+"name": "Tioga Pass Pay Station",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.910654,
+"lon": -119.2579015
+},
+{
+"name": "Jack Spring Dining Hall",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.8834418,
+"lon": -119.8570081
+},
+{
+"name": "Camp Mather General Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "Jun-Aug: Mon-Thu 9am-8:30pm; Jun-Aug: Fri 9am-9:30pm; Jun-Aug: Sat 9am-5pm; Jun-Aug: Sun 1:30pm-9pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8830514,
+"lon": -119.8556297
+},
+{
+"name": "Baker Outlook",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8458657,
+"lon": -120.1219174
+},
+{
+"name": "TNT Theater",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8442134,
+"lon": -120.1258921
+},
+{
+"name": "Shabsters Tent Cabin",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.843553,
+"lon": -120.1261898
+},
+{
+"name": "Miwok Village",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8449387,
+"lon": -120.1235516
+},
+{
+"name": "Rush Creek Lodge",
+"addr": "34001 Highway 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "(209) 379-2373",
+"web": "https://www.rushcreeklodge.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8127557,
+"lon": -119.8810227
+},
+{
+"name": "The Grill",
+"addr": "12765 Mueller Drive, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "(209) 962-8638",
+"web": "https://www.pinemountainlake.com/the-grill/",
+"hours": "Mon-Tue 11am-4pm; Wed-Thu, Sun 11am-8pm; Fri-Sat 11am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.85327,
+"lon": -120.2178268
+},
+{
+"name": "Tuolumne Meadows Lodge",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8773246,
+"lon": -119.3329791
+},
+{
+"name": "Yosemite Lakes Hostel",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8152473,
+"lon": -119.938995
+},
+{
+"name": "Yosemite Lakes Country Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8158442,
+"lon": -119.9389319
+},
+{
+"name": "Yosemite Lakes RV Resort",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://stayatyosemite.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8127562,
+"lon": -119.9460304
+},
+{
+"name": "Pinecrest Amphitheater",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.19135,
+"lon": -119.9927944
+},
+{
+"name": "Meadowview Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1858513,
+"lon": -120.006186
+},
+{
+"name": "Lumberjack Inn",
+"addr": "128 South Green Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9833062,
+"lon": -120.3832501
+},
+{
+"name": "Chenault Law",
+"addr": "67 West Linoberg Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 694-3200",
+"web": "https://chenaultlaw.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9836925,
+"lon": -120.3836454
+},
+{
+"name": "Sonora Inn",
+"addr": "160 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.983163,
+"lon": -120.3825035
+},
+{
+"name": "Sonora Gold Lodge",
+"addr": "480 W Stockton Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9789468,
+"lon": -120.3904213
+},
+{
+"name": "Inns of California",
+"addr": "350 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9801162,
+"lon": -120.3819879
+},
+{
+"name": "Gold Country Gaz",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9806643,
+"lon": -120.3816002
+},
+{
+"name": "76",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9809759,
+"lon": -120.3817125
+},
+{
+"name": "Gunn House Hotel",
+"addr": "286 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9812805,
+"lon": -120.3823868
+},
+{
+"name": "Bank of America",
+"addr": "180 South Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "Mon-Fri 9am-4pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9827234,
+"lon": -120.3824207
+},
+{
+"name": "Yoshoku",
+"addr": "70 West Stockton Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-4396",
+"web": "https://yoshokuonlineorder.shopsettings.com/",
+"hours": "Mon-Sat 11am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9832019,
+"lon": -120.3836267
+},
+{
+"name": "Groveland Jail",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.83869,
+"lon": -120.2317378
+},
+{
+"name": "Rivian",
+"addr": "18707 Main Street",
+"town": "",
+"phone": "",
+"web": "https://rivian.com/spaces/yosemite",
+"hours": "Mon-Sun 10am-6pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.8384403,
+"lon": -120.2309788
+},
+{
+"name": "Groveland Hotel",
+"addr": "18767 STATE HIGHWAY 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "https://www.theserenite.com/the-groveland-hotel/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8392761,
+"lon": -120.2294644
+},
+{
+"name": "Mechanics Bank",
+"addr": "18543 Main Street, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.8367442,
+"lon": -120.234775
+},
+{
+"name": "Premier Valley Bank",
+"addr": "18580 STATE HIGHWAY 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.837694,
+"lon": -120.2344331
+},
+{
+"name": "All Seasons Groveland Inn",
+"addr": "18656 STATE HIGHWAY 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8381007,
+"lon": -120.2324081
+},
+{
+"name": "The Berkshire Inn",
+"addr": "19950 Highway 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "(209) 962-6744",
+"web": "https://berkshireinn.net/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8340045,
+"lon": -120.2019193
+},
+{
+"name": "Acorn Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9865626,
+"lon": -120.5063076
+},
+{
+"name": "Oak Knoll Group Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9794402,
+"lon": -120.5050328
+},
+{
+"name": "Fiddleneck Group Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.98214,
+"lon": -120.5069808
+},
+{
+"name": "Manzanita Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.97632,
+"lon": -120.5045848
+},
+{
+"name": "Chamise Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9774691,
+"lon": -120.5095029
+},
+{
+"name": "El Dorado Savings Bank",
+"addr": "22900 Twain Harte Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "https://www.eldoradosavingsbank.com/",
+"hours": "Mon-Thu 9am-5pm; Fri 9am-6pm",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.037649,
+"lon": -120.2305219
+},
+{
+"name": "Eproson house",
+"addr": "22930 Twain Harte Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0384631,
+"lon": -120.2289601
+},
+{
+"name": "Twain Harte Lumber / Ace Hardware",
+"addr": "22970 Twain Harte Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-3571",
+"web": "",
+"hours": "Mon-Sat 7am-5pm; Sun 8am-4pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.0385459,
+"lon": -120.2283255
+},
+{
+"name": "The Harte of the Kitchen",
+"addr": "22966 Joaquin Gully Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-5631",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0385719,
+"lon": -120.2299223
+},
+{
+"name": "The Branch",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.thebranchtwainharte.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0385849,
+"lon": -120.2294658
+},
+{
+"name": "Wildwood Inn",
+"addr": "22960 Meadow Drive, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0388856,
+"lon": -120.2303048
+},
+{
+"name": "Chicken Ranch Casino",
+"addr": "16929 Chicken Ranch Road, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9292019,
+"lon": -120.4517496
+},
+{
+"name": "Maintenance Shop",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.0325355,
+"lon": -120.3990817
+},
+{
+"name": "Park Maintenance Office",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.0325652,
+"lon": -120.3988006
+},
+{
+"name": "Columbia",
+"addr": "22711 Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0342589,
+"lon": -120.4007839
+},
+{
+"name": "Seven Sisters Soap & Candle Co",
+"addr": "22719 Broadway Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.034379,
+"lon": -120.401707
+},
+{
+"name": "Columbia Kate's Teahouse",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0347247,
+"lon": -120.3998059
+},
+{
+"name": "Columbia Kate's Bakery",
+"addr": "11256 State Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0350062,
+"lon": -120.400185
+},
+{
+"name": "El Jardin Mexican",
+"addr": "22758 Parrotts Ferry Road, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0351171,
+"lon": -120.401996
+},
+{
+"name": "St. Charles Saloon",
+"addr": "22815 Italian Bar Road, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "(209) 288-2258",
+"web": "https://stcharlessaloon.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.035936,
+"lon": -120.4003725
+},
+{
+"name": "Chinese Herb Shop",
+"addr": "Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.035103,
+"lon": -120.4006701
+},
+{
+"name": "Brown's Coffee House",
+"addr": "11212 Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.03511,
+"lon": -120.4009858
+},
+{
+"name": "Columbia Candy Kitchen",
+"addr": "22734 Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0346002,
+"lon": -120.4011143
+},
+{
+"name": "Columbia House",
+"addr": "11209 State Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0347956,
+"lon": -120.4011057
+},
+{
+"name": "Bowling Alley",
+"addr": "Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0350554,
+"lon": -120.4006811
+},
+{
+"name": "Columbia Museum",
+"addr": "22755 Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0349855,
+"lon": -120.4006456
+},
+{
+"name": "Columbia Kate's Bakery",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0350306,
+"lon": -120.4000253
+},
+{
+"name": "Photographic Establishment",
+"addr": "Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.0345107,
+"lon": -120.4007764
+},
+{
+"name": "Blacksmith Shop",
+"addr": "Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.0346711,
+"lon": -120.4007256
+},
+{
+"name": "Barber Shop",
+"addr": "Main Street, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 38.0345514,
+"lon": -120.4007687
+},
+{
+"name": "Diamond Jim's",
+"addr": "24535 STATE HIGHWAY 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "Thu-Sun 11am+; Mon-Wed 3pm+",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 38.0668477,
+"lon": -120.188912
+},
+{
+"name": "Mi-Wuk Market",
+"addr": "24559 STATE HIGHWAY 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.0670448,
+"lon": -120.1884403
+},
+{
+"name": "Mi Wuk Village Inn",
+"addr": "24685 STATE HIGHWAY 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0657355,
+"lon": -120.185385
+},
+{
+"name": "Andy's Mountain Grill & Deli",
+"addr": "24542 STATE HIGHWAY 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "(209) 586-1242",
+"web": "https://order.rezku.com/andys",
+"hours": "Sun-Thu 11am-6pm; Fri-Sat 11am-7:30pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0670602,
+"lon": -120.1893922
+},
+{
+"name": "Sonny's Mini Mart",
+"addr": "Long Barn, CA 95335",
+"town": "Long Barn",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.0738415,
+"lon": -120.1736959
+},
+{
+"name": "Sierra Forest Glen Bed and Breakfast",
+"addr": "24713 State Highway 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "(209) 586-1610",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0678246,
+"lon": -120.1807389
+},
+{
+"name": "Zack's Auto Shack",
+"addr": "24269 STATE HIGHWAY 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.0619659,
+"lon": -120.1983701
+},
+{
+"name": "Valero",
+"addr": "State Highway 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.061864,
+"lon": -120.1987552
+},
+{
+"name": "The Sugar Shack",
+"addr": "24191 State Highway 108, Mi-Wuk Village, CA 95346",
+"town": "Mi-Wuk Village",
+"phone": "(209) 586-5400",
+"web": "",
+"hours": "Mon-Sun 6am-2pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0605563,
+"lon": -120.1997162
+},
+{
+"name": "McCaffrey House Bed & Breakfast Inn",
+"addr": "23251 STATE HIGHWAY 108, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-0757",
+"web": "https://mccaffreyhouse.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0435116,
+"lon": -120.210753
+},
+{
+"name": "The Hotel at Black Oak Casino Resort",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.972408,
+"lon": -120.2386914
+},
+{
+"name": "Black Oak Casino Resort",
+"addr": "19400 Tuolumne Road North, Soulsbyville, CA 95372",
+"town": "Soulsbyville",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9739286,
+"lon": -120.2395583
+},
+{
+"name": "Bear Creek Station",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9709039,
+"lon": -120.2390982
+},
+{
+"name": "Adventist Health Sonora",
+"addr": "900 Greenley Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-5000",
+"web": "https://www.adventisthealth.org/sonora/",
+"hours": "Open 24 hours",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9766124,
+"lon": -120.3711731
+},
+{
+"name": "San José Family Camp Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.8282328,
+"lon": -120.0059084
+},
+{
+"name": "Recreation Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8760111,
+"lon": -119.8583814
+},
+{
+"name": "Interpretive Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8824732,
+"lon": -119.8546414
+},
+{
+"name": "The Standard Pour",
+"addr": "19040 Standard Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-7687",
+"web": "https://www.standard-pour.com/",
+"hours": "Tue-Thu 11am-8:30pm, Fri-Sat 11am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9691045,
+"lon": -120.3136168
+},
+{
+"name": "Campora Propane",
+"addr": "19330 Industrial Drive, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-3579",
+"web": "https://campora.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9744123,
+"lon": -120.3190283
+},
+{
+"name": "Tractor Supply Company",
+"addr": "14879 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-4840",
+"web": "",
+"hours": "Mon-Sat 8am-9pm; Sun 9am-7pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9767075,
+"lon": -120.3174221
+},
+{
+"name": "Lowe's",
+"addr": "120 Old Wards Ferry Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-6400",
+"web": "https://www.lowes.com/store/ca-sonora/2279",
+"hours": "Mon-Sat 6am-9pm; Sun 7am-8pm",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9713926,
+"lon": -120.368397
+},
+{
+"name": "Schnoogs Station",
+"addr": "19051 Standard Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-5279",
+"web": "https://schnoogs.com/schnoogs-station/",
+"hours": "Mon-Fri 6:30am-5pm, Sat-Sun 8am-2pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9698245,
+"lon": -120.3135266
+},
+{
+"name": "Nature’s Whole Food Depot",
+"addr": "19073 Standard Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-8878",
+"web": "https://natureswholefooddepot.com/",
+"hours": "Mon-Sat 8:30am-6:30pm, Sun 10am-4pm",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9703757,
+"lon": -120.31397
+},
+{
+"name": "Sonora Transmission Auto Repair",
+"addr": "1290 Sanguinetti Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-1344",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9747313,
+"lon": -120.3619691
+},
+{
+"name": "The Hazy Bulldog",
+"addr": "1201 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 536-4208",
+"web": "https://hazybulldogdispensary.com/",
+"hours": "Mon-Sun 9am-7pm",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.97549,
+"lon": -120.362347
+},
+{
+"name": "Gus Steakhouse",
+"addr": "1183 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9755317,
+"lon": -120.3626965
+},
+{
+"name": "Speedway",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.speedway.com/locations/CA/Sonora/13778-Mono-Way",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9769073,
+"lon": -120.343982
+},
+{
+"name": "Mike's Pizza of Sonora",
+"addr": "14721 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-1097",
+"web": "https://mikespizzasonora.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9766733,
+"lon": -120.3217587
+},
+{
+"name": "Best Western Plus Sonora Oaks Hotel & Conference Center",
+"addr": "19551 Hess Avenue, Sonora",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9777837,
+"lon": -120.3339631
+},
+{
+"name": "Bank of America",
+"addr": "14830 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.9774342,
+"lon": -120.3195504
+},
+{
+"name": "Aladdin Inn",
+"addr": "14260 Mono Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9791686,
+"lon": -120.3321528
+},
+{
+"name": "Bolton Feed",
+"addr": "16344 Draper Mine Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9865782,
+"lon": -120.2850564
+},
+{
+"name": "The Adventure Cafe",
+"addr": "20705 North Sunshine Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 288-2604",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.997478,
+"lon": -120.2703027
+},
+{
+"name": "Automotion",
+"addr": "20722 Longeway Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-2886",
+"web": "https://automotion-sonora.com/",
+"hours": "Mon-Thu 8am-6pm",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9982957,
+"lon": -120.2704946
+},
+{
+"name": "Class 5 Fitness 24/7",
+"addr": "20860 Mechanical Drive, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-3900",
+"web": "https://www.24-7at5.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9997661,
+"lon": -120.2665502
+},
+{
+"name": "Bottom Line",
+"addr": "18105 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-1040",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 37.951303,
+"lon": -120.4239798
+},
+{
+"name": "Realty World Wilson",
+"addr": "18125 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 37.9515847,
+"lon": -120.4237461
+},
+{
+"name": "Kwik Serve Gasoline",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9517552,
+"lon": -120.4244373
+},
+{
+"name": "Subway",
+"addr": "18141 Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-4051",
+"web": "https://restaurants.subway.com/united-states/ca/jamestown/18141-highway-108",
+"hours": "8am-9pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.951975,
+"lon": -120.4243872
+},
+{
+"name": "Chevron",
+"addr": "18151 State Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9525005,
+"lon": -120.4242486
+},
+{
+"name": "CC Taqueria",
+"addr": "18181 State Highway 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 984-0000",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9526173,
+"lon": -120.4244536
+},
+{
+"name": "Jimtown Frosty",
+"addr": "18358 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9560016,
+"lon": -120.4221888
+},
+{
+"name": "Country Inn Sonora",
+"addr": "18730 STATE HIGHWAY 108, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9634053,
+"lon": -120.4050274
+},
+{
+"name": "Creative Sounds",
+"addr": "395 North Washington Street, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-8863",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9906584,
+"lon": -120.3841903
+},
+{
+"name": "Arco",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9939774,
+"lon": -120.3838537
+},
+{
+"name": "ampm",
+"addr": "15 Pesce Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 37.9942123,
+"lon": -120.3841436
+},
+{
+"name": "Friends Real Estate Services",
+"addr": "",
+"town": "",
+"phone": "(209) 694-7033",
+"web": "https://www.friendsrealestateservices.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"lat": 38.0037092,
+"lon": -120.3848173
+},
+{
+"name": "Columbia Inn Motel",
+"addr": "22646 Broadway St, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.0331759,
+"lon": -120.4041529
+},
+{
+"name": "Waterwheel Salon",
+"addr": "22263 Parrotts Ferry Road, Columbia, CA 95310",
+"town": "Columbia",
+"phone": "",
+"web": "https://www.facebook.com/pizzapizzapizzapizz/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.0266313,
+"lon": -120.4050364
+},
+{
+"name": "Dollar General",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.dollargeneral.com/store-directory/ca/sonora/15467",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9966112,
+"lon": -120.2688206
+},
+{
+"name": "McDonald's",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.mcdonalds.com/us/en-us/location/ca/sonora/1261-mono-way/32119.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9751813,
+"lon": -120.3611752
+},
+{
+"name": "Merlo Field Sports Complex",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.958588,
+"lon": -120.3133762
+},
+{
+"name": "High Country Sports Arena",
+"addr": "18960 Waylon Way, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.9659894,
+"lon": -120.32312
+},
+{
+"name": "Les Schwab Tire Center",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 37.9765537,
+"lon": -120.3166803
+},
+{
+"name": "Faust Electric",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 37.9519008,
+"lon": -120.4240824
+},
+{
+"name": "Camp Blue Art Grove",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.1782717,
+"lon": -120.0126329
+},
+{
+"name": "Papa Bear Stage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1822373,
+"lon": -120.0032628
+},
+{
+"name": "Camp Gold Art Arbor",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.1830566,
+"lon": -120.0074601
+},
+{
+"name": "Camp Blue Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1784862,
+"lon": -120.0144162
+},
+{
+"name": "Lair Office",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:pro"
+],
+"lat": 38.1791204,
+"lon": -120.0137167
+},
+{
+"name": "Camp Blue Dining Hall",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1785441,
+"lon": -120.0124832
+},
+{
+"name": "Camp Gold Store",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1824455,
+"lon": -120.0088325
+},
+{
+"name": "Camp Gold Dining Hall",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1826977,
+"lon": -120.0073936
+},
+{
+"name": "Blue Oaks Recreation Area",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.7093304,
+"lon": -120.4316953
+},
+{
+"name": "Satellite Healthcare",
+"addr": "18330 State Highway 108",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:wellness"
+],
+"lat": 37.9549195,
+"lon": -120.4246525
+},
+{
+"name": "Dollar General",
+"addr": "18300 State Highway 108",
+"town": "",
+"phone": "",
+"web": "https://www.dollargeneral.com/store-directory/ca/jamestown/14538",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 37.9545072,
+"lon": -120.4249049
+},
+{
+"name": "Grumman TS-2A Tracker",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0302724,
+"lon": -120.4147806
+},
+{
+"name": "Hotel Charlotte",
+"addr": "18736 Main Street",
+"town": "",
+"phone": "(209) 962-6455",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8391633,
+"lon": -120.2303722
+},
+{
+"name": "White Wolf Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.nps.gov/yose/planyourvisit/wwcamp.htm",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8708666,
+"lon": -119.6469793
+},
+{
+"name": "Glen Aulin High Sierra Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.909722,
+"lon": -119.4184711
+},
+{
+"name": "Sweetwater Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14937",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.823869,
+"lon": -120.0036097
+},
+{
+"name": "The RV Park at Black Oak Casino",
+"addr": "19380 Tuolumne Road North, Tuolumne, CA 95379",
+"town": "Tuolumne",
+"phone": "",
+"web": "https://www.blackoakcasino.com/stay/rv-park/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9725582,
+"lon": -120.2436057
+},
+{
+"name": "Dimond O Campground",
+"addr": "Evergreen Road, Groveland",
+"town": "Groveland",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14925",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8629156,
+"lon": -119.8721159
+},
+{
+"name": "Hodgdon Meadow Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.nps.gov/yose/planyourvisit/hodgdoncamp.htm",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.7983442,
+"lon": -119.8662901
+},
+{
+"name": "Sand Bar Flat Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/camping-cabins/recarea/?recid=14987&actid=29",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1841889,
+"lon": -120.1556937
+},
+{
+"name": "Twain Harte Miniature Golf",
+"addr": "23098 Fuller Road, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-5569",
+"web": "https://www.facebook.com/TwainHarteMiniatureGolf/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0397865,
+"lon": -120.2303268
+},
+{
+"name": "Day-O Espresso",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9977588,
+"lon": -120.2692513
+},
+{
+"name": "Taco Bell",
+"addr": "18334 Highway 108-49, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "(209) 789-6592",
+"web": "https://locations.tacobell.com/ca/jamestown/18334-highway-108-49.html",
+"hours": "Mon-Thu 7am-12am; Fri 7am-11pm; Sat-Sun 7am-12am",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9554356,
+"lon": -120.4242595
+},
+{
+"name": "Strawberry General Store",
+"addr": "28620 Herring Creek Lane, Pinecrest, CA 95375",
+"town": "Pinecrest",
+"phone": "(209) 432-3866",
+"web": "https://www.strawberrygeneral.com/online-store",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.2001832,
+"lon": -120.0036205
+},
+{
+"name": "Strawberry Inn",
+"addr": "31880 Highway 108, Pinecrest, CA 95375",
+"town": "Pinecrest",
+"phone": "(209) 965-3662",
+"web": "https://www.strawberryinn.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1996257,
+"lon": -120.0044733
+},
+{
+"name": "Cold Springs Market",
+"addr": "29822 State Highway 108, Long Barn, CA 95355",
+"town": "Long Barn",
+"phone": "(209) 965-4242",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:food"
+],
+"lat": 38.1616706,
+"lon": -120.0569299
+},
+{
+"name": "Chevron",
+"addr": "State Highway 108, Long Barn, CA 95355",
+"town": "Long Barn",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:auto"
+],
+"lat": 38.1615993,
+"lon": -120.0566802
+},
+{
+"name": "Mia's Brick Oven Pizza & Specialties",
+"addr": "30040 State Highway 108, Long Barn, CA 95335",
+"town": "Long Barn",
+"phone": "(209) 965-4591",
+"web": "https://www.mias.com/",
+"hours": "Wed-Sun 11:30am-8pm",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 38.1656441,
+"lon": -120.0481539
+},
+{
+"name": "General Store",
+"addr": "State Highway 108, CA 95355",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:shopping"
+],
+"lat": 38.1510042,
+"lon": -120.045718
+},
+{
+"name": "Best Western Plus",
+"addr": "19511 Hess Avenue, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 533-4400",
+"web": "https://www.bestwestern.com/en_US/book/hotels-in-sonora/best-western-plus-sonora-oaks-hotel-conference-center/propertyCode.05408.html",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9776444,
+"lon": -120.3326345
+},
+{
+"name": "Hetch Hetchy Backpackers Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.nps.gov/yose/planyourvisit/bpcamp.htm",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.9435735,
+"lon": -119.7871703
+},
+{
+"name": "Day-O",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:dining"
+],
+"lat": 37.9800062,
+"lon": -120.3813626
+},
+{
+"name": "Yosemite Lakes Pee Wee Golf",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8110779,
+"lon": -119.9475365
+},
+{
+"name": "Groveland Hotel",
+"addr": "18767 STATE HIGHWAY 120, Groveland, CA 95321",
+"town": "Groveland",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8388731,
+"lon": -120.2293455
+},
+{
+"name": "Lost Claim",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.recreation.gov/camping/campgrounds/234761",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8212902,
+"lon": -120.0488176
+},
+{
+"name": "Berkeley Tuolumne Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://berkeleyca.gov/community-recreation/parks-recreation/camps/overnight-camps/tuolumne-camp",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8119858,
+"lon": -119.9334801
+},
+{
+"name": "Eagle Meadow Horse Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/horseriding-camping/recarea/?recid=81681&actid=104",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.2881134,
+"lon": -119.8360294
+},
+{
+"name": "Nature Museum",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8832997,
+"lon": -119.8550779
+},
+{
+"name": "Chicken Ranch Casino Resort",
+"addr": "16959 Chicken Ranch Road, Jamestown, CA 95327",
+"town": "Jamestown",
+"phone": "",
+"web": "https://chickenranchcasinoresort.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:drinks"
+],
+"lat": 37.9279346,
+"lon": -120.4473
+},
+{
+"name": "Camp Wolfeboro",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.4110542,
+"lon": -120.0772351
+},
+{
+"name": "Tuolumne Meadows Backpackers Campground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8719231,
+"lon": -119.349812
+},
+{
+"name": "Tuolumne Meadows Horse Camp",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8703182,
+"lon": -119.3543476
+},
+{
+"name": "Camp Gold Stage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1832488,
+"lon": -120.0091015
+},
+{
+"name": "Camp Blue Stage",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1775873,
+"lon": -120.0149572
+},
+{
+"name": "Climbing Tower",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1508361,
+"lon": -120.0454821
+},
+{
+"name": "Foxfire",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:home"
+],
+"lat": 38.1498111,
+"lon": -120.0462972
+},
+{
+"name": "Campfire Bowl",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.1488492,
+"lon": -120.0470597
+},
+{
+"name": "Phoenix Lake Golf Course",
+"addr": "21448 Paseo de Los Portales Road, Sonora, CA 95370",
+"town": "Sonora",
+"phone": "(209) 532-0111",
+"web": "https://www.phoenixlakegolf.com/",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 38.0093933,
+"lon": -120.3048074
+},
+{
+"name": "Lake Don Pedro Fleming Meadows Recreation Area Camp Ground",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://www.donpedrolake.com/recreation/camping",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.7022126,
+"lon": -120.4068471
+},
+{
+"name": "Lair of the Golden Bear",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "https://alumni.berkeley.edu/camp-at-the-lair",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 38.1804138,
+"lon": -120.0086713
+},
+{
+"name": "Pine Mountain Lake Golf Course",
+"addr": "",
+"town": "",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:attractions"
+],
+"lat": 37.8532713,
+"lon": -120.2154166
+},
+{
+"name": "Tuolumne Meadows Campground",
+"addr": "Tioga Pass Road, Yosemite Valley, CA 95389",
+"town": "Yosemite Valley",
+"phone": "",
+"web": "",
+"hours": "",
+"desc": "",
+"cats": [
+"gcd:lodging"
+],
+"lat": 37.8721532,
+"lon": -119.3571582
+}
+]
