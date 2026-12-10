@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /preview/
+Disallow: /raw/
+Disallow: /data/
+Disallow: /ghl/
+Disallow: /scripts/
+Disallow: /build/
+Disallow: /newsletter/
+Allow: /photos/
+Allow: /site/
+Allow: /llms/
+Allow: /sitemaps/
+
+Sitemap: https://goldcountrylocal.com/sitemap.xml
+Sitemap: https://goldcountrylocal.com/sitemaps/amador.xml
+Sitemap: https://goldcountrylocal.com/sitemaps/calaveras.xml
+Sitemap: https://goldcountrylocal.com/sitemaps/tuolumne.xml

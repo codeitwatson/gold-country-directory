@@ -64,6 +64,25 @@ Detail pages use `?id=` in the URL, for example `amadorlocal.com/business?id=coo
 
 **The three sites link to each other** (Gold Country Local): a county switcher next to the logo, "Cross the county line" cards on the home and Towns pages, a footer column, "Also happening next door" on the Events page, and the weekly email footer. The domains live in `net` near the top of `site/gcd.js`.
 
+## Hosting, search and AI visibility
+
+The repo is served by GitHub Pages at **https://goldcountrylocal.com** (DNS in Cloudflare: four A records to 185.199.108-111.153 and a `www` CNAME to codeitwatson.github.io, all "DNS only"). That one host serves:
+
+- the hub site (`index.html`, `privacy/`, `404.html`), built from live data by `scripts/build_master.py`
+- the county app (`site/gcd.js`, `site/gcd.css`, fonts, favicons) and photos, loaded by each GHL site's body tracking code
+- `sitemaps/<county>.xml` and `llms/<county>.txt`, built by `scripts/build_seo.py`
+
+jsDelivr is no longer used: it refuses repos over 50 MB, which left visitors on stale files.
+
+On every page `gcd.js` sets the title, meta description, canonical URL, Open Graph and Twitter tags, and one JSON-LD graph (WebSite with search, Organization, the county, breadcrumbs, LocalBusiness subtypes with opening hours, ItemLists for towns and categories, Events, and the home page FAQ).
+
+In each GHL website, paste:
+- `ghl/<county>/head-tracking-code.html` into Settings > Head tracking code
+- `ghl/<county>/website-body-tracking-code.html` into Settings > Body tracking code
+- `ghl/<county>/robots.txt` and `ghl/<county>/llms.txt` into the domain's robots.txt and llms.txt settings
+
+Privacy: the sites use no advertising or cross-site cookies, so there is no cookie banner. The notice at goldcountrylocal.com/privacy/ covers all four sites.
+
 ## Adding businesses by hand
 
 Some small businesses (often home-based services) have no public listing anywhere: not a chamber, not a state license list, not Google. Add these to `listings.csv` in the repo (GitHub: open the file, click the pencil, add a row, Commit changes). Columns: name, town, category, phone, website, email, address, description. Category is one of: wine, dining, drinks, lodging, shopping, food, attractions, wellness, home, auto, realestate, pro, events, pets, community. The listing appears after the next refresh (or run any workflow).

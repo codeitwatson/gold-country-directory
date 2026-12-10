@@ -1,0 +1,49 @@
+# Amador Local
+
+> The free, independent guide to local businesses and events in Amador County, California. 1,846 listings across 11 towns, refreshed monthly; events refreshed daily.
+
+Amador County is in the Sierra Nevada foothills of California's Gold Country, about an hour southeast of Sacramento along Highway 49. Known for Shenandoah Valley wineries and old-vine Zinfandel, the Gold Rush main streets of Sutter Creek, Amador City and Jackson, Black Chasm Cavern, Indian Grinding Rock State Historic Park, and Highway 88 to Kirkwood. The county seat is Jackson.
+
+## Main pages
+- [Business directory](https://amadorlocal.com/directory): search every listing by name, town or category
+- [Events calendar](https://amadorlocal.com/events): upcoming events in Amador County
+- [Towns](https://amadorlocal.com/towns)
+- [Categories](https://amadorlocal.com/categories)
+- [About and add a listing](https://amadorlocal.com/about)
+
+## Towns
+- [Jackson](https://amadorlocal.com/town?id=Jackson): 581 listings
+- [Sutter Creek](https://amadorlocal.com/town?id=Sutter%20Creek): 279 listings
+- [Ione](https://amadorlocal.com/town?id=Ione): 234 listings
+- [Plymouth](https://amadorlocal.com/town?id=Plymouth): 172 listings
+- [Pine Grove](https://amadorlocal.com/town?id=Pine%20Grove): 169 listings
+- [Pioneer](https://amadorlocal.com/town?id=Pioneer): 164 listings
+- [Volcano](https://amadorlocal.com/town?id=Volcano): 41 listings
+- [Amador City](https://amadorlocal.com/town?id=Amador%20City): 38 listings
+- [Fiddletown](https://amadorlocal.com/town?id=Fiddletown): 26 listings
+- [Drytown](https://amadorlocal.com/town?id=Drytown): 17 listings
+- [Kirkwood](https://amadorlocal.com/town?id=Kirkwood): 13 listings
+
+## Categories
+- [Wineries & Tasting Rooms](https://amadorlocal.com/type?id=wine): 113 listings
+- [Restaurants & Cafes](https://amadorlocal.com/type?id=dining): 131 listings
+- [Lodging & Camping](https://amadorlocal.com/type?id=lodging): 87 listings
+- [Shopping & Antiques](https://amadorlocal.com/type?id=shopping): 155 listings
+- [Attractions, Arts & Recreation](https://amadorlocal.com/type?id=attractions): 88 listings
+- [Breweries, Bars & Nightlife](https://amadorlocal.com/type?id=drinks): 33 listings
+- [Groceries & Specialty Food](https://amadorlocal.com/type?id=food): 49 listings
+- [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 204 listings
+- [Home & Trade Services](https://amadorlocal.com/type?id=home): 530 listings
+- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 226 listings
+- [Real Estate](https://amadorlocal.com/type?id=realestate): 52 listings
+- [Auto & Transportation](https://amadorlocal.com/type?id=auto): 65 listings
+- [Events, Weddings & Catering](https://amadorlocal.com/type?id=events): 32 listings
+- [Pets & Animals](https://amadorlocal.com/type?id=pets): 26 listings
+- [Community & Nonprofits](https://amadorlocal.com/type?id=community): 55 listings
+
+## Full listing data
+- [Every business in plain text](https://goldcountrylocal.com/llms/amador.txt)
+- [Sitemap](https://goldcountrylocal.com/sitemaps/amador.xml)
+
+## Network
+- [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides

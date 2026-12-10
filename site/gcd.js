@@ -6,7 +6,8 @@ let root = document.getElementById('gcd');
 // Site-wide mode: the website's body tracking code loads this script with window.GCD_COUNTY set; every page gets the app.
 if (!root && window.GCD_COUNTY) { root = document.createElement('div'); root.id = 'gcd'; document.body.prepend(root); document.documentElement.classList.add('gcd-site'); }
 if (!root) return;
-{ const c0 = String(window.GCD_COUNTY || (location.hostname.match(/amador|calaveras|tuolumne/) || [''])[0]).toLowerCase(); if (c0) { const F = 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/site/favicons/' + c0; document.querySelectorAll('link[rel~="icon"],link[rel="apple-touch-icon"]').forEach(l => l.remove()); [['icon', F + '.svg', 'image/svg+xml'], ['icon', F + '-32.png', 'image/png'], ['apple-touch-icon', F + '-180.png', '']].forEach(([r, h, t]) => { const l = document.createElement('link'); l.rel = r; l.href = h; if (t) l.type = t; document.head.appendChild(l); }); } }
+const GCD_BASE = (() => { try { const s = document.currentScript && document.currentScript.src; if (s && !/jsdelivr/.test(s)) return new URL('..', s).href; } catch (e) {} return 'https://goldcountrylocal.com/'; })();
+{ const c0 = String(window.GCD_COUNTY || (location.hostname.match(/amador|calaveras|tuolumne/) || [''])[0]).toLowerCase(); if (c0) { const F = GCD_BASE + 'site/favicons/' + c0; document.querySelectorAll('link[rel~="icon"],link[rel="apple-touch-icon"]').forEach(l => l.remove()); [['icon', F + '.svg', 'image/svg+xml'], ['icon', F + '-32.png', 'image/png'], ['apple-touch-icon', F + '-180.png', '']].forEach(([r, h, t]) => { const l = document.createElement('link'); l.rel = r; l.href = h; if (t) l.type = t; document.head.appendChild(l); }); } }
 if (!document.getElementById('gcd-wrapfix')) { const st = document.createElement('style'); st.id = 'gcd-wrapfix'; st.textContent = '#gcd,#gcd *{overflow-wrap:normal;word-wrap:normal;word-break:normal}#gcd .hdr a,#gcd .hdr button,#gcd .brand{white-space:nowrap}#gcd a[href^="mailto:"],#gcd .bd p{overflow-wrap:anywhere}#gcd .slide.was img{animation:gcdkb 9s linear forwards}'; document.head.appendChild(st); }
 // Auto mode (no data-county on #gcd): one identical snippet on every GHL page. County comes from window.GCD_COUNTY
 // (set once in the website's head tracking code) or the domain; the page comes from the URL path.
@@ -27,7 +28,7 @@ const CFG = {
   routes: Object.assign(AUTO ? {...ROOT_ROUTES} : {home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
   contact: root.dataset.contact || 'mindy@coremapbuilds.com',
   net: Object.assign({amador: 'https://amadorlocal.com/', calaveras: 'https://calaveraslocal.com/', tuolumne: 'https://tuolumnelocal.com/'}, safeJSON(root.dataset.net) || {}),
-  photos: (root.dataset.photos || 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/photos/').replace(/\/?$/, '/'),
+  photos: (root.dataset.photos || GCD_BASE + 'photos/').replace(/\/?$/, '/'),
   signup: root.dataset.signup || (AUTO ? HOOKS[county0] : ''),
   inquiry: root.dataset.inquiry || '',
   hashMode: root.dataset.params === 'hash'
@@ -41,6 +42,8 @@ const COUNTY = {
     lede:'The independent guide to the tasting rooms, kitchens, inns, shops and trades of Amador County. Search every listing, wander town by town, and see what is happening this month.',
     story:['Amador is a string of 1850s main streets along Highway 49, with the Shenandoah Valley vineyards on one side and Highway 88 climbing to the High Sierra on the other.',
       'This guide gathers every local business we can find into one place, from Plymouth tasting rooms to Jackson diners, Sutter Creek inns and the trades that keep it all running.'],
+    seat:'Jackson', near:'about an hour southeast of Sacramento along Highway 49', wiki:'https://en.wikipedia.org/wiki/Amador_County,_California',
+    known:'the Shenandoah Valley wineries and their old-vine Zinfandel, the Gold Rush main streets of Sutter Creek, Amador City and Jackson, the Kennedy Tailing Wheels, Black Chasm Cavern, Indian Grinding Rock State Historic Park, and Highway 88 up to Kirkwood and Carson Pass',
     seal:'Est. 1854', road:'Ride <em>Highway 49</em>', roadP:'Highway 49 strings the Gold Rush towns together. Highway 88 climbs from Jackson through Pine Grove and Pioneer to Kirkwood. Tap any stop to see what is there.',
     sugg:['Barbera','Breakfast','Sutter Creek','Antiques','Plumber','Bed and breakfast']},
   calaveras: {name:'Calaveras County', short:'Calaveras', brand:'Calaveras Local', tag:'Big Trees, caverns and Main Street wine towns',
@@ -49,6 +52,8 @@ const COUNTY = {
     lede:'The independent guide to the tasting rooms, cabins, cafes, outfitters and trades of Calaveras County. Search every listing, wander town by town, and see what is happening this month.',
     story:['Calaveras runs from the oak foothills of Valley Springs and Copperopolis up through Angels Camp and Murphys to the giant sequoias of Arnold and the high country of Ebbetts Pass.',
       'This guide gathers every local business we can find into one place, from Murphys tasting rooms to Angels Camp diners, mountain cabins and the trades that keep it all running.'],
+    seat:'San Andreas', near:'east of Stockton in the central Sierra Nevada foothills', wiki:'https://en.wikipedia.org/wiki/Calaveras_County,_California',
+    known:'the giant sequoias of Calaveras Big Trees State Park, Mark Twain\'s Jumping Frog story and the Jumping Frog Jubilee in Angels Camp, the tasting rooms of Murphys, Moaning Cavern and California Cavern, and New Melones Lake',
     seal:'Est. 1850', road:'Follow <em>Highway 4</em>', roadP:'Highway 49 runs north to south through San Andreas and Angels Camp. Highway 4 climbs east through Murphys and Arnold toward Ebbetts Pass. Tap any stop to see what is there.',
     sugg:['Zinfandel','Cabin','Murphys','Pizza','Caverns','Hiking']},
   tuolumne: {name:'Tuolumne County', short:'Tuolumne', brand:'Tuolumne Local', tag:'Yosemite gateway, Gold Rush towns and the High Sierra',
@@ -57,6 +62,8 @@ const COUNTY = {
     lede:'The independent guide to the inns, cafes, tasting rooms, outfitters and trades of Tuolumne County. Search every listing, wander town by town, and see what is happening this month.',
     story:['Tuolumne runs from the Gold Rush streets of Sonora, Columbia and Jamestown up Highway 108 through Twain Harte and Pinecrest to Sonora Pass, and out Highway 120 through Groveland to the edge of Yosemite.',
       'This guide gathers every local business we can find into one place, from Columbia candy shops to Sonora diners, mountain cabins, rafting outfitters and the trades that keep it all running.'],
+    seat:'Sonora', near:'east of Modesto, reaching all the way to Yosemite National Park', wiki:'https://en.wikipedia.org/wiki/Tuolumne_County,_California',
+    known:'Columbia State Historic Park, Railtown 1897 State Historic Park in Jamestown, the Highway 120 gateway to Yosemite, Pinecrest Lake and Dodge Ridge, and the Stanislaus National Forest',
     seal:'Est. 1850', road:'Climb <em>Highway 108</em>', roadP:'Highway 49 links Jamestown, Sonora and Columbia. Highway 108 climbs east through Twain Harte and Pinecrest toward Sonora Pass, and Highway 120 runs through Groveland to Yosemite. Tap any stop to see what is there.',
     sugg:['Railtown','Pizza','Cabin','Columbia','Rafting','Coffee']}
 }[CFG.county];
@@ -187,7 +194,7 @@ function logo(r, cls = '') {
   }
   const ini = r.name.replace(/^(the|a)\s+/i, '').split(/\s+/).filter(w => /[A-Za-z]/.test(w)).slice(0, 2).map(w => w.replace(/[^A-Za-z]/g, '')[0] || '').join('').toUpperCase();
   const col = PAL[[...r.name].reduce((a, c) => a + c.charCodeAt(0), 0) % PAL.length];
-  return `<span class="lg mono ${cls}" style="background:${col}" aria-hidden="true">${esc(ini || '?')}</span>`;
+  return `<span class="lg mono ${cls}" style="background:color-mix(in srgb,${col} 80%,#000)" aria-hidden="true">${esc(ini || '?')}</span>`;
 }
 const saved = () => store.get('saved', []);
 function heart(r) { const on = saved().includes(r.id); return `<button class="heart" type="button" data-save="${esc(r.id)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save'} ${esc(r.name)}">${svg('heart', 18, 2)}</button>`; }
@@ -239,7 +246,7 @@ function lineMap(hiTown, small) {
     const cls = hiTown ? (t === hiTown ? ' hi' : ' dim') : '';
     return `<a class="st${cls}" href="${url('town', t)}" aria-label="${esc(t)}, ${n} listings"><circle class="o" cx="${x}" cy="${y}" r="${r}"/><text x="${tx}" y="${ty}" text-anchor="${an}">${esc(t)}</text>${small ? '' : `<text class="n" x="${tx}" y="${ty + 16}" text-anchor="${an}">${n}</text>`}</a>`;
   }).join('');
-  return `<svg class="lmap" viewBox="-30 -30 ${M.w + 60} ${M.h + 50}" role="img" aria-label="Map of towns in ${COUNTY.name} along the main highways">${roads}${brk}${sts}</svg>`;
+  return `<svg class="lmap" viewBox="-30 -30 ${M.w + 60} ${M.h + 50}" role="group" aria-label="Map of towns in ${COUNTY.name} along the main highways">${roads}${brk}${sts}</svg>`;
 }
 function legend() {
   const names = {amador: [['--line1','Highway 49'],['--line2','Highway 88'],['--line3','Highway 104'],['--line4','Local roads']], calaveras: [['--line1','Highway 49'],['--line2','Highway 4'],['--line3','Highway 12'],['--line4','Highway 26 and local roads']], tuolumne: [['--line1','Highway 49'],['--line2','Highway 108'],['--line3','Highway 120 to Yosemite'],['--line4','Tuolumne Road']]}[CFG.county];
@@ -254,7 +261,7 @@ function header() {
   const cur = k => (p === k || (k === 'towns' && p === 'town') || (k === 'categories' && p === 'category') || (k === 'directory' && p === 'business')) ? ' aria-current="page"' : '';
   return `<header class="hdr ov"><div class="wrap">
     <a href="${url('home')}" aria-label="${esc(COUNTY.brand)} home">${wordmark()}</a>
-    <div class="csw"><button class="cswb" type="button" data-csw aria-expanded="false" aria-label="Switch county">${svg('chev', 14, 2.2)}</button><div class="cswp" role="menu"><span class="kick">Gold Country Local</span>${NET.map(([k, n, t]) => `<a role="menuitem" href="${k === CFG.county ? url('home') : CFG.net[k]}"${k === CFG.county ? ' aria-current="page"' : ''}><b>${n}<i>Local</i></b><span>${t}</span></a>`).join('')}</div></div>
+    <div class="csw"><button class="cswb" type="button" data-csw aria-expanded="false" aria-label="Switch county">${svg('chev', 14, 2.2)}</button><div class="cswp"><span class="kick">Gold Country Local</span>${NET.map(([k, n, t]) => `<a href="${k === CFG.county ? url('home') : CFG.net[k]}"${k === CFG.county ? ' aria-current="page"' : ''}><b>${n}<i>Local</i></b><span>${t}</span></a>`).join('')}</div></div>
     <nav class="nav" aria-label="Main">${nav.map(([k, l]) => `<a href="${url(k)}"${cur(k)}>${l}</a>`).join('')}</nav>
     <div class="hact"><a class="kpill adv" href="${url('advertise')}"${p === 'advertise' ? ' aria-current="page"' : ''}>Advertise</a><button class="kpill" type="button" data-pal aria-label="Search">${svg('search', 17)}<span>Search</span><kbd>Ctrl K</kbd></button>
     <button class="ibtn" type="button" data-savedopen aria-label="Saved businesses">${svg('heart', 18)}${n ? `<span class="bd">${n}</span>` : ''}</button>
@@ -265,14 +272,14 @@ function footer() {
   return `<footer class="foot"><span class="ghostw" aria-hidden="true">${esc(COUNTY.short)}</span><div class="wrap"><div class="fg2">
     <div>${wordmark()}<p style="margin-top:22px;max-width:36ch">An independent, free guide to the local businesses and events of ${esc(COUNTY.name)}, California. Events refresh daily; the full directory refreshes monthly.</p>
       <a class="btn acc sm" style="margin-top:22px" href="${url('about')}#add">Add your business ${svg('arrow', 16, 2)}</a></div>
-    <div><h4>Explore</h4><ul><li><a href="${url('directory')}">All businesses</a></li><li><a href="${url('categories')}">Categories</a></li><li><a href="${url('events')}">Events calendar</a></li><li><a href="${url('towns')}">Towns</a></li></ul></div>
-    <div><h4>Towns</h4><ul>${towns.map(([t]) => `<li><a href="${url('town', t)}">${esc(t)}</a></li>`).join('')}</ul><h4 style="margin-top:26px">Gold Country Local</h4><ul>${NET.map(([k, n]) => `<li><a href="${k === CFG.county ? url('home') : CFG.net[k]}">${n} Local${k === CFG.county ? ' (you are here)' : ''}</a></li>`).join('')}</ul></div>
-    <div><h4>For businesses</h4><ul><li><a href="${url('advertise')}">Advertise &amp; spotlights</a></li><li><a href="${url('newsletter')}">The weekly newsletter</a></li><li><a href="${url('about')}#add">Add a listing</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this guide</a></li><li><a href="${url('about')}#photos">Photo credits</a></li></ul></div>
-  </div><div class="base"><span>${esc(COUNTY.brand)} &middot; ${DATA.length.toLocaleString()} listings${META.updated ? ' &middot; Updated ' + esc(fmtDate(META.updated)) : ''}</span><span>Built by CoreMap Builds</span></div></div></footer>`;
+    <div><h2>Explore</h2><ul><li><a href="${url('directory')}">All businesses</a></li><li><a href="${url('categories')}">Categories</a></li><li><a href="${url('events')}">Events calendar</a></li><li><a href="${url('towns')}">Towns</a></li></ul></div>
+    <div><h2>Towns</h2><ul>${towns.map(([t]) => `<li><a href="${url('town', t)}">${esc(t)}</a></li>`).join('')}</ul><h2 style="margin-top:26px">Gold Country Local</h2><ul>${NET.map(([k, n]) => `<li><a href="${k === CFG.county ? url('home') : CFG.net[k]}">${n} Local${k === CFG.county ? ' (you are here)' : ''}</a></li>`).join('')}</ul></div>
+    <div><h2>For businesses</h2><ul><li><a href="${url('advertise')}">Advertise &amp; spotlights</a></li><li><a href="${url('newsletter')}">The weekly newsletter</a></li><li><a href="${url('about')}#add">Add a listing</a></li><li><a href="${url('about')}#add">Update a listing</a></li><li><a href="${url('about')}">About this guide</a></li><li><a href="${url('about')}#photos">Photo credits</a></li></ul></div>
+  </div><div class="base"><span>${esc(COUNTY.brand)} &middot; ${DATA.length.toLocaleString()} listings${META.updated ? ' &middot; Updated ' + esc(fmtDate(META.updated)) : ''}</span><span><a href="https://goldcountrylocal.com/privacy/">Privacy</a> &middot; <a href="https://goldcountrylocal.com/">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/">CoreMap Builds</a></span></div></div></footer>`;
 }
 function fmtDate(s) { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'}); }
 function frame(inner) {
-  return (CFG.chrome === 'none' ? '' : header()) + `<main id="gcdmain">${inner}</main>` + (CFG.chrome === 'none' ? '' : footer()) +
+  return (CFG.chrome === 'none' ? '' : `<a class="skip" href="#gcdmain">Skip to content</a>` + header()) + `<main id="gcdmain" tabindex="-1">${inner}</main>` + (CFG.chrome === 'none' ? '' : footer()) +
     `<div class="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="sh" data-close></div><div class="bx"><div class="in">${svg('search', 22)}<input type="search" placeholder="Search businesses, towns, categories" aria-label="Search" autocomplete="off"><button class="ibtn" type="button" data-close aria-label="Close">${svg('x', 18)}</button></div><div class="res" role="listbox"></div><div class="ft"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></div></div></div>
      <div class="drawer" data-dr="menu"><div class="sh" data-close></div><div class="pn"><button class="ibtn" type="button" data-close aria-label="Close menu" style="align-self:flex-end;color:#fff">${svg('x', 18)}</button><h3>${wordmark()}</h3>${[['home','Home'],['directory','Directory'],['towns','Towns'],['categories','Categories'],['events','Events'],['newsletter','Newsletter'],['advertise','Advertise'],['about','About &amp; add a listing']].map(([k, l]) => `<a href="${url(k)}">${l}</a>`).join('')}<span class="kick" style="margin-top:26px">Next door</span>${NET.filter(n => n[0] !== CFG.county).map(([k, n]) => `<a href="${CFG.net[k]}">${n} Local ${svg('arrow', 18, 1.6)}</a>`).join('')}</div></div>
      <div class="drawer" data-dr="saved"><div class="sh" data-close></div><div class="pn"><h3>Saved <em>places</em></h3><div data-savedlist></div></div></div>`;
@@ -336,7 +343,7 @@ function home() {
         <div><span class="kick">${COUNTY.eyebrow}</span><h1>${COUNTY.h1}</h1><p class="lede">${esc(COUNTY.lede)}</p>
           <form class="hs" data-go role="search">${svg('search', 22)}<label class="sr" for="hq">Search the directory</label><input id="hq" name="q" type="search" placeholder="Try ${esc(COUNTY.sugg.slice(0, 3).join(', '))}" autocomplete="off"><button class="btn acc" type="submit">Search</button></form>
           <div class="qp">${COUNTY.sugg.map(s => `<a href="${url('directory')}${CFG.hashMode ? '#q=' : '?q='}${encodeURIComponent(s)}">${esc(s)}</a>`).join('')}</div></div>
-        <div class="cap" aria-live="polite"><b data-capt>${esc(H[0][2])}</b><span data-capp>${esc(H[0][1])}</span><div class="dots">${H.map((_, i) => `<button type="button" class="${i === 0 ? 'on' : ''}" data-slide="${i}" aria-label="Show photo ${i + 1}"></button>`).join('')}</div></div>
+        <div class="cap"><b data-capt>${esc(H[0][2])}</b><span data-capp>${esc(H[0][1])}</span><div class="dots">${H.map((_, i) => `<button type="button" class="${i === 0 ? 'on' : ''}" data-slide="${i}" aria-label="Show photo ${i + 1}"></button>`).join('')}<button type="button" class="hpause" data-hpause aria-pressed="false" aria-label="Pause slideshow"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button></div></div>
       </div></div><span class="scue" aria-hidden="true"></span></section>
     <div class="tick" aria-hidden="true"><div class="tr">${[...tick, ...tick].map(x => `<span>${esc(x)}</span>`).join('')}</div></div>
 
@@ -374,6 +381,7 @@ function home() {
       <div data-rv><span class="kick">Getting around</span><h2>${COUNTY.road}</h2><p>${esc(COUNTY.roadP)}</p><div style="margin-top:28px">${legend()}</div></div>
       <div data-rv style="--d:150ms">${lineMap()}</div></div></section>
 
+    ${faqSection()}
     ${nextDoor()}
     <section class="cta grain" data-par>${img(PH.cta, '', 2000)}<div class="wrap" data-rv><span class="kick">For local businesses</span><h2>Own a business in <em>${esc(COUNTY.short)}</em>?</h2><p>Listings are always free. Add yours, fix your hours, or send us your logo in two minutes.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn acc" href="${url('about')}#add">Add or update a listing ${svg('arrow', 18, 2)}</a><a class="btn ghost" href="${url('about')}">How it works</a></div></div></section>`;
 }
@@ -387,9 +395,9 @@ function directory(opts = {}) {
   const towns = townsList(); const cats = CATS.map(c => [c[0], c[1], catCount(c[0])]).filter(c => c[2]);
   const html = `${opts.head || pageHero({photo: PH.dir, short: true, crumbs: [[url('home'), 'Home'], ['', 'Directory']], kick: 'The directory', title: 'Every local <em>business</em>', sub: esc(sub)})}
     <div class="wrap dlay"><aside class="side" aria-label="Filters"><div class="sheetbar"><b>Filters</b><button class="ibtn" type="button" data-sheetclose aria-label="Close filters">${svg('x', 18)}</button></div>
-      <div class="fg"><h4>Quick filters</h4><label class="tog">Open now<input type="checkbox" data-f="open"></label><label class="tog">Has a website<input type="checkbox" data-f="web"></label><label class="tog">Has a logo<input type="checkbox" data-f="logo"></label></div>
-      ${fixed.town ? '' : `<div class="fg"><h4>Town</h4>${towns.map(([t, n]) => `<label class="ck"><input type="checkbox" data-town="${esc(t)}"><span>${esc(t)}</span><b>${n}</b></label>`).join('')}</div>`}
-      ${fixed.cat ? '' : `<div class="fg"><h4>Category</h4>${cats.map(([k, n, c]) => `<label class="ck"><input type="checkbox" data-cat="${k}"><span>${esc(n)}</span><b>${c}</b></label>`).join('')}</div>`}
+      <div class="fg"><h2>Quick filters</h2><label class="tog">Open now<input type="checkbox" data-f="open"></label><label class="tog">Has a website<input type="checkbox" data-f="web"></label><label class="tog">Has a logo<input type="checkbox" data-f="logo"></label></div>
+      ${fixed.town ? '' : `<div class="fg"><h2>Town</h2>${towns.map(([t, n]) => `<label class="ck"><input type="checkbox" data-town="${esc(t)}"><span>${esc(t)}</span><b>${n}</b></label>`).join('')}</div>`}
+      ${fixed.cat ? '' : `<div class="fg"><h2>Category</h2>${cats.map(([k, n, c]) => `<label class="ck"><input type="checkbox" data-cat="${k}"><span>${esc(n)}</span><b>${c}</b></label>`).join('')}</div>`}
     </aside><div>
       <div class="tbar"><label class="sbox">${svg('search', 18)}<span class="sr">Search</span><input type="search" data-q placeholder="Search names, services, towns" value="${esc(st.q)}"></label>
         <select class="sel" data-sort aria-label="Sort"><option value="rel">Best match</option><option value="az">A to Z</option><option value="rich">Most complete</option><option value="town">By town</option></select>
@@ -434,7 +442,7 @@ function directory(opts = {}) {
 
 function business() {
   const r = byId(param());
-  if (!r) return {html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>We could not find that listing</h3><p>It may have moved or closed. <a class="lk" href="${url('directory')}">Search the directory</a></p></div></div>`};
+  if (!r) return {nf: true, html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>We could not find that listing</h3><p>It may have moved or closed. <a class="lk" href="${url('directory')}">Search the directory</a></p></div></div>`};
   document.title = `${r.name} | ${r.town} | ${COUNTY.brand}`;
   const cat = CATMAP[r.cat]; const tel = r.phone ? r.phone.replace(/\D/g, '') : '';
   const map = r.address ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(r.name + ', ' + r.address + ', CA') : '';
@@ -462,11 +470,7 @@ function business() {
     </aside></div>
     ${near.length ? `<section class="sec alt"><div class="wrap"><div class="sh2"><h2>More in <em>${esc(r.town)}</em></h2><a class="lk" href="${url('town', r.town)}">All of ${esc(r.town)} ${svg('arrow', 16, 2)}</a></div><div class="rail">${near.map(card).join('')}</div></div></section>` : ''}
     ${sim.length ? `<section class="sec"><div class="wrap"><div class="sh2"><h2>Similar <em>${esc(cat[1].toLowerCase())}</em></h2><a class="lk" href="${url('category', r.cat)}">See all ${svg('arrow', 16, 2)}</a></div><div class="rail">${sim.map(card).join('')}</div></div></section>` : ''}`;
-  const after = () => {
-    const ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', name: r.name, telephone: r.phone || undefined, email: r.email || undefined, url: r.website || undefined, address: r.address ? {'@type': 'PostalAddress', streetAddress: r.address, addressRegion: 'CA', addressCountry: 'US'} : undefined, description: r.intro};
-    const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); root.appendChild(s);
-  };
-  return {html, after};
+  return {html, biz: r};
 }
 
 function towns() {
@@ -478,7 +482,7 @@ function towns() {
 function town() {
   const t = param(); const ts = Object.fromEntries(townsList());
   const real = Object.keys(ts).find(x => slug(x) === slug(t)) || t;
-  if (!ts[real]) return {html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Town not found</h3><p><a class="lk" href="${url('towns')}">See all towns</a></p></div></div>`};
+  if (!ts[real]) return {nf: true, html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Town not found</h3><p><a class="lk" href="${url('towns')}">See all towns</a></p></div></div>`};
   document.title = `${real} businesses | ${COUNTY.brand}`;
   const ev = upcomingEvents().filter(e => e.town === real).slice(0, 6);
   const cs = CATS.map(c => [c, DATA.filter(r => r.town === real && r.cat === c[0]).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 3);
@@ -494,7 +498,7 @@ function categories() {
 }
 function category() {
   const k = param(); const c = CATMAP[k];
-  if (!c) return {html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Category not found</h3><p><a class="lk" href="${url('categories')}">See all categories</a></p></div></div>`};
+  if (!c) return {nf: true, html: `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Category not found</h3><p><a class="lk" href="${url('categories')}">See all categories</a></p></div></div>`};
   document.title = `${c[1]} in ${COUNTY.name} | ${COUNTY.brand}`;
   const parts = c[1].split(' & '); const tt = parts.length > 1 ? esc(parts[0]) + ' &amp; <em>' + esc(parts.slice(1).join(' & ')) + '</em>' : '<em>' + esc(c[1]) + '</em>';
   const head = pageHero({photo: catPhoto(k), crumbs: [[url('home'), 'Home'], [url('categories'), 'Categories'], ['', c[1]]], kick: esc(COUNTY.name), title: tt, sub: esc(c[2]) + ' across ' + esc(COUNTY.name) + '.', meta: `<span><b>${catCount(k)}</b>listings</span><span><b>${new Set(DATA.filter(r => r.cat === k).map(r => r.town)).size}</b>towns</span>`});
@@ -560,7 +564,7 @@ function signupForm(src, big) {
     <p class="nlok" role="status">${svg('mail', 18)} <span>You're on the list. Watch for the ${esc(NLNAME())} on Monday morning.</span></p></form>`;
 }
 function signupBand() {
-  return `<section class="nlb" aria-label="Newsletter sign-up"><div class="wrap"><div class="nlt"><span class="nlic">${svg('mail', 22)}</span><div><span class="kick">Free every Monday</span><h3>The <em>${esc(COUNTY.short)} Local</em> Weekly</h3><p>One local business in the spotlight plus every event happening this week.</p></div></div>${signupForm(CFG.page)}</div></section>`;
+  return `<section class="nlb" aria-label="Newsletter sign-up"><div class="wrap"><div class="nlt"><span class="nlic">${svg('mail', 22)}</span><div><span class="kick">Free every Monday</span><h2>The <em>${esc(COUNTY.short)} Local</em> Weekly</h2><p>One local business in the spotlight plus every event happening this week.</p></div></div>${signupForm(CFG.page)}</div></section>`;
 }
 async function sendLead(kind, data) {
   const ep = kind === 'advertise' ? (CFG.inquiry || CFG.signup) : CFG.signup;
@@ -659,24 +663,28 @@ function about() {
 
 /* global behaviours */
 function bindGlobal() {
+  $$('.pal,.drawer').forEach(el => { const sync = () => { const on = el.classList.contains('on'); el.inert = !on; el.toggleAttribute('aria-hidden', !on); }; sync(); new MutationObserver(sync).observe(el, {attributes: true, attributeFilter: ['class']}); });
   const hdr = $('.hdr'); if (hdr) { const f = () => hdr.classList.toggle('sc', scrollY > 40); addEventListener('scroll', f, {passive: true}); f(); }
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* hero slideshow */
   const slides = $$('.slide');
   if (slides.length > 1) {
-    let i = 0, tm;
+    let i = 0, tm, paused = false;
     const go = n => { const prev = slides[i]; prev.classList.add('was'); prev.classList.remove('on'); clearTimeout(prev._was); prev._was = setTimeout(() => prev.classList.remove('was'), 2200); i = (n + slides.length) % slides.length; slides[i].classList.remove('was'); slides[i].classList.add('on');
       const s = slides[i].querySelector('img'); if (s && s.loading === 'lazy') s.loading = 'eager';
       $('[data-capt]').textContent = PH.hero[i][2]; $('[data-capp]').textContent = PH.hero[i][1];
       $$('[data-slide]').forEach((d, k) => { d.classList.remove('on'); if (k === i) { void d.offsetWidth; d.classList.add('on'); } });
-      clearTimeout(tm); if (!still) tm = setTimeout(() => go(i + 1), 7000); };
-    root.addEventListener('click', e => { const d = e.target.closest('[data-slide]'); if (d) go(+d.dataset.slide); });
+      clearTimeout(tm); if (!still && !paused) tm = setTimeout(() => go(i + 1), 7000); };
+    root.addEventListener('click', e => { const d = e.target.closest('[data-slide]'); if (d) go(+d.dataset.slide);
+      const pb = e.target.closest('[data-hpause]'); if (pb) { paused = !paused; root.classList.toggle('paused', paused); pb.setAttribute('aria-pressed', paused); pb.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+        pb.innerHTML = paused ? '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>' : '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>';
+        clearTimeout(tm); if (!paused && !still) tm = setTimeout(() => go(i + 1), 7000); } });
     slides.slice(1, 3).forEach(s => { const im = s.querySelector('img'); if (im) im.loading = 'eager'; });
     if (!still) tm = setTimeout(() => go(1), 7000);
   }
   /* local of the month: slow crossfade */
   const lxs = $$('.lxs');
-  if (lxs.length > 1 && !still) { let j = 0; setInterval(() => { if (document.hidden) return; lxs[j].classList.remove('on'); j = (j + 1) % lxs.length; lxs[j].classList.add('on');
+  if (lxs.length > 1 && !still) { let j = 0; setInterval(() => { if (document.hidden || root.classList.contains('paused')) return; lxs[j].classList.remove('on'); j = (j + 1) % lxs.length; lxs[j].classList.add('on');
     const n = lxs[(j + 1) % lxs.length].querySelector('img'); if (n) n.loading = 'eager'; }, 6500); }
   const nf = $('[data-nominate]');
   if (nf) nf.addEventListener('submit', async e => { e.preventDefault();
@@ -743,6 +751,82 @@ function renderSaved() {
   el.innerHTML = s.length ? `<div class="grid list">${s.map(card).join('')}</div>` : `<p class="muted">Tap the heart on any business to save it here. Saved places stay on this device.</p>`;
 }
 
+/* answers people (and answer engines) look for: shown on the home page and published as FAQPage data */
+function faqs() {
+  const ts = townsList().filter(t => t[0] !== 'Countywide');
+  const list = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a.join('');
+  const top = CATS.map(c => [c, catCount(c[0])]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  const n = upcomingEvents().length;
+  return [
+    [`Where is ${COUNTY.name}?`, `${COUNTY.name} is in California's Gold Country, in the Sierra Nevada foothills ${COUNTY.near}. The county seat is ${COUNTY.seat}.`],
+    [`What towns are in ${COUNTY.name}?`, `The towns with the most local businesses are ${list(ts.slice(0, 7).map(t => t[0]))}. ${COUNTY.brand} covers ${ts.length} towns in all, and you can browse each one on the <a href="${url('towns')}">Towns</a> page.`],
+    [`What is ${COUNTY.name} known for?`, `${COUNTY.name} is known for ${COUNTY.known}.`],
+    [`How many local businesses are in ${COUNTY.brand}?`, `${DATA.length.toLocaleString()} listings, including ${list(top.map(([c, k]) => k.toLocaleString() + ' ' + c[1].toLowerCase()))}. Search them all in the <a href="${url('directory')}">directory</a>.`],
+    [`What is happening in ${COUNTY.name} this month?`, n ? `There are ${n} upcoming events on the <a href="${url('events')}">events calendar</a>, from concerts and winery dinners to markets and holiday traditions. The calendar refreshes every morning.` : `See the <a href="${url('events')}">events calendar</a>, which refreshes every morning from local event calendars.`],
+    ['How do I add or update my business?', `Listings are always free. Use the form on the <a href="${url('about')}#add">About page</a> to add a business, fix details, or send hours, photos and a logo.`],
+    ['Where does the information come from?', `Listings are gathered from public sources such as business websites, California ABC and CSLB license records, Google and OpenStreetMap, then checked against each other. The full directory refreshes monthly.`]
+  ];
+}
+function faqSection() {
+  return `<section class="sec faqsec" aria-labelledby="faq-h"><div class="wrap faqw"><div data-rv><span class="kick">Good to know</span><h2 id="faq-h">${esc(COUNTY.short)} <em>questions</em>, answered</h2><p>The quick facts locals get asked most.</p></div>
+    <div class="faq" data-rv style="--d:120ms">${faqs().map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}${svg('chev', 18, 2)}</summary><p>${a}</p></details>`).join('')}</div></div></section>`;
+}
+
+/* search, social and answer-engine metadata for every route */
+const SCHEMA_TYPE = {wine: 'Winery', dining: 'Restaurant', lodging: 'LodgingBusiness', shopping: 'Store', attractions: 'TouristAttraction', drinks: 'BarOrPub', food: 'GroceryStore', wellness: 'HealthAndBeautyBusiness', home: 'HomeAndConstructionBusiness', pro: 'ProfessionalService', realestate: 'RealEstateAgent', auto: 'AutomotiveBusiness', events: 'LocalBusiness', pets: 'LocalBusiness', community: 'LocalBusiness'};
+function seo(res) {
+  const origin = (CFG.net[CFG.county] || location.origin + '/').replace(/\/$/, '');
+  const p = CFG.page, id = param(), N = DATA.length.toLocaleString(), C = COUNTY.name;
+  const abs = (pg, v) => origin + ROOT_ROUTES[pg] + (v ? '?id=' + encodeURIComponent(v) : '');
+  const canon = ['business', 'town', 'category'].includes(p) && id ? abs(p, id) : abs(p);
+  const clip = (t, n = 158) => { t = String(t).replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1).replace(/[\s,;.]+\S*$/, '') + '.' : t; };
+  const ts = townsList().filter(t => t[0] !== 'Countywide');
+  let title = document.title, desc = '', crumbs = [['Home', origin + '/']], photo = PH.hero[0][0], graph = [], wpType = 'WebPage';
+  const items = rs => ({'@type': 'ItemList', numberOfItems: rs.length, itemListElement: rs.slice(0, 30).map((r, i) => ({'@type': 'ListItem', position: i + 1, url: abs('business', r.id), name: r.name}))});
+  if (p === 'home') { title = `${COUNTY.brand} | Local businesses and events in ${C}, CA`; desc = `The free local guide to ${C}, California: ${N} businesses in ${ts.length} towns, from wineries and restaurants to lodging, shops and trades, plus this month's events.`;
+    graph.push({'@type': 'FAQPage', '@id': origin + '/#faq', mainEntity: faqs().map(([q, a]) => ({'@type': 'Question', name: q, acceptedAnswer: {'@type': 'Answer', text: a.replace(/<[^>]+>/g, '')}}))}); }
+  else if (p === 'directory') { title = `${C} business directory | ${COUNTY.brand}`; desc = `Search all ${N} local businesses in ${C}, California by name, town or category, with hours, phone numbers, websites and addresses.`; wpType = 'CollectionPage'; crumbs.push(['Directory', abs('directory')]); photo = PH.dir; }
+  else if (p === 'towns') { title = `Towns of ${C}, California | ${COUNTY.brand}`; desc = `Explore the ${ts.length} towns of ${C}, from ${ts.slice(0, 4).map(t => t[0]).join(', ')} and more. See every local business and event, town by town.`; wpType = 'CollectionPage'; crumbs.push(['Towns', abs('towns')]); photo = PH.towns_; }
+  else if (p === 'categories') { title = `${C} businesses by category | ${COUNTY.brand}`; desc = `Browse ${N} ${C} businesses by category: wineries, restaurants, lodging, shopping, attractions, home services, professionals and more.`; wpType = 'CollectionPage'; crumbs.push(['Categories', abs('categories')]); photo = PH.cats_; }
+  else if (p === 'events') { const ev = upcomingEvents(); title = `Events in ${C}, CA this month | ${COUNTY.brand}`; desc = `${ev.length} upcoming events in ${C}, California: concerts, winery dinners, theater, markets, festivals and holiday traditions. Updated every morning.`; wpType = 'CollectionPage'; crumbs.push(['Events', abs('events')]); photo = PH.ev_;
+    ev.slice(0, 40).forEach(e => graph.push({'@type': 'Event', name: e.title, startDate: e.date, endDate: e.end || undefined, description: e.blurb ? clip(e.blurb, 300) : undefined, url: e.url || undefined, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      location: {'@type': 'Place', name: e.venue || e.town, address: {'@type': 'PostalAddress', streetAddress: e.venue || undefined, addressLocality: e.town, addressRegion: 'CA', addressCountry: 'US'}}})); }
+  else if (p === 'about') { title = `About ${COUNTY.brand} | Add or update a listing`; desc = `${COUNTY.brand} is a free, independent guide to the businesses and events of ${C}, California. Add or update your business listing for free.`; wpType = 'AboutPage'; crumbs.push(['About', abs('about')]); photo = PH.about; }
+  else if (p === 'newsletter') { title = `The ${COUNTY.short} Local Weekly newsletter | ${COUNTY.brand}`; desc = `One local business in the spotlight plus every event happening this week in ${C}. Free in your inbox every Monday.`; crumbs.push(['Newsletter', abs('newsletter')]); }
+  else if (p === 'advertise') { title = `Advertise in ${C} | ${COUNTY.brand}`; desc = `Reach locals and visitors in ${C}, California with featured listings, spotlights and newsletter sponsorships on ${COUNTY.brand}.`; crumbs.push(['Advertise', abs('advertise')]); photo = PH.cta; }
+  else if (p === 'business' && res.biz) { const r = res.biz, cat = CATMAP[r.cat], where = r.town === 'Countywide' ? C : r.town + ', ' + C;
+    title = `${r.name}, ${r.town === 'Countywide' ? C : r.town} | ${COUNTY.brand}`; desc = clip(`${r.name} in ${where}, California, listed under ${cat[1].toLowerCase()}.${r.phone ? ' Call ' + r.phone + '.' : ''} ${r.intro || ''}`);
+    crumbs.push([cat[1], abs('category', r.cat)]); if (r.town !== 'Countywide') crumbs.push([r.town, abs('town', r.town)]); crumbs.push([r.name, canon]); photo = townPhoto(r.town);
+    const DN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], hm = m => String(Math.floor(m / 60) % 24).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+    graph.push({'@type': SCHEMA_TYPE[r.cat] || 'LocalBusiness', '@id': canon + '#business', name: r.name, description: r.about || r.intro || undefined, telephone: r.phone || undefined, email: r.email || undefined, url: r.website || canon, mainEntityOfPage: canon,
+      address: {'@type': 'PostalAddress', streetAddress: r.address ? r.address.replace(new RegExp(',\\s*' + r.town + '$'), '') : undefined, addressLocality: r.town === 'Countywide' ? undefined : r.town, addressRegion: 'CA', addressCountry: 'US'},
+      areaServed: {'@id': origin + '/#county'},
+      openingHoursSpecification: r.hz ? r.hz.flatMap((d, i) => (d || []).map(([a, b]) => ({'@type': 'OpeningHoursSpecification', dayOfWeek: 'https://schema.org/' + DN[i], opens: hm(a), closes: hm(Math.min(b, 1439))}))) : undefined}); }
+  else if (p === 'town' && !res.nf) { const real = (ts.find(t => slug(t[0]) === slug(id)) || [id])[0], rs = DATA.filter(r => r.town === real);
+    title = `${real}, CA: local businesses and events | ${COUNTY.brand}`; desc = clip(`${rs.length} local businesses in ${real}, ${C}, California: ${[...new Set(rs.map(r => CATMAP[r.cat][1].split(/ &|,/)[0].toLowerCase()))].slice(0, 5).join(', ')} and more, with hours, phones and upcoming events.`);
+    wpType = 'CollectionPage'; crumbs.push(['Towns', abs('towns')], [real, canon]); photo = townPhoto(real); graph.push(Object.assign(items(rs), {'@id': canon + '#list', name: 'Businesses in ' + real})); }
+  else if (p === 'category' && !res.nf) { const c = CATMAP[id], rs = DATA.filter(r => r.cat === id);
+    title = `${c[1]} in ${C}, CA | ${COUNTY.brand}`; desc = clip(`${rs.length} ${c[1].toLowerCase()} across ${new Set(rs.map(r => r.town)).size} towns in ${C}, California. ${c[2]}.`);
+    wpType = 'CollectionPage'; crumbs.push(['Categories', abs('categories')], [c[1], canon]); photo = catPhoto(id); graph.push(Object.assign(items(rs), {'@id': canon + '#list', name: c[1] + ' in ' + C})); }
+  document.title = title;
+  const head = document.head, meta = (k, v, attr = /^(og|article):/.test(k) ? 'property' : 'name') => { if (!v) return; let m = head.querySelector(`meta[${attr}="${k}"]`); if (!m) { m = document.createElement('meta'); m.setAttribute(attr, k); head.appendChild(m); } m.setAttribute('content', v); };
+  let cl = head.querySelector('link[rel="canonical"]'); if (!cl) { cl = document.createElement('link'); cl.rel = 'canonical'; head.appendChild(cl); } cl.href = canon;
+  const img = pimg(photo, 2000);
+  [['description', desc], ['robots', res.nf ? 'noindex, follow' : 'index, follow, max-image-preview:large'], ['og:title', title], ['og:description', desc], ['og:url', canon], ['og:site_name', COUNTY.brand], ['og:locale', 'en_US'], ['og:image', img], ['og:image:alt', C + ', California'],
+    ['og:type', p === 'business' ? 'business.business' : 'website'], ['twitter:card', 'summary_large_image'], ['twitter:title', title], ['twitter:description', desc], ['twitter:image', img], ['geo.region', 'US-CA'], ['geo.placename', C + ', California']].forEach(([k, v]) => meta(k, v));
+  const ld = {'@context': 'https://schema.org', '@graph': [
+    {'@type': 'Organization', '@id': 'https://goldcountrylocal.com/#org', name: 'Gold Country Local', url: 'https://goldcountrylocal.com/', logo: GCD_BASE + 'site/favicons/' + CFG.county + '-512.png', parentOrganization: {'@type': 'Organization', name: 'CoreMap Builds, Inc.', url: 'https://www.coremapbuilds.com/'}},
+    {'@type': 'WebSite', '@id': origin + '/#website', name: COUNTY.brand, url: origin + '/', inLanguage: 'en-US', publisher: {'@id': 'https://goldcountrylocal.com/#org'}, about: {'@id': origin + '/#county'},
+      potentialAction: {'@type': 'SearchAction', target: {'@type': 'EntryPoint', urlTemplate: origin + '/directory?q={search_term_string}'}, 'query-input': 'required name=search_term_string'}},
+    {'@type': 'AdministrativeArea', '@id': origin + '/#county', name: C, sameAs: COUNTY.wiki, containedInPlace: {'@type': 'State', name: 'California'}},
+    {'@type': wpType, '@id': canon + '#webpage', url: canon, name: title, description: desc, isPartOf: {'@id': origin + '/#website'}, about: {'@id': origin + '/#county'}, inLanguage: 'en-US', primaryImageOfPage: {'@type': 'ImageObject', url: img},
+      breadcrumb: crumbs.length > 1 ? {'@id': canon + '#crumbs'} : undefined, dateModified: META.updated || undefined},
+    ...(crumbs.length > 1 ? [{'@type': 'BreadcrumbList', '@id': canon + '#crumbs', itemListElement: crumbs.map(([n, u], i) => ({'@type': 'ListItem', position: i + 1, name: n, item: u}))}] : []),
+    ...graph]};
+  let s = document.getElementById('gcd-ld'); if (!s) { s = document.createElement('script'); s.type = 'application/ld+json'; s.id = 'gcd-ld'; head.appendChild(s); }
+  s.textContent = JSON.stringify(ld);
+}
+
 async function boot() {
   root.innerHTML = `<div class="loading">Loading ${esc(COUNTY.brand)}...</div>`;
   try { await load(); } catch (e) { root.innerHTML = `<div class="wrap"><div class="empty" style="margin:60px 0"><h3>The directory could not load</h3><p>Please refresh the page.</p></div></div>`; return; }
@@ -753,7 +837,7 @@ async function boot() {
   const hero = $('.hero, .phero'); if (hero && CFG.page !== 'newsletter') (CFG.page === 'home' ? $('.tick') || hero : CFG.page === 'business' ? $('.bwrap') || hero : hero).insertAdjacentHTML('afterend', signupBand());
   bindGlobal();
   res.after && res.after();
-  if (CFG.page === 'home') document.title = `${COUNTY.brand} | Local businesses and events in ${COUNTY.name}`;
+  try { seo(res); } catch (e) { console.warn('gcd seo', e); }
 }
 boot();
 })();

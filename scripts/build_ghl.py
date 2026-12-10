@@ -6,7 +6,7 @@ REPO = 'codeitwatson/gold-country-directory'
 HOOK = {'amador': 'https://services.leadconnectorhq.com/hooks/heJIxF1DJAJ6rbl9is7u/webhook-trigger/b360c062-f5d3-4cf2-b039-af04251ad14c',
         'calaveras': 'https://services.leadconnectorhq.com/hooks/yUKtEgUPBysWPpR43Hpi/webhook-trigger/2bf87668-65f8-4065-97d1-3e7091ff2c26',
         'tuolumne': 'https://services.leadconnectorhq.com/hooks/M5ngdr3CmfiYts8mDnQT/webhook-trigger/4fd82b7a-498e-45a6-871d-8213368f14d1'}
-CDN = f'https://cdn.jsdelivr.net/gh/{REPO}@main'
+CDN = 'https://goldcountrylocal.com'
 RAW = f'https://raw.githubusercontent.com/{REPO}/main'
 PAGES = ['home', 'directory', 'business', 'towns', 'town', 'categories', 'category', 'events', 'about', 'newsletter', 'advertise']
 DOMAIN = {'amador': 'amadorlocal.com', 'calaveras': 'calaveraslocal.com', 'tuolumne': 'tuolumnelocal.com'}

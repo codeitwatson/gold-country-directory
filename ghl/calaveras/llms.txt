@@ -1,0 +1,56 @@
+# Calaveras Local
+
+> The free, independent guide to local businesses and events in Calaveras County, California. 2,075 listings across 18 towns, refreshed monthly; events refreshed daily.
+
+Calaveras County is in the central Sierra Nevada foothills of California's Gold Country, east of Stockton. Known for the giant sequoias of Calaveras Big Trees State Park, Mark Twain's Jumping Frog story and the Jumping Frog Jubilee in Angels Camp, the tasting rooms of Murphys, Moaning Cavern and California Cavern, and New Melones Lake. The county seat is San Andreas.
+
+## Main pages
+- [Business directory](https://calaveraslocal.com/directory): search every listing by name, town or category
+- [Events calendar](https://calaveraslocal.com/events): upcoming events in Calaveras County
+- [Towns](https://calaveraslocal.com/towns)
+- [Categories](https://calaveraslocal.com/categories)
+- [About and add a listing](https://calaveraslocal.com/about)
+
+## Towns
+- [Valley Springs](https://calaveraslocal.com/town?id=Valley%20Springs): 377 listings
+- [Angels Camp](https://calaveraslocal.com/town?id=Angels%20Camp): 327 listings
+- [Murphys](https://calaveraslocal.com/town?id=Murphys): 327 listings
+- [Arnold](https://calaveraslocal.com/town?id=Arnold): 326 listings
+- [San Andreas](https://calaveraslocal.com/town?id=San%20Andreas): 239 listings
+- [Copperopolis](https://calaveraslocal.com/town?id=Copperopolis): 179 listings
+- [Mokelumne Hill](https://calaveraslocal.com/town?id=Mokelumne%20Hill): 65 listings
+- [Mountain Ranch](https://calaveraslocal.com/town?id=Mountain%20Ranch): 42 listings
+- [West Point](https://calaveraslocal.com/town?id=West%20Point): 42 listings
+- [Vallecito](https://calaveraslocal.com/town?id=Vallecito): 32 listings
+- [Wallace](https://calaveraslocal.com/town?id=Wallace): 25 listings
+- [Burson](https://calaveraslocal.com/town?id=Burson): 22 listings
+- [Wilseyville](https://calaveraslocal.com/town?id=Wilseyville): 10 listings
+- [Rail Road Flat](https://calaveraslocal.com/town?id=Rail%20Road%20Flat): 6 listings
+- [Campo Seco](https://calaveraslocal.com/town?id=Campo%20Seco): 5 listings
+- [Douglas Flat](https://calaveraslocal.com/town?id=Douglas%20Flat): 5 listings
+- [Glencoe](https://calaveraslocal.com/town?id=Glencoe): 5 listings
+- [Farmington](https://calaveraslocal.com/town?id=Farmington): 1 listings
+
+## Categories
+- [Wineries & Tasting Rooms](https://calaveraslocal.com/type?id=wine): 69 listings
+- [Restaurants & Cafes](https://calaveraslocal.com/type?id=dining): 143 listings
+- [Lodging & Camping](https://calaveraslocal.com/type?id=lodging): 127 listings
+- [Shopping & Antiques](https://calaveraslocal.com/type?id=shopping): 132 listings
+- [Attractions, Arts & Recreation](https://calaveraslocal.com/type?id=attractions): 112 listings
+- [Breweries, Bars & Nightlife](https://calaveraslocal.com/type?id=drinks): 22 listings
+- [Groceries & Specialty Food](https://calaveraslocal.com/type?id=food): 42 listings
+- [Health, Beauty & Wellness](https://calaveraslocal.com/type?id=wellness): 174 listings
+- [Home & Trade Services](https://calaveraslocal.com/type?id=home): 761 listings
+- [Professional & Financial Services](https://calaveraslocal.com/type?id=pro): 249 listings
+- [Real Estate](https://calaveraslocal.com/type?id=realestate): 69 listings
+- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 52 listings
+- [Events, Weddings & Catering](https://calaveraslocal.com/type?id=events): 49 listings
+- [Pets & Animals](https://calaveraslocal.com/type?id=pets): 21 listings
+- [Community & Nonprofits](https://calaveraslocal.com/type?id=community): 53 listings
+
+## Full listing data
+- [Every business in plain text](https://goldcountrylocal.com/llms/calaveras.txt)
+- [Sitemap](https://goldcountrylocal.com/sitemaps/calaveras.xml)
+
+## Network
+- [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides

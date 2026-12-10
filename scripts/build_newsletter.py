@@ -25,7 +25,7 @@ CATN = {'wine': 'Winery & Tasting Room', 'dining': 'Restaurant & Cafe', 'lodging
         'pro': 'Professional Services', 'realestate': 'Real Estate', 'auto': 'Auto & Transportation', 'events': 'Events & Weddings',
         'pets': 'Pets & Animals', 'community': 'Community & Nonprofit'}
 PRIORITY = {'wine', 'dining', 'lodging', 'shopping', 'attractions', 'drinks', 'food', 'events', 'wellness', 'pets'}
-RAW_LOGO = 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/'
+RAW_LOGO = 'https://goldcountrylocal.com/'
 e = lambda s: html.escape(str(s or ''), quote=True)
 
 def monday(d): return d - dt.timedelta(days=d.weekday())
