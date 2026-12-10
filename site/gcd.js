@@ -122,6 +122,7 @@ const IC = {
   attractions:'M3 20 9 9l4 6 3-4 5 9H3Zm13.5-13a2 2 0 1 0 0-.1', wellness:'M12 21s-8-5-8-11a4.2 4.2 0 0 1 8-1.8A4.2 4.2 0 0 1 20 10c0 6-8 11-8 11Z',
   home:'M3 11l9-7 9 7v9H3v-9Zm6 9v-5h6v5', auto:'M4 15l2-6h12l2 6v4H4v-4Zm3 4v2m10-2v2M4 15h16', realestate:'M4 21V10l8-6 8 6v11M10 14h4m-2-2v4', pro:'M4 7h16v12H4V7Zm5 0V5h6v2M4 12h16',
   events:'M5 5h14v15H5V5Zm0 5h14M9 3v4m6-4v4', pets:'M6 11a2 2 0 1 0 0-.1M18 11a2 2 0 1 0 0-.1M9 7a2 2 0 1 0 0-.1M15 7a2 2 0 1 0 0-.1M8 18c0-3 2-5 4-5s4 2 4 5-8 3-8 0Z',
+  star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z',
   community:'M8 11a3 3 0 1 0 0-.1M16 11a3 3 0 1 0 0-.1M3 20c0-3 2-5 5-5s5 2 5 5m-2-1c0-3 2-4 5-4s5 2 5 5'
 };
 const svg = (k, s = 20, w = 1.8) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${IC[k] || IC.pro}"/></svg>`;
@@ -285,6 +286,33 @@ function nextDoor(h2 = 'Cross the county line') {
 }
 
 /* pages */
+/* Local of the month: human-interest nominations */
+const LX_PHOTOS = [
+  ['photo-1593100126453-19b562a800c1', 'Turning 100', 'A grandmother hugging her granddaughter', '45% 40%'],
+  ['photo-1581952975975-08cd95a728d4', 'Welcome to the world', 'New parents holding their baby', '50% 45%'],
+  ['photo-1571984129381-41d698ebca6b', 'Just married', 'A bride and groom laughing among the pines', '50% 40%'],
+  ['photo-1753351052617-62818ffc9173', 'Open for business', 'Two shop owners in aprons', '50% 30%'],
+  ['photo-1665713462883-19da5a746acd', 'Class of ' + new Date().getFullYear(), 'A graduate between proud parents', '50% 35%'],
+  ['photo-1611432550708-bccd4702d6f9', 'A lifetime on the land', 'A rancher in a straw hat', '55% 35%']];
+const lxImg = (id, w) => `https://images.unsplash.com/${id}?w=${w}&q=72&auto=format&fit=crop`;
+function localSpotlight() {
+  const month = pd(todayPT()).toLocaleString('en-US', {month: 'long'});
+  return `<section class="sec lxsec" aria-labelledby="lx-h"><div class="wrap lx">
+      <div class="lxv" data-rv aria-hidden="true">${LX_PHOTOS.map(([id, cap, alt, pos], i) => `<figure class="lxs${i === 0 ? ' on' : ''}"><img src="${lxImg(id, 1000)}" srcset="${lxImg(id, 700)} 700w, ${lxImg(id, 1200)} 1200w" sizes="(max-width:860px) 100vw, 46vw" alt="${esc(alt)}" style="object-position:${pos}" loading="lazy" decoding="async"><figcaption>${esc(cap)}</figcaption></figure>`).join('')}
+        <span class="lxcr">Photos: Unsplash</span></div>
+      <div data-rv style="--d:120ms"><span class="kick">Local of the month</span><h2 id="lx-h">This month's <em>${esc(COUNTY.brand)}</em></h2>
+        <p>Once a month we turn the spotlight on one neighbor. A 100th birthday, a brand-new baby, a wedding, a ribbon cutting, a graduation, fifty years on the same ranch. The milestones that make ${esc(COUNTY.name)} home.</p>
+        <p>Know someone who deserves a moment? Tell us about them. A friend, a family member, a coworker, or yourself.</p>
+        <div class="lxopen">${svg('star', 16)}<span>${esc(month)}'s ${esc(COUNTY.brand)} is open for nominations</span></div>
+        <form class="form lxf" data-nominate novalidate>
+          <div class="row2"><label>Your name <b class="req" aria-hidden="true">*</b><input name="first_name" required autocomplete="name"></label><label>Phone <b class="req" aria-hidden="true">*</b><input name="phone" type="tel" required autocomplete="tel"></label></div>
+          <label>Email<input name="email" type="email" autocomplete="email"></label>
+          <label>Who should we feature, and what's the story?<textarea name="story" rows="4" placeholder="Their name, the town, and what makes this month special"></textarea></label>
+          <button class="btn pri" type="submit">Nominate a local ${svg('arrow', 16, 2)}</button>
+          <p class="note lxnote">We'll reach out to you to confirm they'd like to be featured and to hear the whole story. Nothing is published without their OK.</p>
+          <p class="note lxok" data-lxok role="status" hidden></p></form></div>
+    </div></section>`;
+}
 function home() {
   const towns = townsList().filter(t => t[0] !== 'Countywide');
   const upcoming = upcomingEvents();
@@ -335,6 +363,8 @@ function home() {
       <div class="evg"><a class="evf" href="${evHref(fe)}" data-rv>${img(PH.events, '')}<div class="bd">${showDate(fe).getDate()}<small>${esc(showDate(fe).toLocaleString('en-US', {weekday: 'long'}) + ' · ' + showDate(fe).toLocaleString('en-US', {month: 'long'}))}</small></div><h3>${esc(fe.title)}</h3><p>${esc(fe.blurb || fe.venue + ', ' + fe.town)}</p></a>
         <div class="evl" data-rv style="--d:120ms">${upcoming.filter(e => e !== fe).slice(0, 6).map(e => { const d = showDate(e); return `<a class="evi" href="${evHref(e)}"><div class="d">${d.getDate()}<small>${esc(d.toLocaleString('en-US', {month: 'short'}))}</small></div><div><h3>${esc(e.title)}</h3><p>${esc([e.time, e.venue, e.town].filter(Boolean).join(' · '))}</p></div>${svg('arrow', 20, 1.6)}</a>`; }).join('')}</div></div>
     </div></section>` : ''}
+
+    ${localSpotlight()}
 
     <section class="sec alt"><div class="wrap">
       <div class="sh2" data-rv><div><span class="kick">Start here</span><h2>Local <em>favorites</em></h2><p>A rotating handful of places to eat, drink, stay and explore. Refresh for more.</p></div><a class="lk" href="${url('directory')}">Browse all ${DATA.length} ${svg('arrow', 16, 2)}</a></div>
@@ -534,10 +564,10 @@ function signupBand() {
 }
 async function sendLead(kind, data) {
   const ep = kind === 'advertise' ? (CFG.inquiry || CFG.signup) : CFG.signup;
-  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
+  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : kind === 'spotlight' ? `spotlight-nomination,spotlight-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
   if (ep) { await fetch(ep, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(body).toString()}); return 'sent'; }
   if (CFG.hashMode) return 'preview';
-  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : 'Newsletter sign-up: ') + (data.business || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
+  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : kind === 'spotlight' ? 'Local of the month nomination: ' : 'Newsletter sign-up: ') + (data.business || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
   return 'mail';
 }
 function thisWeek() {
@@ -644,6 +674,19 @@ function bindGlobal() {
     slides.slice(1, 3).forEach(s => { const im = s.querySelector('img'); if (im) im.loading = 'eager'; });
     if (!still) tm = setTimeout(() => go(1), 7000);
   }
+  /* local of the month: slow crossfade */
+  const lxs = $$('.lxs');
+  if (lxs.length > 1 && !still) { let j = 0; setInterval(() => { if (document.hidden) return; lxs[j].classList.remove('on'); j = (j + 1) % lxs.length; lxs[j].classList.add('on');
+    const n = lxs[(j + 1) % lxs.length].querySelector('img'); if (n) n.loading = 'eager'; }, 6500); }
+  const nf = $('[data-nominate]');
+  if (nf) nf.addEventListener('submit', async e => { e.preventDefault();
+    const ok = $('[data-lxok]'); const name = nf.elements.first_name, ph = nf.elements.phone;
+    [name, ph].forEach(x => x.toggleAttribute('aria-invalid', !x.value.trim()));
+    if (!name.value.trim() || ph.value.replace(/\D/g, '').length < 10) { ok.hidden = false; ok.textContent = 'Please add your name and a phone number so we can reach you.'; (name.value.trim() ? ph : name).focus(); return; }
+    const d = Object.fromEntries(new FormData(nf).entries()); d.message = d.story || '';
+    const b = nf.querySelector('button[type=submit]'); b.disabled = true; const res = await sendLead('spotlight', d).catch(() => 'err'); b.disabled = false;
+    ok.hidden = false; ok.textContent = res === 'err' ? 'Something went wrong. Please email ' + CFG.contact + '.' : res === 'mail' ? 'Opening your email app with the details filled in.' : 'Thank you! We will be in touch soon to hear the whole story.' + (res === 'preview' ? ' (Preview: connect the GHL webhook to collect these.)' : '');
+    if (res !== 'err') nf.reset(); });
   /* reveal on scroll + counters */
   if ('IntersectionObserver' in window && !still) {
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target);
