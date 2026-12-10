@@ -1,4 +1,2 @@
-<!-- Calaveras Local: paste into Website > Settings > Body tracking code. Every page of the website then shows the directory; pages stay blank. -->
-<script>window.GCD_COUNTY='calaveras';</script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/site/gcd.css">
-<script src="https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/site/gcd.js" defer></script>
+<!-- Calaveras Local: paste into Website > Settings > Body tracking code. Loads the directory with an hourly cache-buster so visitors get updates within the hour. -->
+<script>window.GCD_COUNTY='calaveras';(function(){var v=Math.floor(Date.now()/36e5),b='https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@main/site/',l=document.createElement('link');l.rel='stylesheet';l.href=b+'gcd.css?v='+v;document.head.appendChild(l);var s=document.createElement('script');s.src=b+'gcd.js?v='+v;document.body.appendChild(s);})();</script>
