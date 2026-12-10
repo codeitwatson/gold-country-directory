@@ -241,7 +241,7 @@ EXTRA = {'amador': [('raw/suttercreek.json', 'Sutter Creek Business & Profession
          'calaveras': [('raw/murphysba.json', 'Murphys Business Association'), ('raw/acba.json', 'Angels Camp Business Association')],
          'tuolumne': [('raw/yosemitechamber.json', 'Yosemite Chamber of Commerce'), ('raw/sonorachamber.json', 'Sonora Chamber of Commerce')]}
 # Non-membership sources (scripts/opendata.py), merged after the chambers so member details win
-OPEN = [('google', 'Google'), ('osm', 'OpenStreetMap'), ('abc', 'California ABC liquor licenses'), ('cslb', 'California Contractors State License Board')]
+OPEN = [('gnamed', 'Google'), ('google', 'Google'), ('osm', 'OpenStreetMap'), ('abc', 'California ABC liquor licenses'), ('cslb', 'California Contractors State License Board')]
 for _c in EXTRA:
     EXTRA[_c] += [(f'raw/{k}_{_c}.json', label) for k, label in OPEN]
 DEFAULT_TOWN = {'raw/suttercreek.json': 'Sutter Creek', 'raw/murphysba.json': 'Murphys', 'raw/acba.json': 'Angels Camp'}

@@ -343,19 +343,29 @@ def google():
         if (comp.get('administrative_area_level_2') or '').lower() == f'{c} county': return True
         loc = (comp.get('locality') or '').lower()
         return bool(loc) and any(loc == t.lower() for t in COUNTY_TOWNS[c][0])
+    only_named = os.environ.get('GOOGLE_ONLY') == 'lookups'
     queries = []
-    for c in COUNTIES:
-        queries += [(c, f'{term} in {c.title()} County, California', 3) for term in G_TERMS]
-    for c in COUNTIES:
-        queries += [(c, f'{term} in {t}, CA', 1) for t in towns_of[c] for term in G_TOWN_TERMS]
-    for c, text, pages in queries:
+    if not only_named:
+        for c in COUNTIES:
+            queries += [(c, f'{term} in {c.title()} County, California', 3, True) for term in G_TERMS]
+        for c in COUNTIES:
+            queries += [(c, f'{term} in {t}, CA', 1, False) for t in towns_of[c] for term in G_TOWN_TERMS]
+    named = {c: {} for c in COUNTIES}
+    lookups = [l.strip() for l in open('lookups.txt').read().splitlines() if l.strip() and not l.startswith('#')] if os.path.exists('lookups.txt') else []
+    for l in lookups:
+        town = l.rsplit(',', 1)[-1].strip()
+        c = next((k for k in COUNTIES if any(town.lower() == t.lower() for t in COUNTY_TOWNS[k][0])), None)
+        if c: queries.append((c, f'{l}, CA', 1, None))
+    for c, text, pages, strict in queries:
         (lo_lat, lo_lng), (hi_lat, hi_lng) = G_BOX[c]
         if True:
             tok = None
             for _ in range(pages):
                 if used['search'] >= G_SEARCH_CAP: break
-                body = {'textQuery': text, 'pageSize': 20,
-                        'locationRestriction': {'rectangle': {'low': {'latitude': lo_lat, 'longitude': lo_lng}, 'high': {'latitude': hi_lat, 'longitude': hi_lng}}}}
+                body = {'textQuery': text, 'pageSize': 20 if strict is not None else 3}
+                rect = {'rectangle': {'low': {'latitude': lo_lat, 'longitude': lo_lng}, 'high': {'latitude': hi_lat, 'longitude': hi_lng}}}
+                if strict: body['locationRestriction'] = rect
+                elif strict is False: body['locationBias'] = rect
                 if tok: body['pageToken'] = tok
                 r = requests.post('https://places.googleapis.com/v1/places:searchText', json=body, headers={**H, 'X-Goog-FieldMask': fm}, timeout=60)
                 used['search'] += 1
@@ -366,14 +376,17 @@ def google():
                     types = set(p.get('types', []))
                     if types & G_SKIP_TYPES and not types & {'store', 'restaurant', 'lodging'}: continue
                     if not in_county(p, c): continue
-                    found[c][p['id']] = p
+                    (named if strict is None else found)[c][p['id']] = p
+                    if strict is None: break  # a name lookup keeps only its best match
                 tok = j.get('nextPageToken')
                 if not tok: break
                 time.sleep(1.5)
     # phone and website for every place, within the free monthly cap
     for c in COUNTIES:
+      for kind, pool, minimum in (('google', found, 40), ('gnamed', named, 0)):
+        if kind == 'google' and only_named: continue
         rows = []
-        for pid, p in found[c].items():
+        for pid, p in pool[c].items():
             comp = {t: x.get('longText') for x in p.get('addressComponents', []) for t in x.get('types', [])}
             town = town_of(comp.get('locality') or comp.get('neighborhood') or '', c)
             ph, web = p.get('nationalPhoneNumber', ''), p.get('websiteUri', '')
@@ -383,8 +396,8 @@ def google():
             has_street = bool(re.match(r'\d', street))
             rows.append({'name': p['displayName']['text'], 'addr': (p.get('formattedAddress') or '').replace(', USA', '') if has_street else f'{town}, CA',
                          'town': town, 'phone': phone(ph), 'web': web, 'desc': '', 'cats': ['gcd:' + cat] if cat else [], 'gmaps': p.get('googleMapsUri', ''), 'gid': pid})
-        save('google', c, rows, 40)
-    print('google places found', {c: len(found[c]) for c in COUNTIES}, 'searches used', used)
+        save(kind, c, rows, minimum)
+    print('google places found', {c: len(found[c]) for c in COUNTIES}, 'named', {c: [p['displayName']['text'] for p in named[c].values()] for c in COUNTIES}, 'searches used', used)
 
 if __name__ == '__main__':
     which = sys.argv[1] if len(sys.argv) > 1 else 'all'

@@ -1,0 +1,5 @@
+# Businesses to look up on Google by name (one per line: name, town).
+# Use this for businesses the area searches miss, like home-based services with no public address.
+# Each line costs one Google search; the monthly run checks all of them.
+Ande's Angels Cleaning Service, Jackson
+The Cabin Keeper, Twain Harte

@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       source: { description: 'abc, cslb, osm, google or all', default: 'all' }
+      google_only: { description: 'Set to lookups to run only the lookups.txt names (a few Google searches)', default: '' }
 permissions:
   contents: write
 concurrency: { group: refresh, cancel-in-progress: false }
@@ -16,7 +17,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install requests beautifulsoup4 pillow
       - name: State licenses, OpenStreetMap and Google Places
-        env: { GOOGLE_PLACES_KEY: '${{ secrets.GOOGLE_PLACES_KEY }}' }
+        env: { GOOGLE_PLACES_KEY: '${{ secrets.GOOGLE_PLACES_KEY }}', GOOGLE_ONLY: '${{ github.event.inputs.google_only }}' }
         run: PYTHONPATH=scripts python scripts/opendata.py ${{ github.event.inputs.source || 'all' }}
       - name: Rebuild site data
         run: |
