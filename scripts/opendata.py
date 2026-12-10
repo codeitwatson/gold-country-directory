@@ -309,6 +309,10 @@ G_TERMS = ['restaurant', 'cafe', 'bakery', 'bar', 'brewery', 'winery', 'tasting 
            'accountant', 'bookkeeping', 'attorney', 'notary', 'printing', 'computer repair', 'marketing agency', 'photographer', 'caterer', 'wedding venue',
            'florist', 'event rentals', 'art gallery', 'museum', 'golf course', 'horse stables', 'fishing guide', 'tattoo', 'day care', 'tutoring', 'music lessons',
            'church thrift', 'nonprofit']
+G_TOWN_TERMS = ['cleaning service', 'property management', 'handyman', 'contractor', 'landscaping', 'salon']
+G_TOWNS = {'amador': ['Jackson', 'Sutter Creek', 'Ione', 'Plymouth', 'Pine Grove', 'Pioneer', 'Volcano', 'Amador City', 'Drytown'],
+           'calaveras': ['San Andreas', 'Angels Camp', 'Murphys', 'Arnold', 'Valley Springs', 'Copperopolis', 'Mokelumne Hill', 'Mountain Ranch', 'West Point'],
+           'tuolumne': ['Sonora', 'Jamestown', 'Columbia', 'Twain Harte', 'Tuolumne', 'Groveland', 'Mi-Wuk Village', 'Soulsbyville', 'Pinecrest']}
 G_BOX = {'amador': ((38.21, -121.03), (38.72, -120.07)), 'calaveras': ((37.83, -121.03), (38.51, -120.00)), 'tuolumne': ((37.63, -120.66), (38.44, -119.20))}
 G_SKIP_TYPES = {'school', 'primary_school', 'secondary_school', 'local_government_office', 'city_hall', 'courthouse', 'police', 'fire_station', 'post_office',
                 'church', 'place_of_worship', 'park', 'hiking_area', 'cemetery', 'atm', 'parking', 'bus_station', 'transit_station', 'library'}
@@ -320,24 +324,37 @@ G_TYPE_CAT = [('winery', 'wine'), ('bar', 'drinks'), ('brewery', 'drinks'), ('ni
               ('painter', 'home'), ('locksmith', 'home'), ('moving_company', 'home'), ('storage', 'home'), ('florist', 'events'), ('wedding_venue', 'events'),
               ('event_venue', 'events'), ('museum', 'attractions'), ('art_gallery', 'attractions'), ('golf_course', 'attractions'), ('tourist_attraction', 'attractions'),
               ('insurance_agency', 'pro'), ('accounting', 'pro'), ('lawyer', 'pro'), ('store', 'shopping')]
-G_SEARCH_CAP = int(os.environ.get('GOOGLE_SEARCH_CAP', 4500))   # Text Search Pro: 5,000 free a month
-G_DETAIL_CAP = int(os.environ.get('GOOGLE_DETAIL_CAP', 950))    # Place Details Enterprise (phone, website): 1,000 free a month
+G_SEARCH_CAP = int(os.environ.get('GOOGLE_SEARCH_CAP', 950))    # Text Search Enterprise (includes phone, website): 1,000 free a month
 
 def google():
     key = os.environ.get('GOOGLE_PLACES_KEY')
     if not key:
         print('google: no GOOGLE_PLACES_KEY secret, skipped'); return
     H = {'X-Goog-Api-Key': key, 'Content-Type': 'application/json'}
-    fm = 'places.id,places.displayName,places.formattedAddress,places.addressComponents,places.types,places.primaryType,places.businessStatus,places.googleMapsUri,nextPageToken'
-    used = {'search': 0, 'detail': 0}
+    fm = 'places.id,places.displayName,places.formattedAddress,places.addressComponents,places.types,places.primaryType,places.businessStatus,places.googleMapsUri,places.nationalPhoneNumber,places.websiteUri,nextPageToken'
+    used = {'search': 0}
     found = {c: {} for c in COUNTIES}
+    towns_of = {c: [t for t in G_TOWNS[c]] for c in COUNTIES}
+    def in_county(p, c):
+        comp = {t: x.get('longText') for x in p.get('addressComponents', []) for t in x.get('types', [])}
+        z5 = (comp.get('postal_code') or '')[:5]
+        if z5: return ZIP2C.get(z5) == c
+        # service-area businesses hide their street and ZIP: go by county or town
+        if (comp.get('administrative_area_level_2') or '').lower() == f'{c} county': return True
+        loc = (comp.get('locality') or '').lower()
+        return bool(loc) and any(loc == t.lower() for t in COUNTY_TOWNS[c][0])
+    queries = []
     for c in COUNTIES:
+        queries += [(c, f'{term} in {c.title()} County, California', 3) for term in G_TERMS]
+    for c in COUNTIES:
+        queries += [(c, f'{term} in {t}, CA', 1) for t in towns_of[c] for term in G_TOWN_TERMS]
+    for c, text, pages in queries:
         (lo_lat, lo_lng), (hi_lat, hi_lng) = G_BOX[c]
-        for term in G_TERMS:
+        if True:
             tok = None
-            for _ in range(3):
+            for _ in range(pages):
                 if used['search'] >= G_SEARCH_CAP: break
-                body = {'textQuery': f'{term} in {c.title()} County, California', 'pageSize': 20,
+                body = {'textQuery': text, 'pageSize': 20,
                         'locationRestriction': {'rectangle': {'low': {'latitude': lo_lat, 'longitude': lo_lng}, 'high': {'latitude': hi_lat, 'longitude': hi_lng}}}}
                 if tok: body['pageToken'] = tok
                 r = requests.post('https://places.googleapis.com/v1/places:searchText', json=body, headers={**H, 'X-Goog-FieldMask': fm}, timeout=60)
@@ -348,25 +365,18 @@ def google():
                     if p.get('businessStatus') and p['businessStatus'] != 'OPERATIONAL': continue
                     types = set(p.get('types', []))
                     if types & G_SKIP_TYPES and not types & {'store', 'restaurant', 'lodging'}: continue
-                    comp = {t: x.get('shortText') or x.get('longText') for x in p.get('addressComponents', []) for t in x.get('types', [])}
-                    z5 = (comp.get('postal_code') or '')[:5]
-                    if ZIP2C.get(z5) != c: continue
+                    if not in_county(p, c): continue
                     found[c][p['id']] = p
                 tok = j.get('nextPageToken')
                 if not tok: break
                 time.sleep(1.5)
-        print('google', c, len(found[c]), 'places so far; searches used', used['search'])
     # phone and website for every place, within the free monthly cap
     for c in COUNTIES:
         rows = []
         for pid, p in found[c].items():
             comp = {t: x.get('longText') for x in p.get('addressComponents', []) for t in x.get('types', [])}
             town = town_of(comp.get('locality') or comp.get('neighborhood') or '', c)
-            ph = web = ''
-            if used['detail'] < G_DETAIL_CAP:
-                r = requests.get(f'https://places.googleapis.com/v1/places/{pid}', headers={**H, 'X-Goog-FieldMask': 'nationalPhoneNumber,websiteUri'}, timeout=60)
-                used['detail'] += 1
-                if r.ok: ph, web = r.json().get('nationalPhoneNumber', ''), r.json().get('websiteUri', '')
+            ph, web = p.get('nationalPhoneNumber', ''), p.get('websiteUri', '')
             types = p.get('types', [])
             cat = next((k for t, k in G_TYPE_CAT if t in types), '')
             street = (p.get('formattedAddress') or '').split(',')[0]
@@ -374,7 +384,7 @@ def google():
             rows.append({'name': p['displayName']['text'], 'addr': (p.get('formattedAddress') or '').replace(', USA', '') if has_street else f'{town}, CA',
                          'town': town, 'phone': phone(ph), 'web': web, 'desc': '', 'cats': ['gcd:' + cat] if cat else [], 'gmaps': p.get('googleMapsUri', ''), 'gid': pid})
         save('google', c, rows, 40)
-    print('google calls used', used)
+    print('google places found', {c: len(found[c]) for c in COUNTIES}, 'searches used', used)
 
 if __name__ == '__main__':
     which = sys.argv[1] if len(sys.argv) > 1 else 'all'
