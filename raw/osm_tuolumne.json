@@ -28,23 +28,9 @@
 "lon": -120.2298112
 },
 {
-"name": "Lembert Dome",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.8819863,
-"lon": -119.3469716
-},
-{
 "name": "Me-Wuk Cultural Center",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -57,8 +43,8 @@
 },
 {
 "name": "Tuolumne County Museum",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://tchistory.org/",
 "hours": "Tue-Fri 10am-4pm; Wed 1pm-4pm; Sat 10am-3:30pm",
@@ -70,23 +56,9 @@
 "lon": -120.3856232
 },
 {
-"name": "Wapama Falls",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.9634648,
-"lon": -119.7659639
-},
-{
 "name": "Gold Street Cafe",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -99,8 +71,8 @@
 },
 {
 "name": "Columbia Mercantile",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -113,8 +85,8 @@
 },
 {
 "name": "Columbia Kate's Teahouse",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -127,8 +99,8 @@
 },
 {
 "name": "The Rock of Twain Harte",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "(209) 586-2080",
 "web": "https://www.rockoftwainharte.com/",
 "hours": "",
@@ -141,8 +113,8 @@
 },
 {
 "name": "Banny's",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -155,8 +127,8 @@
 },
 {
 "name": "Twain Harte Market",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "",
 "web": "",
 "hours": "",
@@ -169,8 +141,8 @@
 },
 {
 "name": "China House of Twain Harte",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "(209) 586-1045",
 "web": "http://www.chinahousetwainharte.com/",
 "hours": "",
@@ -238,34 +210,6 @@
 "lon": -120.232449
 },
 {
-"name": "Lookout Point",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.8999797,
-"lon": -119.8291498
-},
-{
-"name": "Tunnel Tree",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.7684567,
-"lon": -119.8057124
-},
-{
 "name": "Crabtree Camp",
 "addr": "",
 "town": "",
@@ -281,8 +225,8 @@
 },
 {
 "name": "The Red Barn",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -295,8 +239,8 @@
 },
 {
 "name": "Douglass Saloon",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -306,20 +250,6 @@
 ],
 "lat": 38.0343732,
 "lon": -120.4011227
-},
-{
-"name": "Donnell Vista",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=15073",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 38.3423646,
-"lon": -119.925598
 },
 {
 "name": "Dana Campfire Circle",
@@ -337,8 +267,8 @@
 },
 {
 "name": "CVS Pharmacy",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "https://www.cvs.com/store-locator/sonora-ca-pharmacies/13763-mono-way-sonora-ca-95370/storeid=9208",
 "hours": "",
@@ -435,8 +365,8 @@
 },
 {
 "name": "Chevron",
-"addr": "",
-"town": "",
+"addr": "Mi-Wuk Village",
+"town": "Mi-Wuk Village",
 "phone": "",
 "web": "",
 "hours": "",
@@ -477,8 +407,8 @@
 },
 {
 "name": "Hull Creek Campground",
-"addr": "",
-"town": "",
+"addr": "Long Barn",
+"town": "Long Barn",
 "phone": "",
 "web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=14983",
 "hours": "",
@@ -505,8 +435,8 @@
 },
 {
 "name": "Locals Cafe",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -547,8 +477,8 @@
 },
 {
 "name": "Strawberry Inn",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -561,8 +491,8 @@
 },
 {
 "name": "Strawberry Inn",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -575,8 +505,8 @@
 },
 {
 "name": "Woods Creek Cafe",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -603,8 +533,8 @@
 },
 {
 "name": "Beardsley Dam Campground",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -631,8 +561,8 @@
 },
 {
 "name": "Herring Creek Campground",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -644,23 +574,9 @@
 "lon": -119.9326522
 },
 {
-"name": "Trail of the Gargoyles",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 38.2491954,
-"lon": -119.9435009
-},
-{
 "name": "Herring Creek Reservoir Campground",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -670,20 +586,6 @@
 ],
 "lat": 38.2493782,
 "lon": -119.935246
-},
-{
-"name": "Columns of the Giants",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 38.3363244,
-"lon": -119.8041917
 },
 {
 "name": "Niagara Creek Campground",
@@ -701,8 +603,8 @@
 },
 {
 "name": "River Ranch Campground",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -712,20 +614,6 @@
 ],
 "lat": 37.9933518,
 "lon": -120.1816448
-},
-{
-"name": "Columns of the Giants Viewpoint",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 38.336653,
-"lon": -119.8048527
 },
 {
 "name": "White Wolf Lodge",
@@ -799,8 +687,8 @@
 },
 {
 "name": "O'Reilly Auto Parts",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://locations.oreillyauto.com/ca/sonora/autoparts-2813.html",
 "hours": "",
@@ -813,8 +701,8 @@
 },
 {
 "name": "Grocery Outlet",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -855,8 +743,8 @@
 },
 {
 "name": "Mountain Sage",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -869,8 +757,8 @@
 },
 {
 "name": "Reich's Outpost",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -883,8 +771,8 @@
 },
 {
 "name": "Mr Stor-All Mini Storage",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -953,8 +841,8 @@
 },
 {
 "name": "Pine Valley Horse Camp",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -964,20 +852,6 @@
 ],
 "lat": 38.173139,
 "lon": -119.9128338
-},
-{
-"name": "Gargoyles",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 38.245259,
-"lon": -119.9483804
 },
 {
 "name": "Conness Campfire Circle",
@@ -1008,23 +882,9 @@
 "lon": -120.4041502
 },
 {
-"name": "Viewpoint for Giant Sequoias",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.7687137,
-"lon": -119.8069377
-},
-{
 "name": "Sierra",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1037,8 +897,8 @@
 },
 {
 "name": "Mandy' Breakfast House",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1051,8 +911,8 @@
 },
 {
 "name": "R&L Mini Mart",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1065,8 +925,8 @@
 },
 {
 "name": "Kwik Serv",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1104,20 +964,6 @@
 ],
 "lat": 37.8730241,
 "lon": -120.4327996
-},
-{
-"name": "Disappearing Meadows",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.8782081,
-"lon": -119.2812927
 },
 {
 "name": "Valero",
@@ -1205,8 +1051,8 @@
 },
 {
 "name": "Miner's Mart",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1219,8 +1065,8 @@
 },
 {
 "name": "The Claim Jumper Outpost",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "Open 24 hours",
@@ -1261,8 +1107,8 @@
 },
 {
 "name": "Two Guys Pizza Pies",
-"addr": "Ferretti Road",
-"town": "",
+"addr": "Ferretti Road, Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "Mon-Sun 11am-10pm",
@@ -1275,8 +1121,8 @@
 },
 {
 "name": "Yosemite International Hostel",
-"addr": "18605 Main Street",
-"town": "",
+"addr": "18605 Main Street, Groveland",
+"town": "Groveland",
 "phone": "(209) 962-0365",
 "web": "",
 "hours": "Mon-Sun 10am-10pm",
@@ -1317,8 +1163,8 @@
 },
 {
 "name": "Bear Creek Station",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1331,8 +1177,8 @@
 },
 {
 "name": "Tuolumne City Memorial Museum",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "https://tuolumnemuseum.wordpress.com/",
 "hours": "Sat-Sun 1pm-4pm",
@@ -1345,8 +1191,8 @@
 },
 {
 "name": "Revive Cafe",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1358,23 +1204,9 @@
 "lon": -120.237573
 },
 {
-"name": "Heisler #2 Steam Engine",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.9607626,
-"lon": -120.2376755
-},
-{
 "name": "Tuolumne MeWuk Indian Health Center",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "(209) 928-5400",
 "web": "",
 "hours": "",
@@ -1387,8 +1219,8 @@
 },
 {
 "name": "Cocina Michoacana",
-"addr": "18730 Main Street",
-"town": "",
+"addr": "18730 Main Street, Groveland",
+"town": "Groveland",
 "phone": "(209) 962-6651",
 "web": "",
 "hours": "",
@@ -1401,8 +1233,8 @@
 },
 {
 "name": "Save Mart",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1415,8 +1247,8 @@
 },
 {
 "name": "Sonora Wash and Dry",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1513,8 +1345,8 @@
 },
 {
 "name": "Jamestown Museum",
-"addr": "18212 Main Street, CA 95327",
-"town": "",
+"addr": "18212 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "",
 "web": "https://jamestownhistoricalsociety.org/",
 "hours": "",
@@ -1524,20 +1356,6 @@
 ],
 "lat": 37.9533974,
 "lon": -120.4233131
-},
-{
-"name": "Jamestown Branch Jail",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.9536019,
-"lon": -120.4234956
 },
 {
 "name": "Veterans Memorial Military Museum",
@@ -1555,8 +1373,8 @@
 },
 {
 "name": "Railtown 1897 State Historic Park",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1569,8 +1387,8 @@
 },
 {
 "name": "Jamestown Mercantile Antique",
-"addr": "18255 Main Street, CA 95327",
-"town": "",
+"addr": "18255 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(209) 984-5148",
 "web": "",
 "hours": "",
@@ -1583,8 +1401,8 @@
 },
 {
 "name": "Dorothy Jane's - Past to Present",
-"addr": "CA 95327",
-"town": "",
+"addr": "Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(209) 984-1915",
 "web": "",
 "hours": "Thu-Mon 10:30am-5pm",
@@ -1597,8 +1415,8 @@
 },
 {
 "name": "Willow Steakhouse and",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.thewillowsteakhouse.com/",
 "hours": "",
@@ -1611,8 +1429,8 @@
 },
 {
 "name": "Legends - Books and Antiques",
-"addr": "CA 95370",
-"town": "",
+"addr": "Jamestown, CA 95370",
+"town": "Jamestown",
 "phone": "(209) 532-8120",
 "web": "",
 "hours": "Mon-Sun 11am-5pm",
@@ -1639,8 +1457,8 @@
 },
 {
 "name": "Antiques Etcetera",
-"addr": "CA 95370",
-"town": "",
+"addr": "Jamestown, CA 95370",
+"town": "Jamestown",
 "phone": "(209) 532-9544",
 "web": "",
 "hours": "",
@@ -1653,8 +1471,8 @@
 },
 {
 "name": "Colored by",
-"addr": "CA 95327",
-"town": "",
+"addr": "Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(925) 344-2347",
 "web": "",
 "hours": "Tue-Thu 8:30am-7pm; Fri 9am-5pm",
@@ -1667,8 +1485,8 @@
 },
 {
 "name": "Yosemite Fudge Lady",
-"addr": "CA 95327",
-"town": "",
+"addr": "Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(209) 984-4346",
 "web": "",
 "hours": "",
@@ -1681,8 +1499,8 @@
 },
 {
 "name": "Stogies Gold Country Lounge",
-"addr": "18202, CA 95327",
-"town": "",
+"addr": "18202, Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(209) 984-0584",
 "web": "",
 "hours": "",
@@ -1695,8 +1513,8 @@
 },
 {
 "name": "Diamondback Grill",
-"addr": "CA 95370",
-"town": "",
+"addr": "Jamestown, CA 95370",
+"town": "Jamestown",
 "phone": "(209) 532-6661",
 "web": "",
 "hours": "",
@@ -1709,8 +1527,8 @@
 },
 {
 "name": "Time Travelers Antiques and More",
-"addr": "CA 95327",
-"town": "",
+"addr": "Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(209) 984-6551",
 "web": "",
 "hours": "Mon-Sun 10am-5pm",
@@ -1723,8 +1541,8 @@
 },
 {
 "name": "Terry's Sew & Vac Clip and Cut Salon",
-"addr": "CA 95327",
-"town": "",
+"addr": "Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1737,8 +1555,8 @@
 },
 {
 "name": "Telele Business Office",
-"addr": "",
-"town": "",
+"addr": "Sonora",
+"town": "Sonora",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1765,8 +1583,8 @@
 },
 {
 "name": "Pinecrest General Store",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "(209) 965-3411",
 "web": "https://pinecrestlakeresort.com/pinecrest-lake-resort/general-store/",
 "hours": "",
@@ -1793,8 +1611,8 @@
 },
 {
 "name": "Columbia Airport Campground",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "(209) 533-5685",
 "web": "https://www.tuolumnecounty.ca.gov/705/Columbia-Airport-Campground",
 "hours": "",
@@ -1820,37 +1638,9 @@
 "lon": -120.3599389
 },
 {
-"name": "Waterwheel Falls viewpoint",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.9280913,
-"lon": -119.4589601
-},
-{
-"name": "Hetch Hetchy Viewpoint",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.9112802,
-"lon": -119.6357583
-},
-{
 "name": "Serendipity",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1863,8 +1653,8 @@
 },
 {
 "name": "Priest Station Cafe",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1877,8 +1667,8 @@
 },
 {
 "name": "Claim Jumper Outpost",
-"addr": "17586 Highway 120",
-"town": "",
+"addr": "17586 Highway 120, Groveland",
+"town": "Groveland",
 "phone": "(209) 962-7153",
 "web": "",
 "hours": "",
@@ -1891,8 +1681,8 @@
 },
 {
 "name": "Groveland veterinary clinic",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "(209) 962-7058",
 "web": "",
 "hours": "",
@@ -1947,8 +1737,8 @@
 },
 {
 "name": "Beauty Nails II",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1961,8 +1751,8 @@
 },
 {
 "name": "Kathy's Miracle Cleaners",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1975,8 +1765,8 @@
 },
 {
 "name": "Money Mart",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -1989,8 +1779,8 @@
 },
 {
 "name": "Taqueria La Esmeralda",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "9am-9pm",
@@ -2017,8 +1807,8 @@
 },
 {
 "name": "TJ Maxx",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2031,8 +1821,8 @@
 },
 {
 "name": "Round Table Pizza",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2059,8 +1849,8 @@
 },
 {
 "name": "Dusty's Den",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2073,8 +1863,8 @@
 },
 {
 "name": "NAPA Auto Parts",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2087,8 +1877,8 @@
 },
 {
 "name": "Big 5 Sporting Goods",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2143,8 +1933,8 @@
 },
 {
 "name": "GameStop",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.gamestop.com/store/us/ca/sonora/3991/sonora-crossroads-gamestop",
 "hours": "",
@@ -2185,8 +1975,8 @@
 },
 {
 "name": "Twain Harte Liquor",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2199,8 +1989,8 @@
 },
 {
 "name": "Ed's Bar",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2269,8 +2059,8 @@
 },
 {
 "name": "Kolpack Construction",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2283,8 +2073,8 @@
 },
 {
 "name": "ampm",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2297,8 +2087,8 @@
 },
 {
 "name": "McDonald's",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "https://www.mcdonalds.com/us/en-us/location/ca/sonora/14895-mono-way/25269.html",
 "hours": "",
@@ -2311,8 +2101,8 @@
 },
 {
 "name": "Arco",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2339,8 +2129,8 @@
 },
 {
 "name": "Frontier Property Management",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2395,8 +2185,8 @@
 },
 {
 "name": "Schnoog's Cafe & Espresso",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "(209) 533-2486",
 "web": "https://schnoogs.com/",
 "hours": "",
@@ -2409,8 +2199,8 @@
 },
 {
 "name": "Mountain Mike's",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2423,8 +2213,8 @@
 },
 {
 "name": "Verizon",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2437,8 +2227,8 @@
 },
 {
 "name": "Dollar Tree",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2451,8 +2241,8 @@
 },
 {
 "name": "Wilco",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2493,8 +2283,8 @@
 },
 {
 "name": "AT&T",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2507,8 +2297,8 @@
 },
 {
 "name": "Pinnochio's",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2535,8 +2325,8 @@
 },
 {
 "name": "Shave Ice",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2549,8 +2339,8 @@
 },
 {
 "name": "AAA Insurance",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2563,8 +2353,8 @@
 },
 {
 "name": "GK Mongolian",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2577,8 +2367,8 @@
 },
 {
 "name": "Martin Appraisals",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "(209) 532-8501",
 "web": "",
 "hours": "",
@@ -2619,8 +2409,8 @@
 },
 {
 "name": "Papa Murphy's",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2633,8 +2423,8 @@
 },
 {
 "name": "Sally Beauty",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2647,8 +2437,8 @@
 },
 {
 "name": "Round Table Pizza",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.roundtablepizza.com/",
 "hours": "Closed",
@@ -2661,8 +2451,8 @@
 },
 {
 "name": "Be Wok and Sushi",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2689,8 +2479,8 @@
 },
 {
 "name": "T-Mobile",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.t-mobile.com/stores/bd/t-mobile-sonora-ca-95370-5619",
 "hours": "",
@@ -2703,8 +2493,8 @@
 },
 {
 "name": "Strings Italian",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2717,8 +2507,8 @@
 },
 {
 "name": "Dollar Tree",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "https://www.dollartree.com/locations/ca/sonora/2122/",
 "hours": "",
@@ -2731,8 +2521,8 @@
 },
 {
 "name": "Dodge City Vintage",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2745,8 +2535,8 @@
 },
 {
 "name": "Century 21",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2772,20 +2562,6 @@
 "lon": -120.22442
 },
 {
-"name": "Rim of the World",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=80018",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.8219796,
-"lon": -120.0392031
-},
-{
 "name": "The Restaurant at Evergreen Lodge",
 "addr": "",
 "town": "",
@@ -2801,8 +2577,8 @@
 },
 {
 "name": "Rich and Sal's Sport Shop",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "http://www.richandsalssportshop.com/",
 "hours": "",
@@ -2815,8 +2591,8 @@
 },
 {
 "name": "The Steam Donkey",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "(209) 965-3117",
 "web": "https://pinecrestlakeresort.com/restaurant/",
 "hours": "",
@@ -2829,8 +2605,8 @@
 },
 {
 "name": "The Serene Bean",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "https://www.instagram.com/theserenebean",
 "hours": "",
@@ -2871,8 +2647,8 @@
 },
 {
 "name": "D Circle",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2885,8 +2661,8 @@
 },
 {
 "name": "C Circle",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2899,8 +2675,8 @@
 },
 {
 "name": "B Circle",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2913,8 +2689,8 @@
 },
 {
 "name": "A Circle",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2969,8 +2745,8 @@
 },
 {
 "name": "Sonora Thai Cuisine",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -2983,8 +2759,8 @@
 },
 {
 "name": "Revive Coffee",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "Mon-Fri 7am-3pm; Sat 7am-5pm",
@@ -2997,8 +2773,8 @@
 },
 {
 "name": "The Independent Wine Co.",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "Wed-Sat 4:30pm-8pm",
@@ -3011,8 +2787,8 @@
 },
 {
 "name": "Kasza Creations",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3025,8 +2801,8 @@
 },
 {
 "name": "Washington Street Sandwich Company",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3039,8 +2815,8 @@
 },
 {
 "name": "El Jardín",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3053,8 +2829,8 @@
 },
 {
 "name": "Nox Sonora",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3067,8 +2843,8 @@
 },
 {
 "name": "Altitude Sport Performance",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3081,8 +2857,8 @@
 },
 {
 "name": "Sonora Brewing Company",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3095,8 +2871,8 @@
 },
 {
 "name": "Amala Detox and Tea Lounge",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "Wed-Mon 11am-5pm",
@@ -3109,8 +2885,8 @@
 },
 {
 "name": "Heart Rock Coffee Company",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3123,8 +2899,8 @@
 },
 {
 "name": "Downtown Shoes",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3137,8 +2913,8 @@
 },
 {
 "name": "The Candy Vault",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3151,8 +2927,8 @@
 },
 {
 "name": "Fittin' Pretty",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3165,8 +2941,8 @@
 },
 {
 "name": "Servente's Saloon",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3179,8 +2955,8 @@
 },
 {
 "name": "The Bridal Loft",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3193,8 +2969,8 @@
 },
 {
 "name": "Sonora Taqueria",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "Mon-Sun 10am-9pm",
@@ -3207,8 +2983,8 @@
 },
 {
 "name": "Sierra Outdoor Outfitter",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3221,8 +2997,8 @@
 },
 {
 "name": "The Union Democrat",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3235,8 +3011,8 @@
 },
 {
 "name": "Sonora Fly Company",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3249,8 +3025,8 @@
 },
 {
 "name": "Zane's Iron Horse Lounge",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3263,8 +3039,8 @@
 },
 {
 "name": "Little Roots Toy Shop",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3277,8 +3053,8 @@
 },
 {
 "name": "Flappy's Pizza Company",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3319,8 +3095,8 @@
 },
 {
 "name": "The Office Bar",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3333,8 +3109,8 @@
 },
 {
 "name": "Bagel Bin",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3347,8 +3123,8 @@
 },
 {
 "name": "Sierra Nevada Adventure Co.",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3375,8 +3151,8 @@
 },
 {
 "name": "Hong Kong Garden",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3389,8 +3165,8 @@
 },
 {
 "name": "Yianni's Grill",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "Mon-Thu 8am-8pm; Fri, Sat 8am-9pm",
@@ -3403,8 +3179,8 @@
 },
 {
 "name": "The UPS Store",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3417,8 +3193,8 @@
 },
 {
 "name": "PhoneSmart",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3431,8 +3207,8 @@
 },
 {
 "name": "Day-O",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3445,8 +3221,8 @@
 },
 {
 "name": "Diamond Gulch Camp",
-"addr": "19322 Rolfe Road, CA 95321",
-"town": "",
+"addr": "19322 Rolfe Road, Groveland, CA 95321",
+"town": "Groveland",
 "phone": "",
 "web": "https://www.hipcamp.com/en-US/land/california-diamond-gulch-nelhzzp2",
 "hours": "",
@@ -3459,8 +3235,8 @@
 },
 {
 "name": "Black Oak Lanes",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3473,8 +3249,8 @@
 },
 {
 "name": "Priest Station Cabins",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "https://prieststation.com/cabins/",
 "hours": "",
@@ -3487,8 +3263,8 @@
 },
 {
 "name": "PML True Value",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3501,8 +3277,8 @@
 },
 {
 "name": "Pizza Factory",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3515,8 +3291,8 @@
 },
 {
 "name": "Groveland Pharmacy",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3529,8 +3305,8 @@
 },
 {
 "name": "Yosemite Gateway Carwash",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3543,8 +3319,8 @@
 },
 {
 "name": "Sierra Flying Fish Company",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3557,8 +3333,8 @@
 },
 {
 "name": "Iron Door Grill",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3571,8 +3347,8 @@
 },
 {
 "name": "Top of the Trail",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3585,8 +3361,8 @@
 },
 {
 "name": "Adventist Health",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3599,8 +3375,8 @@
 },
 {
 "name": "The Grove Mercantile",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3613,8 +3389,8 @@
 },
 {
 "name": "The Grove Mercantile Ice Cream Shop",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3627,8 +3403,8 @@
 },
 {
 "name": "Kevin and Randi's Old Fashioned Meat Market",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3641,8 +3417,8 @@
 },
 {
 "name": "Motherlode Made Makers Market Gift Shop",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3655,8 +3431,8 @@
 },
 {
 "name": "Xpress Mart",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3669,8 +3445,8 @@
 },
 {
 "name": "Hungry Bear Cafe",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3680,20 +3456,6 @@
 ],
 "lat": 37.8400731,
 "lon": -120.2248151
-},
-{
-"name": "Pool Bar",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:drinks"
-],
-"lat": 37.8122976,
-"lon": -119.8814452
 },
 {
 "name": "Rush Creek Spa",
@@ -3738,23 +3500,9 @@
 "lon": -119.8581799
 },
 {
-"name": "Pool Bar",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:drinks"
-],
-"lat": 37.8764323,
-"lon": -119.8596034
-},
-{
 "name": "Helping Hands Thrift Store",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3767,8 +3515,8 @@
 },
 {
 "name": "Charlotte's Tavern",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "Thu-Sun 4pm-8:30pm",
@@ -3781,8 +3529,8 @@
 },
 {
 "name": "Trail Less Traveled",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3809,8 +3557,8 @@
 },
 {
 "name": "Black Oak Cafe",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3823,8 +3571,8 @@
 },
 {
 "name": "Seven Sisters",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3837,8 +3585,8 @@
 },
 {
 "name": "The Charlie",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3851,8 +3599,8 @@
 },
 {
 "name": "Jumping Coyote",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3865,8 +3613,8 @@
 },
 {
 "name": "Turnback",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3879,8 +3627,8 @@
 },
 {
 "name": "Willow Creek Bar",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3893,8 +3641,8 @@
 },
 {
 "name": "Manzanita Bar",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3907,8 +3655,8 @@
 },
 {
 "name": "Willow Creek Lounge",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -3963,8 +3711,8 @@
 },
 {
 "name": "Historic Fallon House Theater",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "https://www.sierrarep.org/",
 "hours": "",
@@ -3977,8 +3725,8 @@
 },
 {
 "name": "Fallon House",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4117,8 +3865,8 @@
 },
 {
 "name": "The Armory",
-"addr": "208 S Green St",
-"town": "",
+"addr": "208 S Green St, Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.armorysonora.com/",
 "hours": "",
@@ -4131,8 +3879,8 @@
 },
 {
 "name": "Jamestown Veterinary Hospital",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4201,8 +3949,8 @@
 },
 {
 "name": "The Pinecrest Hub",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "(209) 985-2077",
 "web": "https://www.instagram.com/thepinecresthub/",
 "hours": "",
@@ -4214,23 +3962,9 @@
 "lon": -119.9957375
 },
 {
-"name": "Canyon Rim",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.888601,
-"lon": -119.8572369
-},
-{
 "name": "Lakeside Cafe",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4243,8 +3977,8 @@
 },
 {
 "name": "Marina Store",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4285,8 +4019,8 @@
 },
 {
 "name": "Cover's Apple Rancg",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "(209) 928-4689",
 "web": "",
 "hours": "",
@@ -4327,8 +4061,8 @@
 },
 {
 "name": "Fraser Flat Campground",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4355,8 +4089,8 @@
 },
 {
 "name": "Rite Aid",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.riteaid.com/locations/ca/sonora/855-mono-way.html",
 "hours": "",
@@ -4369,8 +4103,8 @@
 },
 {
 "name": "Amos Screen Printing & Embroidery",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4383,8 +4117,8 @@
 },
 {
 "name": "The Habit Burger Grill",
-"addr": "13783 Mono Way",
-"town": "",
+"addr": "13783 Mono Way, Soulsbyville",
+"town": "Soulsbyville",
 "phone": "(209) 454-2080",
 "web": "https://www.habitburger.com/locations/sonora-dt/",
 "hours": "Mon-Sun 10:30am-9:30pm",
@@ -4397,8 +4131,8 @@
 },
 {
 "name": "Applebee's",
-"addr": "851 Sanguinetti Road, CA 95370",
-"town": "",
+"addr": "851 Sanguinetti Road, Jamestown, CA 95370",
+"town": "Jamestown",
 "phone": "(209) 533-9670",
 "web": "https://restaurants.applebees.com/en-us/ca/sonora/851-sanguinetti-road-96035",
 "hours": "",
@@ -4411,8 +4145,8 @@
 },
 {
 "name": "Togo's",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4425,8 +4159,8 @@
 },
 {
 "name": "AutoZone",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.autozone.com/locations/ca/sonora/1091-sanguinetti-rd.html",
 "hours": "",
@@ -4453,8 +4187,8 @@
 },
 {
 "name": "Delta Blood Bank",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4481,8 +4215,8 @@
 },
 {
 "name": "Regal Sonora Stadium 10",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.regmovies.com/theatres/regal-sonora/1826",
 "hours": "",
@@ -4509,8 +4243,8 @@
 },
 {
 "name": "Wells Fargo",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4551,8 +4285,8 @@
 },
 {
 "name": "PNC Bank",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4621,8 +4355,8 @@
 },
 {
 "name": "Pinecrest Lake Marina",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "https://pinecrestlakeresort.com/",
 "hours": "",
@@ -4663,8 +4397,8 @@
 },
 {
 "name": "Jamestown Railtown Motel",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4677,8 +4411,8 @@
 },
 {
 "name": "Jamestown Trading Co.",
-"addr": "18207 Main Street",
-"town": "",
+"addr": "18207 Main Street, Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4691,8 +4425,8 @@
 },
 {
 "name": "DD's Antiques n Such",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4705,8 +4439,8 @@
 },
 {
 "name": "Americas Best Value Inn & Suites - Royal Carriage",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4719,8 +4453,8 @@
 },
 {
 "name": "Barendregt's Grocery",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4747,8 +4481,8 @@
 },
 {
 "name": "Chevron",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4761,8 +4495,8 @@
 },
 {
 "name": "Kwik Serve",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -4817,8 +4551,8 @@
 },
 {
 "name": "The Emporium Antiques and Espresso",
-"addr": "18180 Main Street, CA 95327",
-"town": "",
+"addr": "18180 Main Street, Jamestown, CA 95327",
+"town": "Jamestown",
 "phone": "(716) 489-3034",
 "web": "https://www.jamestownemporium.com/",
 "hours": "",
@@ -4831,8 +4565,8 @@
 },
 {
 "name": "Gold Prospecting Adventures",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "(209) 984-4653",
 "web": "https://goldprospecting.com/",
 "hours": "",
@@ -4845,8 +4579,8 @@
 },
 {
 "name": "Pinecrest Campground",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "https://www.fs.usda.gov/recarea/stanislaus/recreation/camping-cabins/recarea/?recid=15047&actid=29",
 "hours": "",
@@ -4859,8 +4593,8 @@
 },
 {
 "name": "Save Mart",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5040,20 +4774,6 @@
 "lon": -119.8556297
 },
 {
-"name": "Baker Outlook",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 37.8458657,
-"lon": -120.1219174
-},
-{
 "name": "TNT Theater",
 "addr": "",
 "town": "",
@@ -5108,20 +4828,6 @@
 ],
 "lat": 37.8127557,
 "lon": -119.8810227
-},
-{
-"name": "The Grill",
-"addr": "12765 Mueller Drive, Groveland, CA 95321",
-"town": "Groveland",
-"phone": "(209) 962-8638",
-"web": "https://www.pinemountainlake.com/the-grill/",
-"hours": "Mon-Tue 11am-4pm; Wed-Thu, Sun 11am-8pm; Fri-Sat 11am-9pm",
-"desc": "",
-"cats": [
-"gcd:dining"
-],
-"lat": 37.85327,
-"lon": -120.2178268
 },
 {
 "name": "Tuolumne Meadows Lodge",
@@ -5181,8 +4887,8 @@
 },
 {
 "name": "Pinecrest Amphitheater",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5195,8 +4901,8 @@
 },
 {
 "name": "Meadowview Campground",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5279,8 +4985,8 @@
 },
 {
 "name": "Gold Country Gaz",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5290,20 +4996,6 @@
 ],
 "lat": 37.9806643,
 "lon": -120.3816002
-},
-{
-"name": "76",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:auto"
-],
-"lat": 37.9809759,
-"lon": -120.3817125
 },
 {
 "name": "Gunn House Hotel",
@@ -5349,8 +5041,8 @@
 },
 {
 "name": "Groveland Jail",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5363,8 +5055,8 @@
 },
 {
 "name": "Rivian",
-"addr": "18707 Main Street",
-"town": "",
+"addr": "18707 Main Street, Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "https://rivian.com/spaces/yosemite",
 "hours": "Mon-Sun 10am-6pm",
@@ -5447,8 +5139,8 @@
 },
 {
 "name": "Acorn Campground",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5461,8 +5153,8 @@
 },
 {
 "name": "Oak Knoll Group Camp",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5475,8 +5167,8 @@
 },
 {
 "name": "Fiddleneck Group Camp",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5489,8 +5181,8 @@
 },
 {
 "name": "Manzanita Campground",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5503,8 +5195,8 @@
 },
 {
 "name": "Chamise Campground",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5573,8 +5265,8 @@
 },
 {
 "name": "The Branch",
-"addr": "",
-"town": "",
+"addr": "Twain Harte",
+"town": "Twain Harte",
 "phone": "",
 "web": "https://www.thebranchtwainharte.com/",
 "hours": "",
@@ -5615,8 +5307,8 @@
 },
 {
 "name": "Maintenance Shop",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5629,8 +5321,8 @@
 },
 {
 "name": "Park Maintenance Office",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5671,8 +5363,8 @@
 },
 {
 "name": "Columbia Kate's Teahouse",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -5811,8 +5503,8 @@
 },
 {
 "name": "Columbia Kate's Bakery",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6007,8 +5699,8 @@
 },
 {
 "name": "The Hotel at Black Oak Casino Resort",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6035,8 +5727,8 @@
 },
 {
 "name": "Bear Creek Station",
-"addr": "",
-"town": "",
+"addr": "Tuolumne",
+"town": "Tuolumne",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6231,8 +5923,8 @@
 },
 {
 "name": "Speedway",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "https://www.speedway.com/locations/CA/Sonora/13778-Mono-Way",
 "hours": "",
@@ -6385,8 +6077,8 @@
 },
 {
 "name": "Kwik Serve Gasoline",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6483,8 +6175,8 @@
 },
 {
 "name": "Arco",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6511,8 +6203,8 @@
 },
 {
 "name": "Friends Real Estate Services",
-"addr": "",
-"town": "",
+"addr": "Columbia",
+"town": "Columbia",
 "phone": "(209) 694-7033",
 "web": "https://www.friendsrealestateservices.com/",
 "hours": "",
@@ -6553,8 +6245,8 @@
 },
 {
 "name": "Dollar General",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "https://www.dollargeneral.com/store-directory/ca/sonora/15467",
 "hours": "",
@@ -6567,8 +6259,8 @@
 },
 {
 "name": "McDonald's",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.mcdonalds.com/us/en-us/location/ca/sonora/1261-mono-way/32119.html",
 "hours": "",
@@ -6581,8 +6273,8 @@
 },
 {
 "name": "Merlo Field Sports Complex",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6609,8 +6301,8 @@
 },
 {
 "name": "Les Schwab Tire Center",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6623,8 +6315,8 @@
 },
 {
 "name": "Faust Electric",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6637,8 +6329,8 @@
 },
 {
 "name": "Camp Blue Art Grove",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6651,8 +6343,8 @@
 },
 {
 "name": "Papa Bear Stage",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6665,8 +6357,8 @@
 },
 {
 "name": "Camp Gold Art Arbor",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6679,8 +6371,8 @@
 },
 {
 "name": "Camp Blue Store",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6693,8 +6385,8 @@
 },
 {
 "name": "Lair Office",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6707,8 +6399,8 @@
 },
 {
 "name": "Camp Blue Dining Hall",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6721,8 +6413,8 @@
 },
 {
 "name": "Camp Gold Store",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6735,8 +6427,8 @@
 },
 {
 "name": "Camp Gold Dining Hall",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6763,8 +6455,8 @@
 },
 {
 "name": "Satellite Healthcare",
-"addr": "18330 State Highway 108",
-"town": "",
+"addr": "18330 State Highway 108, Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -6777,8 +6469,8 @@
 },
 {
 "name": "Dollar General",
-"addr": "18300 State Highway 108",
-"town": "",
+"addr": "18300 State Highway 108, Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "https://www.dollargeneral.com/store-directory/ca/jamestown/14538",
 "hours": "",
@@ -6790,23 +6482,9 @@
 "lon": -120.4249049
 },
 {
-"name": "Grumman TS-2A Tracker",
-"addr": "",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:attractions"
-],
-"lat": 38.0302724,
-"lon": -120.4147806
-},
-{
 "name": "Hotel Charlotte",
-"addr": "18736 Main Street",
-"town": "",
+"addr": "18736 Main Street, Groveland",
+"town": "Groveland",
 "phone": "(209) 962-6455",
 "web": "",
 "hours": "",
@@ -6931,8 +6609,8 @@
 },
 {
 "name": "Day-O Espresso",
-"addr": "",
-"town": "",
+"addr": "Soulsbyville",
+"town": "Soulsbyville",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7028,20 +6706,6 @@
 "lon": -120.0481539
 },
 {
-"name": "General Store",
-"addr": "State Highway 108, CA 95355",
-"town": "",
-"phone": "",
-"web": "",
-"hours": "",
-"desc": "",
-"cats": [
-"gcd:shopping"
-],
-"lat": 38.1510042,
-"lon": -120.045718
-},
-{
 "name": "Best Western Plus",
 "addr": "19511 Hess Avenue, Sonora, CA 95370",
 "town": "Sonora",
@@ -7071,8 +6735,8 @@
 },
 {
 "name": "Day-O",
-"addr": "",
-"town": "",
+"addr": "Jamestown",
+"town": "Jamestown",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7225,8 +6889,8 @@
 },
 {
 "name": "Camp Gold Stage",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7239,8 +6903,8 @@
 },
 {
 "name": "Camp Blue Stage",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7253,8 +6917,8 @@
 },
 {
 "name": "Climbing Tower",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7267,8 +6931,8 @@
 },
 {
 "name": "Foxfire",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7281,8 +6945,8 @@
 },
 {
 "name": "Campfire Bowl",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "",
 "hours": "",
@@ -7323,8 +6987,8 @@
 },
 {
 "name": "Lair of the Golden Bear",
-"addr": "",
-"town": "",
+"addr": "Pinecrest",
+"town": "Pinecrest",
 "phone": "",
 "web": "https://alumni.berkeley.edu/camp-at-the-lair",
 "hours": "",
@@ -7337,8 +7001,8 @@
 },
 {
 "name": "Pine Mountain Lake Golf Course",
-"addr": "",
-"town": "",
+"addr": "Groveland",
+"town": "Groveland",
 "phone": "",
 "web": "",
 "hours": "",

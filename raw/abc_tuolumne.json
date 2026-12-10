@@ -5,7 +5,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -16,7 +16,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Beer and wine bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -27,7 +27,7 @@
 "town": "Mi-Wuk Village",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Mi-Wuk Village.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -38,7 +38,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -49,7 +49,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -60,7 +60,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -71,7 +71,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -82,7 +82,7 @@
 "town": "Mi-Wuk Village",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Mi-Wuk Village.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -93,7 +93,7 @@
 "town": "Tuolumne",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Tuolumne.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -104,7 +104,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -115,7 +115,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -126,7 +126,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Craft brewery in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -137,7 +137,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Sonora.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -148,7 +148,7 @@
 "town": "Mi-Wuk Village",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Mi-Wuk Village.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -159,7 +159,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -170,7 +170,7 @@
 "town": "Long Barn",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Long Barn.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -181,7 +181,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -192,7 +192,7 @@
 "town": "Soulsbyville",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Soulsbyville.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -203,7 +203,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -214,7 +214,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -225,7 +225,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Craft brewery in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -236,7 +236,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -247,7 +247,7 @@
 "town": "La Grange",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in La Grange.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -258,18 +258,18 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
 },
 {
-"name": "Southern Mines Brewing",
+"name": "Southern Mines Brewing Co",
 "addr": "20071 State Hwy 108, Sonora, CA 95370",
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Craft brewery in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -280,7 +280,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -291,7 +291,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -302,7 +302,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -313,7 +313,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Columbia.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -324,7 +324,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Sonora.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -335,7 +335,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -346,7 +346,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -357,7 +357,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -368,7 +368,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -379,7 +379,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -390,7 +390,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -401,7 +401,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -412,7 +412,7 @@
 "town": "Tuolumne",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Tuolumne.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -423,7 +423,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -434,7 +434,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -445,7 +445,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -456,7 +456,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Craft brewery in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -467,7 +467,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -478,7 +478,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -489,7 +489,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -500,7 +500,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Craft brewery in Groveland.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -511,7 +511,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -522,7 +522,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -533,7 +533,7 @@
 "town": "Dardanelle",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Dardanelle.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -544,7 +544,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Groveland.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -555,7 +555,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -566,7 +566,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -577,7 +577,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -588,7 +588,7 @@
 "town": "La Grange",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in La Grange.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -599,7 +599,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -610,7 +610,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -621,7 +621,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Licensed winery in Columbia.",
+"desc": "",
 "cats": [
 "gcd:wine"
 ]
@@ -632,7 +632,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -643,7 +643,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -654,7 +654,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Craft brewery in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -665,7 +665,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -676,7 +676,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -687,7 +687,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Beer and wine bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -698,7 +698,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -709,7 +709,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -720,7 +720,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -731,7 +731,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -742,7 +742,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Sonora.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -753,7 +753,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Market selling beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:food"
 ]
@@ -764,7 +764,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -775,7 +775,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -786,7 +786,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -797,7 +797,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -808,7 +808,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -819,7 +819,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -830,7 +830,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -841,7 +841,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -852,7 +852,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -863,7 +863,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -874,7 +874,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Bar serving beer in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -885,7 +885,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -896,7 +896,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -907,7 +907,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -918,7 +918,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -929,7 +929,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -940,18 +940,18 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
 },
 {
-"name": "Pine Cone Cafe the",
+"name": "The Pine Cone Cafe",
 "addr": "24556 Hwy 108, Mi-Wuk Village, CA 95346",
 "town": "Mi-Wuk Village",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Mi-Wuk Village.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -962,7 +962,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -973,7 +973,7 @@
 "town": "Tuolumne",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Tuolumne.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -984,7 +984,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -995,7 +995,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1006,18 +1006,18 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
 },
 {
-"name": "Rawhide Saloon the",
+"name": "The Rawhide Saloon",
 "addr": "18260 State Highway 108, Jamestown, CA 95327",
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Full bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1028,7 +1028,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1039,7 +1039,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1050,7 +1050,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1061,7 +1061,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1072,7 +1072,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Columbia.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1083,7 +1083,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1094,7 +1094,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1105,7 +1105,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1116,7 +1116,7 @@
 "town": "Chinese Camp",
 "phone": "",
 "web": "",
-"desc": "Beer and wine bar in Chinese Camp.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1127,7 +1127,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1138,7 +1138,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1149,7 +1149,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1160,7 +1160,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1171,18 +1171,18 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
 },
 {
-"name": "Rock of Twain Harte the",
+"name": "The Rock of Twain Harte",
 "addr": "23068 Fuller Rd, Twain Harte, CA 95383",
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1193,18 +1193,18 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
 },
 {
-"name": "Harte of the Kitchen the",
+"name": "The Harte of the Kitchen",
 "addr": "22966 Joaquin Gully Rd, Twain Harte, CA 95383",
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Beer and wine bar in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1215,7 +1215,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1226,7 +1226,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Craft distillery in Sonora.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1237,7 +1237,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Licensed caterer in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:events"
 ]
@@ -1248,7 +1248,7 @@
 "town": "Soulsbyville",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Soulsbyville.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1259,18 +1259,18 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
 },
 {
-"name": "The Independent Catering",
+"name": "The Independent Catering Co",
 "addr": "13 S Washington St, Sonora, CA 95370",
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1281,7 +1281,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Columbia.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1292,7 +1292,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1303,7 +1303,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Full bar in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1314,7 +1314,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1325,7 +1325,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1336,7 +1336,7 @@
 "town": "Tuolumne",
 "phone": "",
 "web": "",
-"desc": "Full bar in Tuolumne.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1347,7 +1347,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1358,18 +1358,18 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
 },
 {
-"name": "Columbia House Restaurant the",
+"name": "The Columbia House Restaurant",
 "addr": "22738 Main St, Columbia, CA 95310",
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Columbia.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1380,7 +1380,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1391,7 +1391,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1402,7 +1402,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1413,7 +1413,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1424,7 +1424,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1435,7 +1435,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1446,7 +1446,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1457,7 +1457,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1468,7 +1468,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1479,7 +1479,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1490,7 +1490,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1501,7 +1501,7 @@
 "town": "Soulsbyville",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Soulsbyville.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1512,7 +1512,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1523,7 +1523,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1534,7 +1534,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1545,7 +1545,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1556,7 +1556,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1567,7 +1567,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Beer and wine bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1578,7 +1578,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Full bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1589,7 +1589,7 @@
 "town": "Pinecrest",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Pinecrest.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1600,7 +1600,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1611,7 +1611,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1622,7 +1622,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1633,7 +1633,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1644,7 +1644,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1655,7 +1655,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1666,7 +1666,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1677,7 +1677,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Columbia.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1688,7 +1688,7 @@
 "town": "Tuolumne",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Tuolumne.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1699,7 +1699,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1710,7 +1710,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1721,7 +1721,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1732,7 +1732,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1743,7 +1743,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1754,7 +1754,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1765,7 +1765,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Columbia.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1776,7 +1776,7 @@
 "town": "Jamestown",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Jamestown.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1787,7 +1787,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1798,7 +1798,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Beer and wine bar in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:drinks"
 ]
@@ -1809,7 +1809,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant with a full bar in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1820,7 +1820,7 @@
 "town": "La Grange",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in La Grange.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1831,7 +1831,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1842,7 +1842,7 @@
 "town": "Sonora",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Sonora.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1853,7 +1853,7 @@
 "town": "Long Barn",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Long Barn.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1864,7 +1864,7 @@
 "town": "Groveland",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Groveland.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1875,7 +1875,7 @@
 "town": "Columbia",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Columbia.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1886,7 +1886,7 @@
 "town": "Twain Harte",
 "phone": "",
 "web": "",
-"desc": "Restaurant serving beer and wine in Twain Harte.",
+"desc": "",
 "cats": [
 "gcd:dining"
 ]
@@ -1897,20 +1897,9 @@
 "town": "Tuolumne",
 "phone": "",
 "web": "",
-"desc": "Market and liquor store in Tuolumne.",
+"desc": "",
 "cats": [
 "gcd:food"
-]
-},
-{
-"name": "Sportsman the",
-"addr": "90 S Washington St, Sonora, CA 95370",
-"town": "Sonora",
-"phone": "",
-"web": "",
-"desc": "Bar serving beer in Sonora.",
-"cats": [
-"gcd:drinks"
 ]
 }
 ]
