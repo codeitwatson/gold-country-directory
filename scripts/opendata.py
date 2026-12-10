@@ -35,8 +35,9 @@ def title(s):
 
 def tidy_name(n):
     n = title(n)
-    n = re.sub(r',?\s+(LLC|L\.L\.C\.|Inc\.?|Incorporated|Corp\.?|Corporation|Co\.?|LP|LLP|Ltd\.?)$', '', n, flags=re.I)
-    n = re.sub(r'\s+(The)$', '', n)
+    n = re.sub(r',?\s+(LLC|L\.L\.C\.|Inc\.?|Incorporated|Corp\.?|Corporation|LP|LLP|Ltd\.?)$', '', n, flags=re.I)
+    m = re.match(r'^(.*?),?\s+the$', n, re.I)
+    if m: n = 'The ' + m.group(1)
     return n.strip(' ,.')
 
 def phone(p):
@@ -107,7 +108,7 @@ def abc():
         rank = list(ABC_CAT).index(lt)
         if prev and prev['_rank'] <= rank: continue
         out[county][key] = {'name': nm, 'addr': f"{title(row[i_a1])}, {town}, CA {z5}", 'town': town, 'phone': '', 'web': '',
-                            'desc': f'{ABC_DESC.get(lt, "Licensed business")} in {town}.', 'cats': ['gcd:' + ABC_CAT[lt]], '_rank': rank}
+                            'desc': '', 'cats': ['gcd:' + ABC_CAT[lt]], '_rank': rank}
     print('ABC status values in our counties:', seen_status)
     for c in COUNTIES:
         rows = [{k: v for k, v in x.items() if k != '_rank'} for x in out[c].values()]
@@ -166,12 +167,16 @@ def cslb():
     i_ph, i_stat, i_cls, i_no = col('phone'), col('primarystatus') if col('primarystatus') is not None else col('status'), col('classif'), col('licenseno') if col('licenseno') is not None else col('license')
     out = {c: [] for c in COUNTIES}
     statuses = {}
+    i_n2, i_full, i_bt = col('bus-name-2'), col('fullbusinessname'), col('businesstype')
+    shown = 0
     for row in rd:
         if len(row) < len(head): continue
         cty = (row[i_cty] if i_cty is not None else '').strip().lower()
         county = cty if cty in COUNTIES else ZIP2C.get((row[i_zip] or '')[:5])
         if county not in COUNTIES: continue
         st = row[i_stat].strip().upper(); statuses[st] = statuses.get(st, 0) + 1
+        if shown < 25 and county == 'calaveras':
+            shown += 1; print('CSLB sample:', ' || '.join(row[i] if i is not None else '-' for i in (i_name, i_n2, i_full, i_bt)))
         if st not in ('CLEAR', 'ACTIVE'): continue
         nm = tidy_name(row[i_name])
         if not nm: continue
@@ -199,7 +204,7 @@ def osm_cat(t):
     if cr in ('brewery', 'distillery') or a in ('bar', 'pub', 'biergarten', 'nightclub', 'casino'): return 'drinks'
     if a in ('restaurant', 'cafe', 'fast_food', 'ice_cream', 'food_court'): return 'dining'
     if tr in ('hotel', 'motel', 'guest_house', 'hostel', 'camp_site', 'caravan_site', 'chalet', 'apartment', 'alpine_hut', 'wilderness_hut'): return 'lodging'
-    if tr in ('museum', 'attraction', 'gallery', 'zoo', 'theme_park', 'viewpoint') or l in ('golf_course', 'sports_centre', 'marina', 'water_park', 'horse_riding', 'miniature_golf', 'bowling_alley', 'amusement_arcade') or a in ('theatre', 'cinema', 'arts_centre'): return 'attractions'
+    if tr in ('museum', 'gallery', 'zoo', 'theme_park') or l in ('golf_course', 'sports_centre', 'marina', 'water_park', 'horse_riding', 'miniature_golf', 'bowling_alley', 'amusement_arcade') or a in ('theatre', 'cinema', 'arts_centre'): return 'attractions'
     if l in ('fitness_centre',) or hc or a in ('dentist', 'doctors', 'clinic', 'pharmacy', 'hospital') or s in ('hairdresser', 'beauty', 'massage', 'tattoo', 'cosmetics', 'optician', 'chemist', 'nutrition_supplements'): return 'wellness'
     if a == 'veterinary' or s in ('pet', 'pet_grooming'): return 'pets'
     if s in ('supermarket', 'convenience', 'butcher', 'bakery', 'deli', 'greengrocer', 'farm', 'alcohol', 'beverages', 'cheese', 'confectionery', 'seafood', 'health_food', 'wine', 'coffee', 'tea'): return 'food'
@@ -222,12 +227,25 @@ def osm_hours(h):
     h = re.sub(r'\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b', lambda m: DAYS[m.group(1)], h)
     return h.replace(' off', ' closed').replace(',', ', ').replace(';', ';')
 
+GENERIC = re.compile(r'^(the )?(bakery|cafe|café|restaurant|bar|pool bar|snack bar|snack shack|deli|market|store|gift shop|shop|pub|grill|coffee|coffee shop|'
+                     r'gas|gas station|fuel|laundry|laundromat|salon|hair salon|motel|hotel|lodge|cabins?|campground|camp|winery|tasting room|pharmacy|dentist|'
+                     r'bank|atm|clinic|ice cream|pizza|food|kiosk|visitor center|general store|post office|office|warehouse|garage|parking)$', re.I)
+import math
+def nearest_town(lat, lon, places):
+    best, bd = '', 9e9
+    for t, (a, b) in places.items():
+        d = math.hypot((lat - a) * 111, (lon - b) * 88)
+        if d < bd: best, bd = t, d
+    return best if bd <= 9 else ''
+
 def osm():
     q = """[out:json][timeout:300];
 area["boundary"="administrative"]["admin_level"="6"]["name"="%s County"]->.c;
 (nwr(area.c)["name"]["shop"]; nwr(area.c)["name"]["amenity"]; nwr(area.c)["name"]["craft"]; nwr(area.c)["name"]["office"];
  nwr(area.c)["name"]["tourism"]; nwr(area.c)["name"]["healthcare"]; nwr(area.c)["name"]["leisure"~"fitness_centre|golf_course|sports_centre|marina|horse_riding|miniature_golf|bowling_alley|water_park"];);
-out center tags;"""
+out center tags;
+node(area.c)["place"~"^(city|town|village|hamlet|suburb|locality)$"]["name"];
+out;"""
     for c in COUNTIES:
         rows = []
         for ep in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'):
@@ -237,7 +255,16 @@ out center tags;"""
             except Exception as e:
                 print('overpass failed', ep, repr(e)); els = None
         if els is None: continue
+        towns, _, alias = COUNTY_TOWNS[c]
+        places = {}
         for e in els:
+            t = e.get('tags', {})
+            if t.get('place') in ('city', 'town', 'village', 'hamlet', 'suburb', 'locality') and e.get('lat'):
+                nm = alias.get(t.get('name', ''), t.get('name', ''))
+                if any(nm.lower() == x.lower() for x in towns): places[nm] = (e['lat'], e['lon'])
+        print('osm', c, 'town points', len(places))
+        for e in els:
+            if e.get('tags', {}).get('place'): continue
             t = e.get('tags', {})
             if t.get('amenity') and OSM_SKIP.search(t['amenity']) and not (t.get('shop') or t.get('craft') or t.get('office')): continue
             if t.get('disused:shop') or t.get('abandoned') or t.get('opening_hours') == 'closed': continue
@@ -245,10 +272,13 @@ out center tags;"""
             cat = osm_cat(t)
             if not cat: continue
             nm = t['name'].strip()
+            if GENERIC.search(nm) or len(nm) < 3: continue
             city = t.get('addr:city', '')
             z5 = (t.get('addr:postcode') or '')[:5]
             street = ' '.join(x for x in (t.get('addr:housenumber', ''), t.get('addr:street', '')) if x)
             town = town_of(city, c) if city else ''
+            la, lo = e.get('lat') or e.get('center', {}).get('lat'), e.get('lon') or e.get('center', {}).get('lon')
+            if not town and la: town = nearest_town(la, lo, places)
             addr = ', '.join(x for x in (street, town, ('CA ' + z5).strip() if z5 else '') if x)
             rows.append({'name': nm, 'addr': addr, 'town': town, 'phone': phone(t.get('phone') or t.get('contact:phone', '')),
                          'web': t.get('website') or t.get('contact:website', ''), 'hours': osm_hours(t.get('opening_hours', '')),
