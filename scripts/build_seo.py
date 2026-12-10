@@ -81,7 +81,7 @@ def main():
                  f"{len(biz):,} listings across {len(town_list)} towns, refreshed monthly; events refreshed daily.\n\n{cfg['about']} The county seat is {cfg['seat']}.\n\n"
                  f"## Main pages\n- [Business directory]({dom}/directory): search every listing by name, town or category\n"
                  f"- [Events calendar]({dom}/events): upcoming events in {cfg['name']}\n- [Towns]({dom}/towns)\n- [Categories]({dom}/categories)\n"
-                 f"- [About and add a listing]({dom}/about)\n\n## Towns\n" + ''.join(f"- [{t}]({u(dom, '/town', t)}): {towns[t]} listings\n" for t in town_list) +
+                 f"- [About and add a listing]({dom}/about)\n\n## Towns\n" + ''.join(f"- [{t}]({u(dom, '/town', t)}): {towns[t]} listing{'s' if towns[t] != 1 else ''}\n" for t in town_list) +
                  "\n## Categories\n" + ''.join(f"- [{n}]({u(dom, '/type', k)}): {cats[k]} listings\n" for k, n in CATS if cats.get(k)) +
                  f"\n## Full listing data\n- [Every business in plain text]({MASTER}/llms/{c}.txt)\n- [Sitemap]({MASTER}/sitemaps/{c}.xml)\n\n"
                  f"## Network\n- [Gold Country Local]({MASTER}/): Amador, Calaveras and Tuolumne county guides\n")

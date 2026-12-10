@@ -29,7 +29,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Campo Seco](https://calaveraslocal.com/town?id=Campo%20Seco): 5 listings
 - [Douglas Flat](https://calaveraslocal.com/town?id=Douglas%20Flat): 5 listings
 - [Glencoe](https://calaveraslocal.com/town?id=Glencoe): 5 listings
-- [Farmington](https://calaveraslocal.com/town?id=Farmington): 1 listings
+- [Farmington](https://calaveraslocal.com/town?id=Farmington): 1 listing
 
 ## Categories
 - [Wineries & Tasting Rooms](https://calaveraslocal.com/type?id=wine): 69 listings
