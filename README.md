@@ -15,7 +15,8 @@ Local business directories for **Amador**, **Calaveras** and **Tuolumne** counti
 |---|---|---|
 | Daily events refresh | Every day, about 5:17 am Pacific | Pulls new and changed events from Visit Amador, GoCalaveras and Visit Tuolumne County, rebuilds `data/`, commits. |
 | Town chambers refresh | On demand (Actions, Refresh town chambers) | Re-scrapes only the five town chambers and business associations, then rebuilds. The monthly run also includes them. |
-| Monthly full refresh | 1st of the month, about 2:43 am Pacific | Re-scrapes all eleven business sources (Amador Chamber, Sutter Creek Business & Professional Association, Visit Amador, GoCalaveras, Calaveras Chamber, Murphys Business Association, Angels Camp Business Association, Visit Tuolumne County, Tuolumne County Chamber, Sonora Chamber, Yosemite Chamber), new logos and site icons, storefront addresses from business websites, events, then rebuilds and commits. |
+| Open business data refresh | On demand (Actions, Refresh open business data; choose `all` or one source) | Pulls California ABC liquor licenses, California CSLB contractor licenses, OpenStreetMap, and Google Places when the `GOOGLE_PLACES_KEY` secret is set. The monthly run also does this. Contractor listings show town and phone only (no street address), since many licenses are registered at a home. |
+| Monthly full refresh | 1st of the month, about 2:43 am Pacific | Re-scrapes all eleven business sources (Amador Chamber, Sutter Creek Business & Professional Association, Visit Amador, GoCalaveras, Calaveras Chamber, Murphys Business Association, Angels Camp Business Association, Visit Tuolumne County, Tuolumne County Chamber, Sonora Chamber, Yosemite Chamber), new logos and site icons, storefront addresses from business websites, events, then the open business data above, then rebuilds and commits. |
 
 Both can be run by hand: **Actions** tab, pick the workflow, **Run workflow**.
 
