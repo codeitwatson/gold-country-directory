@@ -173,6 +173,7 @@ SRC_CAT = {
 # Town chambers and business associations (scrape.py chambers())
 for _k in [c for c, _ in CATS]:
     SRC_CAT['sc:' + _k] = _k; SRC_CAT['acba:' + _k] = _k
+    SRC_CAT['gcd:' + _k] = _k  # opendata.py sources (ABC, CSLB, OpenStreetMap, Google)
 SRC_CAT.update({
     'yc:real-estate-%26-property-management': 'realestate', 'yc:real-estate-': 'realestate', 'yc:artists-%26-craftsmen': 'attractions',
     'yc:food-%26-beverage': 'dining', 'yc:food': 'dining', 'yc:retail-food': 'food', 'yc:clubs-%26-non-profit': 'community', 'yc:retail': 'shopping',

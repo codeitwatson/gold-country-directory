@@ -1,0 +1,35 @@
+name: Refresh open business data
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: refresh, cancel-in-progress: false }
+jobs:
+  opendata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests beautifulsoup4 pillow
+      - name: State licenses, OpenStreetMap and Google Places
+        env: { GOOGLE_PLACES_KEY: '${{ secrets.GOOGLE_PLACES_KEY }}' }
+        run: PYTHONPATH=scripts python scripts/opendata.py all
+      - name: Rebuild site data
+        run: |
+          PYTHONPATH=scripts python scripts/build_data.py
+          PYTHONPATH=scripts python scripts/build_public.py
+          python scripts/build_newsletter.py
+          PYTHONPATH=scripts python scripts/build_preview.py
+      - name: Commit
+        run: |
+          git config user.name "gcd-bot"
+          git config user.email "gcd-bot@users.noreply.github.com"
+          git add raw data logos preview newsletter build || true
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Refresh open business data $(date -u +%F)"
+          git pull --rebase
+          git push
+          for c in amador calaveras tuolumne; do for f in businesses.json meta.json sprite.json logos.webp; do
+            curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/data/$c/$f" > /dev/null || true; done; done

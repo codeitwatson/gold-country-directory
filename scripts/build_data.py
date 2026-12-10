@@ -194,7 +194,7 @@ def build_tuolumne():
     tc = json.load(open('raw/tcchamber.json'))
     for x in tc:
         name = clean(re.sub(r'\s*\|\s*Tuolumne Chamber.*$', '', x.get('title', '')))
-        if not name or EXCLUDE_NAME.search(name) or re.search(r"^(mcdonald|taco bell|carl.s jr|walmart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway|chevron|shell|arco|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase|us bank)", name, re.I): continue
+        if not name or EXCLUDE_NAME.search(name) or re.search(r"^(mcdonald'?s\b|taco bell|carl.s jr|walmart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway$|chevron|shell( gas| station)?$|arco( am ?/?pm)?$|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase( bank)?$|us bank)", name, re.I): continue
         t = x['t'].replace(name, ' ', 1)
         am = re.search(r'Address:\s*(.*?)(?=Phone Number:|Website:|Email:|Directions|Previous Business|$)', t)
         addr_full = clean(am.group(1)) if am else ''
@@ -240,8 +240,12 @@ DROP = re.compile(r'(^arnold$|^airport day|turkey trot|lecture series|department
 EXTRA = {'amador': [('raw/suttercreek.json', 'Sutter Creek Business & Professional Association')],
          'calaveras': [('raw/murphysba.json', 'Murphys Business Association'), ('raw/acba.json', 'Angels Camp Business Association')],
          'tuolumne': [('raw/yosemitechamber.json', 'Yosemite Chamber of Commerce'), ('raw/sonorachamber.json', 'Sonora Chamber of Commerce')]}
+# Non-membership sources (scripts/opendata.py), merged after the chambers so member details win
+OPEN = [('google', 'Google'), ('osm', 'OpenStreetMap'), ('abc', 'California ABC liquor licenses'), ('cslb', 'California Contractors State License Board')]
+for _c in EXTRA:
+    EXTRA[_c] += [(f'raw/{k}_{_c}.json', label) for k, label in OPEN]
 DEFAULT_TOWN = {'raw/suttercreek.json': 'Sutter Creek', 'raw/murphysba.json': 'Murphys', 'raw/acba.json': 'Angels Camp'}
-CHAIN = re.compile(r"^(mcdonald|round table|taco bell|carl.s jr|walmart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway|chevron|shell|arco|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase|us bank|aaa\b)", re.I)
+CHAIN = re.compile(r"^(mcdonald'?s\b|round table|taco bell|carl.s jr|walmart|wal-mart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway$|chevron|shell( gas| station)?$|arco( am ?/?pm)?$|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase( bank)?$|us bank|aaa\b|dollar general|dollar tree|grocery outlet|raley|kfc|pizza hut|domino|little caesar|wendy'?s|arby|sonic drive|denny'?s|dutch bros|tractor supply|big 5|harbor freight|napa auto|the ups store|ups store|fedex|usps|united states postal|t-mobile|circle k|valero|76$|union 76|beacon$|speedway$|holiday station|ampm|am/pm|walgreens|mountain mike|panda express|jamba|baskin|dairy queen|a&w|el pollo loco|chipotle|petco|rent-a-center|aaron'?s|goodwill|h&r block|jackson hewitt|dmv\b|social security)", re.I)
 
 def merge_extra(store, county):
     for f, src in EXTRA[county]:
@@ -259,7 +263,8 @@ def merge_extra(store, county):
             street = re.match(r'\s*(\d{1,6} [^,]+)', addr)
             logo = x.get('logo', '') if x.get('logo') and os.path.exists(f'logos/{county}/{x["logo"]}') else ''
             r = rec(name=name, town=town, phone=fmt_phone(x.get('phone', '')), email=x.get('email', ''), website=fmt_web(x.get('web', '')),
-                    address=tidy_addr(street.group(1) if street else '', town), desc=clean(x.get('desc', '')), logo=logo, src=[src])
+                    address=tidy_addr(street.group(1) if street else '', town), desc=clean(x.get('desc', '')), logo=logo, src=[src],
+                    hours=clean(x.get('hours', '')))
             r['cat_hint'] = x.get('cats', [])
             merge_into(store, r)
 
