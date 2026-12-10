@@ -683,7 +683,7 @@ function bindGlobal() {
     const ok = $('[data-lxok]'); const name = nf.elements.first_name, ph = nf.elements.phone;
     [name, ph].forEach(x => x.toggleAttribute('aria-invalid', !x.value.trim()));
     if (!name.value.trim() || ph.value.replace(/\D/g, '').length < 10) { ok.hidden = false; ok.textContent = 'Please add your name and a phone number so we can reach you.'; (name.value.trim() ? ph : name).focus(); return; }
-    const d = Object.fromEntries(new FormData(nf).entries()); d.message = d.story || '';
+    const d = Object.fromEntries(new FormData(nf).entries());
     const b = nf.querySelector('button[type=submit]'); b.disabled = true; const res = await sendLead('spotlight', d).catch(() => 'err'); b.disabled = false;
     ok.hidden = false; ok.textContent = res === 'err' ? 'Something went wrong. Please email ' + CFG.contact + '.' : res === 'mail' ? 'Opening your email app with the details filled in.' : 'Thank you! We will be in touch soon to hear the whole story.' + (res === 'preview' ? ' (Preview: connect the GHL webhook to collect these.)' : '');
     if (res !== 'err') nf.reset(); });
