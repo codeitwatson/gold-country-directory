@@ -292,9 +292,57 @@ def merge_domains(store):
         else:
             by[key] = k
 
+OPEN_SRC = {label for _, label in OPEN}
+GENERIC_WORDS = r'\b(the|and|inc|llc|co|company|corp|restaurant|cafe|café|winery|vineyards?|vintners?|wines?|cellars?|estate|tasting room|store|shop|market|deli|saloon|steakhouse|bar|grill|resort|inn|hotel|motel|rv|park|community|services?|construction|of)\b'
+def fkey(n):
+    return re.sub(r'[^a-z0-9]', '', re.sub(GENERIC_WORDS, ' ', n.lower().replace('&', ' ')))
+def toks(n):
+    return set(re.findall(r'[a-z0-9]+', n.lower().replace('&', ' '))) - {'the', 'and', 'inc', 'llc', 'co'}
+PLACE_WORDS = {w.lower() for _c in COUNTY_TOWNS.values() for t in _c[0] for w in re.findall(r'[A-Za-z]+', t)} | {'amador', 'calaveras', 'tuolumne', 'county', 'yosemite'}
+def sig(n):
+    w = set(re.findall(r'[a-z0-9]+', re.sub(GENERIC_WORDS, ' ', n.lower().replace("'", '').replace('&', ' '))))
+    return w - PLACE_WORDS - {'in', 'at', 'on', 'heart', 'suites', 'area', 'resort', 'rancheria', 'house'} if len(w - PLACE_WORDS) >= 2 else w - PLACE_WORDS
+
+def dedupe_fuzzy(store):
+    items = list(store.items())
+    by_town = collections.defaultdict(list)
+    for k, v in items:
+        by_town[v['town'] or 'Countywide'].append(k)
+    gone = set()
+    def same(a, b):
+        ka, kb = fkey(a['name']), fkey(b['name'])
+        if len(ka) >= 5 and ka == kb: return True
+        short, long_ = sorted((re.sub(r'[^a-z0-9]', '', a['name'].lower()), re.sub(r'[^a-z0-9]', '', b['name'].lower())), key=len)
+        if len(short) >= 8 and long_.startswith(short): return True
+        ta, tb = toks(a['name']), toks(b['name'])
+        if len(ta) >= 2 and len(tb) >= 2 and len(ta & tb) / len(ta | tb) >= 0.8: return True
+        sa, sb = sig(a['name']), sig(b['name'])
+        small, big = sorted((sa, sb), key=len)
+        if len(small) >= 2 and small <= big: return True
+        return False
+    for town, keys in by_town.items():
+        pool = keys + (by_town['Countywide'] if town != 'Countywide' else [])
+        for i, ka in enumerate(keys):
+            if ka in gone: continue
+            for kb in pool[i + 1:] if town == 'Countywide' else [x for x in pool if x != ka]:
+                if kb in gone or kb == ka or kb not in store or ka not in store: continue
+                a, b = store[ka], store[kb]
+                a_new, b_new = set(a['src']) <= OPEN_SRC, set(b['src']) <= OPEN_SRC
+                if not (a_new or b_new) or not same(a, b): continue
+                keep, drop = (kb, ka) if a_new and not b_new else (ka, kb)
+                K, D = store[keep], store[drop]
+                for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'logo']:
+                    if (not K[f] or (f == 'town' and K[f] == 'Countywide')) and D[f]: K[f] = D[f]
+                if len(D['desc']) > len(K['desc']): K['desc'] = D['desc']
+                K['src'] = sorted(set(K['src'] + D['src']))
+                if D.get('cat_hint') and not K.get('cat_hint'): K['cat_hint'] = D['cat_hint']
+                del store[drop]; gone.add(drop)
+                if drop == ka: break
+
 def finalize(store, county, cname):
     merge_extra(store, county)
     merge_domains(store)
+    dedupe_fuzzy(store)
     out = []
     os.makedirs(f'logos/{county}', exist_ok=True)
     for v in store.values():
