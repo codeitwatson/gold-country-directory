@@ -76,8 +76,10 @@ def abc():
     z = zipfile.ZipFile(io.BytesIO(r.content))
     name = [n for n in z.namelist() if n.lower().endswith(('.csv', '.txt'))][0]
     text = z.read(name).decode('latin-1')
-    rd = csv.reader(io.StringIO(text))
-    head = [h.strip().lower() for h in next(rd)]
+    rd = csv.reader(io.StringIO(text.lstrip('\ufeff\u00ef\u00bb\u00bf')))
+    head = next(rd)
+    while len(head) < 5: head = next(rd)
+    head = [h.strip().lower() for h in head]
     print('ABC columns:', head)
     col = lambda *keys: next((i for i, h in enumerate(head) if all(k in h for k in keys)), None)
     i_type, i_stat, i_prim, i_dba = col('license', 'type'), col('status'), col('primary'), col('dba')
@@ -131,9 +133,22 @@ def cslb_csv():
     f = form(h); f.update({'__EVENTTARGET': 'ctl00$MainContent$ddlStatus', '__EVENTARGUMENT': '', 'ctl00$MainContent$ddlStatus': 'M'})
     h = s.post(url, data=f, timeout=120).text
     f = form(h); f.update({'__EVENTTARGET': 'ctl00$MainContent$lbMasterCSV', '__EVENTARGUMENT': '', 'ctl00$MainContent$ddlStatus': 'M'})
-    r = s.post(url, data=f, timeout=900)
-    r.raise_for_status()
-    data = r.content
+    data = b''
+    for attempt in range(4):
+        try:
+            with s.post(url, data=f, timeout=900, stream=True, headers={'Accept-Encoding': 'identity'}) as r:
+                r.raise_for_status()
+                buf = io.BytesIO()
+                for chunk in r.iter_content(1 << 20): buf.write(chunk)
+                data = buf.getvalue()
+            break
+        except Exception as e:
+            print('CSLB download attempt', attempt + 1, 'failed', repr(e)); time.sleep(20)
+            h = s.get(url, timeout=120).text
+            f = form(h); f.update({'__EVENTTARGET': 'ctl00$MainContent$ddlStatus', '__EVENTARGUMENT': '', 'ctl00$MainContent$ddlStatus': 'M'})
+            h = s.post(url, data=f, timeout=120).text
+            f = form(h); f.update({'__EVENTTARGET': 'ctl00$MainContent$lbMasterCSV', '__EVENTARGUMENT': '', 'ctl00$MainContent$ddlStatus': 'M'})
+    if not data: raise RuntimeError('CSLB download failed')
     print('CSLB download', len(data), r.headers.get('content-type'))
     if data[:2] == b'PK':
         z = zipfile.ZipFile(io.BytesIO(data)); data = z.read(z.namelist()[0])
@@ -141,8 +156,10 @@ def cslb_csv():
 
 def cslb():
     text = cslb_csv()
-    rd = csv.reader(io.StringIO(text))
-    head = [h.strip().lower() for h in next(rd)]
+    rd = csv.reader(io.StringIO(text.lstrip('\ufeff')))
+    head = next(rd)
+    while len(head) < 5: head = next(rd)
+    head = [h.strip().lower() for h in head]
     print('CSLB columns:', head)
     col = lambda *keys: next((i for i, h in enumerate(head) if all(k in h for k in keys)), None)
     i_name, i_city, i_zip, i_cty = col('businessname') if col('businessname') is not None else col('business', 'name'), col('city'), col('zip'), col('county')
@@ -215,7 +232,7 @@ out center tags;"""
         rows = []
         for ep in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'):
             try:
-                r = requests.post(ep, data={'data': q % c.title()}, headers=UA, timeout=400)
+                r = requests.post(ep, data={'data': q % c.title()}, headers={'User-Agent': 'GoldCountryLocal/1.0 (+https://github.com/codeitwatson/gold-country-directory)', 'Accept': '*/*'}, timeout=400)
                 r.raise_for_status(); els = r.json()['elements']; break
             except Exception as e:
                 print('overpass failed', ep, repr(e)); els = None
