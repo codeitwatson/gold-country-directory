@@ -1,0 +1,15 @@
+[
+{
+"name": "Twain Harte Rentals",
+"addr": "22910 Twain Harte Dr #101, Twain Harte, CA 95383",
+"town": "Twain Harte",
+"phone": "(209) 586-5204",
+"web": "http://www.twainharterentals.com/",
+"desc": "",
+"cats": [
+"gcd:realestate"
+],
+"gmaps": "https://maps.google.com/?cid=8702798984742521184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+"gid": "ChIJnykLxPTLkIARYEk1NZGNxng"
+}
+]
