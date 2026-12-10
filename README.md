@@ -36,7 +36,7 @@ Each county site is set up in **site-wide mode** (live on all three domains):
 - **Website > Settings > Head tracking code:** `ghl/<county>/head-tracking-code.html`
 - **Website > Settings > Body tracking code:** `ghl/<county>/website-body-tracking-code.html` (loads `gcd.css` and `gcd.js` with `window.GCD_COUNTY` set)
 - **Optimize JavaScript:** off (otherwise GHL lazy-loads the app script)
-- **Favicon:** `site/cursors/nugget-64.png` on jsDelivr
+- **Favicon:** `site/favicons/<county>-180.png` on jsDelivr (gcd.js also adds the SVG and Apple touch icons)
 - **Settings > Domains > Manage:** Default Page and 404 Page both set to Home
 
 The website has 11 pages, each a single blank section; the app reads the URL path and draws the right page.
