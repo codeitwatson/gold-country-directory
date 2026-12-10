@@ -64,6 +64,12 @@ Detail pages use `?id=` in the URL, for example `amadorlocal.com/business?id=coo
 
 **The three sites link to each other** (Gold Country Local): a county switcher next to the logo, "Cross the county line" cards on the home and Towns pages, a footer column, "Also happening next door" on the Events page, and the weekly email footer. The domains live in `net` near the top of `site/gcd.js`.
 
+## Adding businesses by hand
+
+Some small businesses (often home-based services) have no public listing anywhere: not a chamber, not a state license list, not Google. Add these to `listings.csv` in the repo (GitHub: open the file, click the pencil, add a row, Commit changes). Columns: name, town, category, phone, website, email, address, description. Category is one of: wine, dining, drinks, lodging, shopping, food, attractions, wellness, home, auto, realestate, pro, events, pets, community. The listing appears after the next refresh (or run any workflow).
+
+`lookups.txt` is different: a name and town that Google does have, but the area searches missed. Each line costs one Google search a month.
+
 ## Running the build locally
 
 ```
