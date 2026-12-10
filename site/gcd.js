@@ -1,7 +1,34 @@
 /* Gold Country Directory app. Renders one page into <div id="gcd" data-county data-page data-data data-routes>.
    Works inside GHL custom code blocks (query-string routes) and in static previews (hash routes). */
+/* Version pin: when loaded from the moving @main address, look up the exact commit in site/version.txt and load
+   gcd.css and gcd.js from that commit instead, so the two files always match and updates arrive within minutes. */
+(() => {
+  const me = (document.currentScript && document.currentScript.src) || '';
+  if (!/gold-country-directory@main\/site\/gcd\.js/.test(me) || window.__gcdPinned) return;
+  window.__gcdPinned = 'checking';
+  const done = ok => { window.__gcdPinned = ok ? 'pinned' : 'main'; if (!ok && window.__gcdMain) window.__gcdMain(); };
+  const repo = 'https://cdn.jsdelivr.net/gh/codeitwatson/gold-country-directory@';
+  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 2500);
+  fetch('https://raw.githubusercontent.com/codeitwatson/gold-country-directory/main/site/version.txt', {cache: 'no-store', signal: ctl.signal})
+    .then(r => r.ok ? r.text() : '').catch(() => '').then(v => {
+      clearTimeout(tm); v = (v || '').trim();
+      if (!/^[0-9a-f]{7,40}$/.test(v)) return done(false);
+      const base = repo + v + '/site/';
+      const old = [...document.querySelectorAll('link[rel=stylesheet]')].filter(l => /gold-country-directory@main\/site\/gcd\.css/.test(l.href));
+      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'gcd.css';
+      css.onload = () => old.forEach(l => l.remove()); document.head.appendChild(css);
+      const js = document.createElement('script'); js.src = base + 'gcd.js';
+      js.onerror = () => done(false); js.onload = () => { window.__gcdPinned = 'pinned'; };
+      document.body.appendChild(js);
+    });
+})();
 (() => {
 'use strict';
+if (window.__gcdPinned === 'checking' && /gold-country-directory@main\/site\/gcd\.js/.test((document.currentScript && document.currentScript.src) || '')) {
+  // the pinned copy will run; if the lookup fails, run this copy instead
+  const self = document.currentScript.src; window.__gcdMain = () => { const s = document.createElement('script'); s.src = self.replace('@main/', '@main/') + (self.includes('?') ? '&' : '?') + 'run=1'; document.body.appendChild(s); };
+  return;
+}
 let root = document.getElementById('gcd');
 // Site-wide mode: the website's body tracking code loads this script with window.GCD_COUNTY set; every page gets the app.
 if (!root && window.GCD_COUNTY) { root = document.createElement('div'); root.id = 'gcd'; document.body.prepend(root); document.documentElement.classList.add('gcd-site'); }

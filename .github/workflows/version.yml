@@ -1,0 +1,20 @@
+name: Stamp site version
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '!site/version.txt']
+permissions:
+  contents: write
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point site/version.txt at this commit
+        run: |
+          echo "$GITHUB_SHA" > site/version.txt
+          git config user.name "gcd-bot"
+          git config user.email "gcd-bot@users.noreply.github.com"
+          git add site/version.txt
+          git commit -m "Site version ${GITHUB_SHA::7}"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
