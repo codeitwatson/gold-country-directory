@@ -185,12 +185,11 @@ def cslb():
         county = cty if cty in COUNTIES else ZIP2C.get((row[i_zip] or '')[:5])
         if county not in COUNTIES: continue
         st = row[i_stat].strip().upper(); statuses[st] = statuses.get(st, 0) + 1
-        if shown < 25 and county == 'calaveras':
-            shown += 1; print('CSLB sample:', ' || '.join(row[i] if i is not None else '-' for i in (i_name, i_n2, i_full, i_bt)))
         if st not in ('CLEAR', 'ACTIVE'): continue
-        nm = tidy_name(row[i_name])
+        full = row[i_full].strip() if i_full is not None else ''
+        nm = tidy_name(full or row[i_name])
         if not nm: continue
-        if i_bt is not None and 'sole' in row[i_bt].lower(): nm = owner_first(nm)
+        if not full and i_bt is not None and 'sole' in row[i_bt].lower(): nm = owner_first(nm)
         codes = [c.strip().upper() for c in re.split(r'[|,;]', row[i_cls] or '') if c.strip()]
         kinds = [CSLB_CLASS.get(c) or CSLB_CLASS.get(re.sub(r'^(C)(\d)', r'\1-\2', c)) for c in codes]
         kinds = [k for k in kinds if k][:4]
