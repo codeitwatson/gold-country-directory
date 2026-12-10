@@ -128,7 +128,8 @@
 .gcd .slide{opacity:0;transition:opacity 1.6s ease}
 .gcd .slide.on{opacity:1}
 .gcd .slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transform-origin:var(--o,50% 50%)}
-.gcd .slide.on img{animation:gcdkb 9s linear forwards}
+/* the outgoing slide keeps zooming while it fades out (same animation, so it does not restart or snap back) */
+.gcd .slide.on img,.gcd .slide.was img{animation:gcdkb 9s linear forwards}
 @keyframes gcdkb{from{transform:scale(1.12)}to{transform:scale(1.0)}}
 .gcd .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,.12) 30%,rgba(0,0,0,.35) 62%,color-mix(in srgb,var(--night) 92%,transparent) 100%),radial-gradient(120% 80% at 0% 100%,color-mix(in srgb,var(--night) 70%,transparent),transparent 60%)}
 .gcd .hero .in{position:relative;z-index:2;padding:calc(var(--hdr) + 32px) 0 clamp(36px,7vh,90px)}

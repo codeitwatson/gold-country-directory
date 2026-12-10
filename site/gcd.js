@@ -665,7 +665,7 @@ function bindGlobal() {
   const slides = $$('.slide');
   if (slides.length > 1) {
     let i = 0, tm;
-    const go = n => { slides[i].classList.remove('on'); i = (n + slides.length) % slides.length; slides[i].classList.add('on');
+    const go = n => { const prev = slides[i]; prev.classList.add('was'); prev.classList.remove('on'); clearTimeout(prev._was); prev._was = setTimeout(() => prev.classList.remove('was'), 2200); i = (n + slides.length) % slides.length; slides[i].classList.remove('was'); slides[i].classList.add('on');
       const s = slides[i].querySelector('img'); if (s && s.loading === 'lazy') s.loading = 'eager';
       $('[data-capt]').textContent = PH.hero[i][2]; $('[data-capp]').textContent = PH.hero[i][1];
       $$('[data-slide]').forEach((d, k) => { d.classList.remove('on'); if (k === i) { void d.offsetWidth; d.classList.add('on'); } });
