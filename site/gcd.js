@@ -811,9 +811,9 @@ function seo(res) {
   document.title = title;
   const head = document.head, meta = (k, v, attr = /^(og|article):/.test(k) ? 'property' : 'name') => { if (!v) return; let m = head.querySelector(`meta[${attr}="${k}"]`); if (!m) { m = document.createElement('meta'); m.setAttribute(attr, k); head.appendChild(m); } m.setAttribute('content', v); };
   let cl = head.querySelector('link[rel="canonical"]'); if (!cl) { cl = document.createElement('link'); cl.rel = 'canonical'; head.appendChild(cl); } cl.href = canon;
-  const img = pimg(photo, 2000);
-  [['description', desc], ['robots', res.nf ? 'noindex, follow' : 'index, follow, max-image-preview:large'], ['og:title', title], ['og:description', desc], ['og:url', canon], ['og:site_name', COUNTY.brand], ['og:locale', 'en_US'], ['og:image', img], ['og:image:alt', C + ', California'],
-    ['og:type', p === 'business' ? 'business.business' : 'website'], ['twitter:card', 'summary_large_image'], ['twitter:title', title], ['twitter:description', desc], ['twitter:image', img], ['geo.region', 'US-CA'], ['geo.placename', C + ', California']].forEach(([k, v]) => meta(k, v));
+  const img = pimg(photo, 2000), card = GCD_BASE + 'site/og/' + CFG.county + '.jpg';
+  [['description', desc], ['robots', res.nf ? 'noindex, follow' : 'index, follow, max-image-preview:large'], ['og:title', title], ['og:description', desc], ['og:url', canon], ['og:site_name', COUNTY.brand], ['og:locale', 'en_US'], ['og:image', card], ['og:image:type', 'image/jpeg'], ['og:image:width', '1200'], ['og:image:height', '630'], ['og:image:alt', COUNTY.brand + ': local businesses and events in ' + C + ', California'],
+    ['og:type', p === 'business' ? 'business.business' : 'website'], ['twitter:card', 'summary_large_image'], ['twitter:title', title], ['twitter:description', desc], ['twitter:image', card], ['geo.region', 'US-CA'], ['geo.placename', C + ', California']].forEach(([k, v]) => meta(k, v));
   const ld = {'@context': 'https://schema.org', '@graph': [
     {'@type': 'Organization', '@id': 'https://goldcountrylocal.com/#org', name: 'Gold Country Local', url: 'https://goldcountrylocal.com/', logo: GCD_BASE + 'site/favicons/' + CFG.county + '-512.png', parentOrganization: {'@type': 'Organization', name: 'CoreMap Builds, Inc.', url: 'https://www.coremapbuilds.com/'}},
     {'@type': 'WebSite', '@id': origin + '/#website', name: COUNTY.brand, url: origin + '/', inLanguage: 'en-US', publisher: {'@id': 'https://goldcountrylocal.com/#org'}, about: {'@id': origin + '/#county'},

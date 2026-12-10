@@ -270,12 +270,15 @@ def head(title, desc, path, img, ld, extra=''):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}{img}">
-<meta property="og:image:alt" content="Highway 108 at sunset in California's Gold Country">
+<meta property="og:image" content="{SITE}/site/og/gold-country.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gold Country Local: the local guides to Amador, Calaveras and Tuolumne counties">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
-<meta name="twitter:image" content="{SITE}{img}">
+<meta name="twitter:image" content="{SITE}/site/og/gold-country.jpg">
 <link rel="icon" href="/site/favicons/gold.svg" type="image/svg+xml">
 <link rel="icon" href="/site/favicons/gold-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/site/favicons/gold-180.png">

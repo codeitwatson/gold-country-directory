@@ -39,11 +39,12 @@ jobs:
           PYTHONPATH=scripts python scripts/build_preview.py
           python scripts/build_seo.py
           python scripts/build_master.py
+          python scripts/build_og.py
       - name: Commit
         run: |
           git config user.name "gcd-bot"
           git config user.email "gcd-bot@users.noreply.github.com"
-          git add data raw logos preview newsletter sitemaps llms sitemap.xml ghl index.html privacy 404.html robots.txt llms.txt
+          git add data raw logos preview newsletter sitemaps llms sitemap.xml ghl index.html privacy 404.html robots.txt llms.txt site/og
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Monthly full refresh $(date -u +%F)"
           git push
