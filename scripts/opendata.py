@@ -33,6 +33,16 @@ def title(s):
         out.append(t)
     return ' '.join(out)
 
+FIRST_NAMES = set(['aaron', 'abel', 'adam', 'adrian', 'al', 'alan', 'albert', 'alberto', 'alex', 'alexander', 'alfred', 'allen', 'alvin', 'andrew', 'andy', 'angel', 'angela', 'ann', 'anna', 'anne', 'anthony', 'antonio', 'armando', 'art', 'arthur', 'austin', 'barbara', 'barry', 'ben', 'benjamin', 'bernard', 'bill', 'billy', 'blake', 'bob', 'bobby', 'brad', 'bradley', 'brady', 'brandon', 'brenda', 'brent', 'brett', 'brian', 'bruce', 'bryan', 'butch', 'byron', 'calvin', 'cameron', 'carl', 'carlos', 'carol', 'caroline', 'carrie', 'casey', 'cathy', 'chad', 'charles', 'charlie', 'chase', 'chris', 'christian', 'christina', 'christine', 'christopher', 'chuck', 'cindy', 'clark', 'clay', 'clayton', 'clifford', 'clint', 'clinton', 'cody', 'colby', 'cole', 'colin', 'connie', 'craig', 'curtis', 'cynthia', 'dale', 'dan', 'dana', 'dane', 'daniel', 'danny', 'darin', 'darrell', 'darren', 'dave', 'david', 'dawn', 'dean', 'debbie', 'deborah', 'dennis', 'derek', 'derrick', 'diana', 'diane', 'don', 'donald', 'donna', 'doug', 'douglas', 'drew', 'duane', 'dustin', 'dwayne', 'dwight', 'dylan', 'earl', 'ed', 'eddie', 'edward', 'elizabeth', 'emily', 'enrique', 'eric', 'erik', 'ernest', 'ethan', 'eugene', 'evan', 'fernando', 'francisco', 'frank', 'fred', 'frederick', 'gabriel', 'gary', 'gene', 'george', 'gerald', 'gil', 'gina', 'glen', 'glenn', 'gordon', 'grady', 'grant', 'greg', 'gregory', 'gustavo', 'hank', 'harold', 'harry', 'heather', 'hector', 'henry', 'holly', 'howard', 'ian', 'isaac', 'jack', 'jacob', 'jaime', 'jake', 'james', 'jamie', 'jan', 'jane', 'janet', 'jared', 'jason', 'javier', 'jay', 'jeanette', 'jed', 'jeff', 'jeffery', 'jeffrey', 'jennifer', 'jeremy', 'jerry', 'jesse', 'jessica', 'jesus', 'jill', 'jim', 'jimmy', 'jodi', 'joe', 'joel', 'john', 'johnny', 'jon', 'jonathan', 'jordan', 'jorge', 'jose', 'joseph', 'josh', 'joshua', 'joy', 'juan', 'judy', 'julie', 'justin', 'karen', 'kathleen', 'kathy', 'keith', 'kelly', 'ken', 'kenneth', 'kenny', 'kevin', 'kim', 'kirk', 'kris', 'kristin', 'kurt', 'kurtis', 'kyle', 'lance', 'larry', 'laura', 'lawrence', 'lee', 'leonard', 'leslie', 'levi', 'lewis', 'linda', 'lisa', 'lloyd', 'logan', 'lonnie', 'lori', 'louis', 'lucas', 'luis', 'luke', 'lyle', 'lynn', 'manuel', 'marc', 'marcus', 'maria', 'marie', 'mario', 'mark', 'marshall', 'martin', 'marty', 'mary', 'mason', 'matt', 'matthew', 'mel', 'merle', 'michael', 'michelle', 'miguel', 'mike', 'miles', 'misty', 'mitchell', 'nancy', 'nate', 'nathan', 'neil', 'nicholas', 'nick', 'nicole', 'noah', 'norman', 'oscar', 'pamela', 'pat', 'patricia', 'patrick', 'paul', 'pedro', 'peter', 'phil', 'phillip', 'rachel', 'rafael', 'ralph', 'ramon', 'randall', 'randy', 'raul', 'ray', 'raymond', 'rebecca', 'reid', 'rex', 'ricardo', 'rich', 'richard', 'rick', 'ricky', 'rob', 'robert', 'roberto', 'robin', 'rod', 'rodney', 'roger', 'ron', 'ronald', 'ross', 'roy', 'ruben', 'rudy', 'russell', 'rusty', 'ruth', 'ryan', 'sally', 'sam', 'samuel', 'sandra', 'sara', 'sarah', 'scott', 'sean', 'sergio', 'seth', 'shane', 'shannon', 'shaun', 'shawn', 'sheila', 'sherry', 'stanley', 'stephen', 'steve', 'steven', 'susan', 'tammy', 'tanner', 'tara', 'tate', 'ted', 'teresa', 'terry', 'thomas', 'tim', 'timothy', 'tina', 'todd', 'tom', 'tommy', 'tony', 'tracy', 'travis', 'trevor', 'trish', 'troy', 'ty', 'tyler', 'val', 'vernon', 'vicki', 'victor', 'vincent', 'wade', 'walter', 'warren', 'wayne', 'wendy', 'wesley', 'william', 'willie', 'wyatt', 'zachary'])
+
+def owner_first(n):
+    t = n.split()
+    if len(t) >= 2 and t[1].lower() in FIRST_NAMES and t[0].lower() not in FIRST_NAMES:
+        rest = t[2:]
+        if rest and len(rest[0].rstrip('.')) == 1: rest = rest[1:]
+        return ' '.join([t[1], t[0]] + rest)
+    return n
+
 def tidy_name(n):
     n = title(n)
     n = re.sub(r',?\s+(LLC|L\.L\.C\.|Inc\.?|Incorporated|Corp\.?|Corporation|LP|LLP|Ltd\.?)$', '', n, flags=re.I)
@@ -135,7 +145,7 @@ def cslb_csv():
     h = s.post(url, data=f, timeout=120).text
     f = form(h); f.update({'__EVENTTARGET': 'ctl00$MainContent$lbMasterCSV', '__EVENTARGUMENT': '', 'ctl00$MainContent$ddlStatus': 'M'})
     data = b''
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             with s.post(url, data=f, timeout=900, stream=True, headers={'Accept-Encoding': 'identity'}) as r:
                 r.raise_for_status()
@@ -144,7 +154,7 @@ def cslb_csv():
                 data = buf.getvalue()
             break
         except Exception as e:
-            print('CSLB download attempt', attempt + 1, 'failed', repr(e)); time.sleep(20)
+            print('CSLB download attempt', attempt + 1, 'failed', repr(e)); time.sleep(45 * (attempt + 1))
             h = s.get(url, timeout=120).text
             f = form(h); f.update({'__EVENTTARGET': 'ctl00$MainContent$ddlStatus', '__EVENTARGUMENT': '', 'ctl00$MainContent$ddlStatus': 'M'})
             h = s.post(url, data=f, timeout=120).text
@@ -180,6 +190,7 @@ def cslb():
         if st not in ('CLEAR', 'ACTIVE'): continue
         nm = tidy_name(row[i_name])
         if not nm: continue
+        if i_bt is not None and 'sole' in row[i_bt].lower(): nm = owner_first(nm)
         codes = [c.strip().upper() for c in re.split(r'[|,;]', row[i_cls] or '') if c.strip()]
         kinds = [CSLB_CLASS.get(c) or CSLB_CLASS.get(re.sub(r'^(C)(\d)', r'\1-\2', c)) for c in codes]
         kinds = [k for k in kinds if k][:4]
