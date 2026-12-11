@@ -26,7 +26,7 @@ const CFG = {
   data: (root.dataset.data || (AUTO ? `https://raw.githubusercontent.com/codeitwatson/gold-country-directory/main/data/${county0}/` : 'data/')).replace(/\/?$/, '/'),
   chrome: root.dataset.chrome || 'full',
   routes: Object.assign(AUTO ? {...ROOT_ROUTES} : {home:'index.html',directory:'directory.html',business:'business.html',towns:'towns.html',town:'town.html',categories:'categories.html',category:'category.html',events:'events.html',about:'about.html',newsletter:'newsletter.html',advertise:'advertise.html'}, safeJSON(root.dataset.routes) || {}),
-  contact: root.dataset.contact || 'mindy@coremapbuilds.com',
+  contact: 'mindy@' + (root.dataset.county || 'goldcountry') + 'local.com',
   net: Object.assign({amador: 'https://amadorlocal.com/', calaveras: 'https://calaveraslocal.com/', tuolumne: 'https://tuolumnelocal.com/'}, safeJSON(root.dataset.net) || {}),
   photos: (root.dataset.photos || GCD_BASE + 'photos/').replace(/\/?$/, '/'),
   signup: root.dataset.signup || (AUTO ? HOOKS[county0] : ''),

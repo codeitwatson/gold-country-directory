@@ -19,6 +19,7 @@ import build_og as og
 ROOT = og.ROOT
 OUT = os.path.join(ROOT, 'email')
 W, H = 1200, 420
+ADDRESS = 'CoreMap Builds · 2108 N Street, Ste N · Sacramento, CA 95816'
 
 C = {
     'amador': {'name': 'Amador', 'brand': 'Amador Local', 'domain': 'amadorlocal.com', 'dom': '#6b1734', 'acc': '#d4a23c', 'soft': '#f6ebee', 'night': '#1b0c11'},
@@ -135,12 +136,12 @@ def make(county, kind, bid, first):
   <p style="margin:0 0 10px;font:15px/1.6 {SANS};color:#4d4540"><strong style="color:#17120f">Something not right?</strong> Reply with the fix, or use the <a href="{html.escape(about_link)}" style="color:{c['dom']}">update form</a> any time. Listings are always free.</p>
   <p style="margin:0 0 26px;font:15px/1.6 {SANS};color:#4d4540"><strong style="color:#17120f">Share it.</strong> Post the link on your Facebook or Instagram so neighbors can find you.</p>
   <p style="margin:0 0 2px;font:15px/1.5 {SANS};color:#17120f">Warmly,</p>
-  <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{html.escape(c['brand'])} &middot; mindy@coremapbuilds.com</span></p>
+  <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{html.escape(c['brand'])} &middot; mindy@{county}local.com</span></p>
 </td></tr>
 <tr><td style="background:{c['night']};padding:26px 40px">
   <p style="margin:0 0 6px;font:italic 22px/1.2 {SERIF};color:#ffffff">{html.escape(c['name'])} <span style="font:600 12px/1 {SANS};font-style:normal;letter-spacing:.3em;color:{c['acc']}">&nbsp;LOCAL</span></p>
   <p style="margin:0 0 14px;font:13px/1.6 {SANS};color:#d9d2cc">The free, independent guide to the businesses and events of {html.escape(c['name'])} County, California.</p>
-  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="https://{c['domain']}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You are getting this one-time email because you sent us a listing request.</p>
+  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="https://{c['domain']}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You are getting this one-time email because you sent us a listing request.<br>{ADDRESS}</p>
 </td></tr>
 </table></td></tr></table></body></html>'''
     plain_lead = re.sub('<[^>]+>', '', lead)
@@ -150,7 +151,7 @@ def make(county, kind, bid, first):
         r.get('phone', ''), r.get('website', ''), '', 'See your listing: ' + link, '',
         'Send us your logo: reply to this email with it attached and we will add it.',
         'Something not right? Reply with the fix, or use the form at ' + about_link + '. Listings are always free.', '',
-        'Warmly,', 'Mindy Compton Sideris', c['brand'] + ' · mindy@coremapbuilds.com'] if x is not None)
+        'Warmly,', 'Mindy Compton Sideris', c['brand'] + f' · mindy@{county}local.com', '', ADDRESS] if x is not None)
     os.makedirs(os.path.join(OUT, 'out'), exist_ok=True)
     hp = os.path.join(OUT, 'out', bid + '.html')
     open(hp, 'w', encoding='utf-8').write(page)
@@ -199,12 +200,12 @@ def welcome(county):
   <p style="margin:0 0 10px;font:15px/1.6 {SANS}">{link(base + '/#lx-h', 'Nominate a Local of the month')}</p>
   <p style="margin:0 0 26px;font:15px/1.6 {SANS}">{link(base + '/about#add', 'Add your business (always free)')}</p>
   <p style="margin:0 0 2px;font:15px/1.5 {SANS};color:#17120f">Glad you're here,</p>
-  <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{c['brand']}</span></p>
+  <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{c['brand']} &middot; <a href="mailto:mindy@{county}local.com" style="color:#6f655e">mindy@{county}local.com</a></span></p>
 </td></tr>
 <tr><td style="background:{c['night']};padding:26px 40px">
   <p style="margin:0 0 6px;font:italic 22px/1.2 {SERIF};color:#ffffff">{c['name']} <span style="font:600 12px/1 {SANS};font-style:normal;letter-spacing:.3em;color:{c['acc']}">&nbsp;LOCAL</span></p>
   <p style="margin:0 0 14px;font:13px/1.6 {SANS};color:#d9d2cc">The free, independent guide to the businesses and events of {c['name']} County, California.</p>
-  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="{base}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You're getting this because you signed up at {c['domain']}. You can unsubscribe anytime with the link below.</p>
+  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="{base}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You're getting this because you signed up at {c['domain']}. You can unsubscribe anytime with the link below.<br>{ADDRESS}</p>
 </td></tr>
 </table></td></tr></table></body></html>'''
     p = os.path.join(OUT, f'welcome-{county}.html')

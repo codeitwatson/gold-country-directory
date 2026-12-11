@@ -424,7 +424,7 @@ def build_privacy(st):
 <p class="upd">Effective {eff}. Covers goldcountrylocal.com, amadorlocal.com, calaveraslocal.com and tuolumnelocal.com.</p>
 
 <h2>Who we are</h2>
-<p>Gold Country Local and its three county guides are run by CoreMap Builds, Inc., Jackson, California. Questions: <a href="mailto:mindy@coremapbuilds.com">mindy@coremapbuilds.com</a>.</p>
+<p>Gold Country Local and its three county guides are run by CoreMap Builds, Inc., Jackson, California. Questions: <a href="mailto:mindy@goldcountrylocal.com">mindy@goldcountrylocal.com</a>.</p>
 
 <h2>What you share with us</h2>
 <p>We only collect personal information when you send it to us through a form: the newsletter sign-up, a listing request, an advertising inquiry or a Local of the Month nomination. That can include your name, email, phone number, business name and the message you write.</p>
@@ -442,7 +442,7 @@ def build_privacy(st):
 <p>Listings show information businesses publish themselves, gathered from public sources such as business websites, California ABC and CSLB license records, Google and OpenStreetMap. Business owners can ask us to correct or remove a listing at any time.</p>
 
 <h2>Your California privacy rights</h2>
-<p>If you live in California you can ask to know what personal information we hold about you, ask us to correct or delete it, and opt out of its sale or sharing (we do neither). Email <a href="mailto:mindy@coremapbuilds.com">mindy@coremapbuilds.com</a> and we will respond within 45 days. We will not treat you differently for making a request. Unsubscribe links are in every newsletter.</p>
+<p>If you live in California you can ask to know what personal information we hold about you, ask us to correct or delete it, and opt out of its sale or sharing (we do neither). Email <a href="mailto:mindy@goldcountrylocal.com">mindy@goldcountrylocal.com</a> and we will respond within 45 days. We will not treat you differently for making a request. Unsubscribe links are in every newsletter.</p>
 
 <h2>Children</h2>
 <p>These sites are meant for adults and are not directed to children under 13. We do not knowingly collect information from children.</p>

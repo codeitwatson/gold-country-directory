@@ -18,7 +18,7 @@ for c in DOMAIN:
     for p in PAGES:
         open(f'ghl/{c}/{p}.html', 'w').write(f'''<!-- Gold Country Directory: {c} / {p} page. Paste into one full-width Custom Code element. -->
 <link rel="stylesheet" href="{CDN}/site/gcd.css">
-<div id="gcd" data-county="{c}" data-page="{p}" data-data="{RAW}/data/{c}/" data-contact="mindy@coremapbuilds.com" data-signup="{HOOK.get(c, '')}" data-routes='{routes}'></div>
+<div id="gcd" data-county="{c}" data-page="{p}" data-data="{RAW}/data/{c}/" data-contact="mindy@{c}local.com" data-signup="{HOOK.get(c, '')}" data-routes='{routes}'></div>
 <script src="{CDN}/site/gcd.js" defer></script>
 ''')
 print('ok', {c: bool(HOOK.get(c)) for c in DOMAIN})

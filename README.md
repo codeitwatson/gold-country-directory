@@ -113,7 +113,7 @@ PYTHONPATH=scripts python scripts/build_preview.py
 python scripts/build_ghl.py
 ```
 
-Contact: mindy@coremapbuilds.com
+Contact: mindy@goldcountrylocal.com (each county site uses mindy@amadorlocal.com, mindy@calaveraslocal.com or mindy@tuolumnelocal.com)
 
 ## Weekly newsletter (Business Spotlight + events)
 
@@ -145,7 +145,7 @@ The date is the Monday of the issue. The `id` is the end of the business page li
    - newsletter: add tags `newsletter` and `newsletter-amador` or `newsletter-calaveras` (branch on `county`).
    - advertise: add tag `advertiser`, create an Opportunity or a Task, and send yourself an internal notification with the message.
 
-Until the webhook is set, the sign-up and Advertise forms open the visitor's email app addressed to mindy@coremapbuilds.com, so nothing is lost.
+Until the webhook is set, the sign-up and Advertise forms open the visitor's email app addressed to the county address (mindy@amadorlocal.com and so on), so nothing is lost.
 
 
 
