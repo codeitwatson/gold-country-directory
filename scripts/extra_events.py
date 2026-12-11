@@ -77,7 +77,7 @@ def _soup(get, url):
     if not r or r.status_code != 200:
         print('  casino page failed', url, r.status_code if r else 'no response')
         return None
-    return BeautifulSoup(r.text, 'html.parser')
+    return BeautifulSoup(r.content, 'html.parser', from_encoding='utf-8')
 
 
 def _lines(soup):
@@ -91,28 +91,19 @@ def jackson_rancheria(get, today):
     s = _soup(get, url)
     if not s:
         return []
-    L = _lines(s)
-    try:
-        a = next(i for i, l in enumerate(L) if l.upper().startswith('UPCOMING CONCERTS'))
-    except StopIteration:
-        return []
-    out, buf = [], []
-    for l in L[a + 1:]:
-        if l.upper().startswith('EVENTS') or 'EVENT INFORMATION' in l.upper():
-            break
-        m = re.match(r'^(%s) (\d{1,2}), (\d{4})$' % '|'.join(m.title() for m in MONTHS), l)
-        if m:
-            title = re.sub(r'\s+', ' ', ' '.join(buf)).strip()
-            title = re.sub(r'\b(\w+) \1\b', r'\1', title)
-            if title:
-                out.append(_ev(title, f'{int(m.group(3)):04d}-{MONTHS.index(m.group(1).lower()) + 1:02d}-{int(m.group(2)):02d}', '7:00 PM (doors 5:30 PM)',
-                               'Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road', 'Jackson',
-                               'Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.', url, src='casino'))
-            buf = []
-        elif l.upper() == 'GET TICKETS' or len(l) > 90:
-            buf = [] if len(l) > 90 else buf
-        else:
-            buf.append(l)
+    out = []
+    for h in s.select('h3.c-block__title, .c-block__body h3'):
+        for br in h.find_all('br'):
+            br.replace_with('\n')
+        parts = [re.sub(r'\s+', ' ', p).strip() for p in h.get_text().split('\n') if p.strip()]
+        body = re.sub(r'\s+', ' ', h.find_parent(class_=re.compile('c-block__body')).get_text(' ') if h.find_parent(class_=re.compile('c-block__body')) else h.parent.get_text(' '))
+        m = re.search(r'(%s) (\d{1,2}), (\d{4})' % '|'.join(m.title() for m in MONTHS), body)
+        if not parts or not m:
+            continue
+        sub = ' '.join(parts[1:])
+        out.append(_ev(parts[0], f'{int(m.group(3)):04d}-{MONTHS.index(m.group(1).lower()) + 1:02d}-{int(m.group(2)):02d}', '7:00 PM (doors 5:30 PM)',
+                       'Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road', 'Jackson',
+                       ((sub + '. ') if sub else '') + 'Part of the tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.', url, src='casino'))
     return out
 
 
@@ -138,6 +129,7 @@ def harrahs_norcal(get, today):
     if not s:
         return []
     L = _lines(s)
+    print("  harrah's page lines:", len(L), '|', ' / '.join(L[:6])[:200])
     out = []
     for i, l in enumerate(L[:-1]):
         m = re.match(r'^(%s), (%s) (\d{1,2})$' % ('|'.join(d.title() for d in DAYS), '|'.join(m.title() for m in MONTHS)), l)
@@ -184,29 +176,43 @@ def black_oak(get, today):
 def chicken_ranch(get, today, horizon):
     url = 'https://chickenranchcasinoresort.com/entertainment'
     s = _soup(get, url)
-    out = []
+    out, links = [], set()
     if s:
-        for h in s.find_all(['h2', 'h3'], class_=re.compile('event_name')):
-            card = h.find_parent(class_=re.compile('event_content|event_card|card')) or h.parent.parent
-            g = lambda k: (card.find(class_=re.compile(k)) or {}).get_text(' ', strip=True) if card.find(class_=re.compile(k)) else ''
-            title, venue, when, time = h.get_text(' ', strip=True).title(), g('_venue'), g('_date'), g('_time')
-            loc = 'Chicken Ranch Casino Resort' + (', ' + venue.title() if venue else '') + ', 9100 People of the Mountain Road'
-            wd = re.match(r'^(%s)S$' % '|'.join(d.upper() for d in DAYS), when.upper())
-            md = re.search(r'(%s) (\d{1,2})' % '|'.join(m.upper() for m in MONTHS), when.upper())
+        links |= set(re.findall(r'https://www\.eventbrite\.com/e/[a-z0-9-]+-tickets-\d+', str(s)))
+        L = _lines(s)
+        start = next((i for i, l in enumerate(L) if l.upper() == 'ENTERTAINMENT'), 0)
+        for i in range(start + 2, len(L) - 1):
+            l = L[i].upper()
+            wd = re.match(r'^(%s)S$' % '|'.join(d.upper() for d in DAYS), l)
+            md = re.match(r'^(%s) (\d{1,2})$' % '|'.join(m.upper() for m in MONTHS), l)
+            if not (wd or md):
+                continue
+            title, sub, time = L[i - 2].title(), L[i - 1], L[i + 1]
+            if re.search(r'BUY TICKETS|DETAILS', title, re.I):
+                continue
+            time = re.sub(r'(\d)(AM|PM)', r'\1 \2', time.upper()).replace(' - ', ' to ').replace('-', ' to ')
+            venue = 'Chicken Ranch Casino Resort, 9100 People of the Mountain Road'
+            blurb = sub.title() + ' at Chicken Ranch Casino Resort. Ages 21+.'
+            if sub.upper() in ('PROPER & PLUME', 'PROPER AND PLUME'):
+                venue = 'Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road'
+                blurb = 'At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.'
             if wd:
                 until = min(horizon, (_d(today) + datetime.timedelta(days=56)).isoformat())
                 for ds in weekly(today, DAYS.index(wd.group(1).lower()), until):
-                    out.append(_ev(title, ds, time.replace('PM', ' PM').replace('AM', ' AM').replace('  ', ' '), loc, 'Jamestown', 'Weekly at Chicken Ranch Casino Resort. Ages 21+.', url, src='casino'))
-            elif md:
+                    out.append(_ev(title, ds, time, venue, 'Jamestown', blurb, url, src='casino'))
+            else:
                 ds = _infer_year(MONTHS.index(md.group(1).lower()) + 1, int(md.group(2)), today)
                 if ds:
-                    out.append(_ev(title, ds, time, loc, 'Jamestown', '', url, src='casino'))
+                    out.append(_ev(title, ds, time, venue, 'Jamestown', blurb, url, src='casino'))
+    home = get('https://chickenranchcasinoresort.com/')
+    if home is not None and home.status_code == 200:
+        links |= set(re.findall(r'https://www\.eventbrite\.com/e/[a-z0-9-]+-tickets-\d+', home.text))
     # bingo specials are sold on Eventbrite
-    org = 'https://www.eventbrite.com/o/115112358211'
-    from bs4 import BeautifulSoup
-    r = get(org)
-    links = sorted(set(re.findall(r'https://www\.eventbrite\.com/e/[a-z0-9-]+-tickets-\d+', r.text))) if r and r.status_code == 200 else []
-    for u in links[:20]:
+    r = get('https://www.eventbrite.com/o/115112358211')
+    if r is not None and r.status_code == 200:
+        links |= set(re.findall(r'https://www\.eventbrite\.com/e/[a-z0-9-]+-tickets-\d+', r.text))
+    print('  chicken ranch eventbrite links:', len(links))
+    for u in sorted(links)[:20]:
         e = get(u)
         if not e or e.status_code != 200:
             continue

@@ -581,6 +581,12 @@ def events():
         except Exception as e:
             print(c, 'events failed', e); continue
         from extra_events import manual_events, casino_events, dedupe
+        if len(ev) < 5 and os.path.exists(f'raw/events_{c}.json'):
+            # the tourism calendar came back (nearly) empty: keep yesterday's listings instead of wiping them
+            prev = [e for e in json.load(open(f'raw/events_{c}.json')) if not e.get('src') and (e.get('end') or e['date']) >= today]
+            if len(prev) > len(ev):
+                print(c, 'calendar returned', len(ev), 'events; keeping', len(prev), 'from the last good run')
+                ev = prev
         ev += casino_events(c, get, today, horizon)
         ev += manual_events(c, today, horizon)
         uniq = dedupe([e for e in ev if e['date'] <= horizon and e['title']])
@@ -649,6 +655,8 @@ def tuolumne_events(today):
         new = [l.replace(base, '') for l in new if l.replace(base, '') not in links]
         if not new and s > 40: break
         links += list(dict.fromkeys(new))
+    r0 = get(f'{base}/events?s=0', delay=0.4)
+    print('  visittuolumne listing:', r0.status_code if r0 is not None else 'no response', len(r0.text) if r0 is not None else 0, '| event links:', len(links))
     tdy = dt.date.fromisoformat(today); horizon = tdy + dt.timedelta(days=200); out = []
     for u in dict.fromkeys(links):
         r = get(base + u, delay=0.4)
