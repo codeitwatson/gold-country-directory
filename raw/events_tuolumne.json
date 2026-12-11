@@ -81,8 +81,8 @@
 "title": "Holly Jolly Wagon Rides Again!",
 "time": "4:00 to 7:00 PM",
 "venue": "Washington St.",
-"town": "Tuolumne County",
-"blurb": "Jolly Wagon Rides Again!",
+"town": "Sonora",
+"blurb": "Jolly Wagon Rides Again! Thanks to Columbia Stage Line and Stable, the Holly Jolly Wagon returns this year to add some extra magic to the season!",
 "url": "https://christmastownsonora.org/",
 "date": "2026-12-11"
 },
@@ -110,8 +110,17 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
+"date": "2026-12-11"
+},
+{
+"title": "The Kool Shifters at Black Oak Casino Resort",
+"time": "8:00 PM",
+"venue": "19400 Tuolumne Road North",
+"town": "Tuolumne",
+"blurb": "Kool Shifters at Black Oak Casino Resort Playing the dance hits from across the decades.",
+"url": "http://blackoakcasino.com",
 "date": "2026-12-11"
 },
 {
@@ -138,7 +147,7 @@
 "time": "4:30, 6:00 & 7:30 PM",
 "venue": "10501 Reservoir Rd., Jamestown",
 "town": "Jamestown",
-"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available!Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
+"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available! Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
 "url": "https://www.railtown1897.org/events/polar",
 "date": "2026-12-11"
 },
@@ -174,7 +183,7 @@
 "time": "1:00 PM to 7:00 PM",
 "venue": "Opera Hall 250 S. Washington Street, Sonora, CA 95370",
 "town": "Sonora",
-"blurb": "Labyrinth Walk As the year draws to a close, come as you are. Walk the 33-foot canvas labyrinth at your own pace. Drop in anytime. First-time walkers welcome.",
+"blurb": "Labyrinth Walk As the year draws to a close, come as you are. Walk the 33-foot canvas labyrinth at your own pace. Drop in anytime. First-time walkers welcome. Enjoy music by the band Envysion.",
 "url": "https://www.visittuolumne.com/eventdetail/2850/community-labyrinth-walk",
 "date": "2026-12-12"
 },
@@ -211,7 +220,7 @@
 "time": "",
 "venue": "19073 Standard Road, Sonora",
 "town": "Sonora",
-"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm.Best healthy living market and plant nursery.",
+"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
 "date": "2026-12-12"
 },
@@ -220,8 +229,17 @@
 "time": "10:00 AM to 2:00 PM",
 "venue": "24247 H-108, Sugar Pine",
 "town": "Mi-Wuk Village",
-"blurb": "With Santa Fun for the whole family! Photos with Santa! Explore a fire Engine! Crafts!Donations appreciated. All proceeds benefit the Mi Wuk Sugar Pine Fire Protection District.",
+"blurb": "With Santa Fun for the whole family! Photos with Santa! Explore a fire Engine! Crafts! Donations appreciated. All proceeds benefit the Mi Wuk Sugar Pine Fire Protection District.",
 "url": "https://www.visittuolumne.com/eventdetail/2836/photos-with-santa",
+"date": "2026-12-12"
+},
+{
+"title": "Side Effect at Black Oak Casino Resort",
+"time": "8:00 PM",
+"venue": "19400 Tuolumne Rd. N., Tuolumne",
+"town": "Tuolumne",
+"blurb": "Effect at Black Oak Casino Resort A Northern California cover band playing rock, blues and country.",
+"url": "https://www.blackoakcasino.com/show/entertainment",
 "date": "2026-12-12"
 },
 {
@@ -239,7 +257,7 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
 "date": "2026-12-12"
 },
@@ -248,7 +266,7 @@
 "time": "4:30, 6:00 & 7:30 PM",
 "venue": "10501 Reservoir Rd., Jamestown",
 "town": "Jamestown",
-"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available!Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
+"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available! Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
 "url": "https://www.railtown1897.org/events/polar",
 "date": "2026-12-12"
 },
@@ -256,18 +274,9 @@
 "title": "Town Tours at Columbia State Historic Park",
 "time": "11:00 AM",
 "venue": "Main Street",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
 "url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
-"date": "2026-12-12"
-},
-{
-"title": "Trivia and Pints at Southern Mines Brewing Co.",
-"time": "5:30  to 7:30 PM",
-"venue": "20071 Highway 108, Sonora, 95370",
-"town": "Sonora",
-"blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
-"url": "http://www.southernminesbrewingco.com",
 "date": "2026-12-12"
 },
 {
@@ -278,6 +287,24 @@
 "blurb": "with Santa & Mrs. Claus Starting December 4th Times vary. Check here for times for a specific date: https://christmastownsonora.org/",
 "url": "https://christmastownsonora.org/",
 "date": "2026-12-12"
+},
+{
+"title": "Black Oak Casino Resort Winter Wonderland",
+"time": "5:00 to 7:00 PM",
+"venue": "19400 Tuolumne Road North",
+"town": "Tuolumne",
+"blurb": "Oak Casino Resort Winter Wonderland Winter Wonderland at Heritage Park! Step into a magical holiday experience on Sunday, December 13th and Sunday, December 20th, from 5 PM to 7 PM!",
+"url": "http://blackoakcasino.com",
+"date": "2026-12-13"
+},
+{
+"title": "Brian Jirka at Inner Sanctum Cellars",
+"time": "1:00 to 3:00 PM",
+"venue": "22004 Parrotts Ferry Road , Sonora",
+"town": "Sonora",
+"blurb": "Jirka at Inner Sanctum Cellars Live Bass & Vocals.",
+"url": "http://innersanctumcellars.com",
+"date": "2026-12-13"
 },
 {
 "title": "Columbia All-Equestrian Christmas Parade",
@@ -292,7 +319,7 @@
 "title": "Las Posadas Nativity Procession",
 "time": "5:30 PM",
 "venue": "Main Street",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Posadas Nativity Procession Join us at Columbia State Historic Park to celebrate Las Posadas, a Spanish tradition that re-enacts the biblical story of Mary and Joseph’s search for shelter in...",
 "url": "http:// www.visitcolumbiacalifornia.com",
 "date": "2026-12-13"
@@ -311,7 +338,7 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
 "date": "2026-12-13"
 },
@@ -320,7 +347,7 @@
 "time": "4:30, 6:00 & 7:30 PM",
 "venue": "10501 Reservoir Rd., Jamestown",
 "town": "Jamestown",
-"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available!Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
+"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available! Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
 "url": "https://www.railtown1897.org/events/polar",
 "date": "2026-12-13"
 },
@@ -328,9 +355,18 @@
 "title": "Town Tours at Columbia State Historic Park",
 "time": "11:00 AM",
 "venue": "Main Street",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
 "url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
+"date": "2026-12-13"
+},
+{
+"title": "Trivia and Pints at Southern Mines Brewing Co.",
+"time": "5:30  to 7:30 PM",
+"venue": "20071 Highway 108, Sonora, 95370",
+"town": "Sonora",
+"blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
+"url": "http://www.southernminesbrewingco.com",
 "date": "2026-12-13"
 },
 {
@@ -365,7 +401,7 @@
 "time": "",
 "venue": "19073 Standard Road, Sonora",
 "town": "Sonora",
-"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm.Best healthy living market and plant nursery.",
+"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
 "date": "2026-12-16"
 },
@@ -374,7 +410,7 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
 "date": "2026-12-16"
 },
@@ -428,7 +464,7 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
 "date": "2026-12-17"
 },
@@ -460,6 +496,15 @@
 "date": "2026-12-18"
 },
 {
+"title": "Femme Flanelle at Black Oak Casino",
+"time": "8:00 PM",
+"venue": "19400 Tuolumne Rd. N., Tuolumne",
+"town": "Tuolumne",
+"blurb": "Flanelle at Black Oak Casino A high-energy tribute to the fierce women of ‘90s rock and grunge.",
+"url": "https://www.visittuolumne.com/eventdetail/2829/femme-flanelle-at-black-oak-casino",
+"date": "2026-12-18"
+},
+{
 "date": "2026-12-18",
 "time": "8 PM to 11 PM",
 "title": "Femme Flanelle at the Willow Creek Lounge",
@@ -473,8 +518,8 @@
 "title": "Holly Jolly Wagon Rides Again!",
 "time": "4:00 to 7:00 PM",
 "venue": "Washington St.",
-"town": "Tuolumne County",
-"blurb": "Jolly Wagon Rides Again!",
+"town": "Sonora",
+"blurb": "Jolly Wagon Rides Again! Thanks to Columbia Stage Line and Stable, the Holly Jolly Wagon returns this year to add some extra magic to the season!",
 "url": "https://christmastownsonora.org/",
 "date": "2026-12-18"
 },
@@ -502,8 +547,17 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
+"date": "2026-12-18"
+},
+{
+"title": "The Elderberries at Inner Sanctum Cellars",
+"time": "6:00 to 8:00 PM",
+"venue": "22004 Parrotts Ferry Rd., Sonora",
+"town": "Sonora",
+"blurb": "Elderberries at Inner Sanctum Cellars Boho Americana Holiday Music. Great food! World Class Wine! and a Versatile Taproom!",
+"url": "http://innersanctumcellars.com",
 "date": "2026-12-18"
 },
 {
@@ -511,7 +565,7 @@
 "time": "4:30, 6:00 & 7:30 PM",
 "venue": "10501 Reservoir Rd., Jamestown",
 "town": "Jamestown",
-"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available!Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
+"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available! Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
 "url": "https://www.railtown1897.org/events/polar",
 "date": "2026-12-18"
 },
@@ -539,7 +593,7 @@
 "venue": "61-63 S Washington St., Sonora",
 "town": "Sonora",
 "blurb": "Sound Bath Imagine settling into your own gently suspended aerial cocoon, getting comfortable, and allowing the soothing sounds of crystal singing bowls to wash over you.",
-"url": "https://square.link/u/08bsj2aq ",
+"url": "https://square.link/u/08bsj2aq ",
 "date": "2026-12-19"
 },
 {
@@ -551,6 +605,15 @@
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
 "url": "https://chickenranchcasinoresort.com/entertainment",
 "src": "casino"
+},
+{
+"title": "Hired Gunn at Black Oak Casino Resort",
+"time": "8:00 PM",
+"venue": "19400 Tuolumne Road North, Tuolumne",
+"town": "Tuolumne",
+"blurb": "Gunn at Black Oak Casino Resort All your favorite rock music, performed with an edge!",
+"url": "http://blackoakcasino.com",
+"date": "2026-12-19"
 },
 {
 "date": "2026-12-19",
@@ -575,7 +638,7 @@
 "title": "Miners Christmas at Columbia State Historic Park",
 "time": "12:00  to 3:00 PM",
 "venue": "Main St",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Christmas at Columbia State Historic Park Join the holiday celebrations at Columbia State Historic Park with a family friendly event demonstrating what Christmas in a Gold Rush town may have looked...",
 "url": "https://www.parks.ca.gov/EventDetails/16735",
 "date": "2026-12-19"
@@ -585,7 +648,7 @@
 "time": "",
 "venue": "19073 Standard Road, Sonora",
 "town": "Sonora",
-"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm.Best healthy living market and plant nursery.",
+"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
 "date": "2026-12-19"
 },
@@ -594,7 +657,7 @@
 "time": "9:00 AM to 12:00 PM",
 "venue": "18500 Standard Rd., Sonora",
 "town": "Sonora",
-"blurb": "Flyin' To Town! PHI Air Medical, in partnership with ATCAA Food Bank and Interfaith, presents our annual Santa Fly-In, food drive, and blood drive.",
+"blurb": "Flyin' To Town! PHI Air Medical, in partnership with ATCAA Food Bank and Interfaith, presents our annual Santa Fly-In , food drive, and blood drive.",
 "url": "https://phicares.com/troy-vickers/",
 "date": "2026-12-19"
 },
@@ -603,7 +666,7 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
 "date": "2026-12-19"
 },
@@ -612,7 +675,7 @@
 "time": "4:30, 6:00 & 7:30 PM",
 "venue": "10501 Reservoir Rd., Jamestown",
 "town": "Jamestown",
-"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available!Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
+"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available! Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
 "url": "https://www.railtown1897.org/events/polar",
 "date": "2026-12-19"
 },
@@ -620,18 +683,9 @@
 "title": "Town Tours at Columbia State Historic Park",
 "time": "11:00 AM",
 "venue": "Main Street",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
 "url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
-"date": "2026-12-19"
-},
-{
-"title": "Trivia and Pints at Southern Mines Brewing Co.",
-"time": "5:30  to 7:30 PM",
-"venue": "20071 Highway 108, Sonora, 95370",
-"town": "Sonora",
-"blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
-"url": "http://www.southernminesbrewingco.com",
 "date": "2026-12-19"
 },
 {
@@ -644,10 +698,37 @@
 "date": "2026-12-19"
 },
 {
+"title": "4th Annual Santa Sunday at Dodge Ridge Mountain Resort",
+"time": "11:00 AM",
+"venue": "1 Dodge Ridge Rd",
+"town": "Pinecrest",
+"blurb": "Annual Santa Sunday at Dodge Ridge Mountain Resort We’re excited to announce the Fourth Annual Santa Sunday on Sunday, December 21, 2026 at Dodge Ridge.",
+"url": "https://dodgeridge.com/event/4th-annual-santa-sunday/",
+"date": "2026-12-20"
+},
+{
+"title": "Black Oak Casino Resort Winter Wonderland",
+"time": "5:00 to 7:00 PM",
+"venue": "19400 Tuolumne Road North",
+"town": "Tuolumne",
+"blurb": "Oak Casino Resort Winter Wonderland Winter Wonderland at Heritage Park! Step into a magical holiday experience on Sunday, December 13th and Sunday, December 20th, from 5 PM to 7 PM!",
+"url": "http://blackoakcasino.com",
+"date": "2026-12-20"
+},
+{
+"title": "Jana Marie Trio at Inner Sanctum Cellars",
+"time": "1:00 to 3:00 PM",
+"venue": "22004 Parrotts Ferry Rd., Sonora",
+"town": "Sonora",
+"blurb": "Marie Trio at Inner Sanctum Cellars Christmas Carols & Jazzy Tunes. Enjoy great local wine, beer & food.",
+"url": "https://www.visittuolumne.com/eventdetail/1967/jana-marie-trio-at-inner-sanctum-cellars",
+"date": "2026-12-20"
+},
+{
 "title": "Miners Christmas at Columbia State Historic Park",
 "time": "12:00  to 3:00 PM",
 "venue": "Main St",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Christmas at Columbia State Historic Park Join the holiday celebrations at Columbia State Historic Park with a family friendly event demonstrating what Christmas in a Gold Rush town may have looked...",
 "url": "https://www.parks.ca.gov/EventDetails/16735",
 "date": "2026-12-20"
@@ -657,7 +738,7 @@
 "time": "",
 "venue": "11175 Washington St., Columbia",
 "town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical!",
+"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
 "url": "https://www.sierrarep.org/series/2026-season/",
 "date": "2026-12-20"
 },
@@ -666,7 +747,7 @@
 "time": "4:30, 6:00 & 7:30 PM",
 "venue": "10501 Reservoir Rd., Jamestown",
 "town": "Jamestown",
-"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available!Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
+"blurb": "Magic of the Polar Express at Railtown 1897 Don't miss! Tickets Still Available! Step aboard for an unforgettable journey to the North Pole, where holiday spirit comes to life.",
 "url": "https://www.railtown1897.org/events/polar",
 "date": "2026-12-20"
 },
@@ -674,9 +755,18 @@
 "title": "Town Tours at Columbia State Historic Park",
 "time": "11:00 AM",
 "venue": "Main Street",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
 "url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
+"date": "2026-12-20"
+},
+{
+"title": "Trivia and Pints at Southern Mines Brewing Co.",
+"time": "5:30  to 7:30 PM",
+"venue": "20071 Highway 108, Sonora, 95370",
+"town": "Sonora",
+"blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
+"url": "http://www.southernminesbrewingco.com",
 "date": "2026-12-20"
 },
 {
@@ -711,7 +801,7 @@
 "time": "",
 "venue": "19073 Standard Road, Sonora",
 "town": "Sonora",
-"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm.Best healthy living market and plant nursery.",
+"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
 "date": "2026-12-23"
 },
@@ -729,7 +819,7 @@
 "time": "12:00 to 3:00 PM",
 "venue": "220 Southgate Drive, Sonora",
 "town": "Sonora",
-"blurb": "Christmas Day Dinner Fellowship, music, and holiday meals for community members looking for company on Christmas Day.Mother Lode Fairgrounds - Manzanita Building.",
+"blurb": "Christmas Day Dinner Fellowship, music, and holiday meals for community members looking for company on Christmas Day. Mother Lode Fairgrounds - Manzanita Building.",
 "url": "https://www.visittuolumne.com/eventdetail/2821/community-christmas-day-dinner",
 "date": "2026-12-25"
 },
@@ -758,8 +848,17 @@
 "time": "",
 "venue": "19073 Standard Road, Sonora",
 "town": "Sonora",
-"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm.Best healthy living market and plant nursery.",
+"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
+"date": "2026-12-26"
+},
+{
+"title": "Sabrina Stratus at Black Oak Casino Resort",
+"time": "8:00 PM",
+"venue": "19400 Tuolumne Rd. N., Tuolumne",
+"town": "Tuolumne",
+"blurb": "Stratus at Black Oak Casino Resort Classic rock and all your favorite hits!",
+"url": "http://blackoakcasino.com",
 "date": "2026-12-26"
 },
 {
@@ -776,10 +875,19 @@
 "title": "Town Tours at Columbia State Historic Park",
 "time": "11:00 AM",
 "venue": "Main Street",
-"town": "Tuolumne County",
+"town": "Columbia",
 "blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
 "url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
 "date": "2026-12-26"
+},
+{
+"title": "Town Tours at Columbia State Historic Park",
+"time": "11:00 AM",
+"venue": "Main Street",
+"town": "Columbia",
+"blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
+"url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
+"date": "2026-12-27"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -788,15 +896,6 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2026-12-26"
-},
-{
-"title": "Town Tours at Columbia State Historic Park",
-"time": "11:00 AM",
-"venue": "Main Street",
-"town": "Tuolumne County",
-"blurb": "Tours at Columbia State Historic Park Visitors enjoy a guided trek through town to learn more about Columbia during the gold-rush era. Please check with museum upon arrival.",
-"url": "https://www.visittuolumne.com/eventdetail/2620/town-tours-at-columbia-state-historic-park",
 "date": "2026-12-27"
 },
 {
@@ -804,7 +903,7 @@
 "time": "",
 "venue": "19073 Standard Road, Sonora",
 "town": "Sonora",
-"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm.Best healthy living market and plant nursery.",
+"blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
 "date": "2026-12-30"
 },
@@ -817,6 +916,15 @@
 "blurb": "Rock all the way in to the New Year with Gotcha Covered playing your favorite covers all night long. Ages 21+.",
 "url": "https://www.blackoakcasino.com/show/entertainment",
 "src": "casino"
+},
+{
+"title": "NYE at Black Oak Casino Resort",
+"time": "9:00 PM to 12:30 AM",
+"venue": "19400 Tuolumne Rd. N., Tuolumne",
+"town": "Tuolumne",
+"blurb": "at Black Oak Casino Resort Rock all the way in to the New Year with Gotcha Covered playing your favorite covers all night long.",
+"url": "http://blackoakcasino.com",
+"date": "2026-12-31"
 },
 {
 "title": "New Year's Eve Barn Dance",
@@ -854,7 +962,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-01-02"
+"date": "2027-01-03"
 },
 {
 "date": "2027-01-08",
@@ -893,7 +1001,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-01-09"
+"date": "2027-01-10"
 },
 {
 "date": "2027-01-15",
@@ -922,7 +1030,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-01-16"
+"date": "2027-01-17"
 },
 {
 "date": "2027-01-22",
@@ -961,7 +1069,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-01-23"
+"date": "2027-01-24"
 },
 {
 "date": "2027-01-29",
@@ -990,7 +1098,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-01-30"
+"date": "2027-01-31"
 },
 {
 "date": "2027-02-05",
@@ -1009,7 +1117,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-02-06"
+"date": "2027-02-07"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1018,7 +1126,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-02-13"
+"date": "2027-02-14"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1027,7 +1135,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-02-20"
+"date": "2027-02-21"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1036,7 +1144,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-02-27"
+"date": "2027-02-28"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1045,7 +1153,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-03-06"
+"date": "2027-03-07"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1054,7 +1162,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-03-13"
+"date": "2027-03-14"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1063,7 +1171,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-03-20"
+"date": "2027-03-21"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1072,7 +1180,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-03-27"
+"date": "2027-03-28"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1081,7 +1189,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-04-03"
+"date": "2027-04-04"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1090,7 +1198,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-04-10"
+"date": "2027-04-11"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1099,7 +1207,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-04-17"
+"date": "2027-04-18"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1108,7 +1216,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-04-24"
+"date": "2027-04-25"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1117,7 +1225,7 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-05-01"
+"date": "2027-05-02"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1126,6 +1234,6 @@
 "town": "Sonora",
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
-"date": "2027-05-08"
+"date": "2027-05-09"
 }
 ]
