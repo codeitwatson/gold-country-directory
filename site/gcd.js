@@ -202,7 +202,7 @@ function openBadge(r) { const o = openState(r); return o ? `<span class="badge $
 function card(r, i = 0) {
   return `<article class="bc" style="animation-delay:${Math.min(i, 12) * 25}ms">
     <div class="top">${logo(r)}<div><h3><a href="${url('business', r.id)}">${esc(r.name)}</a></h3><div class="meta"><span class="cattag">${esc(CATMAP[r.cat]?.[1] || '')}</span><span>${esc(r.town)}</span></div></div></div>
-    <p class="in">${esc(r.intro)}</p>
+    <p class="in">${esc(r.intro)}</p>${r.tc ? `<p class="tcn">${svg('phone', 14)} Shown online as closed, which may be out of date. Call ahead.</p>` : ''}
     <div class="ft">${openBadge(r)}${r.phone ? `<a class="ph" href="tel:+1${r.phone.replace(/\D/g, '')}">${esc(r.phone)}</a>` : ''}<span class="sv">${heart(r)}</span></div></article>`;
 }
 function skel(n = 6) { return `<div class="grid">${Array.from({length: n}, () => '<div class="skel"></div>').join('')}</div>`; }
@@ -457,6 +457,7 @@ function business() {
     <div class="wrap bwrap"><div class="bcard">${logo(r, 'xl')}<div class="acts">${tel ? `<a class="btn pri" href="tel:+1${tel}">${svg('phone', 18)} Call ${esc(r.phone)}</a>` : ''}${r.website ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener">${svg('web', 18)} Website</a>` : ''}${map ? `<a class="btn" href="${esc(map)}" target="_blank" rel="noopener">${svg('pin', 18)} Directions</a>` : ''}
         <button class="btn" type="button" data-share>${svg('share', 18)} Share</button><button class="btn" type="button" data-save="${esc(r.id)}" aria-pressed="${saved().includes(r.id)}">${svg('heart', 18)} <span data-savelabel>${saved().includes(r.id) ? 'Saved' : 'Save'}</span></button></div></div></div>
     <div class="wrap blay"><div>
+      ${r.tc ? `<section class="panel tcp" role="note"><h2>Call before you go</h2><p>Some online listings show ${esc(r.name)} as temporarily closed. That information is often out of date and may not be accurate, so please call the business directly to check before you visit.</p></section>` : ''}
       <section class="panel about"><h2>About <em>${esc(r.name.split(/\s+/).slice(0, 3).join(' '))}</em></h2>${about.map(p => `<p>${esc(p)}</p>`).join('')}</section>
       <section class="panel"><h2>Hours${o ? ' &middot; <span class="muted" style="font:500 15px Inter,sans-serif">' + esc(o.label) + '</span>' : ''}</h2>${hrs}<p class="note">Hours change with the seasons. Please call ahead to confirm.</p></section>
     </div><aside class="sticky"><section class="panel"><h2>Contact</h2><dl class="kv">

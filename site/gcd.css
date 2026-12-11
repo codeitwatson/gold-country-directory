@@ -720,3 +720,7 @@ html.gcd-site #gcd~*:not(script):not(style):not(link):not(.toast):not([data-gcd-
 .gcd .hdr.ov .wm b{opacity:1}
 @media (max-width:860px){.gcd .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.6) 0,rgba(0,0,0,.32) 80px,rgba(0,0,0,0) 150px,rgba(0,0,0,0) calc(var(--win) - 230px),color-mix(in srgb,var(--night) 62%,transparent) calc(var(--win) - 110px),color-mix(in srgb,var(--night) 92%,transparent) calc(var(--win) - 30px),var(--night) var(--win),var(--night) 100%)}}
 .gcd .hdr.ov:not(.sc) .kpill.adv{color:var(--acc2)}
+.gcd .tcn{display:flex;align-items:center;gap:7px;margin-top:10px;font:600 12.5px/1.3 var(--sans);color:var(--dom)}
+.gcd .tcp{border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card))}
+.gcd .tcp h2{font-size:22px}
+.gcd .tcp p{color:var(--ink2)}

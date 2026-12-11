@@ -162,6 +162,14 @@ def build(county):
         if ab:
             rec['intro'] = textfix.intro_from(ab, rec['intro'])
         if ab and ab != rec['intro']: rec['about'] = ab
+        # Google's "temporarily closed" flag is often stale: keep it out of the text and show a call-ahead note instead
+        tc = re.compile(r'^\s*(temporarily closed|closed temporarily)\b[\s.,:;!-]*', re.I)
+        if any(tc.search(rec.get(k) or '') for k in ('intro', 'about')):
+            rec['tc'] = 1
+            for k in ('intro', 'about'):
+                if rec.get(k):
+                    rec[k] = tc.sub('', rec[k]).strip()
+                    if rec[k]: rec[k] = rec[k][0].upper() + rec[k][1:]
         if r.get('logo'): rec['logo'] = idx[r['logo']]
         pub.append(rec)
     textfix.drop_shared(pub)
