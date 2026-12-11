@@ -1,13 +1,13 @@
 # Gold Country Local
 
-> Free, independent guides to local businesses and events in Amador, Calaveras and Tuolumne counties, California Gold Country. 6,210 listings.
+> Free, independent guides to local businesses and events in Amador, Calaveras and Tuolumne counties, California Gold Country. 6,213 listings.
 
 Gold Country is the region of the Sierra Nevada foothills where the 1848 discovery of gold set off the California Gold Rush. State Route 49 links its towns.
 
 ## County guides
-- [Amador Local](https://amadorlocal.com/): 1,847 listings in 11 towns. Wine country with a Gold Rush soul. Seat: Jackson. Full listing text: https://goldcountrylocal.com/llms/amador.txt
-- [Calaveras Local](https://calaveraslocal.com/): 2,075 listings in 18 towns. Giant sequoias, deep caverns and Main Street wine towns. Seat: San Andreas. Full listing text: https://goldcountrylocal.com/llms/calaveras.txt
-- [Tuolumne Local](https://tuolumnelocal.com/): 2,288 listings in 11 towns. Gold Rush streets and the road to Yosemite. Seat: Sonora. Full listing text: https://goldcountrylocal.com/llms/tuolumne.txt
+- [Amador Local](https://amadorlocal.com/): 1,848 listings in 11 towns. Wine country with a Gold Rush soul. Seat: Jackson. Full listing text: https://goldcountrylocal.com/llms/amador.txt
+- [Calaveras Local](https://calaveraslocal.com/): 2,076 listings in 18 towns. Giant sequoias, deep caverns and Main Street wine towns. Seat: San Andreas. Full listing text: https://goldcountrylocal.com/llms/calaveras.txt
+- [Tuolumne Local](https://tuolumnelocal.com/): 2,289 listings in 11 towns. Gold Rush streets and the road to Yosemite. Seat: Sonora. Full listing text: https://goldcountrylocal.com/llms/tuolumne.txt
 
 ## Optional
 - [Privacy](https://goldcountrylocal.com/privacy/)

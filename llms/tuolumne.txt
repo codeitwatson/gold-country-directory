@@ -1,6 +1,6 @@
 # Tuolumne Local
 
-> The free, independent guide to local businesses and events in Tuolumne County, California. 2,288 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Tuolumne County, California. 2,289 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yosemite National Park. Known for Columbia State Historic Park, Railtown 1897 State Historic Park in Jamestown, the Highway 120 gateway to Yosemite, Pinecrest Lake, Dodge Ridge and the Stanislaus National Forest. The county seat is Sonora.
 
@@ -36,7 +36,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Home & Trade Services](https://tuolumnelocal.com/type?id=home): 764 listings
 - [Professional & Financial Services](https://tuolumnelocal.com/type?id=pro): 274 listings
 - [Real Estate](https://tuolumnelocal.com/type?id=realestate): 63 listings
-- [Auto & Transportation](https://tuolumnelocal.com/type?id=auto): 77 listings
+- [Auto & Transportation](https://tuolumnelocal.com/type?id=auto): 78 listings
 - [Events, Weddings & Catering](https://tuolumnelocal.com/type?id=events): 40 listings
 - [Pets & Animals](https://tuolumnelocal.com/type?id=pets): 33 listings
 - [Community & Nonprofits](https://tuolumnelocal.com/type?id=community): 53 listings
@@ -48,7 +48,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 ## Network
 - [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides
 
-## Upcoming events (as of 2026-12-11)
+## Upcoming events (as of 2026-12-10)
 - 2026-11-06 to 2026-12-19: Aloft Art Gallery 12 Days of Christmas Prize Give-Away, Sonora (11:00 AM to 5:00 PM)
 - 2026-11-14 to 2026-12-12: Aloft Art Gallery 2nd Saturday Holiday Art Nights, Sonora (5:00 to 8:00 PM)
 - 2026-11-25 to 2026-12-20: Christmas Town Sonora List of Events and Activities, Sonora
@@ -2470,6 +2470,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Nature Museum](https://tuolumnelocal.com/business?id=nature-museum): Attractions, Arts & Recreation
 - [Niagara Creek Campground](https://tuolumnelocal.com/business?id=niagara-creek-campground): Lodging & Camping
 - [NTELogic](https://tuolumnelocal.com/business?id=ntelogic): Professional & Financial Services | https://www.ntelogic.com
+- [One Hella Mechanic](https://tuolumnelocal.com/business?id=one-hella-mechanic): Auto & Transportation | (209) 556-7114 | https://onehellamechanic.com
 - [Penny B’s Handcrafted Soap](https://tuolumnelocal.com/business?id=penny-bs-handcrafted-soap): Health, Beauty & Wellness | (925) 951-7417 | https://pennybs.com
 - [Pioneer Community Energy](https://tuolumnelocal.com/business?id=pioneer-community-energy): Community & Nonprofits | 2510 Warren Dr Ste B | (916) 758-8969 | https://pioneercommunityenergy.org
 - [Piute Lake Campground](https://tuolumnelocal.com/business?id=piute-lake-campground): Lodging & Camping

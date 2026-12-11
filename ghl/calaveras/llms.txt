@@ -1,6 +1,6 @@
 # Calaveras Local
 
-> The free, independent guide to local businesses and events in Calaveras County, California. 2,075 listings across 18 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Calaveras County, California. 2,076 listings across 18 towns, refreshed monthly; events refreshed daily.
 
 Calaveras County is in the central Sierra Nevada foothills of California's Gold Country, east of Stockton. Known for the giant sequoias of Calaveras Big Trees State Park, Mark Twain's Jumping Frog story and the Jumping Frog Jubilee in Angels Camp, the tasting rooms of Murphys, Moaning Cavern and California Cavern, and New Melones Lake. The county seat is San Andreas.
 
@@ -19,8 +19,8 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [San Andreas](https://calaveraslocal.com/town?id=San%20Andreas): 239 listings
 - [Copperopolis](https://calaveraslocal.com/town?id=Copperopolis): 179 listings
 - [Mokelumne Hill](https://calaveraslocal.com/town?id=Mokelumne%20Hill): 65 listings
+- [West Point](https://calaveraslocal.com/town?id=West%20Point): 43 listings
 - [Mountain Ranch](https://calaveraslocal.com/town?id=Mountain%20Ranch): 42 listings
-- [West Point](https://calaveraslocal.com/town?id=West%20Point): 42 listings
 - [Vallecito](https://calaveraslocal.com/town?id=Vallecito): 32 listings
 - [Wallace](https://calaveraslocal.com/town?id=Wallace): 25 listings
 - [Burson](https://calaveraslocal.com/town?id=Burson): 22 listings
@@ -43,7 +43,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Home & Trade Services](https://calaveraslocal.com/type?id=home): 761 listings
 - [Professional & Financial Services](https://calaveraslocal.com/type?id=pro): 249 listings
 - [Real Estate](https://calaveraslocal.com/type?id=realestate): 69 listings
-- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 52 listings
+- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 53 listings
 - [Events, Weddings & Catering](https://calaveraslocal.com/type?id=events): 49 listings
 - [Pets & Animals](https://calaveraslocal.com/type?id=pets): 21 listings
 - [Community & Nonprofits](https://calaveraslocal.com/type?id=community): 53 listings
