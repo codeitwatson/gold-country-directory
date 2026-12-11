@@ -5,6 +5,7 @@ from PIL import Image, ImageChops
 
 sys.path.insert(0, os.path.dirname(__file__))
 from process import clean, polish
+import textfix
 
 DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']
 DAYPAT = r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
@@ -133,6 +134,10 @@ def build(county):
     pub = []
     parsed = 0
     for r in rows:
+        textfix.learn(r['name'], r['town'], r.get('address', ''))
+        if r['town'] and r['town'] != 'Countywide': textfix.PLACES.add(r['town'])
+    textfix.PLACES.update(['Amador', 'Calaveras', 'Tuolumne', 'Sacramento', 'Stockton', 'Modesto', 'Yosemite', 'Sierra Nevada', 'California'])
+    for r in rows:
         sid = slugify(r['name']) or 'listing'
         if sid in seen: sid = f"{sid}-{slugify(r['town'])}"
         n = 2
@@ -141,7 +146,7 @@ def build(county):
         seen[sid] = 1
         hz = parse_hours(r.get('hours', ''))
         if hz: parsed += 1
-        rec = {'id': sid, 'name': r['name'], 'town': r['town'], 'cat': r['cat'], 'intro': r['intro'].replace('—', ', ')}
+        rec = {'id': sid, 'name': r['name'], 'town': r['town'], 'cat': r['cat'], 'intro': textfix.tidy(r['intro'].replace('—', ', ')) or r['intro']}
         soc = SOCIAL.get(re.sub(r'^https?://(www\.)?', '', (r.get('website') or '').lower()).rstrip('/'), {})
         if not r.get('facebook'):
             if re.search(r'facebook\.com/', r.get('website') or ''): r['facebook'], r['website'] = r['website'], ''
@@ -152,10 +157,14 @@ def build(county):
         for k in ['phone', 'hours', 'email', 'website', 'address', 'facebook', 'instagram']:
             if r.get(k): rec[k] = r[k].replace('—', ', ')
         if hz: rec['hz'] = hz
-        ab = about_text(r.get('desc', ''), r['name'], r['intro'])
+        ab = textfix.tidy(about_text(r.get('desc', ''), r['name'], r['intro']))
+        ab = textfix.name_fix(ab, r['name'])
+        if ab:
+            rec['intro'] = textfix.intro_from(ab, rec['intro'])
         if ab and ab != rec['intro']: rec['about'] = ab
         if r.get('logo'): rec['logo'] = idx[r['logo']]
         pub.append(rec)
+    textfix.drop_shared(pub)
     json.dump(pub, open(f'{out_dir}/businesses.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     C, cols = 112, 20
     rows_n = max(1, (len(used) + cols - 1) // cols)
@@ -166,7 +175,7 @@ def build(county):
     atlas.save(f'{out_dir}/logos.webp', 'WEBP', quality=86, method=6)
     json.dump({'cols': cols, 'rows': rows_n, 'cell': C}, open(f'{out_dir}/sprite.json', 'w'))
     ev_src = f'build/events_{county}.json' if os.path.exists(f'build/events_{county}.json') else f'raw/events_{county}.json'
-    events = json.load(open(ev_src))
+    events = [textfix.tidy_event(e) for e in json.load(open(ev_src))]
     json.dump(events, open(f'{out_dir}/events.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     meta = {'updated': datetime.date.today().isoformat(), 'businesses': len(pub), 'events': len(events), 'logos': len(used), 'hours_structured': parsed}
     json.dump(meta, open(f'{out_dir}/meta.json', 'w'))

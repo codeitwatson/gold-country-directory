@@ -154,3 +154,7 @@ Links inside the email point to amadorlocal.com, calaveraslocal.com and tuolumne
 ## "Your listing is live" email
 
 `scripts/build_email.py` makes the branded email sent to business owners after their form request is added. `python scripts/build_email.py headers` renders the banners in `email/` (rerun only if the look changes). `python scripts/build_email.py make --county amador --kind new --id <business id> --first <first name>` writes `email/out/<id>.html` and `.txt` (not committed). Gmail removes linked images, so the banner `email/header-<county>-<kind>.jpg` is sent as an inline attachment, referenced in the HTML as `cid:att0`.
+
+## Proofreading
+
+Every business description and event passes through `scripts/textfix.py` when the public data is built. It adds missing spaces ("Sacramento.At the" becomes "Sacramento. At the"), splits words glued together by lost line breaks, removes sentences the source cut off mid-word, strips stray web and email addresses from sentences, fixes a business's misspelled name in its own description ("Ok Ridge Inn" becomes "Oak Ridge Inn"), and drops a description that was copied onto unrelated businesses. To fix any other typo for good, add a line `wrong,right` to `typos.csv`; it applies everywhere on the next refresh.
