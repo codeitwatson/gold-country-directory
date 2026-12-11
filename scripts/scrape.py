@@ -1,6 +1,6 @@
 """Scrapers for the Gold Country Directory. Run by GitHub Actions.
 
-  python scripts/scrape.py events       daily: Visit Amador + GoCalaveras events -> build/events_<county>.json
+  python scripts/scrape.py events       daily: county tourism calendars + casinos (extra_events.py) + events.csv -> build/events_<county>.json
   python scripts/scrape.py businesses   monthly: all four business sources -> raw/*.json, plus logos and site icons
   python scripts/scrape.py enrich       monthly: read business websites for missing storefront addresses -> raw/enrich.json
 
@@ -580,12 +580,10 @@ def events():
             ev = fn(today)
         except Exception as e:
             print(c, 'events failed', e); continue
-        ev = [e for e in ev if e['date'] <= horizon and e['title']]
-        seen, uniq = set(), []
-        for e in sorted(ev, key=lambda e: (e['date'], e['title'])):
-            k = (e['date'], e['title'].lower())
-            if k in seen: continue
-            seen.add(k); uniq.append(e)
+        from extra_events import manual_events, casino_events, dedupe
+        ev += casino_events(c, get, today, horizon)
+        ev += manual_events(c, today, horizon)
+        uniq = dedupe([e for e in ev if e['date'] <= horizon and e['title']])
         if len(uniq) >= 3:
             json.dump(uniq, open(f'build/events_{c}.json', 'w'), ensure_ascii=False, indent=0)
             json.dump(uniq, open(f'raw/events_{c}.json', 'w'), ensure_ascii=False, indent=0)

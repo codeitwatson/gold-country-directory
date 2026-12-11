@@ -83,6 +83,12 @@ In each GHL website, paste:
 
 Privacy: the sites use no advertising or cross-site cookies, so there is no cookie banner. The notice at goldcountrylocal.com/privacy/ covers all four sites.
 
+## Adding events by hand
+
+`events.csv` holds events that aren't on the county tourism calendars (a bar's karaoke night, a Chamber newsletter event). One row per event; for something weekly, put the first date in `date` and `weekly` in `repeat` (optional `until`). The daily run adds these to the calendar, and one-off rows drop off once they pass. To apply an edit right away without scraping, run `python scripts/extra_events.py` and rebuild.
+
+Casino events (Jackson Rancheria, Acorn Ridge, Harrah's Northern California, Black Oak, Chicken Ranch) are read from the casinos' own pages every morning by `scripts/extra_events.py`. Calaveras County has no casino.
+
 ## Adding businesses by hand
 
 Some small businesses (often home-based services) have no public listing anywhere: not a chamber, not a state license list, not Google. Add these to `listings.csv` in the repo (GitHub: open the file, click the pencil, add a row, Commit changes). Columns: name, town, category, phone, website, email, address, description. Category is one of: wine, dining, drinks, lodging, shopping, food, attractions, wellness, home, auto, realestate, pro, events, pets, community. The listing appears after the next refresh (or run any workflow).

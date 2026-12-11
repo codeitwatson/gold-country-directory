@@ -1,0 +1,6 @@
+# Hand-added events. One row per event; for a weekly event set repeat=weekly, date = first occurrence, and optionally until (YYYY-MM-DD).
+# county is amador, calaveras or tuolumne. Rows are added to the calendar every morning; past one-off rows drop off on their own.
+county,title,date,end,repeat,until,time,venue,town,blurb,url
+amador,Karaoke Night at Saloon 1848,2026-12-16,,weekly,,5:00 PM to 10:00 PM,"Saloon 1848, 105 Main Street",Jackson,Karaoke every Wednesday night at Saloon 1848 on Main Street in Jackson.,https://saloon1848.com
+amador,"""Oh, Deer! It's Christmas"" Paint Workshop",2026-12-10,,,,5:30 PM,"Acorn Ridge Casino, Stonecreek Kitchen, 17674 Village Drive",Plymouth,"Heart & Soul Studio leads a step-by-step holiday painting of a snowy woodland deer scene. No experience needed. $45 per person, all supplies included.",https://www.acornridgecasino.com/
+amador,Resilience Medical Club Weekly Q&A,2026-12-16,,weekly,,6:00 PM,Online (Zoom),Online,"A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
