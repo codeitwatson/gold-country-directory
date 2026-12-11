@@ -1,32 +1,5 @@
 [
 {
-"date": "2026-12-10",
-"time": "6:30 pm",
-"title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
-"town": "Angels Camp",
-"blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-3/"
-},
-{
-"date": "2026-12-10",
-"time": "5:00 pm",
-"title": "Live After Five in Angels Camp",
-"venue": "Historic Downtown Angels Camp",
-"town": "Angels Camp",
-"blurb": "🌟 LIVE AFTER FIVE is BACK in downtown Angels Camp! 🌟 Join us every Thursday, December 3rd through December 17th, for a fun night downtown! This Thursday, December 3rd:",
-"url": "https://www.gocalaveras.com/events/live-after-five-in-angels-camp-2/"
-},
-{
-"date": "2026-12-10",
-"time": "6:00 pm",
-"title": "Pool Tournament Night @ My Bar",
-"venue": "My Bar",
-"town": "Calaveras County",
-"blurb": "🎱 Pool Tournament Nights at My Bar! 🍻 Looking for some friendly competition and a fun night out? Join us at My Bar in Angels Camp for pool tournament",
-"url": "https://www.gocalaveras.com/events/pool-tournament-night-my-bar-4/"
-},
-{
 "date": "2026-12-11",
 "time": "5:30 pm",
 "title": "Burson Bingo",
@@ -146,6 +119,15 @@
 {
 "date": "2026-12-13",
 "time": "1:00 pm to 4:00 pm",
+"title": "Create & Sip: Christmas Tree Glass & Resin Workshop",
+"venue": "Murphys Wine Bar & Beer Garden",
+"town": "Murphys",
+"blurb": "Get creative and celebrate the holiday season with a festive afternoon of art and refreshments in downtown Murphys! Join Brenda Villaneuva on Sunday, December 13, from 1–4 PM at Murphys Wine",
+"url": "https://www.gocalaveras.com/events/create-sip-christmas-tree-glass-resin-workshop/"
+},
+{
+"date": "2026-12-13",
+"time": "1:00 pm to 4:00 pm",
 "title": "Live Music @ Stevenot Winery",
 "venue": "Stevenot Winery Tasting Room",
 "town": "Vallecito",
@@ -187,6 +169,15 @@
 "town": "Angels Camp",
 "blurb": "Celebrate the beauty of the season with an afternoon of creativity! Join us as we paint a stunning winter peacock featuring rich blues, shimmering details,",
 "url": "https://www.gocalaveras.com/events/winter-peacock-painting-party/"
+},
+{
+"date": "2026-12-16",
+"time": "6:00 pm to 9:00 pm",
+"title": "Murphys School of Music Presents : 8th annual Santa's Village",
+"venue": "Murphys School of Music",
+"town": "Murphys",
+"blurb": "8th annual Santa's Village. Wednesday December 16th 6-8:30 migh5 go until 9 pm depending on how many students perform. Raffle Prizes Bake good competition (anyone can enter!!) Roasting marshmallows",
+"url": "https://www.gocalaveras.com/events/murphys-school-of-music-presents-8th-annual-santas-village/"
 },
 {
 "date": "2026-12-17",
@@ -261,6 +252,15 @@
 "url": "https://www.gocalaveras.com/events/uncorked-unhinged-comedy-night/"
 },
 {
+"date": "2026-12-18",
+"time": "4:00 pm to 8:00 pm",
+"title": "Vintage Holiday Cookie Swap Party",
+"venue": "San Francisco Vintage",
+"town": "Calaveras County",
+"blurb": "Bring a plate of your best holiday cookies, try everyone else’s, and vote for your favourites. Bakers register ahead, because table space is limited. We encourage all attendees to bring cookies to",
+"url": "https://www.gocalaveras.com/events/vintage-holiday-cookie-swap-party/"
+},
+{
 "date": "2026-12-19",
 "time": "7:30 pm",
 "title": "An Act of God @ Murphys Creek Theater",
@@ -284,7 +284,7 @@
 "title": "Live Music @ Murphys Irish Pub",
 "venue": "Murphys Irish Pub",
 "town": "Murphys",
-"blurb": "Happy Autumn from the ElderBerries! We are looking forward to seeing your smiling faces across the foothills",
+"blurb": "Happy Holiday from the ElderBerries! L",
 "url": "https://www.gocalaveras.com/events/live-music-murphys-irish-pub-6/"
 },
 {
@@ -363,10 +363,10 @@
 "date": "2026-12-24",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-4/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-2/"
 },
 {
 "date": "2026-12-24",
@@ -453,10 +453,10 @@
 "date": "2027-01-14",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-5/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-3/"
 },
 {
 "date": "2027-01-14",
@@ -475,6 +475,15 @@
 "town": "Valley Springs",
 "blurb": "Get your 2027 Crab Feed Tickets! - Jan. 16th 2027 - We will sell out fast - Get them while you can! We are excited for another year of supporting",
 "url": "https://www.gocalaveras.com/events/2027-annual-cal-co-crab-feed/"
+},
+{
+"date": "2027-01-17",
+"time": "1:00 pm to 4:00 pm",
+"title": "Live Music @ Stevenot Winery",
+"venue": "Stevenot Winery Tasting Room in Vallecito",
+"town": "Vallecito",
+"blurb": "Happy Holiday from the ElderBerries! L",
+"url": "https://www.gocalaveras.com/events/live-music-stevenot-winery-3/"
 },
 {
 "date": "2027-01-21",
@@ -498,10 +507,10 @@
 "date": "2027-01-28",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-6/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-4/"
 },
 {
 "date": "2027-01-28",
@@ -534,10 +543,10 @@
 "date": "2027-02-11",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-7/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-5/"
 },
 {
 "date": "2027-02-11",
@@ -588,10 +597,10 @@
 "date": "2027-02-25",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-8/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-6/"
 },
 {
 "date": "2027-02-25",
@@ -651,10 +660,10 @@
 "date": "2027-03-11",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-9/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-7/"
 },
 {
 "date": "2027-03-11",
@@ -714,10 +723,10 @@
 "date": "2027-03-25",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-10/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-8/"
 },
 {
 "date": "2027-03-25",
@@ -750,10 +759,10 @@
 "date": "2027-04-08",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-11/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-9/"
 },
 {
 "date": "2027-04-08",
@@ -795,10 +804,10 @@
 "date": "2027-04-22",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-12/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-10/"
 },
 {
 "date": "2027-04-22",
@@ -849,10 +858,10 @@
 "date": "2027-05-13",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-13/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-11/"
 },
 {
 "date": "2027-05-13",
@@ -921,10 +930,10 @@
 "date": "2027-05-27",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
-"venue": "See details",
+"venue": "The Miners Lounge",
 "town": "Angels Camp",
 "blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
-"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-14/"
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-12/"
 },
 {
 "date": "2027-05-27",
@@ -945,6 +954,15 @@
 "url": "https://www.gocalaveras.com/events/thirsty-thursday-trivia-murphys-wine-bar-beer-garden-14/"
 },
 {
+"date": "2027-06-10",
+"time": "6:30 pm",
+"title": "Line Dancing with Mercedeez @ Miner's Lounge",
+"venue": "The Miners Lounge",
+"town": "Angels Camp",
+"blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-13/"
+},
+{
 "date": "2027-06-11",
 "time": "5:30 pm",
 "title": "Burson Bingo",
@@ -961,5 +979,14 @@
 "town": "Murphys",
 "blurb": "🍷 Thirsty Thursday Trivia at Murphy’s Wine Bar & Beer Garden! 🧠 Join us on the first and third Thursday of every month for an evening of fun, friendly",
 "url": "https://www.gocalaveras.com/events/thirsty-thursday-trivia-murphys-wine-bar-beer-garden-15/"
+},
+{
+"date": "2027-06-24",
+"time": "6:30 pm",
+"title": "Line Dancing with Mercedeez @ Miner's Lounge",
+"venue": "The Miners Lounge",
+"town": "Angels Camp",
+"blurb": "Join us every 2nd and 4th Thursday at 6:30 pm!",
+"url": "https://www.gocalaveras.com/events/line-dancing-with-mercedeez-miners-lounge-14/"
 }
 ]

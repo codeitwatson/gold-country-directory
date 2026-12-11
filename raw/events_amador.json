@@ -30,34 +30,6 @@
 "url": "https://www.visitamador.com/events/2026/miracle-on-main-street-christmas-bar"
 },
 {
-"date": "2026-12-09",
-"time": "6:00 PM to 9:00 PM",
-"title": "Cellar Dinner with C.G. di Aire Winery",
-"venue": "9402 Main Street Plymouth",
-"town": "Plymouth",
-"blurb": "Wednesday, December 9, 2026 6pm Taste Restaurant and Wine Bar welcomes Di Arie Vineyards and Winery A festive evening with Chaim and Elisheva celebrating the magic of the holidays with pre-dinner...",
-"url": "https://www.visitamador.com/events/2026/cellar-dinner-with-cg-di-aire-winery"
-},
-{
-"date": "2026-12-09",
-"time": "5:00 PM to 8:30 PM",
-"title": "Di Arie Holiday Celebration Dinner at Taste Restaurant",
-"venue": "9204 Main Street Plymouth",
-"town": "Plymouth",
-"blurb": "Di Arie Holiday Celebration Dinner at Taste Restaurant A Special Evening with Chaim & Elisheva Gur-Arieh Celebrate the magic of the holiday season with Di Arie Winery and Taste Restaurant.",
-"url": "https://www.visitamador.com/events/2026/di-arie-holiday-celebration-dinner-at-taste-restaurant"
-},
-{
-"date": "2026-12-10",
-"time": "5:30 PM",
-"title": "\"Oh, Deer! It's Christmas\" Paint Workshop",
-"venue": "Acorn Ridge Casino, Stonecreek Kitchen, 17674 Village Drive",
-"town": "Plymouth",
-"blurb": "Heart & Soul Studio leads a step-by-step holiday painting of a snowy woodland deer scene. No experience needed. $45 per person, all supplies included.",
-"url": "https://www.acornridgecasino.com/",
-"src": "manual"
-},
-{
 "date": "2026-12-11",
 "time": "7:00 PM to 10:00 PM",
 "title": "Gill Landry with Kiki Cavazos",
@@ -65,6 +37,16 @@
 "town": "Drytown",
 "blurb": "Gill Landry is a two-time Grammy Award-winning singer-songwriter, multi-instrumentalist, and visual artist.",
 "url": "https://www.visitamador.com/events/2026/gill-landry-with-kiki-cavazos"
+},
+{
+"date": "2026-12-11",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Sam Fabila",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
 },
 {
 "date": "2026-12-11",
@@ -93,6 +75,16 @@
 "town": "Amador County",
 "blurb": "Di Arie Winery – Annual Holiday Party Saturday, December 12, 2026 | 11:00 AM – 3:00 PM Join the Di Arie family for our annual Holiday Party!",
 "url": "https://www.visitamador.com/events/2026/di-arie-winery--annual-holiday-party"
+},
+{
+"date": "2026-12-12",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Justin Howard",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
 },
 {
 "date": "2026-12-12",
@@ -161,6 +153,26 @@
 "url": "https://www.visitamador.com/events/2026/christmas-movie-night-at-baker-street-west"
 },
 {
+"date": "2026-12-18",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Lizzie & Jeremy Acoustic",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2026-12-19",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Jeffrey Adams",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
 "date": "2026-12-23",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -181,6 +193,16 @@
 "src": "manual"
 },
 {
+"date": "2026-12-26",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Clinton Stremcha",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
 "date": "2026-12-30",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -199,6 +221,26 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-01-01",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: James Day",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2027-01-02",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Dave Atencio",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
 },
 {
 "date": "2027-01-06",
@@ -222,12 +264,32 @@
 },
 {
 "date": "2027-01-08",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Jimmy Ashley",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2027-01-08",
 "time": "3:00 PM to 7:00 PM",
 "title": "Pizza Festa with The Kells",
 "venue": "11655 Paine Road Ione",
 "town": "Ione",
 "blurb": "A husband-and-wife duo blending rich harmonies and genuine stage chemistry into an unforgettable night of music and connection.",
 "url": "https://www.visitamador.com/events/2027/pizza-festa-with-the-kells"
+},
+{
+"date": "2027-01-09",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Sam Fabila",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
 },
 {
 "date": "2027-01-13",
@@ -248,6 +310,26 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-01-15",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Clinton Stremcha",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2027-01-16",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Jeffrey Adams",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
 },
 {
 "date": "2027-01-17",
@@ -279,6 +361,26 @@
 "src": "manual"
 },
 {
+"date": "2027-01-22",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Darcel & Pat",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2027-01-23",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: The Kells",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
 "date": "2027-01-27",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -297,6 +399,36 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-01-29",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Matt Grimes",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2027-01-30",
+"time": "6:00 PM to 9:00 PM",
+"title": "Live Music at The Yard: Stealing the Covers “Lite” featuring Klaudia Promessi",
+"venue": "Acorn Ridge Casino, The Yard, 17674 Village Drive",
+"town": "Plymouth",
+"blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
+"url": "https://www.acornridgecasino.com/experiences/",
+"src": "casino"
+},
+{
+"date": "2027-01-30",
+"time": "7:00 PM (doors 5:30 PM)",
+"title": "Mike Furlong’s Tribute to Tom Petty Tom Petty Tribute",
+"venue": "Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road",
+"town": "Jackson",
+"blurb": "Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.",
+"url": "https://jacksoncasino.com/entertain/",
+"src": "casino"
 },
 {
 "date": "2027-02-03",
@@ -377,6 +509,16 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-02-27",
+"time": "7:00 PM (doors 5:30 PM)",
+"title": "Fleetwood Mask Fleetwood Mac Tribute",
+"venue": "Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road",
+"town": "Jackson",
+"blurb": "Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.",
+"url": "https://jacksoncasino.com/entertain/",
+"src": "casino"
 },
 {
 "date": "2027-03-03",
@@ -469,6 +611,16 @@
 "src": "manual"
 },
 {
+"date": "2027-03-27",
+"time": "7:00 PM (doors 5:30 PM)",
+"title": "Queen Nation Queen Tribute",
+"venue": "Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road",
+"town": "Jackson",
+"blurb": "Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.",
+"url": "https://jacksoncasino.com/entertain/",
+"src": "casino"
+},
+{
 "date": "2027-03-31",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -547,6 +699,16 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-04-24",
+"time": "7:00 PM (doors 5:30 PM)",
+"title": "Thunder Rolls A Tribute to Garth Brooks",
+"venue": "Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road",
+"town": "Jackson",
+"blurb": "Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.",
+"url": "https://jacksoncasino.com/entertain/",
+"src": "casino"
 },
 {
 "date": "2027-04-28",
@@ -638,6 +800,16 @@
 "src": "manual"
 },
 {
+"date": "2027-05-22",
+"time": "7:00 PM (doors 5:30 PM)",
+"title": "Buffett Beach Band Premier Jimmy Buffett Tribute Band",
+"venue": "Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road",
+"town": "Jackson",
+"blurb": "Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.",
+"url": "https://jacksoncasino.com/entertain/",
+"src": "casino"
+},
+{
 "date": "2027-05-26",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -736,5 +908,15 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-06-26",
+"time": "7:00 PM (doors 5:30 PM)",
+"title": "Rock With You Tribute to Michael Jackson",
+"venue": "Jackson Rancheria Casino Resort, Grand Oak Ballroom, 12222 New York Ranch Road",
+"town": "Jackson",
+"blurb": "Tribute concert series at Jackson Rancheria. Reserved seating, ages 18+, tickets from $35.",
+"url": "https://jacksoncasino.com/entertain/",
+"src": "casino"
 }
 ]
