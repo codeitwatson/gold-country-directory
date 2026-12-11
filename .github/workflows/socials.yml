@@ -29,5 +29,5 @@ jobs:
           git add data raw sitemaps llms sitemap.xml ghl index.html
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Social links from business websites $(date -u +%F)"
-          git pull --rebase -X theirs
+          git pull --rebase --autostash -X theirs
           git push
