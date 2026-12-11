@@ -189,12 +189,14 @@ def chicken_ranch(get, today, horizon):
             md = re.match(r'^(%s) (\d{1,2})$' % '|'.join(m.upper() for m in MONTHS), l)
             if not (wd or md):
                 continue
-            title, sub, time = L[i - 2].title(), L[i - 1], L[i + 1]
+            fix = lambda x: re.sub(r'\b(Dj|Mma|Nye|Ufc)\b', lambda m: m.group(1).upper(), x.title())
+            title, sub, time = fix(L[i - 2]), L[i - 1], L[i + 1]
             if re.search(r'BUY TICKETS|DETAILS', title, re.I):
                 continue
             time = re.sub(r'(\d)(AM|PM)', r'\1 \2', time.upper()).replace(' - ', ' to ').replace('-', ' to ')
+            time = time.replace('DOORS ', 'Doors ').replace(' | SHOW ', ', show ')
             venue = 'Chicken Ranch Casino Resort, 9100 People of the Mountain Road'
-            blurb = sub.title() + ' at Chicken Ranch Casino Resort. Ages 21+.'
+            blurb = fix(sub) + ' at Chicken Ranch Casino Resort. Ages 21+.'
             if sub.upper() in ('PROPER & PLUME', 'PROPER AND PLUME'):
                 venue = 'Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road'
                 blurb = 'At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.'
