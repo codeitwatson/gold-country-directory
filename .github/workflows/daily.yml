@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "gcd-bot"
           git config user.email "gcd-bot@users.noreply.github.com"
-          git add data raw build preview newsletter sitemaps llms sitemap.xml ghl index.html privacy 404.html robots.txt llms.txt
+          git add data raw preview newsletter sitemaps llms sitemap.xml ghl index.html privacy 404.html robots.txt llms.txt
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Daily events refresh $(date -u +%F)"
           git push
