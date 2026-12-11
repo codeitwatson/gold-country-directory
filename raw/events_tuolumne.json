@@ -60,13 +60,24 @@
 "end": "2026-12-31"
 },
 {
+"title": "Holly Jolly Wagon Rides Again!",
+"time": "4:00 to 7:00 PM",
+"venue": "Washington St.",
+"town": "Sonora",
+"blurb": "Jolly Wagon Rides Again! Thanks to Columbia Stage Line and Stable, the Holly Jolly Wagon returns this year to add some extra magic to the season!",
+"url": "https://christmastownsonora.org/",
+"date": "2026-12-04",
+"end": "2026-12-18"
+},
+{
 "title": "Annual Tuolumne Christmas Parade & Market Place",
 "time": "",
 "venue": "West Side Memorial Park, Tuolumne",
 "town": "Tuolumne",
 "blurb": "Tuolumne Christmas Parade & Market Place Join us at the Annual Christmas Parade and Craft Fair Market! Welcome Santa and Mrs. Claus to Tuolumne, along with music, floats and joy!",
 "url": "http://tuolumnerecreation.com",
-"date": "2026-12-11"
+"date": "2026-12-11",
+"end": "2026-12-12"
 },
 {
 "title": "Holiday Orchestra Concert",
@@ -75,16 +86,8 @@
 "town": "Columbia",
 "blurb": "Orchestra Concert The Columbia College Orchestra will present their Holiday Concerts on Friday, December 11 at 7 p.m. and on Saturday, December 12 at 3 p.m. in the Dogwood Forum on the Columbia...",
 "url": "https://www.visittuolumne.com/eventdetail/2854/holiday-orchestra-concert",
-"date": "2026-12-11"
-},
-{
-"title": "Holly Jolly Wagon Rides Again!",
-"time": "4:00 to 7:00 PM",
-"venue": "Washington St.",
-"town": "Sonora",
-"blurb": "Jolly Wagon Rides Again! Thanks to Columbia Stage Line and Stable, the Holly Jolly Wagon returns this year to add some extra magic to the season!",
-"url": "https://christmastownsonora.org/",
-"date": "2026-12-11"
+"date": "2026-12-11",
+"end": "2026-12-12"
 },
 {
 "title": "Karaoke Fridays at Chicken Ranch Casino Resort",
@@ -104,15 +107,6 @@
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
 "url": "https://chickenranchcasinoresort.com/entertainment",
 "src": "casino"
-},
-{
-"title": "Sierra Repertory Theater Presents Shrek The Musical",
-"time": "",
-"venue": "11175 Washington St., Columbia",
-"town": "Columbia",
-"blurb": "Repertory Theater Presents Shrek The Musical Fairy tales get turned upside down in Sierra Rep’s spectacular production of Shrek The Musical !",
-"url": "https://www.sierrarep.org/series/2026-season/",
-"date": "2026-12-11"
 },
 {
 "title": "The Kool Shifters at Black Oak Casino Resort",
@@ -152,30 +146,12 @@
 "date": "2026-12-11"
 },
 {
-"title": "Visit with Santa & Mrs. Claus Starting December 4th",
-"time": "",
-"venue": "Washington Street, Sonora",
-"town": "Sonora",
-"blurb": "with Santa & Mrs. Claus Starting December 4th Times vary. Check here for times for a specific date: https://christmastownsonora.org/",
-"url": "https://christmastownsonora.org/",
-"date": "2026-12-11"
-},
-{
 "title": "2nd Saturday Art Night",
 "time": "5:00 to 8:00pm",
 "venue": "Along Washington St, Sonora",
 "town": "Sonora",
 "blurb": "Saturday Art Night The second Saturday of every month, the merchants in Historic Downtown Sonora stay open late for 2nd Saturday Art Night to host artists of all types for entertainment for locals...",
 "url": "http://www.2ndSaturdayArtNight.org",
-"date": "2026-12-12"
-},
-{
-"title": "Annual Tuolumne Christmas Parade & Market Place",
-"time": "",
-"venue": "West Side Memorial Park, Tuolumne",
-"town": "Tuolumne",
-"blurb": "Tuolumne Christmas Parade & Market Place Join us at the Annual Christmas Parade and Craft Fair Market! Welcome Santa and Mrs. Claus to Tuolumne, along with music, floats and joy!",
-"url": "http://tuolumnerecreation.com",
 "date": "2026-12-12"
 },
 {
@@ -196,15 +172,6 @@
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
 "url": "https://chickenranchcasinoresort.com/entertainment",
 "src": "casino"
-},
-{
-"title": "Holiday Orchestra Concert",
-"time": "7:00 & 3:00 PM",
-"venue": "11600 Columbia College Drive, Sonora",
-"town": "Columbia",
-"blurb": "Orchestra Concert The Columbia College Orchestra will present their Holiday Concerts on Friday, December 11 at 7 p.m. and on Saturday, December 12 at 3 p.m. in the Dogwood Forum on the Columbia...",
-"url": "https://www.visittuolumne.com/eventdetail/2854/holiday-orchestra-concert",
-"date": "2026-12-12"
 },
 {
 "title": "Hwy 120 Holiday Craft Crawl",
@@ -513,15 +480,6 @@
 "blurb": "A high-energy tribute to the fierce women of ‘90s rock and grunge. Ages 21+.",
 "url": "https://www.blackoakcasino.com/show/entertainment",
 "src": "casino"
-},
-{
-"title": "Holly Jolly Wagon Rides Again!",
-"time": "4:00 to 7:00 PM",
-"venue": "Washington St.",
-"town": "Sonora",
-"blurb": "Jolly Wagon Rides Again! Thanks to Columbia Stage Line and Stable, the Holly Jolly Wagon returns this year to add some extra magic to the season!",
-"url": "https://christmastownsonora.org/",
-"date": "2026-12-18"
 },
 {
 "title": "Karaoke Fridays at Chicken Ranch Casino Resort",

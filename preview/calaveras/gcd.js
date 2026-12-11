@@ -121,7 +121,7 @@ const IC = {
   search:'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4.3-4.3', heart:'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z',
   menu:'M4 7h16M4 12h16M4 17h16', x:'M6 6l12 12M18 6 6 18', pin:'M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Zm0-9.2a1.8 1.8 0 1 0 0-.1',
   clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 4.5V12l3 2', phone:'M6.6 3.5 9 3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2-.5 2.4A2.5 2.5 0 0 1 18 19.5 15.5 15.5 0 0 1 4.5 6 2.5 2.5 0 0 1 6.6 3.5Z',
-  mail:'M3.5 6h17v12h-17zM3.5 6l8.5 7 8.5-7', web:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18',
+  mail:'M3.5 6h17v12h-17zM3.5 6l8.5 7 8.5-7', ig:'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4ZM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM17.2 6.8h.01', fb:'M14 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5H17V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8.2v3H11V21', web:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18',
   share:'M12 3v12M7 8l5-5 5 5M5 13v6h14v-6', arrow:'M5 12h14m-5-5 5 5-5 5', grid:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', list:'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01',
   filter:'M4 6h16M7 12h10M10 18h4', cal:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4', chev:'M9 6l6 6-6 6', chevl:'M15 6l-6 6 6 6', dir:'M12 2 2 12l10 10 10-10Zm-2 13v-3h4l-1.5-1.5L14 9', copy:'M8 8h12v12H8zM4 16V4h12',
   wine:'M8 2h8l-.6 6.5a3.4 3.4 0 0 1-6.8 0L8 2Zm4 10.5V20m-4 0h8', dining:'M6 2v8a2 2 0 0 0 4 0V2M8 2v20M17 2c-2.2 2.3-2.2 7.5 0 9.5V22', drinks:'M5 4h12l-1.2 15.2A2 2 0 0 1 13.8 21H8.2a2 2 0 0 1-2-1.8L5 4Zm12 4h2a2.5 2.5 0 0 1 0 5h-2.4',
@@ -464,6 +464,8 @@ function business() {
         ${r.phone ? `<dt>${svg('phone', 20)}</dt><dd><span class="lb">Phone</span><a href="tel:+1${tel}">${esc(r.phone)}</a></dd>` : ''}
         ${r.email ? `<dt>${svg('mail', 20)}</dt><dd><span class="lb">Email</span><a href="mailto:${esc(r.email)}">${esc(r.email)}</a></dd>` : ''}
         ${r.website ? `<dt>${svg('web', 20)}</dt><dd><span class="lb">Website</span><a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(host)}</a></dd>` : ''}
+        ${r.facebook ? `<dt>${svg('fb', 20)}</dt><dd><span class="lb">Facebook</span><a href="${esc(r.facebook)}" target="_blank" rel="noopener">@${esc(r.facebook.replace(/^https?:\/\/(www\.)?facebook\.com\//, '').replace(/\/$/, ''))}</a></dd>` : ''}
+        ${r.instagram ? `<dt>${svg('ig', 20)}</dt><dd><span class="lb">Instagram</span><a href="${esc(r.instagram)}" target="_blank" rel="noopener">@${esc(r.instagram.replace(/^https?:\/\/(www\.)?instagram\.com\//, '').replace(/\/$/, ''))}</a></dd>` : ''}
       </dl></section>
       ${r.town !== 'Countywide' && MAPS[CFG.county].st[r.town] ? `<section class="panel"><h2>Where it is</h2>${lineMap(r.town, true)}</section>` : ''}
       <section class="panel"><h2>Is this your business?</h2><p class="muted">Update hours, add photos or a logo, or fix details. Listings are free.</p><a class="btn sm" style="margin-top:12px" href="${url('about')}#add">Update this listing</a></section>
@@ -798,7 +800,7 @@ function seo(res) {
     title = `${r.name}, ${r.town === 'Countywide' ? C : r.town} | ${COUNTY.brand}`; desc = clip(`${r.name} in ${where}, California, listed under ${cat[1].toLowerCase()}.${r.phone ? ' Call ' + r.phone + '.' : ''} ${r.intro || ''}`);
     crumbs.push([cat[1], abs('category', r.cat)]); if (r.town !== 'Countywide') crumbs.push([r.town, abs('town', r.town)]); crumbs.push([r.name, canon]); photo = townPhoto(r.town);
     const DN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], hm = m => String(Math.floor(m / 60) % 24).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
-    graph.push({'@type': SCHEMA_TYPE[r.cat] || 'LocalBusiness', '@id': canon + '#business', name: r.name, description: r.about || r.intro || undefined, telephone: r.phone || undefined, email: r.email || undefined, url: r.website || canon, mainEntityOfPage: canon,
+    graph.push({'@type': SCHEMA_TYPE[r.cat] || 'LocalBusiness', '@id': canon + '#business', name: r.name, description: r.about || r.intro || undefined, telephone: r.phone || undefined, email: r.email || undefined, url: r.website || canon, mainEntityOfPage: canon, sameAs: [r.facebook, r.instagram].filter(Boolean).length ? [r.facebook, r.instagram].filter(Boolean) : undefined,
       address: {'@type': 'PostalAddress', streetAddress: r.address ? r.address.replace(new RegExp(',\\s*' + r.town + '$'), '') : undefined, addressLocality: r.town === 'Countywide' ? undefined : r.town, addressRegion: 'CA', addressCountry: 'US'},
       areaServed: {'@id': origin + '/#county'},
       openingHoursSpecification: r.hz ? r.hz.flatMap((d, i) => (d || []).map(([a, b]) => ({'@type': 'OpeningHoursSpecification', dayOfWeek: 'https://schema.org/' + DN[i], opens: hm(a), closes: hm(Math.min(b, 1439))}))) : undefined}); }
