@@ -150,3 +150,7 @@ Until the webhook is set, the sign-up and Advertise forms open the visitor's ema
 
 
 Links inside the email point to amadorlocal.com, calaveraslocal.com and tuolumnelocal.com (set in `COUNTY` at the top of `scripts/build_newsletter.py`).
+
+## "Your listing is live" email
+
+`scripts/build_email.py` makes the branded email sent to business owners after their form request is added. `python scripts/build_email.py headers` renders the banners in `email/` (rerun only if the look changes). `python scripts/build_email.py make --county amador --kind new --id <business id> --first <first name>` writes `email/out/<id>.html` and `.txt` (not committed). Gmail removes linked images, so the banner `email/header-<county>-<kind>.jpg` is sent as an inline attachment, referenced in the HTML as `cid:att0`.
