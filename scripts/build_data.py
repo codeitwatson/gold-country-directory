@@ -3,7 +3,7 @@ from process import *
 
 def rec(**k):
     base = dict(name='', town='', cat='', phone='', hours='', email='', website='', address='', intro='', logo='',
-                src=[], desc='')
+                src=[], desc='', facebook='')
     base.update(k)
     return base
 
@@ -19,10 +19,18 @@ def merge_into(store, r):
     if not hit:
         store[key] = r
         return
-    for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'logo']:
-        if not hit[f] and r[f]:
+    if r.get('override'):
+        # listings.csv rows are updates the business sent us: their details replace what the public sources say
+        for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'facebook']:
+            if r.get(f):
+                hit[f] = r[f]
+        if r['desc']:
+            hit['desc'] = r['desc']
+        hit['override'] = True
+    for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'logo', 'facebook']:
+        if not hit.get(f) and r.get(f):
             hit[f] = r[f]
-    if len(r['desc']) > len(hit['desc']):
+    if len(r['desc']) > len(hit['desc']) and not hit.get('override'):
         hit['desc'] = r['desc']
     hit['src'] = sorted(set(hit['src'] + r['src']))
     if r.get('cat_hint') and not hit.get('cat_hint'):
@@ -256,11 +264,18 @@ def manual_rows(county):
     for r in csv.DictReader(open('listings.csv', encoding='utf-8')):
         if not (r.get('name') or '').strip(): continue
         town = (r.get('town') or '').strip()
-        if not find_town(town, county): continue
+        also = [c.strip().lower() for c in re.split(r'[,;/ ]+', r.get('counties') or '') if c.strip()]
+        addr = (r.get('address') or '').strip()
+        if not find_town(town, county):
+            if county not in also and 'all' not in also: continue
+            town, addr = '', ''   # serves this county from elsewhere: list it countywide, without the street address
         cat = CAT_WORDS.get((r.get('category') or '').strip().lower(), '')
-        out.append({'name': r['name'].strip(), 'town': town, 'addr': ', '.join(x for x in ((r.get('address') or '').strip(), town) if x),
-                    'phone': r.get('phone', ''), 'web': r.get('website', ''), 'email': r.get('email', ''),
-                    'desc': (r.get('description') or '').strip(), 'cats': ['gcd:' + cat] if cat else []})
+        fb = (r.get('facebook') or '').strip()
+        if fb and not fb.startswith('http'):
+            fb = 'https://www.facebook.com/' + fb.lstrip('@').strip('/')
+        out.append({'name': r['name'].strip(), 'town': town, 'addr': ', '.join(x for x in (addr, town) if x),
+                    'phone': r.get('phone', ''), 'web': r.get('website', ''), 'email': (r.get('email') or '').strip().lower(), 'facebook': fb,
+                    'desc': (r.get('description') or '').strip(), 'cats': ['gcd:' + cat] if cat else [], 'countywide': not town})
     return out
 
 def merge_extra(store, county):
@@ -280,7 +295,10 @@ def merge_extra(store, county):
             logo = x.get('logo', '') if x.get('logo') and os.path.exists(f'logos/{county}/{x["logo"]}') else ''
             r = rec(name=name, town=town, phone=fmt_phone(x.get('phone', '')), email=x.get('email', ''), website=fmt_web(x.get('web', '')),
                     address=tidy_addr(street.group(1) if street else '', town), desc=clean(x.get('desc', '')), logo=logo, src=[src],
-                    hours=clean(x.get('hours', '')))
+                    hours=clean(x.get('hours', '')), facebook=x.get('facebook', ''))
+            if f == 'listings.csv':
+                r['override'] = True
+                if x.get('countywide'): r['town'] = ''
             r['cat_hint'] = x.get('cats', [])
             merge_into(store, r)
 

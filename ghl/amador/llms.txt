@@ -1,6 +1,6 @@
 # Amador Local
 
-> The free, independent guide to local businesses and events in Amador County, California. 1,846 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Amador County, California. 1,847 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Amador County is in the Sierra Nevada foothills of California's Gold Country, about an hour southeast of Sacramento along Highway 49. Known for Shenandoah Valley wineries and old-vine Zinfandel, the Gold Rush main streets of Sutter Creek, Amador City and Jackson, Black Chasm Cavern, Indian Grinding Rock State Historic Park, and Highway 88 to Kirkwood. The county seat is Jackson.
 
@@ -34,7 +34,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Groceries & Specialty Food](https://amadorlocal.com/type?id=food): 49 listings
 - [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 204 listings
 - [Home & Trade Services](https://amadorlocal.com/type?id=home): 530 listings
-- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 226 listings
+- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 227 listings
 - [Real Estate](https://amadorlocal.com/type?id=realestate): 52 listings
 - [Auto & Transportation](https://amadorlocal.com/type?id=auto): 65 listings
 - [Events, Weddings & Catering](https://amadorlocal.com/type?id=events): 32 listings

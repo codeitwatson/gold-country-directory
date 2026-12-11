@@ -1,6 +1,6 @@
 # Tuolumne Local
 
-> The free, independent guide to local businesses and events in Tuolumne County, California. 2,287 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Tuolumne County, California. 2,288 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yosemite National Park. Known for Columbia State Historic Park, Railtown 1897 State Historic Park in Jamestown, the Highway 120 gateway to Yosemite, Pinecrest Lake, Dodge Ridge and the Stanislaus National Forest. The county seat is Sonora.
 
@@ -34,7 +34,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Groceries & Specialty Food](https://tuolumnelocal.com/type?id=food): 50 listings
 - [Health, Beauty & Wellness](https://tuolumnelocal.com/type?id=wellness): 259 listings
 - [Home & Trade Services](https://tuolumnelocal.com/type?id=home): 764 listings
-- [Professional & Financial Services](https://tuolumnelocal.com/type?id=pro): 273 listings
+- [Professional & Financial Services](https://tuolumnelocal.com/type?id=pro): 274 listings
 - [Real Estate](https://tuolumnelocal.com/type?id=realestate): 63 listings
 - [Auto & Transportation](https://tuolumnelocal.com/type?id=auto): 77 listings
 - [Events, Weddings & Catering](https://tuolumnelocal.com/type?id=events): 40 listings

@@ -140,7 +140,7 @@ def build(county):
         hz = parse_hours(r.get('hours', ''))
         if hz: parsed += 1
         rec = {'id': sid, 'name': r['name'], 'town': r['town'], 'cat': r['cat'], 'intro': r['intro'].replace('—', ', ')}
-        for k in ['phone', 'hours', 'email', 'website', 'address']:
+        for k in ['phone', 'hours', 'email', 'website', 'address', 'facebook']:
             if r.get(k): rec[k] = r[k].replace('—', ', ')
         if hz: rec['hz'] = hz
         ab = about_text(r.get('desc', ''), r['name'], r['intro'])

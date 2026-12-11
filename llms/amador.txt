@@ -1,6 +1,6 @@
 # Amador Local
 
-> The free, independent guide to local businesses and events in Amador County, California. 1,846 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Amador County, California. 1,847 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Amador County is in the Sierra Nevada foothills of California's Gold Country, about an hour southeast of Sacramento along Highway 49. Known for Shenandoah Valley wineries and old-vine Zinfandel, the Gold Rush main streets of Sutter Creek, Amador City and Jackson, Black Chasm Cavern, Indian Grinding Rock State Historic Park, and Highway 88 to Kirkwood. The county seat is Jackson.
 
@@ -34,7 +34,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Groceries & Specialty Food](https://amadorlocal.com/type?id=food): 49 listings
 - [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 204 listings
 - [Home & Trade Services](https://amadorlocal.com/type?id=home): 530 listings
-- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 226 listings
+- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 227 listings
 - [Real Estate](https://amadorlocal.com/type?id=realestate): 52 listings
 - [Auto & Transportation](https://amadorlocal.com/type?id=auto): 65 listings
 - [Events, Weddings & Catering](https://amadorlocal.com/type?id=events): 32 listings
@@ -48,7 +48,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 ## Network
 - [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides
 
-## Upcoming events (as of 2026-12-11)
+## Upcoming events (as of 2026-12-10)
 - 2026-11-12 to 2027-01-14: Open Mic, Second Thursdays, Drytown (6:00 PM to 9:00 PM)
 - 2026-11-27 to 2026-12-13: Tiny Tim's Christmas Carol at Baker Street West, Amador County
 - 2026-12-04 to 2026-12-31: Miracle on Main Street Christmas Bar, Sutter Creek
@@ -1946,6 +1946,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Dunlop Family Furniture & Mattress](https://amadorlocal.com/business?id=dunlop-family-furniture-mattress): Home & Trade Services | (209) 223-2220 | https://www.dunlopfamilyfurniture.com
 - [Eco Shine Solar and Home services](https://amadorlocal.com/business?id=eco-shine-solar-and-home-services): Home & Trade Services | (209) 332-0357 | https://www.ecoshinesolarandhomeservices.com
 - [Envision Air Images, LLC](https://amadorlocal.com/business?id=envision-air-images-llc): Professional & Financial Services | (209) 241-0930 | https://envisionairimages.com
+- [Escapades4you with MWV LLC](https://amadorlocal.com/business?id=escapades4you-with-mwv-llc): Professional & Financial Services | (805) 622-9575 | https://www.escapades4you.com
 - [Farms of Amador](https://amadorlocal.com/business?id=farms-of-amador): Attractions, Arts & Recreation | (209) 267-5506 | https://farmsofamador.org
 - [Farpoint Outpost Engraving](https://amadorlocal.com/business?id=farpoint-outpost-engraving): Professional & Financial Services | (209) 283-0882 | https://www.farpointoutpost.com
 - [Fiddletown Preservation Society](https://amadorlocal.com/business?id=fiddletown-preservation-society): Community & Nonprofits | (209) 296-7112 | https://www.fiddletown.info
