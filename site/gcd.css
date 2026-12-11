@@ -703,3 +703,20 @@ html.gcd-site #gcd~*:not(script):not(style):not(link):not(.toast):not([data-gcd-
 .gcd .mt.ph .ct,.gcd .pc .no{padding:5px 10px;border-radius:99px;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);line-height:1}
 .gcd .pc .no{top:14px;left:14px}
 .gcd .mt.ph .ct{top:12px;right:12px}
+/* phones: the slideshow gets its own clear window at the top, with its caption on the photo; the words sit below it */
+@media (max-width:860px){
+ .gcd .hero{min-height:0;justify-content:flex-start;--win:max(340px,min(62svh,520px))}
+ .gcd .hero .slides{bottom:auto;height:var(--win)}
+ .gcd .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 120px,rgba(0,0,0,0) calc(var(--win) - 230px),color-mix(in srgb,var(--night) 62%,transparent) calc(var(--win) - 110px),color-mix(in srgb,var(--night) 92%,transparent) calc(var(--win) - 30px),var(--night) var(--win),var(--night) 100%)}
+ .gcd .hero .in{padding-top:calc(var(--win) - 118px)}
+ .gcd .hero .in .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .gcd .hero .in .wrap>*{min-width:0}
+ .gcd .hero .cap{order:-1;min-width:0;margin-bottom:38px;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+ .gcd .hero .cap b{font-size:26px}
+ .gcd .hero h1{margin-top:18px}
+}
+@media (max-width:380px){.gcd .wm{gap:8px}.gcd .wm em{font-size:21px}.gcd .wm b{letter-spacing:.18em;padding-left:8px}}
+.gcd .hdr.ov:not(.sc){background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.18) 70%,transparent)}
+.gcd .hdr.ov .wm b{opacity:1}
+@media (max-width:860px){.gcd .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.6) 0,rgba(0,0,0,.32) 80px,rgba(0,0,0,0) 150px,rgba(0,0,0,0) calc(var(--win) - 230px),color-mix(in srgb,var(--night) 62%,transparent) calc(var(--win) - 110px),color-mix(in srgb,var(--night) 92%,transparent) calc(var(--win) - 30px),var(--night) var(--win),var(--night) 100%)}}
+.gcd .hdr.ov:not(.sc) .kpill.adv{color:var(--acc2)}
