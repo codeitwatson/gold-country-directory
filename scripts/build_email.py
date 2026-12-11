@@ -40,12 +40,17 @@ def banner(key, kind):
     d = ImageDraw.Draw(im)
     X = 64
     og.wordmark(d, X, 44, c['name'])
-    if kind == 'new':
+    if kind == 'welcome':
+        top, big = 'Welcome to the', f"{c['name']} Local Weekly"
+    elif kind == 'new':
         top, big = "You're on", f"{c['name']} Local"
     else:
         top, big = 'Your listing is', 'up to date'
     d.text((X, 172), top, font=og.font('Fraunces', 54), fill=(255, 255, 255))
-    d.text((X, 236), big, font=og.font('FrauncesItalic', 84), fill=og.GOLD)
+    size = 84
+    while d.textlength(big, font=og.font('FrauncesItalic', size)) > W - X - 60:
+        size -= 2
+    d.text((X, 236 + (84 - size) // 2), big, font=og.font('FrauncesItalic', size), fill=og.GOLD)
     d.line((X, 362, X + 40, 362), fill=og.GOLD2, width=3)
     og.tracked(d, (X + 54, 351), c['domain'].upper(), og.font('InterSemi', 16), (255, 255, 255), 3)
     return og.grain(im).convert('RGB')
@@ -54,7 +59,7 @@ def banner(key, kind):
 def headers():
     os.makedirs(OUT, exist_ok=True)
     for k in C:
-        for kind in ('new', 'update'):
+        for kind in ('new', 'update', 'welcome'):
             p = os.path.join(OUT, f'header-{k}-{kind}.jpg')
             banner(k, kind).save(p, quality=84, optimize=True, progressive=True)
             print(p, os.path.getsize(p) // 1024, 'KB')
@@ -156,12 +161,69 @@ def make(county, kind, bid, first):
     print('banner:', os.path.join(OUT, f'header-{county}-{kind}.jpg'))
 
 
+def welcome(county):
+    """The welcome email HighLevel sends each new newsletter subscriber. Paste email/welcome-<county>.html into the
+    workflow's Send Email step (code view). {{contact.first_name}} is filled in by HighLevel; the banner is hosted on
+    goldcountrylocal.com because HighLevel emails can show linked images."""
+    c = C[county]
+    base = f"https://{c['domain']}"
+    banner = f"https://goldcountrylocal.com/email/header-{county}-welcome.jpg"
+    link = lambda href, label: f'<a href="{href}" style="color:{c["dom"]};font-weight:600;text-decoration:none">{label} &rarr;</a>'
+    item = lambda title, text: (f'<tr><td style="padding:0 0 16px;vertical-align:top;width:22px"><div style="width:8px;height:8px;border-radius:50%;background:{c["acc"]};margin-top:8px"></div></td>'
+                                f'<td style="padding:0 0 16px;font:15px/1.6 {SANS};color:#4d4540"><strong style="color:#17120f">{title}</strong> {text}</td></tr>')
+    html_ = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Welcome to the {c['brand']} Weekly</title></head>
+<body style="margin:0;padding:0;background:#f2eee6">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">Every Monday: one local business in the spotlight and everything happening in {c['name']} County this week.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2eee6"><tr><td align="center" style="padding:28px 12px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:18px;overflow:hidden;border:1px solid #e6dfd5">
+<tr><td style="padding:0;background:{c['night']}"><a href="{base}/"><img src="{banner}" width="600" alt="Welcome to the {c['brand']} Weekly" style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>
+<tr><td style="height:5px;background:{c['acc']};font-size:0;line-height:0">&nbsp;</td></tr>
+<tr><td style="padding:36px 40px 6px">
+  <p style="margin:0 0 16px;font:21px/1.4 {SERIF};color:#17120f">Hi {{{{contact.first_name}}}},</p>
+  <p style="margin:0 0 24px;font:16px/1.65 {SANS};color:#4d4540">Thanks for signing up! Every Monday morning the {c['brand']} Weekly lands in your inbox with one local business in the spotlight and everything happening around {c['name']} County that week.</p>
+  <p style="margin:0 0 14px;font:600 11px/1.4 {SANS};letter-spacing:.14em;text-transform:uppercase;color:{c['dom']}">What you'll get</p>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+    {item('A Business Spotlight.', 'The story behind one local shop, winery, kitchen or trade, and why it is worth a visit.')}
+    {item("This week's events.", 'Live music, markets, theater, festivals and community gatherings, all in one place.')}
+    {item('Local of the month.', 'A neighbor whose milestone deserves a little celebration.')}
+  </table>
+  <table role="presentation" cellpadding="0" cellspacing="0" style="margin:14px 0 30px"><tr><td style="border-radius:999px;background:{c['dom']}">
+    <a href="{base}/" style="display:inline-block;padding:15px 30px;font:600 16px/1 {SANS};color:#ffffff;text-decoration:none;border-radius:999px">Explore {c['brand']} &rarr;</a>
+  </td></tr></table>
+</td></tr>
+<tr><td style="padding:0 40px"><div style="border-top:1px solid #e6dfd5;font-size:0;line-height:0">&nbsp;</div></td></tr>
+<tr><td style="padding:24px 40px 8px">
+  <p style="margin:0 0 14px;font:italic 19px/1.4 {SERIF};color:#17120f">While you wait for Monday</p>
+  <p style="margin:0 0 10px;font:15px/1.6 {SANS}">{link(base + '/events', "See what's happening this month")}</p>
+  <p style="margin:0 0 10px;font:15px/1.6 {SANS}">{link(base + '/directory', 'Browse every local business')}</p>
+  <p style="margin:0 0 10px;font:15px/1.6 {SANS}">{link(base + '/#lx-h', 'Nominate a Local of the month')}</p>
+  <p style="margin:0 0 26px;font:15px/1.6 {SANS}">{link(base + '/about#add', 'Add your business (always free)')}</p>
+  <p style="margin:0 0 2px;font:15px/1.5 {SANS};color:#17120f">Glad you're here,</p>
+  <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{c['brand']}</span></p>
+</td></tr>
+<tr><td style="background:{c['night']};padding:26px 40px">
+  <p style="margin:0 0 6px;font:italic 22px/1.2 {SERIF};color:#ffffff">{c['name']} <span style="font:600 12px/1 {SANS};font-style:normal;letter-spacing:.3em;color:{c['acc']}">&nbsp;LOCAL</span></p>
+  <p style="margin:0 0 14px;font:13px/1.6 {SANS};color:#d9d2cc">The free, independent guide to the businesses and events of {c['name']} County, California.</p>
+  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="{base}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You're getting this because you signed up at {c['domain']}. You can unsubscribe anytime with the link below.</p>
+</td></tr>
+</table></td></tr></table></body></html>'''
+    p = os.path.join(OUT, f'welcome-{county}.html')
+    open(p, 'w', encoding='utf-8').write(html_)
+    print(p, f"subject: Welcome to the {c['brand']} Weekly")
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('job', choices=['headers', 'make'])
+    ap.add_argument('job', choices=['headers', 'make', 'welcome'])
     ap.add_argument('--county', choices=list(C))
     ap.add_argument('--kind', choices=['new', 'update'], default='new')
     ap.add_argument('--id')
     ap.add_argument('--first', default='')
     a = ap.parse_args()
-    headers() if a.job == 'headers' else make(a.county, a.kind, a.id, a.first)
+    if a.job == 'headers':
+        headers()
+    elif a.job == 'welcome':
+        for k in ([a.county] if a.county else C):
+            welcome(k)
+    else:
+        make(a.county, a.kind, a.id, a.first)
