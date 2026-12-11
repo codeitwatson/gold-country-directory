@@ -658,16 +658,24 @@ def tuolumne_events(today):
     r0 = get(f'{base}/events?s=0', delay=0.4)
     print('  visittuolumne listing:', r0.status_code if r0 is not None else 'no response', len(r0.text) if r0 is not None else 0, '| event links:', len(links))
     tdy = dt.date.fromisoformat(today); horizon = tdy + dt.timedelta(days=200); out = []
+    stat = {'ok': 0, 'bad': 0}
     for u in dict.fromkeys(links):
         r = get(base + u, delay=0.4)
-        if not r or not r.ok: continue
+        if not r or not r.ok:
+            stat['bad'] += 1; continue
+        stat['ok'] += 1
         soup = BeautifulSoup(r.text, 'html.parser')
         for x in soup(['script', 'style', 'nav', 'header', 'footer']): x.decompose()
         main = soup.select_one('#main-content') or soup.body
         h = main.select_one('h1, h2'); t = re.sub(r'\s+', ' ', main.get_text(' '))
         t = t[t.find('Back to Events'):]
         web = next((a['href'] for a in main.select('a[href]') if re.match(r'https?:', a['href']) and not re.search(r'visittuolumne|facebook|google', a['href'])), '')
-        out += vt_event_rows(h.get_text(strip=True) if h else '', t, u, web, tdy, horizon)
+        rows = vt_event_rows(h.get_text(strip=True) if h else '', t, u, web, tdy, horizon)
+        if not rows and stat.get('shown', 0) < 2:
+            stat['shown'] = stat.get('shown', 0) + 1
+            print('  no rows from', u, '|', t[:160])
+        out += rows
+    print('  visittuolumne detail pages ok/failed:', stat['ok'], stat['bad'], '| rows:', len(out))
     return out
 
 if __name__ == '__main__':

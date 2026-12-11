@@ -87,7 +87,7 @@ Privacy: the sites use no advertising or cross-site cookies, so there is no cook
 
 `events.csv` holds events that aren't on the county tourism calendars (a bar's karaoke night, a Chamber newsletter event). One row per event; for something weekly, put the first date in `date` and `weekly` in `repeat` (optional `until`). The daily run adds these to the calendar, and one-off rows drop off once they pass. To apply an edit right away without scraping, run `python scripts/extra_events.py` and rebuild.
 
-Casino events (Jackson Rancheria, Acorn Ridge, Harrah's Northern California, Black Oak, Chicken Ranch) are read from the casinos' own pages every morning by `scripts/extra_events.py`. Calaveras County has no casino.
+Casino events (Jackson Rancheria, Acorn Ridge, Black Oak, Chicken Ranch) are read from the casinos' own pages every morning by `scripts/extra_events.py`. Harrah's Northern California blocks automated reads, so its monthly Louie's lineup goes in `events.csv` by hand. Calaveras County has no casino.
 
 ## Adding businesses by hand
 

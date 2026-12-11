@@ -1,7 +1,8 @@
 """Events that don't come from the county tourism calendars:
 
   events.csv        hand-added events (one-offs and weekly repeats), edited in the repo
-  casino_events()   the five casinos in the three counties, read from their own sites every morning
+  casino_events()   Jackson Rancheria, Acorn Ridge, Black Oak and Chicken Ranch, read from their own sites every morning.
+                  Harrah's Northern California blocks automated reads, so its lineup is added to events.csv by hand.
 
 scrape.py events adds both to each county's list; apply_local() re-applies events.csv to the
 current files without any network access (handy right after editing the CSV)."""
@@ -124,6 +125,7 @@ def acorn_ridge(get, today):
 
 
 def harrahs_norcal(get, today):
+    """Not run: caesars.com blocks automated requests. Harrah's Louie's lineup goes in events.csv by hand."""
     url = 'https://www.caesars.com/harrahs-northern-california/things-to-do/nightlife/live-at-louies/entertainment-calendar'
     s = _soup(get, url)
     if not s:
@@ -237,7 +239,7 @@ def chicken_ranch(get, today, horizon):
 
 
 def casino_events(county, get, today, horizon):
-    fns = {'amador': [jackson_rancheria, acorn_ridge, harrahs_norcal], 'tuolumne': [black_oak, lambda g, t: chicken_ranch(g, t, horizon)], 'calaveras': []}[county]
+    fns = {'amador': [jackson_rancheria, acorn_ridge], 'tuolumne': [black_oak, lambda g, t: chicken_ranch(g, t, horizon)], 'calaveras': []}[county]
     out = []
     for f in fns:
         try:
