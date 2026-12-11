@@ -10,6 +10,8 @@ DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']
 DAYPAT = r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
 SKIP_HOURS = re.compile(r'season|summer|winter|spring|fall|appointment|varies|vary|holiday|reservation|call|weather|tour|until sold|sunset|dusk|dawn|midnight.ish|\'ish|year-round|by chance', re.I)
 
+SOCIAL = json.load(open('raw/socials.json')) if os.path.exists('raw/socials.json') else {}
+
 def slugify(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:70]
@@ -140,7 +142,14 @@ def build(county):
         hz = parse_hours(r.get('hours', ''))
         if hz: parsed += 1
         rec = {'id': sid, 'name': r['name'], 'town': r['town'], 'cat': r['cat'], 'intro': r['intro'].replace('—', ', ')}
-        for k in ['phone', 'hours', 'email', 'website', 'address', 'facebook']:
+        soc = SOCIAL.get(re.sub(r'^https?://(www\.)?', '', (r.get('website') or '').lower()).rstrip('/'), {})
+        if not r.get('facebook'):
+            if re.search(r'facebook\.com/', r.get('website') or ''): r['facebook'], r['website'] = r['website'], ''
+            elif soc.get('fb'): r['facebook'] = 'https://www.facebook.com/' + soc['fb']
+        if not r.get('instagram'):
+            if re.search(r'instagram\.com/', r.get('website') or ''): r['instagram'], r['website'] = r['website'], ''
+            elif soc.get('ig'): r['instagram'] = 'https://www.instagram.com/' + soc['ig']
+        for k in ['phone', 'hours', 'email', 'website', 'address', 'facebook', 'instagram']:
             if r.get(k): rec[k] = r[k].replace('—', ', ')
         if hz: rec['hz'] = hz
         ab = about_text(r.get('desc', ''), r['name'], r['intro'])

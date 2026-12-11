@@ -3,12 +3,14 @@ from process import *
 
 def rec(**k):
     base = dict(name='', town='', cat='', phone='', hours='', email='', website='', address='', intro='', logo='',
-                src=[], desc='', facebook='')
+                src=[], desc='', facebook='', instagram='')
     base.update(k)
     return base
 
 def merge_into(store, r):
     key = norm_name(r['name'])
+    if r.get('aka') and norm_name(r['aka']) in store and key not in store:
+        key = norm_name(r['aka'])   # listings.csv rename: 'aka' is the name the sources still use
     ph = re.sub(r'\D', '', r['phone'])
     hit = store.get(key)
     if not hit and ph:
@@ -21,7 +23,7 @@ def merge_into(store, r):
         return
     if r.get('override'):
         # listings.csv rows are updates the business sent us: their details replace what the public sources say
-        for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'facebook']:
+        for f in ['name', 'town', 'phone', 'hours', 'email', 'website', 'address', 'facebook', 'instagram']:
             if r.get(f):
                 hit[f] = r[f]
         if r['desc']:
@@ -30,7 +32,7 @@ def merge_into(store, r):
         if r.get('cat_hint'):
             hit['cat_hint'] = r['cat_hint']
             hit['cat_forced'] = True
-    for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'logo', 'facebook']:
+    for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'logo', 'facebook', 'instagram']:
         if not hit.get(f) and r.get(f):
             hit[f] = r[f]
     if len(r['desc']) > len(hit['desc']) and not hit.get('override'):
@@ -276,8 +278,11 @@ def manual_rows(county):
         fb = (r.get('facebook') or '').strip()
         if fb and not fb.startswith('http'):
             fb = 'https://www.facebook.com/' + fb.lstrip('@').strip('/')
-        out.append({'name': r['name'].strip(), 'town': town, 'addr': ', '.join(x for x in (addr, town) if x),
-                    'phone': r.get('phone', ''), 'web': r.get('website', ''), 'email': (r.get('email') or '').strip().lower(), 'facebook': fb,
+        ig = (r.get('instagram') or '').strip()
+        if ig and not ig.startswith('http'):
+            ig = 'https://www.instagram.com/' + ig.lstrip('@').strip('/')
+        out.append({'name': r['name'].strip(), 'aka': (r.get('aka') or '').strip(), 'town': town, 'addr': ', '.join(x for x in (addr, town) if x),
+                    'phone': r.get('phone', ''), 'web': r.get('website', ''), 'email': (r.get('email') or '').strip().lower(), 'facebook': fb, 'instagram': ig,
                     'desc': (r.get('description') or '').strip(), 'cats': ['gcd:' + cat] if cat else [], 'countywide': not town})
     return out
 
@@ -298,9 +303,10 @@ def merge_extra(store, county):
             logo = x.get('logo', '') if x.get('logo') and os.path.exists(f'logos/{county}/{x["logo"]}') else ''
             r = rec(name=name, town=town, phone=fmt_phone(x.get('phone', '')), email=x.get('email', ''), website=fmt_web(x.get('web', '')),
                     address=tidy_addr(street.group(1) if street else '', town), desc=clean(x.get('desc', '')), logo=logo, src=[src],
-                    hours=clean(x.get('hours', '')), facebook=x.get('facebook', ''))
+                    hours=clean(x.get('hours', '')), facebook=x.get('facebook', ''), instagram=x.get('instagram', ''))
             if f == 'listings.csv':
                 r['override'] = True
+                r['aka'] = (x.get('aka') or '').strip()
                 if x.get('countywide'): r['town'] = ''
             r['cat_hint'] = x.get('cats', [])
             merge_into(store, r)

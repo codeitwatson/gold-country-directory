@@ -28,6 +28,9 @@ jobs:
       - name: Look up storefront addresses on business websites
         run: PYTHONPATH=scripts python scripts/scrape.py enrich
         continue-on-error: true
+      - name: Facebook and Instagram from business websites
+        run: python scripts/socials.py
+        continue-on-error: true
       - name: Scrape events
         run: PYTHONPATH=scripts python scripts/scrape.py events
         continue-on-error: true

@@ -89,6 +89,10 @@ Privacy: the sites use no advertising or cross-site cookies, so there is no cook
 
 Casino events (Jackson Rancheria, Acorn Ridge, Black Oak, Chicken Ranch) are read from the casinos' own pages every morning by `scripts/extra_events.py`. Harrah's Northern California blocks automated reads, so its monthly Louie's lineup goes in `events.csv` by hand. Calaveras County has no casino.
 
+## Facebook and Instagram
+
+`scripts/socials.py` reads each business's own homepage for its Facebook and Instagram links (monthly, or run the "Find Facebook and Instagram" workflow). Handles that appear on several unrelated sites belong to a web designer or platform and are dropped. A listing whose only website is a Facebook or Instagram page shows it as that link instead. Corrections go in `listings.csv`.
+
 ## Adding businesses by hand
 
 Some small businesses (often home-based services) have no public listing anywhere: not a chamber, not a state license list, not Google. Add these to `listings.csv` in the repo (GitHub: open the file, click the pencil, add a row, Commit changes). Columns: name, town, category, phone, website, email, address, description. Category is one of: wine, dining, drinks, lodging, shopping, food, attractions, wellness, home, auto, realestate, pro, events, pets, community. The listing appears after the next refresh (or run any workflow).
@@ -96,7 +100,7 @@ Some small businesses (often home-based services) have no public listing anywher
 `lookups.txt` is different: a name and town that Google does have, but the area searches missed. Each line costs one Google search a month.
 
 
-Rows in `listings.csv` also work as corrections: when a business sends updated details, add a row with the same name as the existing listing and the new category, email, website, phone or description. Those values replace what the public sources say. Optional columns: `facebook` (a handle like `@name` or a full link) and `counties` (for example `amador, calaveras, tuolumne`) for a business that serves counties beyond its home town; it is listed countywide there, without the street address.
+Rows in `listings.csv` also work as corrections: when a business sends updated details, add a row with the same name as the existing listing and the new category, email, website, phone or description. Those values replace what the public sources say. Optional columns: `aka` (the old name, to rename a listing), `facebook` and `instagram` (a handle like `@name` or a full link) and `counties` (for example `amador, calaveras, tuolumne`) for a business that serves counties beyond its home town; it is listed countywide there, without the street address.
 
 ## Running the build locally
 
