@@ -673,7 +673,7 @@ def tuolumne_events(today):
         rows = vt_event_rows(h.get_text(strip=True) if h else '', t, u, web, tdy, horizon)
         if not rows and stat.get('shown', 0) < 2:
             stat['shown'] = stat.get('shown', 0) + 1
-            print('  no rows from', u, '|', t[:160])
+            k = t.find('Starts'); print('  no rows from', u, '|', repr(t[max(0, k - 20):k + 260]), '| len', len(t))
         out += rows
     print('  visittuolumne detail pages ok/failed:', stat['ok'], stat['bad'], '| rows:', len(out))
     return out
