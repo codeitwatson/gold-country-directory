@@ -570,10 +570,10 @@ function signupBand() {
 }
 async function sendLead(kind, data) {
   const ep = kind === 'advertise' ? (CFG.inquiry || CFG.signup) : CFG.signup;
-  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : kind === 'spotlight' ? `spotlight-nomination,spotlight-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
+  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : kind === 'listing' ? `listing-request,listing-${CFG.county}` : kind === 'spotlight' ? `spotlight-nomination,spotlight-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
   if (ep) { await fetch(ep, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(body).toString()}); return 'sent'; }
   if (CFG.hashMode) return 'preview';
-  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : kind === 'spotlight' ? 'Local of the month nomination: ' : 'Newsletter sign-up: ') + (data.business || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
+  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : kind === 'listing' ? 'Listing request: ' : kind === 'spotlight' ? 'Local of the month nomination: ' : 'Newsletter sign-up: ') + (data.business || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
   return 'mail';
 }
 function thisWeek() {
@@ -646,19 +646,32 @@ function about() {
      <details class="faq"><summary>Can I add my logo?</summary><p>Yes. Email a square logo (PNG or JPG) with your business name and we will add it.</p></details>
      <h2 id="photos">Photo <em>credits</em></h2><p style="font-size:15px">Area photographs come from Wikimedia Commons and are used under their Creative Commons or public domain licenses.</p><ul class="credits" data-credits></ul>
    </div>
-   <section class="panel sticky" id="add"><h2>Add or update a <em>listing</em></h2><form class="form" data-addform>
-     <label>Business name<input name="name" required autocomplete="organization"></label>
-     <div class="row2"><label>Town<input name="town" list="gcdtowns"></label><label>Category<select name="cat">${CATS.map(c => `<option>${esc(c[1])}</option>`).join('')}</select></label></div>
+   <section class="panel sticky" id="add"><h2>Add or update a <em>listing</em></h2><form class="form" data-addform novalidate>
+     <fieldset class="seg"><legend>Is this a new listing or a change?</legend><label><input type="radio" name="request" value="New listing" checked> New listing</label><label><input type="radio" name="request" value="Update an existing listing"> Update a listing</label></fieldset>
+     <label>Business name<input name="business" required autocomplete="organization"></label>
+     <div class="row2"><label>Town<input name="town" list="gcdtowns"></label><label>Category<select name="category">${CATS.map(c => `<option>${esc(c[1])}</option>`).join('')}</select></label></div>
      <datalist id="gcdtowns">${townsList().map(t => `<option value="${esc(t[0])}">`).join('')}</datalist>
-     <div class="row2"><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label>Website<input name="web" type="url" placeholder="https://"></label></div>
+     <label>Street address<input name="address" autocomplete="street-address" placeholder="Leave blank if you come to customers"></label>
+     <div class="row2"><label>Business phone<input name="business_phone" type="tel"></label><label>Website<input name="website" type="url" placeholder="https://"></label></div>
+     <div class="row2"><label>Facebook<input name="facebook" placeholder="@yourpage or link"></label><label>Instagram<input name="instagram" placeholder="@yourhandle"></label></div>
      <label>Hours<input name="hours" placeholder="Mon to Fri 9am to 5pm"></label>
-     <label>What should we add or change?<textarea name="msg"></textarea></label>
-     <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+     <label>Tell us about the business, or what should change<textarea name="details" rows="4"></textarea></label>
+     <h3 class="fsub">Who should we contact?</h3>
+     <div class="row2"><label>Your name<input name="first_name" required autocomplete="name"></label><label>Your email<input name="email" type="email" required autocomplete="email"></label></div>
+     <label>Your phone<input name="phone" type="tel" autocomplete="tel" placeholder="Optional"></label>
      <button class="btn pri" type="submit">Send to the directory</button>
-     <p class="note">This opens an email to ${esc(CFG.contact)} with your details filled in.</p></form></section></div>`;
+     <p class="note" data-addok role="status" aria-live="polite">Listings are always free. We review every request and usually update the site within a few days.</p></form></section></div>`;
   const after = () => { const cl = $('[data-credits]'); if (cl) cl.innerHTML = Object.entries(CREDITS).map(([, c]) => `<li><a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.title.replace(/\.(jpe?g|tif|png)$/i, ''))}</a> by ${esc(c.artist)}, ${esc(c.license)}</li>`).join('');
-    $('[data-addform]').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target); const body = [...f.entries()].map(([k, v]) => `${k}: ${v}`).join('\n');
-    location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent('Listing: ' + f.get('name') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(body)}`; toast('Opening your email app'); });
+    const af = $('[data-addform]'), aok = $('[data-addok]');
+    af.addEventListener('submit', async e => { e.preventDefault();
+      const need = ['business', 'first_name', 'email'].map(n => af.elements[n]); need.forEach(x => x.toggleAttribute('aria-invalid', !x.value.trim() || (x.type === 'email' && !x.checkValidity())));
+      const bad = need.find(x => x.hasAttribute('aria-invalid'));
+      if (bad) { aok.textContent = 'Please add the business name, your name and a valid email so we can follow up.'; aok.classList.add('err'); bad.focus(); return; }
+      const d = Object.fromEntries(new FormData(af).entries()); d.listing_town = d.town; delete d.town;
+      const btn = af.querySelector('button[type=submit]'); btn.disabled = true; const res = await sendLead('listing', d).catch(() => 'err'); btn.disabled = false;
+      aok.classList.toggle('err', res === 'err');
+      aok.textContent = res === 'err' ? 'Something went wrong. Please email ' + CFG.contact + '.' : res === 'mail' ? 'Opening your email app with the details filled in.' : 'Thank you! We got it. We review every request and will email you once ' + (d.business || 'the listing') + ' is updated.' + (res === 'preview' ? ' (Preview mode)' : '');
+      if (res !== 'err' && res !== 'mail') { af.reset(); aok.focus && aok.setAttribute('tabindex', '-1'); aok.focus(); } });
     if (location.hash === '#add') setTimeout(() => $('#add')?.scrollIntoView(), 50); };
   return {html, after};
 }
