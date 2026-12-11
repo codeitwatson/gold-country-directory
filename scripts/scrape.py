@@ -604,6 +604,7 @@ def vt_event_rows(title, t, url, web, today, horizon):
     import datetime as dt
     from process import find_town
     t = re.sub(r'([A-Za-z])(\d{3,})', r'\1 \2', t)
+    t = re.sub(r'\s+:', ':', t)  # the page now renders labels as 'Starts :'
     g = lambda rx: (re.search(rx, t) or [None, ''])[1].strip()
     def d(s):
         try: return dt.datetime.strptime(s.strip(), '%B %d, %Y').date()
@@ -673,7 +674,7 @@ def tuolumne_events(today):
         rows = vt_event_rows(h.get_text(strip=True) if h else '', t, u, web, tdy, horizon)
         if not rows and stat.get('shown', 0) < 2:
             stat['shown'] = stat.get('shown', 0) + 1
-            k = t.find('Starts'); print('  no rows from', u, '|', repr(t[max(0, k - 20):k + 260]), '| len', len(t))
+            print('  no rows from', u)
         out += rows
     print('  visittuolumne detail pages ok/failed:', stat['ok'], stat['bad'], '| rows:', len(out))
     return out
