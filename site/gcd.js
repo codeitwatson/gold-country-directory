@@ -519,7 +519,7 @@ function eventCard(e) { const d = pd(e.date); const t = todayPT(); const show = 
   return `<a class="ecard" href="${url('events')}${CFG.hashMode ? '#' : '?id='}${encodeURIComponent(e.date + '-' + slug(e.title))}"><span class="dt"><b>${show.getDate()}</b>${show.toLocaleString('en-US', {month: 'short'})}${e.end && e.end > e.date ? ' <span class="muted" style="font-weight:500">to ' + pd(e.end).toLocaleString('en-US', {month: 'short', day: 'numeric'}) + '</span>' : ''}</span><h3>${esc(e.title)}</h3><span class="muted" style="font-size:14px">${esc(e.time || '')}</span><p>${svg('pin', 14)} ${esc(e.venue)}, ${esc(e.town)}</p></a>`; }
 function events() {
   const t = todayPT(); const [ty, tm] = t.split('-').map(Number);
-  let cur = new Date(ty, tm - 1, 1); let townF = '';
+  let cur = new Date(ty, tm - 1, 1); let townF = ''; const openDays = new Set();
   const towns = [...new Set(EVENTS.map(e => e.town))].sort();
   const html = `${pageHero({photo: PH.ev_, crumbs: [[url('home'), 'Home'], ['', 'Events']], kick: 'Updated every morning', title: `What's on in <em>${esc(COUNTY.short)}</em>`, sub: 'Concerts, winery dinners, theater, markets and holiday traditions, pulled daily from local event calendars.', meta: `<span><b>${upcomingEvents().length}</b>upcoming events</span>`})}
     <div class="wrap" style="padding-top:clamp(40px,5vw,70px);padding-bottom:100px"><div class="calbar"><h2 data-mt></h2><select class="sel" data-et aria-label="Filter by town"><option value="">All towns</option>${towns.map(x => `<option>${esc(x)}</option>`).join('')}</select><button class="ibtn" type="button" data-pm aria-label="Previous month">${svg('chevl', 18)}</button><button class="btn sm" type="button" data-tm>Today</button><button class="ibtn" type="button" data-nm aria-label="Next month">${svg('chev', 18)}</button></div>
@@ -535,7 +535,7 @@ function events() {
         const span = e => (pd(e.end || e.date) - pd(e.date)) / 864e5;
         const firstVis = start.toLocaleDateString('en-CA');
         const es = ev.filter(e => e.date <= ds && (e.end || e.date) >= ds && (span(e) <= 3 || e.date === ds || (ds === firstVis && e.date < ds) || d.getDate() === 1 && e.date < ds)).sort((a, b) => span(a) - span(b));
-        h += `<div class="d${d.getMonth() !== m ? ' out' : ''}${ds === t ? ' td' : ''}"><span class="num">${d.getDate()}</span>${es.slice(0, 3).map(e => `<button class="ev${(e.end || e.date) < t ? ' past' : ''}${span(e) > 3 ? ' run' : ''}" type="button" data-jump="${esc(e.date + '-' + slug(e.title))}" title="${esc(e.title)}${span(e) > 3 ? ' (runs through ' + pd(e.end).toLocaleString('en-US', {month: 'short', day: 'numeric'}) + ')' : ''}">${esc(e.title)}${span(e) > 3 ? ' &rarr;' : ''}</button>`).join('')}${es.length > 3 ? `<span class="muted" style="font-size:12px">+${es.length - 3} more</span>` : ''}</div>`; }
+        h += `<div class="d${d.getMonth() !== m ? ' out' : ''}${ds === t ? ' td' : ''}"><span class="num">${d.getDate()}</span>${es.slice(0, openDays.has(ds) ? es.length : 3).map(e => `<button class="ev${(e.end || e.date) < t ? ' past' : ''}${span(e) > 3 ? ' run' : ''}" type="button" data-jump="${esc(e.date + '-' + slug(e.title))}" title="${esc(e.title)}${span(e) > 3 ? ' (runs through ' + pd(e.end).toLocaleString('en-US', {month: 'short', day: 'numeric'}) + ')' : ''}">${esc(e.title)}${span(e) > 3 ? ' &rarr;' : ''}</button>`).join('')}${es.length > 3 ? `<button class="more" type="button" data-more="${ds}" aria-expanded="${openDays.has(ds)}">${openDays.has(ds) ? 'Show less' : `+${es.length - 3} more`}</button>` : ''}</div>`; }
       $('[data-cal]').innerHTML = h;
       const ms = `${y}-${String(m + 1).padStart(2, '0')}`;
       const list = ev.filter(e => e.date.slice(0, 7) <= ms && (e.end || e.date).slice(0, 7) >= ms).sort((a, b) => a.date.localeCompare(b.date));
@@ -548,7 +548,7 @@ function events() {
     $('[data-nm]').onclick = () => { cur = new Date(cur.getFullYear(), cur.getMonth() + 1, 1); draw(); };
     $('[data-tm]').onclick = () => { cur = new Date(ty, tm - 1, 1); draw(); };
     $('[data-et]').onchange = e => { townF = e.target.value; draw(); };
-    root.addEventListener('click', e => { const j = e.target.closest('[data-jump]'); if (j) { const el = document.getElementById('ev-' + j.dataset.jump); el && el.scrollIntoView({behavior: 'smooth', block: 'center'}); } });
+    root.addEventListener('click', e => { const mo = e.target.closest('[data-more]'); if (mo) { const k = mo.dataset.more; openDays.has(k) ? openDays.delete(k) : openDays.add(k); draw(); const b = $(`[data-more="${k}"]`); b && b.focus(); return; } const j = e.target.closest('[data-jump]'); if (j) { const el = document.getElementById('ev-' + j.dataset.jump); el && el.scrollIntoView({behavior: 'smooth', block: 'center'}); } });
     const p = param(); if (p && /^\d{4}-\d{2}/.test(p)) cur = new Date(+p.slice(0, 4), +p.slice(5, 7) - 1, 1);
     draw();
     if (p) setTimeout(() => { const el = document.getElementById('ev-' + p); el && el.scrollIntoView({block: 'center'}); }, 50);
