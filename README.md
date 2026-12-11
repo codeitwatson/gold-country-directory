@@ -96,7 +96,7 @@ Some small businesses (often home-based services) have no public listing anywher
 `lookups.txt` is different: a name and town that Google does have, but the area searches missed. Each line costs one Google search a month.
 
 
-Rows in `listings.csv` also work as corrections: when a business sends updated details, add a row with the same name as the existing listing and the new email, website, phone or description. Those values replace what the public sources say. Optional columns: `facebook` (a handle like `@name` or a full link) and `counties` (for example `amador, calaveras, tuolumne`) for a business that serves counties beyond its home town; it is listed countywide there, without the street address.
+Rows in `listings.csv` also work as corrections: when a business sends updated details, add a row with the same name as the existing listing and the new category, email, website, phone or description. Those values replace what the public sources say. Optional columns: `facebook` (a handle like `@name` or a full link) and `counties` (for example `amador, calaveras, tuolumne`) for a business that serves counties beyond its home town; it is listed countywide there, without the street address.
 
 ## Running the build locally
 

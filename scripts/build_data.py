@@ -27,6 +27,9 @@ def merge_into(store, r):
         if r['desc']:
             hit['desc'] = r['desc']
         hit['override'] = True
+        if r.get('cat_hint'):
+            hit['cat_hint'] = r['cat_hint']
+            hit['cat_forced'] = True
     for f in ['town', 'phone', 'hours', 'email', 'website', 'address', 'logo', 'facebook']:
         if not hit.get(f) and r.get(f):
             hit[f] = r[f]

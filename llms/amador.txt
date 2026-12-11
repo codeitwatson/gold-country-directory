@@ -33,8 +33,8 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Breweries, Bars & Nightlife](https://amadorlocal.com/type?id=drinks): 33 listings
 - [Groceries & Specialty Food](https://amadorlocal.com/type?id=food): 49 listings
 - [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 204 listings
-- [Home & Trade Services](https://amadorlocal.com/type?id=home): 530 listings
-- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 227 listings
+- [Home & Trade Services](https://amadorlocal.com/type?id=home): 531 listings
+- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 226 listings
 - [Real Estate](https://amadorlocal.com/type?id=realestate): 52 listings
 - [Auto & Transportation](https://amadorlocal.com/type?id=auto): 65 listings
 - [Events, Weddings & Catering](https://amadorlocal.com/type?id=events): 32 listings
@@ -1403,7 +1403,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Victoria Wade - Sierra Homes & Properties](https://amadorlocal.com/business?id=victoria-wade-sierra-homes-properties): Real Estate | 22650 CA-88 STE 5, Pioneer | (209) 418-9731 | https://www.sierrahomes4u.com
 - [Volcano Construction](https://amadorlocal.com/business?id=volcano-construction): Home & Trade Services | 14490 Marilyn Ln, Pioneer
 - [Wagon Wheel RV & Mini Storage - Pioneer](https://amadorlocal.com/business?id=wagon-wheel-rv-mini-storage-pioneer): Home & Trade Services | 26390 Buckhorn Ridge Rd, Pioneer | (209) 273-6036 | https://www.wagonwheelrvministorage.com
-- [Watson Industries](https://amadorlocal.com/business?id=watson-industries): Professional & Financial Services | 26211 Sugar Pine Dr, Pioneer | (209) 295-2860 | https://www.watson-industries.net
+- [Watson Industries](https://amadorlocal.com/business?id=watson-industries): Home & Trade Services | 26211 Sugar Pine Dr, Pioneer | (209) 295-2860 | https://www.watson-industries.net
 - [Wenke Russ Construction](https://amadorlocal.com/business?id=wenke-russ-construction): Home & Trade Services | (408) 206-3928
 - [Whirlwind Studios](https://amadorlocal.com/business?id=whirlwind-studios): Attractions, Arts & Recreation | 27022 Skyview Ct., Pioneer | (949) 813-0330
 - [White Azalea Campground](https://amadorlocal.com/business?id=white-azalea-campground): Lodging & Camping | https://www.fs.usda.gov/recarea/eldorado/recreation/camping-cabins/recarea/?recid=78532&actid=29
