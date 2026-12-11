@@ -190,7 +190,7 @@
 {
 "date": "2026-12-12",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -599,7 +599,7 @@
 {
 "date": "2026-12-19",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -825,6 +825,16 @@
 },
 {
 "date": "2026-12-25",
+"time": "6:30 PM",
+"title": "Jingle Balls Bingo at Chicken Ranch",
+"venue": "Chicken Ranch Casino (OG Casino) Bingo Hall, 16929 Chicken Ranch Road",
+"town": "Jamestown",
+"blurb": "Christmas night bingo special at the original Chicken Ranch casino. Tickets on Eventbrite.",
+"url": "https://www.eventbrite.com/o/115112358211",
+"src": "manual"
+},
+{
+"date": "2026-12-25",
 "time": "7 PM to 10:30 PM",
 "title": "Karaoke Night",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
@@ -836,7 +846,7 @@
 {
 "date": "2026-12-26",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -881,6 +891,16 @@
 "date": "2026-12-26"
 },
 {
+"date": "2026-12-27",
+"time": "1:30 PM",
+"title": "Snow Balls Bingo at Chicken Ranch",
+"venue": "Chicken Ranch Casino (OG Casino) Bingo Hall, 16929 Chicken Ranch Road",
+"town": "Jamestown",
+"blurb": "Afternoon holiday bingo special at the original Chicken Ranch casino. Tickets on Eventbrite.",
+"url": "https://www.eventbrite.com/o/115112358211",
+"src": "manual"
+},
+{
 "title": "Town Tours at Columbia State Historic Park",
 "time": "11:00 AM",
 "venue": "Main Street",
@@ -906,6 +926,16 @@
 "blurb": "Whole Food Depot Wellness Classes Community classes with wellness in mind. Typically held Wednesdays and Saturdays. Call ahead to confirm. Best healthy living market and plant nursery.",
 "url": "https://natureswholefooddepot.com/",
 "date": "2026-12-30"
+},
+{
+"date": "2026-12-31",
+"time": "6:30 PM",
+"title": "Blue Blitz New Year's Eve Bingo at Chicken Ranch",
+"venue": "Chicken Ranch Casino (OG Casino) Bingo Hall, 16929 Chicken Ranch Road",
+"town": "Jamestown",
+"blurb": "New Year's Eve bingo special at the original Chicken Ranch casino. Tickets on Eventbrite.",
+"url": "https://www.eventbrite.com/o/115112358211",
+"src": "manual"
 },
 {
 "date": "2026-12-31",
@@ -948,7 +978,7 @@
 {
 "date": "2027-01-02",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -966,7 +996,7 @@
 },
 {
 "date": "2027-01-08",
-"time": "DOORS 6 PM | SHOW 7 PM",
+"time": "Doors 6 PM, show 7 PM",
 "title": "A Night Of Comedy",
 "venue": "Chicken Ranch Casino Resort, 9100 People of the Mountain Road",
 "town": "Jamestown",
@@ -987,7 +1017,7 @@
 {
 "date": "2027-01-09",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -1016,7 +1046,7 @@
 {
 "date": "2027-01-16",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -1048,14 +1078,14 @@
 "title": "Chaos In The Coop",
 "venue": "Chicken Ranch Casino Resort, 9100 People of the Mountain Road",
 "town": "Jamestown",
-"blurb": "Live Mma Cage Fighting at Chicken Ranch Casino Resort. Ages 21+.",
+"blurb": "Live MMA Cage Fighting at Chicken Ranch Casino Resort. Ages 21+.",
 "url": "https://chickenranchcasinoresort.com/entertainment",
 "src": "casino"
 },
 {
 "date": "2027-01-23",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
@@ -1084,7 +1114,7 @@
 {
 "date": "2027-01-30",
 "time": "9 PM to 1 AM",
-"title": "Dj Sessions",
+"title": "DJ Sessions",
 "venue": "Chicken Ranch Casino Resort, Proper & Plume, 9100 People of the Mountain Road",
 "town": "Jamestown",
 "blurb": "At Proper & Plume inside Chicken Ranch Casino Resort. Ages 21+.",
