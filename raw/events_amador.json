@@ -98,14 +98,174 @@
 },
 {
 "date": "2026-12-12",
+"time": "6:00 pm",
+"title": "19th Annual Sutter Creek Parade of Lights",
+"venue": "Sutter Creek",
+"town": "Sutter Creek",
+"blurb": "The 19th Annual Sutter Creek Parade of Lights will take in downtown Sutter Creek on Saturday, December 12th. Parade starts at 6 p.m. Roads close at 5 p.m.",
+"url": "https://www.ledger.news/calendar/19th-annual-sutter-creek-parade-of-lights/event_e214c017-5d7a-45af-9051-bdb5574b2556.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "6:00 pm",
+"title": "Acoustic Sessions at Stonecreek Kitchen",
+"venue": "Plymouth",
+"town": "Plymouth",
+"blurb": "Join Stonecreek Kitchen at Acorn Ridge Casino, 17500 Highway 49 in Plymouth, for live acoustic music on Friday and Saturday evenings from 6 p.m. – 9 p.m.",
+"url": "https://www.ledger.news/calendar/acoustic-sessions-at-stonecreek-kitchen/event_bebf546d-f547-413e-b3e4-699fec4122f7.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "11:00 am",
+"title": "Amador County Museum & Mine Model Tours",
+"venue": "Jackson",
+"town": "Jackson",
+"blurb": "The Amador County Historical Society is pleased to announce the opening of the Amador County Museum and Mine Model, 225 Church Street in Jackson.",
+"url": "https://www.ledger.news/calendar/amador-county-museum-mine-model-tours/event_f6d26936-dc4e-11ec-bace-77b2df4b21fe.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "6:00 pm",
+"title": "Annual Tunnel of Lights in Jackson",
+"venue": "Jackson",
+"town": "Jackson",
+"blurb": "Let the holiday magic lead the way through Jackson’s dazzling Tunnel of Lights!",
+"url": "https://www.ledger.news/calendar/annual-tunnel-of-lights-in-jackson/event_799b79f3-c491-4d3b-9f60-c0c8e87b739a.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "5:00 pm",
+"title": "County Christmas Tree Lighting Event",
+"venue": "Ione",
+"town": "Ione",
+"blurb": "The City of Ione presents a Country Christmas and Christmas Tree Lighting Event on Saturday, December 12th at 5 p.m. at the Ione Amphitheatre at Howard Park, 600 South Church Street in Ione, Live...",
+"url": "https://www.ledger.news/calendar/county-christmas-tree-lighting-event/event_e3234100-a8fd-4f7b-8709-3c0f072ca0d2.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
 "time": "11:00 am",
 "title": "Drytown Cellars Annual Holiday Open House",
 "venue": "Drytown Cellars",
 "town": "Drytown",
 "blurb": "Celebrate the most wonderful time of the year with us at Drytown Cellars!",
 "url": "https://drytowncellars.com/events/holiday-open-house/",
-"src": "amadorwine",
+"src": "amadorwine.com",
 "end": "2026-12-13"
+},
+{
+"date": "2026-12-12",
+"time": "2:00 pm",
+"title": "Fiddletown Preservation Gingerbread Contest",
+"venue": "Fiddletown",
+"town": "Fiddletown",
+"blurb": "Join us for the First Annual Fiddletown Holiday Gingerbread Contest on Saturday December 12 from 2 p.m. to 4 p.m. at the Fiddletown Schoolhouse. Bring your gingerbread creation!",
+"url": "https://www.ledger.news/calendar/fiddletown-preservation-gingerbread-contest/event_ebe0dfad-af00-4af4-88d6-e536a5eb70b1.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "11:30 am",
+"title": "Holiday Aromatic Gift Making Workshop",
+"venue": "",
+"town": "",
+"blurb": "Herbal Med Rx presents a Holiday Aromatic Gift Making Workshop, Saturday, December 12th, 2026 @ 11:30 a.m. - 3:30 p.m., where you will make 8 different herbal products for holiday gift giving.",
+"url": "https://www.ledger.news/calendar/holiday-aromatic-gift-making-workshop/event_806846e5-c2f6-4046-be44-50c8d128a117.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "10:00 am",
+"title": "Knight Foundry Opens the Doors",
+"venue": "Sutter Creek",
+"town": "Sutter Creek",
+"blurb": "Historic Knight Foundry in Sutter Creek invites everyone to visit on this month’s Second Saturday Tour Day, 10 a.m. – 3 p.m.",
+"url": "https://www.ledger.news/calendar/knight-foundry-opens-the-doors/event_2d94cd9c-cfb1-11ec-9fc3-b7ba563bdda3.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "10:00 am",
+"title": "Knight Foundry Public Tour Days",
+"venue": "Sutter Creek",
+"town": "Sutter Creek",
+"blurb": "Discover the compelling trip back in time that is historic Knight Foundry in Sutter Creek.",
+"url": "https://www.ledger.news/calendar/knight-foundry-public-tour-days/event_9847a906-b0bb-11ee-afab-df93aee2cc9d.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "7:00 pm",
+"title": "Laura Benitez",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "Laura Benitez in Drytown. Classic country and Americana, out of the East Bay. Saturday it’s just her voice and an acoustic guitar.",
+"url": "https://feistwines.com/event/laura-benitez-2/",
+"src": "feistwines.com"
+},
+{
+"date": "2026-12-12",
+"time": "10:00 am",
+"title": "Monteverde Store Museum Tours",
+"venue": "Sutter Creek",
+"town": "Sutter Creek",
+"blurb": "The Monteverde Store Museum, 11 Randolph Street in Sutter Creek, is open for tours on Thursdays and Fridays from noon to 4 p.m. and Saturdays and Sundays from 10 a.m. to 4 p.m.",
+"url": "https://www.ledger.news/calendar/monteverde-store-museum-tours/event_86a37b40-4973-11ed-898f-3fea30d2995a.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "7:30 pm",
+"title": "On The Farce Day of Christmas",
+"venue": "Volcano",
+"town": "Volcano",
+"blurb": "After last years kid-friendly Ebenezer production, the Volcano Theatre Company has decided that this holiday season is for mom and dad (and all the adults in the room!).",
+"url": "https://www.ledger.news/calendar/on-the-farce-day-of-christmas/event_73e4a8c0-1ff2-4479-a18f-6b5236a90eaa.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "10:00 am",
+"title": "Sacramento BJJ Toy Drive for Shriners Children’s",
+"venue": "",
+"town": "",
+"blurb": "Kids get to spend time on the mats with their friends!",
+"url": "https://www.ledger.news/calendar/sacramento-bjj-toy-drive-for-shriners-children-s/event_7e18c2ce-e2a5-42dc-97af-8679f99a9743.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "12:00 pm",
+"title": "Sierra Nevada Logging Museum Tours — Fridays and Saturdays",
+"venue": "",
+"town": "",
+"blurb": "While the Sierra Nevada Logging Museum have cancelled the Logging Jamboree, the museum is open on Fridays and Saturdays from 12 p.m. until 4 p.m.",
+"url": "https://www.ledger.news/calendar/sierra-nevada-logging-museum-tours-fridays-and-saturdays/event_f8df6fd6-2ac8-11ec-97fc-073e7a559c16.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "1:30 pm",
+"title": "The Art of Receiving",
+"venue": "",
+"town": "",
+"blurb": "Amid the busyness and giving of the holiday season, make space to slow down, turn inward, and experience the art of receiving.",
+"url": "https://amadoryoga.com/events/the-art-of-receiving",
+"src": "amadoryoga.com"
+},
+{
+"date": "2026-12-12",
+"time": "2:00 pm",
+"title": "Tiny Tim’s Christmas Carol",
+"venue": "",
+"town": "",
+"blurb": "Baker Street West Theatrical Society’s Tiny Tim’s Christmas Carol by Ken Ludwig and Jack Ludwig offers a fresh perspective on Charles Dickens’ beloved holiday classic.",
+"url": "https://www.ledger.news/calendar/tiny-tim-s-christmas-carol/event_682aac5c-7582-4d9d-b943-7fb961e4f22d.html",
+"src": "ledger.news"
 },
 {
 "date": "2026-12-12",
@@ -115,7 +275,7 @@
 "town": "Plymouth",
 "blurb": "Ready to sleigh your holiday shopping?",
 "url": "https://www.noceto.com/events/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2026-12-13",
@@ -147,13 +307,113 @@
 },
 {
 "date": "2026-12-13",
+"time": "11:00 am",
+"title": "Amador County Museum & Mine Model Tours",
+"venue": "Jackson",
+"town": "Jackson",
+"blurb": "The Amador County Historical Society is pleased to announce the opening of the Amador County Museum and Mine Model, 225 Church Street in Jackson.",
+"url": "https://www.ledger.news/calendar/amador-county-museum-mine-model-tours/event_f6d26936-dc4e-11ec-bace-77b2df4b21fe.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-13",
+"time": "6:00 pm",
+"title": "Annual Tunnel of Lights in Jackson",
+"venue": "Jackson",
+"town": "Jackson",
+"blurb": "Let the holiday magic lead the way through Jackson’s dazzling Tunnel of Lights!",
+"url": "https://www.ledger.news/calendar/annual-tunnel-of-lights-in-jackson/event_799b79f3-c491-4d3b-9f60-c0c8e87b739a.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-13",
+"time": "11:00 am",
+"title": "Drytown Cellars Holiday Open House",
+"venue": "Drytown",
+"town": "Drytown",
+"blurb": "Visit Drytown Cellars, 16030 Highway 49 in Drytown, on Saturday and Sunday, December 12th and 13th for their Holiday Open House! Drytown Cellars will have have food, wine, and live music!",
+"url": "https://www.ledger.news/calendar/drytown-cellars-holiday-open-house/event_61fe93c9-de30-4457-ad4f-487e6e325b4a.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-13",
+"time": "10:15 am",
+"title": "Gentle Yoga",
+"venue": "Jackson",
+"town": "Jackson",
+"blurb": "Join instructor Ken every Sunday at 10:15 a.m. for FREE gentle yoga classes at the Amador Yoga studio, 218 Water Street in Jackson. Get to know Ken and his motivation for teaching here.",
+"url": "https://www.ledger.news/calendar/gentle-yoga/event_b7ba2292-d85d-11ec-9cd4-ab83861b9c4f.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-13",
+"time": "10:00 am",
+"title": "Monteverde Store Museum Tours",
+"venue": "Sutter Creek",
+"town": "Sutter Creek",
+"blurb": "The Monteverde Store Museum, 11 Randolph Street in Sutter Creek, is open for tours on Thursdays and Fridays from noon to 4 p.m. and Saturdays and Sundays from 10 a.m. to 4 p.m.",
+"url": "https://www.ledger.news/calendar/monteverde-store-museum-tours/event_86a37b40-4973-11ed-898f-3fea30d2995a.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-13",
 "time": "12:00 pm",
 "title": "Scott Harvey Holiday Mart",
 "venue": "Scott Harvey Wines",
 "town": "Plymouth",
 "blurb": "Join us at Scott Harvey Wines for a festive afternoon of holiday shopping, delicious wine, live jazz, and gourmet food!",
 "url": "https://scottharveywines.com/reservation/type/scott-harvey-wines-holiday-mart",
-"src": "amadorwine"
+"src": "amadorwine.com"
+},
+{
+"date": "2026-12-13",
+"time": "2:00 pm",
+"title": "Tiny Tim’s Christmas Carol",
+"venue": "",
+"town": "",
+"blurb": "Baker Street West Theatrical Society’s Tiny Tim’s Christmas Carol by Ken Ludwig and Jack Ludwig offers a fresh perspective on Charles Dickens’ beloved holiday classic.",
+"url": "https://www.ledger.news/calendar/tiny-tim-s-christmas-carol/event_682aac5c-7582-4d9d-b943-7fb961e4f22d.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-14",
+"time": "6:00 pm",
+"title": "Annual Tunnel of Lights in Jackson",
+"venue": "Jackson",
+"town": "Jackson",
+"blurb": "Let the holiday magic lead the way through Jackson’s dazzling Tunnel of Lights!",
+"url": "https://www.ledger.news/calendar/annual-tunnel-of-lights-in-jackson/event_799b79f3-c491-4d3b-9f60-c0c8e87b739a.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-14",
+"time": "12:00 pm",
+"title": "Ione Community Blood Drive",
+"venue": "Ione",
+"town": "Ione",
+"blurb": "WHAT: Vitalant will host an Ione Community blood drive to meet the community’s need for blood and blood products.",
+"url": "https://www.ledger.news/calendar/ione-community-blood-drive/event_a4e59b4c-f43d-4eb8-97d5-dda718efc432.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-14",
+"time": "1:00 pm",
+"title": "Ione Senior Service Club Bingo",
+"venue": "Ione",
+"town": "Ione",
+"blurb": "Ione Senior Service Club presents Bingo every second Monday of the month at 1 p.m. at the Family Resource Center, 17 Main Street in Ione.",
+"url": "https://www.ledger.news/calendar/ione-senior-service-club-bingo/event_0b73ddf9-11f2-45e6-a22f-e6cf6eba9bf1.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-15",
+"time": "9:30 am",
+"title": "First 5 Playgroups",
+"venue": "Pioneer",
+"town": "Pioneer",
+"blurb": "The First Five Playgroups are on at all sites. Tuesdays at First 5 Learning Lab, 975 Broadway in Jackson. Wednesdays at Ione Memorial Hall, 207 South Amador Street in Ione.",
+"url": "https://www.ledger.news/calendar/first-5-playgroups/event_0a8c13d0-1e81-436c-888b-4d5e3c87158f.html",
+"src": "ledger.news"
 },
 {
 "date": "2026-12-15",
@@ -163,7 +423,17 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
+},
+{
+"date": "2026-12-15",
+"time": "7:00 pm",
+"title": "The Deltaz",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "The Deltaz are a brother duo blending Americana, blues-rock, and raw sibling harmonies into a sound steeped in the heart of American roots music.",
+"url": "https://feistwines.com/event/the-deltaz/",
+"src": "feistwines.com"
 },
 {
 "date": "2026-12-16",
@@ -187,13 +457,23 @@
 },
 {
 "date": "2026-12-16",
+"time": "5:00 pm",
+"title": "Amador All Stars",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "Local favorites. Every Wednesday.",
+"url": "https://feistwines.com/event/amador-all-stars-13/",
+"src": "feistwines.com"
+},
+{
+"date": "2026-12-16",
 "time": "11:00 am",
 "title": "Rombauer Vineyards Wine Wednesday – Wreath Making",
 "venue": "Rombauer Vineyards",
 "town": "Plymouth",
 "blurb": "Join us for a fun, hands-on wreath-making class at Rombauer Sierra Foothills. You will learn how to create a beautiful green wreath that you can take home and enjoy this holiday season.",
 "url": "https://www.rombauer.com/product/event-wine-wednesday-wreath-making-2026",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2026-12-18",
@@ -233,7 +513,7 @@
 "town": "Plymouth",
 "blurb": "Close out the year with the Jason Weeks Duo, bringing festive cheer to the vineyard!",
 "url": "https://www.rombauer.com/product/event-live-music-fridays-in-the-sierra-foothills-dec-26",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2026-12-19",
@@ -277,6 +557,16 @@
 "src": "manual"
 },
 {
+"date": "2026-12-20",
+"time": "4:00 pm",
+"title": "Darin Sexton and Highway 49",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "A band called Highway 49, playing on Highway 49, one more time before the year runs out. Rock and roll, Sunday afternoon in our old Western town. Live music in Drytown. Sunday, December 20. 4 p.m.",
+"url": "https://feistwines.com/event/darin-sexton-and-highway-49-4/",
+"src": "feistwines.com"
+},
+{
 "date": "2026-12-22",
 "time": "3:00 pm",
 "title": "Tapas Tuesday at Krissie Vineyards",
@@ -284,7 +574,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2026-12-23",
@@ -344,7 +634,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2026-12-30",
@@ -367,6 +657,16 @@
 "src": "manual"
 },
 {
+"date": "2026-12-30",
+"time": "5:00 pm",
+"title": "Amador All Stars",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "Local favorites. Every Wednesday.",
+"url": "https://feistwines.com/event/amador-all-stars-15/",
+"src": "feistwines.com"
+},
+{
 "date": "2026-12-31",
 "time": "",
 "title": "New Year's Eve at Louie's: Joe Bellamy Quartet",
@@ -375,6 +675,16 @@
 "blurb": "Ring in the new year with live jazz at Louie's inside Harrah's Northern California.",
 "url": "https://www.caesars.com/harrahs-northern-california/things-to-do/nightlife/live-at-louies/entertainment-calendar",
 "src": "manual"
+},
+{
+"date": "2026-12-31",
+"time": "7:00 pm",
+"title": "New Year’s Eve: The Tropicali Two and The Truckaderos",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "New Year’s Eve. Two bands, and the year goes out. The Tropicali Two open, with Sacramento slap bass player Zach Supinar. Country swing, rhythm and blues. Then The Truckaderos.",
+"url": "https://feistwines.com/event/new-years-eve-the-tropicali-two-and-the-truckaderos/",
+"src": "feistwines.com"
 },
 {
 "date": "2027-01-01",
@@ -404,7 +714,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2027-01-06",
@@ -425,6 +735,16 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-01-06",
+"time": "7:00 pm",
+"title": "The Loved Ones",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "The Loved Ones formed in Oakland in 1990 and broke up in 1995. The same four are back, with LATEST HITS!, their first record in thirty years, cut to tape. Mod blues.",
+"url": "https://feistwines.com/event/the-loved-ones/",
+"src": "feistwines.com"
 },
 {
 "date": "2027-01-08",
@@ -463,7 +783,17 @@
 "town": "Sutter Creek",
 "blurb": "Master Blues Rocker DON’T WAIT HIS SHOW SOLD OUT LAST TIME! “One of the most prodigious and gifted electric bluesmen on the planet…a deeply soulful singer and incendiary guitarist [with] a seemingly...",
 "url": "https://suttercreektheatre.com/#show-coco-montoya-master-blues-rocker",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
+},
+{
+"date": "2027-01-10",
+"time": "11:00 am",
+"title": "Second Sunday Brunch – Reservations Required",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Join us every second Sunday of the month for a relaxed brunch at Krissie Vineyards. Enjoy a seasonal menu paired with our estate wines.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
 },
 {
 "date": "2027-01-12",
@@ -473,7 +803,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2027-01-13",
@@ -494,6 +824,16 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-01-14",
+"time": "6:00 pm",
+"title": "Open Mic – Second Thursdays",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "Open mic in Drytown, the second Thursday of each month. Live music, spoken word, comedy! Bring whatever you’ve been working on, finished or not. String lights on the highway. Not performing?",
+"url": "https://feistwines.com/event/open-mic-second-thursdays-4/",
+"src": "feistwines.com"
 },
 {
 "date": "2027-01-15",
@@ -523,7 +863,7 @@
 "town": "Sutter Creek",
 "blurb": "Last of the Vaudeville Cowboys Hold on to your seat and get ready for a rollicking evening of outrageous humor and song.",
 "url": "https://suttercreektheatre.com/#show-sourdough-slim-and-robert-armstrong-last-of-the-vaudeville-cowboys",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
 },
 {
 "date": "2027-01-17",
@@ -542,7 +882,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2027-01-20",
@@ -582,7 +922,7 @@
 "town": "Sutter Creek",
 "blurb": "“The Wild West Whiskey Show” For over 35 years this band has created an original sound that no other band has.",
 "url": "https://suttercreektheatre.com/#show-black-irish-band-the-wild-west-whiskey-show",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
 },
 {
 "date": "2027-01-23",
@@ -602,7 +942,7 @@
 "town": "Sutter Creek",
 "blurb": "Electrifying Roots Fiddle Tom Rigney is one of the premier American Roots Music fiddle players on the planet.",
 "url": "https://suttercreektheatre.com/#show-tom-rigney-and-flambeau-electrifying-roots-fiddle",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
 },
 {
 "date": "2027-01-26",
@@ -612,7 +952,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2027-01-27",
@@ -672,7 +1012,7 @@
 "town": "Sutter Creek",
 "blurb": "Roots Rock n Roll Burke opens for The Damn Liars DAMN LIARS Chuck Bradley and The Damn Liars are a Northern California rock and roll band built on the enduring backbone of American roots music.",
 "url": "https://suttercreektheatre.com/#show-the-damn-liars-with-opener-burke-roots-rock-n-roll",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
 },
 {
 "date": "2027-02-02",
@@ -682,7 +1022,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday, the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2027-02-03",
@@ -712,7 +1052,7 @@
 "town": "Sutter Creek",
 "blurb": "The Sounds of Santana San Francisco’s Mission District – The rhythm of the street, the heartbeat of The City, the birthplace of the Grammy-Award winning band Santana, and so it is also with CARNAVAL!",
 "url": "https://suttercreektheatre.com/#show-carnaval-the-sounds-of-santana",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
 },
 {
 "date": "2027-02-09",
@@ -722,7 +1062,7 @@
 "town": "Plymouth",
 "blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat and make Tuesday, the best day of the week.",
 "url": "https://www.krissiewine.com/visit-us/",
-"src": "amadorwine"
+"src": "amadorwine.com"
 },
 {
 "date": "2027-02-10",
@@ -745,6 +1085,57 @@
 "src": "manual"
 },
 {
+"date": "2027-02-11",
+"time": "11:00 am",
+"title": "February 11th-21st- Wine & Chocolate Pairing",
+"venue": "Andis Wines",
+"town": "Plymouth",
+"blurb": "SAVE THE DATE! More information coming soon!!!",
+"url": "https://andiswines.com/event/february-9th-21st-wine-chocolate-pairing/",
+"src": "andiswines.com",
+"end": "2027-02-22"
+},
+{
+"date": "2027-02-11",
+"time": "6:00 pm",
+"title": "Open Mic – Second Thursdays",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "Open mic in Drytown, the second Thursday of each month. Live music, spoken word, comedy! Bring whatever you’ve been working on, finished or not. String lights on the highway. Not performing?",
+"url": "https://feistwines.com/event/open-mic-second-thursdays-5/",
+"src": "feistwines.com"
+},
+{
+"date": "2027-02-13",
+"time": "9:00 am",
+"title": "Yoga Flow Fundraiser",
+"venue": "",
+"town": "",
+"blurb": "Join Shannon for a special Yoga Flow Fundraiser supporting her journey to the 2027 London Marathon in honor of her daughter, Allie Leigh, and Muscular Dystrophy UK.",
+"url": "https://amadoryoga.com/events/yoga-flow-fundraiser",
+"src": "amadoryoga.com"
+},
+{
+"date": "2027-02-14",
+"time": "11:00 am",
+"title": "Second Sunday Brunch – Reservations Required",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Join us every second Sunday of the month for a relaxed brunch at Krissie Vineyards. Enjoy a seasonal menu paired with our estate wines.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
+},
+{
+"date": "2027-02-16",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
+},
+{
 "date": "2027-02-17",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -763,6 +1154,16 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-02-23",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
 },
 {
 "date": "2027-02-24",
@@ -802,7 +1203,17 @@
 "town": "Sutter Creek",
 "blurb": "A tribute to the greatest band that never played live! BACK BY POPULAR DEMAND! THEY SOLD OUT LAST TIME, DON’T WAIT!!",
 "url": "https://suttercreektheatre.com/#show-traveling-wilburys-revue-a-tribute-to-the-greatest-band-that-never-played-live",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
+},
+{
+"date": "2027-03-02",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
 },
 {
 "date": "2027-03-03",
@@ -832,7 +1243,17 @@
 "town": "Sutter Creek",
 "blurb": "Delta Blues Slide Guitar Magic Over 2 million views on YouTube Eight-time Grammy nominee as a performer, producer, songwriter and recording artist 22 albums including 12 solo releases and...",
 "url": "https://suttercreektheatre.com/#show-roy-rogers-and-the-delta-rhythm-kings-delta-blues-slide-guitar-magic",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
+},
+{
+"date": "2027-03-09",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
 },
 {
 "date": "2027-03-10",
@@ -855,6 +1276,36 @@
 "src": "manual"
 },
 {
+"date": "2027-03-11",
+"time": "6:00 pm",
+"title": "Open Mic – Second Thursdays",
+"venue": "Feist Wines @ The Drytown Social Club",
+"town": "Drytown",
+"blurb": "Open mic in Drytown, the second Thursday of each month. Live music, spoken word, comedy! Bring whatever you’ve been working on, finished or not. String lights on the highway. Not performing?",
+"url": "https://feistwines.com/event/open-mic-second-thursdays-6/",
+"src": "feistwines.com"
+},
+{
+"date": "2027-03-14",
+"time": "11:00 am",
+"title": "Second Sunday Brunch – Reservations Required",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Join us every second Sunday of the month for a relaxed brunch at Krissie Vineyards. Enjoy a seasonal menu paired with our estate wines.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
+},
+{
+"date": "2027-03-16",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
+},
+{
 "date": "2027-03-17",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -873,6 +1324,16 @@
 "blurb": "A free weekly Q&A from Resilience Medical Club, a Chamber member, on affordable healthcare options for families. Shared in the Amador County Chamber of Commerce newsletter.",
 "url": "",
 "src": "manual"
+},
+{
+"date": "2027-03-19",
+"time": "5:00 pm",
+"title": "Be a Winemaker for the Evening! Dinner and Blending Seminar with the Andis Winemaking Team!",
+"venue": "Andis Wines",
+"town": "Plymouth",
+"blurb": "Save the date!!! Experience and conduct a blending session with our Estate Winemaker, Mark Fowler, and Andis Partner, Lorenzo Muslija. We begin with a toast at 5pm, and then we get to blending!",
+"url": "https://andiswines.com/event/be-a-winemaker-for-the-evening-dinner-and-blending-seminar-with-the-andis-winemaking-team/",
+"src": "andiswines.com"
 },
 {
 "date": "2027-03-20",
@@ -892,7 +1353,17 @@
 "town": "Sutter Creek",
 "blurb": "Celtic Rock – Lief’s Annual Birthday Bash!",
 "url": "https://suttercreektheatre.com/#show-tempest-celtic-rock-liefs-annual-birthday-bash-2027-03-20",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
+},
+{
+"date": "2027-03-23",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
 },
 {
 "date": "2027-03-24",
@@ -925,6 +1396,16 @@
 "src": "casino"
 },
 {
+"date": "2027-03-30",
+"time": "3:00 pm",
+"title": "Tapas Tuesday at Krissie Vineyards",
+"venue": "Krissie Vineyards",
+"town": "Plymouth",
+"blurb": "Sip. Snack. Repeat. Join us every Tuesday from 3 to 7 PM for wines by the glass or bottle, paired with delicious small bites. Grab a friend, pull up a seat, and make Tuesday the best day of the week.",
+"url": "https://www.krissiewine.com/reservation/",
+"src": "krissiewine.com"
+},
+{
 "date": "2027-03-31",
 "time": "5:00 PM to 10:00 PM",
 "title": "Karaoke Night at Saloon 1848",
@@ -952,7 +1433,7 @@
 "town": "Sutter Creek",
 "blurb": "Psychedelic Rock Had it not been for the melodic and accomplished guitar work of Peter Albin flowing out of an upper story window at 1090 Page Street in the early summer of 1965, there might never...",
 "url": "https://suttercreektheatre.com/#show-big-brother-the-holding-company-2027-04-03",
-"src": "suttercreektheatre"
+"src": "suttercreektheatre.com"
 },
 {
 "date": "2027-04-07",

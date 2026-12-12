@@ -1,5 +1,16 @@
 [
 {
+"date": "2026-11-22",
+"time": "9:00 am",
+"title": "Blessing Tree 2026",
+"venue": "3710 Whittle Rd",
+"town": "Angels Camp",
+"blurb": "",
+"url": "https://www.vineandbranchfellowship.com/event/blessing-tree-2026",
+"src": "vineandbranchfellowship.com",
+"end": "2026-12-13"
+},
+{
 "date": "2026-12-04",
 "time": "11:00 am",
 "title": "Holiday Market & Open House",
@@ -7,7 +18,7 @@
 "town": "San Andreas",
 "blurb": "Art, Handicrafts, Artisanal Food by local makers for unique and affordable gifts. The Holiday Market is Open Wednesdays - Saturday from 11am - 4pm.",
 "url": "https://mymotherlode.com/community/events/holiday-market-open-house",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-19"
 },
 {
@@ -18,7 +29,7 @@
 "town": "Angels Camp",
 "blurb": "This is a fundraiser for Calaveras Pregnancy Center. We are open daily from 10am - 5:30 pm excluding Sundays.",
 "url": "https://mymotherlode.com/community/events/calaveras-pregnancy-center-sees-candy-booth",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-23"
 },
 {
@@ -29,7 +40,7 @@
 "town": "Murphys",
 "blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
 "url": "https://mymotherlode.com/community/events/play-an-act-of-god-5",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-12"
 },
 {
@@ -85,6 +96,26 @@
 "town": "Arnold",
 "blurb": "Winter Sports History Night – Bear Valley, CA Winter Sports History Night is a beloved annual community gathering in Bear Valley, hosted by the Ebbetts Pass Historical",
 "url": "https://www.gocalaveras.com/events/winter-sports-history-night/"
+},
+{
+"date": "2026-12-12",
+"time": "11:00 am",
+"title": "Holiday Market in San Andreas",
+"venue": "San Andreas",
+"town": "San Andreas",
+"blurb": "The elves are painting, creating, crafting, building, and cooking up a sleighful of magical gifts for all budgets at the Calaveras Art Council’s Holiday Market taking place in San Andreas.",
+"url": "https://www.ledger.news/calendar/holiday-market-in-san-andreas/event_9c571ad2-8296-4cef-b48f-47f11246da64.html",
+"src": "ledger.news"
+},
+{
+"date": "2026-12-12",
+"time": "3:00 pm",
+"title": "Vocal Master Class with Michelle Moughton",
+"venue": "The Music Library",
+"town": "Mokelumne Hill",
+"blurb": "Learn singing from the ground up with a professional vocalist whose experience and training can bring life to ANY voice All styles, all levels, prepare to become a better singer!",
+"url": "https://www.thecreativecollectivelibrary.org/calendar/vocal-master-class-with-michelle-moughton",
+"src": "thecreativecollectivelibrary.org"
 },
 {
 "date": "2026-12-13",
@@ -175,7 +206,27 @@
 "town": "Murphys",
 "blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
 "url": "https://mymotherlode.com/community/events/play-an-act-of-god-6",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
+},
+{
+"date": "2026-12-14",
+"time": "9:00 am",
+"title": "Gift Wrapping Party",
+"venue": "Vine & Branch Fellowship",
+"town": "Angels Camp",
+"blurb": "",
+"url": "https://www.vineandbranchfellowship.com/event/wrapping-party",
+"src": "vineandbranchfellowship.com"
+},
+{
+"date": "2026-12-14",
+"time": "11:00 am",
+"title": "Yoga – Calaveras",
+"venue": "Good Karma Yoga Studio",
+"town": "Murphys",
+"blurb": "Classes are available at no cost. Voluntary contributions are accepted; however, no eligible individual will be denied services because of an inability to contribute.",
+"url": "https://www.area12.org/events/yoga-calaveras/",
+"src": "area12.org"
 },
 {
 "date": "2026-12-16",
@@ -239,7 +290,7 @@
 "town": "Angels Camp",
 "blurb": "Studio 4 Dance Theater presents a magical celebration of Nutcracker classics and holiday favorites in contemporary, jazz, and hip-hop styles.",
 "url": "https://mymotherlode.com/community/events/studio-4-holiday-showcase-2026",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-19"
 },
 {
@@ -295,7 +346,7 @@
 "town": "Murphys",
 "blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
 "url": "https://mymotherlode.com/community/events/play-an-act-of-god-7",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-19"
 },
 {
@@ -306,7 +357,17 @@
 "town": "Murphys",
 "blurb": "For those who feel sad during the holidays, for those who mourn the darkness of the lengthening nights and the shortness of the days, we offer “The Longest Night” service on December 18th .",
 "url": "https://mymotherlode.com/community/events/the-longest-night-service",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
+},
+{
+"date": "2026-12-18",
+"time": "5:00 pm",
+"title": "The Usual Suspects on Stage",
+"venue": "",
+"town": "",
+"blurb": "Dana and Bill from the It’s all Good Band aka “The Usual Subjects” perform on our indoor event center stage. Great vocal, excellent music & more!",
+"url": "https://www.drinkrenegadewine.com/events/the-usual-suspects-on-stage",
+"src": "drinkrenegadewine.com"
 },
 {
 "date": "2026-12-19",
@@ -361,7 +422,7 @@
 "town": "Murphys",
 "blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
 "url": "https://mymotherlode.com/community/events/play-an-act-of-god-8",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-20"
 },
 {
@@ -372,7 +433,7 @@
 "town": "Arnold",
 "blurb": "WOTM Annual Santa's Workshop Saturday, Dec. 19th. OPEN to the PUBLIC. Kids ages babies to 10 years old. Take a photo with Santa. Face painting, decorate cookies, make crafts.",
 "url": "https://mymotherlode.com/community/events/wotm-santas-workshop-arnold",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-20",
@@ -429,6 +490,16 @@
 "url": "https://www.gocalaveras.com/events/visit-with-santa-newsome-harlow-tasting-room-3/"
 },
 {
+"date": "2026-12-20",
+"time": "4:30 pm",
+"title": "Sunday Session",
+"venue": "8125 Church St",
+"town": "Mokelumne Hill",
+"blurb": "Join us for a relaxed evening of food and music. Music by Daniel Edward Harris followed by Honey Run. Enchiladas, rice and beans included in the ticket price. Beer & wine for purchase.",
+"url": "https://www.thecreativecollectivelibrary.org/calendar/sunday-session-1",
+"src": "thecreativecollectivelibrary.org"
+},
+{
 "date": "2026-12-24",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
@@ -445,6 +516,26 @@
 "town": "Calaveras County",
 "blurb": "🎱 Pool Tournament Nights at My Bar! 🍻 Looking for some friendly competition and a fun night out? Join us at My Bar in Angels Camp for pool tournament",
 "url": "https://www.gocalaveras.com/events/pool-tournament-night-my-bar-6/"
+},
+{
+"date": "2026-12-24",
+"time": "4:30 pm",
+"title": "Christmas Eve 2026",
+"venue": "Worship Center",
+"town": "Angels Camp",
+"blurb": "",
+"url": "https://www.vineandbranchfellowship.com/event/christmas-eve-2026",
+"src": "vineandbranchfellowship.com"
+},
+{
+"date": "2026-12-24",
+"time": "",
+"title": "Christmas Eve Dinner",
+"venue": "Verona18",
+"town": "Copperopolis",
+"blurb": "",
+"url": "https://coppervalley.com/events/christmas-eve-dinner/",
+"src": "coppervalley.com"
 },
 {
 "date": "2026-12-25",
@@ -483,6 +574,16 @@
 "url": "https://www.gocalaveras.com/events/pool-tournament-night-my-bar-7/"
 },
 {
+"date": "2026-12-31",
+"time": "",
+"title": "New Year’s Eve Dinner",
+"venue": "The Golf Club at Copper Valley",
+"town": "Copperopolis",
+"blurb": "",
+"url": "https://coppervalley.com/events/new-years-eve-dinner/",
+"src": "coppervalley.com"
+},
+{
 "date": "2027-01-07",
 "time": "6:00 pm",
 "title": "Pool Tournament Night @ My Bar",
@@ -517,7 +618,7 @@
 "town": "San Andreas",
 "blurb": "The TJ Wenhold Memorial Scholarship Event - Never Forgotten - Carry His Legacy Forward When: Saturday, January 9th, 2027 Where: San Andrea Town Hall Time: Doors Open 5pm, Dinner at 6pm Up Country...",
 "url": "https://mymotherlode.com/community/events/tj-wenhold-memorial-scholarship-event",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2027-01-10",
@@ -880,6 +981,17 @@
 "url": "https://www.gocalaveras.com/events/thirsty-thursday-trivia-murphys-wine-bar-beer-garden-11/"
 },
 {
+"date": "2027-04-16",
+"time": "9:00 am",
+"title": "Confidence Through Connection Retreat 2027",
+"venue": "HorseSpeak Inc",
+"town": "Burson",
+"blurb": "A three-day women’s retreat centered on confidence, connection, and optional relationship-focused riding.",
+"url": "https://www.horsespeakinc.org/events/confidence-through-connection-retreat-april-2027-tferl",
+"src": "horsespeakinc.org",
+"end": "2027-04-18"
+},
+{
 "date": "2027-04-22",
 "time": "6:30 pm",
 "title": "Line Dancing with Mercedeez @ Miner's Lounge",
@@ -905,6 +1017,17 @@
 "town": "Calaveras County",
 "blurb": "🎱 Pool Tournament Nights at My Bar! 🍻 Looking for some friendly competition and a fun night out? Join us at My Bar in Angels Camp for pool tournament",
 "url": "https://www.gocalaveras.com/events/pool-tournament-night-my-bar-24/"
+},
+{
+"date": "2027-04-30",
+"time": "9:00 am",
+"title": "SurTHRIVOR Retreat: From Surviving to Thriving May 2027",
+"venue": "HorseSpeak Inc",
+"town": "Burson",
+"blurb": "A three-day retreat for women ready to move beyond survival mode. Calm PTSD symptoms, reclaim confidence, and reconnect with the part of yourself that is strong, capable, and whole.",
+"url": "https://www.horsespeakinc.org/events/surtthrivor-retreat",
+"src": "horsespeakinc.org",
+"end": "2027-05-02"
 },
 {
 "date": "2027-05-06",

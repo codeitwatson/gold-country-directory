@@ -97,7 +97,7 @@
 "town": "Sonora",
 "blurb": "Performances are on two weekends Friday, December 4 and 11, and Saturday, December 5 and 12, at 6 PM and Sunday, December 6 and 13 at 3 PM Dramatics Family Theater performances are offered to the...",
 "url": "https://mymotherlode.com/community/events/tell-it-to-your-children-4",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-12"
 },
 {
@@ -200,7 +200,7 @@
 "town": "Tuolumne",
 "blurb": "Join us in celebrating the holiday season with this FREE event.",
 "url": "https://mymotherlode.com/community/events/candy-cane-lane-2",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-12",
@@ -210,7 +210,7 @@
 "town": "Mi-Wuk Village",
 "blurb": "Bring a friend or the whole family to Born to Save, the 42nd Annual Christmas Musicale at Word of Life Fellowship Church in Mi Wuk Village. Celebrate the birth of Jesus through music, song, and dance.",
 "url": "https://mymotherlode.com/community/events/christmas-musicale-2026-born-to-save-2",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-12",
@@ -220,7 +220,7 @@
 "town": "Columbia",
 "blurb": "The Columbia College Community Orchestra will present their Holiday Concerts in the Dogwood Forum on campus on Friday, December 11 at 7 p.m. and Saturday, December 12 at 3 p.m.",
 "url": "https://mymotherlode.com/community/events/holiday-concert-columbia-college-community-orchestra-3",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-12",
@@ -230,7 +230,7 @@
 "town": "Sonora",
 "blurb": "The League of Women Voters of the Mother Lode will have their Holiday party on Saturday December 12, 2026 from 11am- 1pm. It will be held at the Sonora Inn at 160 S.Washington, Sonora.",
 "url": "https://mymotherlode.com/community/events/league-of-women-voters-of-the-motherlode-holiday-party",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-12",
@@ -240,7 +240,7 @@
 "town": "Jamestown",
 "blurb": "Website: https://hsotc.org/pawlidays/ The Humane Society of Tuolumne County is excited to announce our Paint The Pawlidays Event taking place on December 12, 2026!",
 "url": "https://mymotherlode.com/community/events/paint-the-pawlidays",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-12",
@@ -250,7 +250,7 @@
 "town": "Groveland",
 "blurb": "Pine Cone Singers, under the direction of Dennis Brown, repeat their winter concert, \"We Need a Little Christmas\" on Saturday and Sunday, Dec. 12th and 13th, 2:00 PM, at the Gateway Community Church...",
 "url": "https://mymotherlode.com/community/events/pine-cone-singers-winter-concert-we-need-a-little-christmas-2",
-"src": "mymotherlode",
+"src": "mymotherlode.com",
 "end": "2026-12-13"
 },
 {
@@ -342,7 +342,7 @@
 "town": "Sonora",
 "blurb": "Sunday, December 13, Christmas service at the historic Morgan Chapel at 3 pm. Tuolumne United Methodist Church provides this service and it is always beautiful and inspiring.",
 "url": "https://mymotherlode.com/community/events/christmas-celebration-at-historic-morgan-chapel",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-13",
@@ -352,7 +352,7 @@
 "town": "Mi-Wuk Village",
 "blurb": "Spend a Sunday afternoon at Born to Save, the 42nd Annual Christmas Musicale at Word of Life Fellowship Church in Mi Wuk Village.",
 "url": "https://mymotherlode.com/community/events/christmas-musicale-2026-born-to-save-3",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-13",
@@ -362,7 +362,7 @@
 "town": "Sonora",
 "blurb": "Performances are on two weekends Friday, December 4 and 11, and Saturday, December 5 and 12, at 6 PM and Sunday, December 6 and 13 at 3 PM Dramatics Family Theater performances are offered to the...",
 "url": "https://mymotherlode.com/community/events/tell-it-to-your-children-3",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Visit with Santa & Mrs. Claus Starting December 4th",
@@ -372,6 +372,36 @@
 "blurb": "with Santa & Mrs. Claus Starting December 4th Times vary. Check here for times for a specific date: https://christmastownsonora.org/",
 "url": "https://christmastownsonora.org/",
 "date": "2026-12-14"
+},
+{
+"date": "2026-12-14",
+"time": "9:00 am",
+"title": "Pilates – Tuolumne",
+"venue": "Mother Lode Dance Academy",
+"town": "Sonora",
+"blurb": "Classes are available at no cost. Voluntary contributions are accepted; however, no eligible individual will be denied services because of an inability to contribute.",
+"url": "https://www.area12.org/events/pilates-tuolumne-5/",
+"src": "area12.org"
+},
+{
+"date": "2026-12-14",
+"time": "10:00 am",
+"title": "Tai Chi – Sonora",
+"venue": "Sierra Senior Providers",
+"town": "Sonora",
+"blurb": "Classes are available at no cost. Voluntary contributions are accepted; however, no eligible individual will be denied services because of an inability to contribute.",
+"url": "https://www.area12.org/events/tai-chi-sonora-2/",
+"src": "area12.org"
+},
+{
+"date": "2026-12-14",
+"time": "10:30 am",
+"title": "Yoga – Tuolumne",
+"venue": "Mother Lode Dance Academy",
+"town": "Sonora",
+"blurb": "Classes are available at no cost. Voluntary contributions are accepted; however, no eligible individual will be denied services because of an inability to contribute.",
+"url": "https://www.area12.org/events/yoga-tuolumne-3/",
+"src": "area12.org"
 },
 {
 "title": "Annual Christmas Open House at the Tuolumne County Museum",
@@ -480,7 +510,7 @@
 "town": "Sonora",
 "blurb": "Tuolumne County Chamber of Commerce Holiday Mixer Join us for an evening of holiday cheer, community connection, and our biggest reveal of the year ,  the 2026 Community Awards winners!",
 "url": "https://mymotherlode.com/community/events/tccc-holiday-mixer",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-17",
@@ -490,7 +520,7 @@
 "town": "Sonora",
 "blurb": "Doors open at 5 :30 to 6:30 pm. Tacos, and fixings served. Open to the public. No Tickets needed food served until they run out.",
 "url": "https://mymotherlode.com/community/events/taco-thursday-10",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-17",
@@ -500,7 +530,7 @@
 "town": "Sonora",
 "blurb": "Celebrate an evening dedicated to honoring outstanding businesses, community leaders and trailblazers who make Tuolumne County thrive. Connect with fellow business professionals and community members.",
 "url": "https://mymotherlode.com/community/events/tuolumne-county-chamber-of-commerce-holiday-mixer",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "38th Annual Mut's Bean Feed",
@@ -721,7 +751,7 @@
 "town": "Sonora",
 "blurb": "It's Time!!!! Come have Breakfast with Santa and Mrs. Claus!! The Women Of The Moose invite everyone to come enjoy pancakes, sausage and juice! All kids get a present from Santa!!",
 "url": "https://mymotherlode.com/community/events/breakfast-with-santa-13",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-19",
@@ -731,7 +761,7 @@
 "town": "Sonora",
 "blurb": "This FREE Holiday Gingerbread Man Making Workshop is open to kids of all ages 5-105 years old.",
 "url": "https://mymotherlode.com/community/events/free-holiday-gingerbread-man-ornament-workshop",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "4th Annual Santa Sunday at Dodge Ridge Mountain Resort",
@@ -822,7 +852,7 @@
 "town": "Sonora",
 "blurb": "Join us as we celebrate our Savior born! Sunday, December 20th at 9:00 AM + 10:45 AM",
 "url": "https://mymotherlode.com/community/events/christmas-services",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-20",
@@ -832,7 +862,7 @@
 "town": "Sonora",
 "blurb": "Come join us and let’s sing and share Christmas carols! Let’s celebrate the wonderful gifts of Christmas and the birth of the Christ Child.",
 "url": "https://mymotherlode.com/community/events/sing-a-song-for-christmas-and-cheer",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Visit with Santa & Mrs. Claus Starting December 4th",
@@ -851,7 +881,7 @@
 "town": "Sonora",
 "blurb": "Join us as we celebrate our Savior born! Monday, Dec 21st 6:30PM",
 "url": "https://mymotherlode.com/community/events/monday-night-christmas-service",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Community Christmas Dinner with Santa",
@@ -897,7 +927,7 @@
 "town": "Sonora",
 "blurb": "Christmas Eve service, Thursday, December 24 at 2 pm at Sonora United Methodist Church, 90 Yaney Ave..",
 "url": "https://mymotherlode.com/community/events/candlelight-christmas-eve-service-at-2-pm",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2026-12-24",
@@ -907,7 +937,7 @@
 "town": "Sonora",
 "blurb": "Celebrate Christmas Eve with us at SBC as we bring the story of Jesus’ birth to life through a live nativity! Invite your family and friends. Bring a coat/ blanket as this will be outdoors.",
 "url": "https://mymotherlode.com/community/events/live-nativity-candle-lighting",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Community Christmas Day Dinner",
@@ -946,7 +976,7 @@
 "town": "Sonora",
 "blurb": "The Sonora Annual Christmas Day Dinner begins at noon on December 25th.",
 "url": "https://mymotherlode.com/community/events/sonora-annual-christmas-day-dinner",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Nature's Whole Food Depot Wellness Classes",
@@ -1068,7 +1098,7 @@
 "town": "Sonora",
 "blurb": "Cheer in Another Year - 22nd Annual New Year's Eve Party Thursday, December 31, 2026, 5pm - 11pm at the Sonora Elks Lodge # 1587, 100 Elk Drive, Sonora, California Dancing to the tunes of Rick...",
 "url": "https://mymotherlode.com/community/events/cheer-in-another-year-22nd-annual-new-years-eve-party",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2027-01-01",
@@ -1127,7 +1157,7 @@
 "town": "Sonora",
 "blurb": "Ladies Night Out – The Truth About Clutter Join us for an evening to connect with other like-minded women in our community.",
 "url": "https://mymotherlode.com/community/events/whow-ladies-night-out-the-truth-about-clutter-with-mel-mason",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2027-01-09",
@@ -1147,7 +1177,7 @@
 "town": "Tuolumne",
 "blurb": "Pinocchios pasta, salad, bread dinner for $30 tickets can be purchased at the door or venmo @mzwendykay in for section write “gift for Nicole” or scan code of any flyer posted.",
 "url": "https://mymotherlode.com/community/events/benefit-fundraiser-dinner-for-nicole-spinetto-andrews",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2027-01-09",
@@ -1157,7 +1187,7 @@
 "town": "Sonora",
 "blurb": "Come join the Friends of Animal Community for our 1st Crab Feed at the Mother Lode Fairgrounds on January 9th, 2027 from 5:00 to 9:30.",
 "url": "https://mymotherlode.com/community/events/friends-of-animal-community-crab-feed",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1273,7 +1303,7 @@
 "town": "Sonora",
 "blurb": "Free Performance of “Gunpowder Man” at Aronos Clubhouse Aronos Research Club presents a live performance of Duende Drama and Literature’s production of Rick Foster’s play “Gunpowder Man” on Sunday,...",
 "url": "https://mymotherlode.com/community/events/gunpowder-man",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "date": "2027-02-05",
@@ -1321,7 +1351,7 @@
 "town": "Sonora",
 "blurb": "Taco Thursday, third Thursday of each month thru year, open to public",
 "url": "https://mymotherlode.com/community/events/taco-thursday-public-welcome",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1367,7 +1397,7 @@
 "town": "Sonora",
 "blurb": "Taco Thursday, third Thursday of each month thru year, open to public",
 "url": "https://mymotherlode.com/community/events/taco-thursday-public-welcome-2",
-"src": "mymotherlode"
+"src": "mymotherlode.com"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
@@ -1395,6 +1425,16 @@
 "blurb": "and Pints at Southern Mines Brewing Co. Fun interactive hosted trivia night. A different theme eash week with 4 rounds of challenging questions and laughter.",
 "url": "http://www.southernminesbrewingco.com",
 "date": "2027-04-04"
+},
+{
+"date": "2027-04-10",
+"time": "5:00 pm",
+"title": "Foothill Pregnancy Center Gala 2027",
+"venue": "Mother Lode Fairgrounds",
+"town": "Sonora",
+"blurb": "Save the date for Foothill Pregnancy Center's gala at the Mother Lode Fairgrounds in Sonora.",
+"url": "https://fpcsonora.com/events/",
+"src": "fpcsonora.com"
 },
 {
 "title": "Trivia and Pints at Southern Mines Brewing Co.",
