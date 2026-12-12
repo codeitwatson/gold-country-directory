@@ -219,10 +219,16 @@ LABELS = {cat: {k: lab for k, lab, _ in rules} for cat, rules in T.items()}
 ORDER = {cat: [k for k, _, _ in rules] for cat, rules in T.items()}
 
 
+# Known listings whose type the rules get wrong: exact name -> type key.
+OVERRIDE = {'CoreMap Builds': 'tech'}
+
+
 def subtype(cat, name, intro='', desc=''):
     rules = _C.get(cat)
     if not rules:
         return ''
+    if name in OVERRIDE and OVERRIDE[name] in LABELS.get(cat, {}):
+        return OVERRIDE[name]
     nm = name.lower()
     for k, _, rx in rules:
         if rx.search(nm):

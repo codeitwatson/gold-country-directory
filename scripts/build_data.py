@@ -261,6 +261,16 @@ DEFAULT_TOWN = {'raw/suttercreek.json': 'Sutter Creek', 'raw/murphysba.json': 'M
 CHAIN = re.compile(r"^(mcdonald'?s\b|round table|taco bell|carl.s jr|walmart|wal-mart|home depot|lowe.s|safeway|save mart|starbucks|jack in the box|burger king|subway$|chevron|shell( gas| station)?$|arco( am ?/?pm)?$|7-eleven|cvs|rite aid|o.reilly|autozone|verizon|at&t|comcast|wells fargo|bank of america|chase( bank)?$|us bank|aaa\b|dollar general|dollar tree|grocery outlet|raley|kfc|pizza hut|domino|little caesar|wendy'?s|arby|sonic drive|denny'?s|dutch bros|tractor supply|big 5|harbor freight|napa auto|the ups store|ups store|fedex|usps|united states postal|t-mobile|circle k|valero|76$|union 76|beacon$|speedway$|holiday station|ampm|am/pm|walgreens|mountain mike|panda express|jamba|baskin|dairy queen|a&w|el pollo loco|chipotle|petco|rent-a-center|aaron'?s|goodwill|h&r block|jackson hewitt|dmv\b|social security)", re.I)
 
 CAT_WORDS = {k: k for k, _ in CATS} | {label.lower(): k for k, label in CATS}
+def manual_logo(name, county):
+    # A logo for a hand-added listing lives at logos/manual/<name-slug>.webp; it is copied into each county's logo folder
+    import shutil
+    slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+    src = f'logos/manual/{slug}.webp'
+    if not os.path.exists(src): return ''
+    os.makedirs(f'logos/{county}', exist_ok=True)
+    shutil.copy(src, f'logos/{county}/mn-{slug}.webp')
+    return f'mn-{slug}.webp'
+
 def manual_rows(county):
     # listings.csv: businesses added by hand (no public data source has them)
     import csv
@@ -283,7 +293,7 @@ def manual_rows(county):
             ig = 'https://www.instagram.com/' + ig.lstrip('@').strip('/')
         out.append({'name': r['name'].strip(), 'aka': (r.get('aka') or '').strip(), 'town': town, 'addr': ', '.join(x for x in (addr, town) if x),
                     'phone': r.get('phone', ''), 'web': r.get('website', ''), 'email': (r.get('email') or '').strip().lower(), 'facebook': fb, 'instagram': ig,
-                    'desc': (r.get('description') or '').strip(), 'cats': ['gcd:' + cat] if cat else [], 'countywide': not town})
+                    'desc': (r.get('description') or '').strip(), 'cats': ['gcd:' + cat] if cat else [], 'countywide': not town, 'logo': manual_logo(r['name'], county)})
     return out
 
 def merge_extra(store, county):
