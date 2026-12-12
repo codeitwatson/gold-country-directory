@@ -1,0 +1,42 @@
+# Event calendars read every morning by scripts/extra_events.py (community_events). One row per source.
+# type: tribe | ics | jsonld | squarespace | ledger are read automatically; watch = check by hand (not readable automatically, reason in notes).
+# county/town/venue are used only when an event gives no location (a business's own calendar). Leave county blank to require a location in the three counties.
+type,url,name,county,town,venue,notes
+tribe,https://amadorwine.com,Amador Vintners,amador,,,Amador wine country events
+jsonld,https://suttercreektheatre.com/,Sutter Creek Theatre,amador,Sutter Creek,Sutter Creek Theatre,
+ledger,https://www.ledger.news/calendar/,Ledger Dispatch community calendar,amador,,,"One page read per day; the site rate-limits rapid requests, so no detail pages"
+tribe,https://www.krissiewine.com,Krissie Vineyards,amador,Plymouth,Krissie Vineyards,
+tribe,https://feistwines.com,Feist Wines at the Drytown Social Club,amador,Drytown,Drytown Social Club,Live music
+tribe,https://www.jeffrunquistwines.com,Jeff Runquist Wines,amador,Plymouth,Jeff Runquist Wines,
+tribe,https://ironhubwines.com,Iron Hub Winery,amador,Plymouth,Iron Hub Winery,
+tribe,https://andiswines.com,Andis Wines,amador,Plymouth,Andis Wines,Out-of-area events are dropped by location
+tribe,https://www.casinomineranch.com,Casino Mine Ranch,amador,Plymouth,Casino Mine Ranch,
+tribe,https://drytowncellars.com,Drytown Cellars,amador,Drytown,Drytown Cellars,
+tribe,https://terrerougewines.com,Terre Rouge and Easton Wines,amador,Fiddletown,Terre Rouge Wines,
+tribe,https://cgdiarie.com,Di Arie Vineyard,,,,Location required (tasting room is outside the three counties)
+jsonld,https://www.scottharveywines.com/events/,Scott Harvey Wines,amador,Plymouth,Scott Harvey Wines,
+squarespace,https://calpaws.org/events?format=json,CALPAWS K9 Rescue,amador,,,
+squarespace,https://amadoryoga.com/events?format=json,Amador Yoga,amador,,,
+tribe,https://www.stevenotwinery.com,Stevenot Winery,calaveras,Murphys,Stevenot Winery,Live music
+tribe,https://bigtrees.org,Calaveras Big Trees Association,calaveras,Arnold,Calaveras Big Trees State Park,
+jsonld,https://coppervalley.com/events/,The Town Square at Copper Valley,calaveras,Copperopolis,Town Square at Copper Valley,
+squarespace,https://www.horsespeakinc.org/events?format=json,HorseSpeak at Cowgirl Up Ranch,calaveras,,,
+squarespace,https://www.thecreativecollectivelibrary.org/calendar?format=json,The Music Library,calaveras,,,
+squarespace,https://www.drinkrenegadewine.com/events?format=json,Renegade Winery,calaveras,,,
+ics,https://www.vineandbranchfellowship.com/feeds/events.ics?EventCategory=619aaa67-a023-4ebe-b7eb-4cf2d8dbf0db&recurrence=true,Vine and Branch Fellowship,calaveras,,Vine & Branch Fellowship,
+ics,https://www.mymotherlode.com/events/?ical=1,myMotherLode.com community calendar,,,,"Tuolumne and Calaveras; location required"
+tribe,https://sonoragameroom.com,The Game Room,tuolumne,Sonora,The Game Room,Live music and game nights
+tribe,https://dodgeridge.com,Dodge Ridge,tuolumne,Pinecrest,Dodge Ridge,
+jsonld,https://www.sierrarep.org/calendar/,Sierra Repertory Theatre,tuolumne,Sonora,Sierra Repertory Theatre,
+jsonld,https://fpcsonora.com/events/,Foothill Pregnancy Center,tuolumne,Sonora,,
+jsonld,https://www.area12.org/,Area 12 Agency on Aging,,,,Location required (serves several counties)
+watch,https://prestoncastle.org/events/,Preston Castle (Ione),amador,Ione,Preston Castle,No feed; check monthly. Christmas at the Castle added by hand.
+watch,https://directory.myione.com/calendar,Ione Business and Community Association (IBCA),amador,Ione,,Event details are members-only; annual events listed at myione.com/annual-events (car show, Harvest Festival, Halloween parade, Hometown Christmas and parade)
+watch,https://ionetoday.com/events.html,Ione Today,amador,Ione,,Ione community site; use it to discover events and follow them to the organizer
+watch,https://www.ci.jackson.ca.us/events/index.php,City of Jackson,amador,Jackson,,"Annual events only (Christmas in Jackson, Halloween parade, Veterans Day parade); dates posted as each nears"
+watch,https://www.facebook.com/profile.php?id=100094714895857,CE Barrel Racing Association (Ione),amador,Ione,Ed Hughes Memorial Arena,Facebook only; can't be read automatically
+watch,https://www.goldcountryk9.com/events-calendar/,Gold Country Pet Resort,amador,,,"Readable (240+ dog training classes); left out so classes don't crowd the calendar"
+watch,https://visitmurphys.com/events/,Visit Murphys (Murphys Business Association),calaveras,Murphys,,Answers automated reads with a bot check; not read. Its bigger events reach us through GoCalaveras and myMotherLode
+watch,https://www.uniondemocrat.com/calendar/,Union Democrat calendar,tuolumne,,,Loads from a third-party widget after the page; nothing readable on the page
+watch,https://www.calaverasenterprise.com/events/,Calaveras Enterprise events,calaveras,,,Empty when checked (Dec 2026)
+watch,https://www.eventbrite.com/,Eventbrite,,,,Shows a human-verification page to automated visitors; not read
