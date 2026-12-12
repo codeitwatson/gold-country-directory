@@ -82,6 +82,37 @@ def row(label, value, href=None):
             f'<td style="padding:7px 0;font:15px/1.5 {SANS};color:#17120f">{v}</td></tr>')
 
 
+def share(county, who='subscriber'):
+    """Subscribe / share band that goes in every email we send (welcome, listing live, and the weekly newsletter).
+    who='subscriber': reader is already signed up, so lead with forwarding; who='owner': invite them to subscribe too.
+    Returns (html_row, plain_text)."""
+    from urllib.parse import quote
+    c = C[county]
+    signup = f"https://{c['domain']}/newsletter"
+    body = (f"I thought you'd like this: the free {c['brand']} Weekly. One local business spotlight and everything "
+            f"happening in {c['name']} County, every Monday morning. Sign up here: {signup}")
+    mailto = f"mailto:?subject={quote('You might like the ' + c['brand'] + ' Weekly')}&body={quote(body)}"
+    if who == 'owner':
+        head, lead = (f"Get the {c['brand']} Weekly",
+                      f"One local business spotlight and everything happening in {c['name']} County, free every Monday. Your customers will like it too.")
+        b1, l1, b2, l2 = 'Subscribe free', signup, 'Tell a friend', mailto
+        plain = f"Get the free {c['brand']} Weekly: {signup}"
+    else:
+        head, lead = ("Know someone who'd love this?",
+                      f"The {c['brand']} Weekly is free. Forward this email, or send a friend the sign-up link. It's the best way to help it grow.")
+        b1, l1, b2, l2 = 'Share with a friend', mailto, 'Get your own copy', signup
+        plain = f"Know someone who'd love this? Forward this email, or share the sign-up link: {signup}"
+    btn = lambda t, h, solid: (f'<td style="border-radius:999px;{"background:" + c["dom"] if solid else "border:1.5px solid " + c["dom"]}">'
+                               f'<a href="{html.escape(h)}" style="display:inline-block;padding:12px 22px;font:600 14px/1 {SANS};'
+                               f'color:{"#ffffff" if solid else c["dom"]};text-decoration:none;border-radius:999px">{t}</a></td>')
+    row_ = f'''<tr><td style="background:{c['soft']};padding:28px 40px;text-align:center">
+  <p style="margin:0 0 8px;font:italic 22px/1.3 {SERIF};color:#17120f">{head}</p>
+  <p style="margin:0 0 18px;font:15px/1.6 {SANS};color:#4d4540">{lead}</p>
+  <table role="presentation" cellpadding="0" cellspacing="0" align="center" style="margin:0 auto"><tr>{btn(b1, l1, True)}<td style="width:10px">&nbsp;</td>{btn(b2, l2, False)}</tr></table>
+</td></tr>'''
+    return row_, plain
+
+
 def make(county, kind, bid, first):
     c = C[county]
     biz = json.load(open(os.path.join(ROOT, 'data', county, 'businesses.json'), encoding='utf-8'))
@@ -109,6 +140,7 @@ def make(county, kind, bid, first):
         row('Address', r.get('address', '')),
     ])
     blurb = html.escape(r.get('about') or r.get('intro') or '')
+    share_html, share_txt = share(county, 'owner')
     page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>{html.escape(subject)}</title></head>
 <body style="margin:0;padding:0;background:#f2eee6">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">See your listing and share the link with your customers.</div>
@@ -140,6 +172,7 @@ def make(county, kind, bid, first):
   <p style="margin:0 0 2px;font:15px/1.5 {SANS};color:#17120f">Warmly,</p>
   <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{html.escape(c['brand'])} &middot; mindy@{county}local.com</span></p>
 </td></tr>
+{share_html}
 <tr><td style="background:{c['night']};padding:26px 40px">
   <p style="margin:0 0 6px;font:italic 22px/1.2 {SERIF};color:#ffffff">{html.escape(c['name'])} <span style="font:600 12px/1 {SANS};font-style:normal;letter-spacing:.3em;color:{c['acc']}">&nbsp;LOCAL</span></p>
   <p style="margin:0 0 14px;font:13px/1.6 {SANS};color:#d9d2cc">The free, independent guide to the businesses and events of {html.escape(c['name'])} County, California.</p>
@@ -153,7 +186,7 @@ def make(county, kind, bid, first):
         r.get('phone', ''), r.get('website', ''), '', 'See your listing: ' + link, '',
         'Send us your logo: reply to this email with it attached and we will add it.',
         'Something not right? Reply with the fix, or use the form at ' + about_link + '. Listings are always free.', '',
-        'Warmly,', 'Mindy Compton Sideris', c['brand'] + f' · mindy@{county}local.com', '', ADDRESS] if x is not None)
+        'Warmly,', 'Mindy Compton Sideris', c['brand'] + f' · mindy@{county}local.com', '', share_txt, '', ADDRESS] if x is not None)
     os.makedirs(os.path.join(OUT, 'out'), exist_ok=True)
     hp = os.path.join(OUT, 'out', bid + '.html')
     open(hp, 'w', encoding='utf-8').write(page)
@@ -174,6 +207,7 @@ def welcome(county):
     link = lambda href, label: f'<a href="{href}" style="color:{c["dom"]};font-weight:600;text-decoration:none">{label} &rarr;</a>'
     item = lambda title, text: (f'<tr><td style="padding:0 0 16px;vertical-align:top;width:22px"><div style="width:8px;height:8px;border-radius:50%;background:{c["acc"]};margin-top:8px"></div></td>'
                                 f'<td style="padding:0 0 16px;font:15px/1.6 {SANS};color:#4d4540"><strong style="color:#17120f">{title}</strong> {text}</td></tr>')
+    share_html, _ = share(county, 'subscriber')
     html_ = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Welcome to the {c['brand']} Weekly</title></head>
 <body style="margin:0;padding:0;background:#f2eee6">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2eee6"><tr><td align="center" style="padding:28px 12px">
@@ -208,6 +242,7 @@ def welcome(county):
   <p style="margin:0 0 2px;font:15px/1.5 {SANS};color:#17120f">Glad you're here,</p>
   <p style="margin:0 0 30px;font:italic 20px/1.4 {SERIF};color:#17120f">Mindy Compton Sideris<br><span style="font:13px/1.5 {SANS};font-style:normal;color:#6f655e">{c['brand']} &middot; <a href="mailto:mindy@{county}local.com" style="color:#6f655e">mindy@{county}local.com</a></span></p>
 </td></tr>
+{share_html}
 <tr><td style="background:{c['night']};padding:26px 40px">
   <p style="margin:0 0 6px;font:italic 22px/1.2 {SERIF};color:#ffffff">{c['name']} <span style="font:600 12px/1 {SANS};font-style:normal;letter-spacing:.3em;color:{c['acc']}">&nbsp;LOCAL</span></p>
   <p style="margin:0 0 14px;font:13px/1.6 {SANS};color:#d9d2cc">The free, independent guide to the businesses and events of {c['name']} County, California.</p>
