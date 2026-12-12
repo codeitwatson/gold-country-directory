@@ -176,7 +176,6 @@ def welcome(county):
                                 f'<td style="padding:0 0 16px;font:15px/1.6 {SANS};color:#4d4540"><strong style="color:#17120f">{title}</strong> {text}</td></tr>')
     html_ = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Welcome to the {c['brand']} Weekly</title></head>
 <body style="margin:0;padding:0;background:#f2eee6">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0">Every Monday: one local business in the spotlight and everything happening in {c['name']} County this week.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2eee6"><tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:18px;overflow:hidden;border:1px solid #e6dfd5">
 <tr><td style="padding:0;background:{c['night']}"><a href="{base}/"><img src="{banner}" width="600" alt="Welcome to the {c['brand']} Weekly" style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>
