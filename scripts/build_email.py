@@ -21,7 +21,7 @@ OUT = os.path.join(ROOT, 'email')
 W, H = 1200, 420
 ADDRESS = 'CoreMap Builds · 2108 N Street, Ste N · Sacramento, CA 95816'
 # HTML version: zero-width joiners stop Gmail and Apple Mail turning the street address into a blue link
-ADDRESS_HTML = '<span style="color:#a99f97;text-decoration:none">CoreMap Builds &middot; 2108&zwnj; N&zwnj; Street, Ste N &middot; Sacra&zwnj;mento, CA&zwnj; 95816</span>'
+ADDRESS_HTML = '<a href="https://maps.google.com/?q=2108+N+Street+Ste+N+Sacramento+CA+95816" style="color:#a99f97;text-decoration:none">CoreMap Builds &middot; 2108 N Street, Ste N &middot; Sacramento, CA 95816</a>'
 
 C = {
     'amador': {'name': 'Amador', 'brand': 'Amador Local', 'domain': 'amadorlocal.com', 'dom': '#6b1734', 'acc': '#d4a23c', 'soft': '#f6ebee', 'night': '#1b0c11'},
@@ -206,7 +206,7 @@ def welcome(county):
 <tr><td style="background:{c['night']};padding:26px 40px">
   <p style="margin:0 0 6px;font:italic 22px/1.2 {SERIF};color:#ffffff">{c['name']} <span style="font:600 12px/1 {SANS};font-style:normal;letter-spacing:.3em;color:{c['acc']}">&nbsp;LOCAL</span></p>
   <p style="margin:0 0 14px;font:13px/1.6 {SANS};color:#d9d2cc">The free, independent guide to the businesses and events of {c['name']} County, California.</p>
-  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="{base}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You're getting this because you signed up at {c['domain']}. You can unsubscribe anytime with the link below.<br>{ADDRESS_HTML}</p>
+  <p style="margin:0;font:12px/1.6 {SANS};color:#a99f97"><a href="{base}/" style="color:#ffffff">{c['domain']}</a> &middot; <a href="https://goldcountrylocal.com/" style="color:#a99f97">Gold Country Local</a> &middot; Built by <a href="https://www.coremapbuilds.com/" style="color:#a99f97">CoreMap Builds</a><br>You're getting this because you signed up at <a href="{base}/" style="color:#a99f97;text-decoration:none">{c['domain']}</a>. You can unsubscribe anytime with the link below.<br>{ADDRESS_HTML}</p>
 </td></tr>
 </table></td></tr></table></body></html>'''
     p = os.path.join(OUT, f'welcome-{county}.html')
