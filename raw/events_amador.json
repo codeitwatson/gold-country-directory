@@ -78,6 +78,16 @@
 },
 {
 "date": "2026-12-12",
+"time": "Santa 12:30 pm to 2:00 pm",
+"title": "Christmas at the Castle",
+"venue": "Preston Castle",
+"town": "Ione",
+"blurb": "A holiday afternoon at historic Preston Castle, set in the early 1900s. Entry at the gate is free and includes Santa, the gift shop and a craft fair; the self-guided castle tour needs a ticket.",
+"url": "https://prestoncastle.org/christmas-at-the-castle/",
+"src": "manual"
+},
+{
+"date": "2026-12-12",
 "time": "",
 "title": "Live at Louie's: Double Bass Project",
 "venue": "Harrah's Northern California, Louie's, 4640 Coal Mine Road",
@@ -234,6 +244,17 @@
 "blurb": "Free live music outdoors at The Yard. Shows may be canceled in rain or bad weather.",
 "url": "https://www.acornridgecasino.com/experiences/",
 "src": "casino"
+},
+{
+"date": "2026-12-19",
+"time": "10:00 am to 5:00 pm",
+"title": "Amberley Snyder Barrel and Pole Clinic",
+"venue": "Ed Hughes Memorial Arena, 600 S. Church St",
+"town": "Ione",
+"blurb": "Two one-day barrel and pole riding clinics with Amberley Snyder, hosted by CE Barrel Racing Association. Limited to 20 riders a day, $350 per rider per day.",
+"url": "https://www.facebook.com/profile.php?id=100094714895857",
+"src": "manual",
+"end": "2026-12-20"
 },
 {
 "date": "2026-12-19",
