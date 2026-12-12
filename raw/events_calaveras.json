@@ -1,57 +1,36 @@
 [
 {
-"date": "2026-12-11",
-"time": "5:30 pm",
-"title": "Burson Bingo",
-"venue": "Burson Community Center",
-"town": "Burson",
-"blurb": "JOIN US FOR BURSON BINGO NIGHT - 2nd Fridays all Year Doors open 5:30p for dinner. Games start 6p. $25 for dinner +\"6-on 10 game pack\". Extra games available at the event.",
-"url": "https://www.gocalaveras.com/events/burson-bingo-7/"
+"date": "2026-12-04",
+"time": "11:00 am",
+"title": "Holiday Market & Open House",
+"venue": "Calaveras County ARts Council",
+"town": "San Andreas",
+"blurb": "Art, Handicrafts, Artisanal Food by local makers for unique and affordable gifts. The Holiday Market is Open Wednesdays - Saturday from 11am - 4pm.",
+"url": "https://mymotherlode.com/community/events/holiday-market-open-house",
+"src": "mymotherlode",
+"end": "2026-12-19"
+},
+{
+"date": "2026-12-05",
+"time": "10:00 am",
+"title": "Calaveras Pregnancy Center See's Candy Booth",
+"venue": "Calaveras Lumber Parking Lot",
+"town": "Angels Camp",
+"blurb": "This is a fundraiser for Calaveras Pregnancy Center. We are open daily from 10am - 5:30 pm excluding Sundays.",
+"url": "https://mymotherlode.com/community/events/calaveras-pregnancy-center-sees-candy-booth",
+"src": "mymotherlode",
+"end": "2026-12-23"
 },
 {
 "date": "2026-12-11",
 "time": "7:30 pm",
-"title": "Christmas Belles : A Christmas Play",
-"venue": "Blue Mountain Theater",
-"town": "West Point",
-"blurb": "Blue Mountain Players in West Point presents Christmas Belles running December 4th - December 20th. It’s about the Futrelle sisters in Fayro, Texas trying to put on a Christmas play",
-"url": "https://www.gocalaveras.com/events/christmas-belles-a-christmas-play-4/"
-},
-{
-"date": "2026-12-11",
-"time": "6:00 pm to 8:00 pm",
-"title": "Holly Jolly Craftpocalypse",
-"venue": "San Francisco Vintage",
-"town": "Calaveras County",
-"blurb": "Why put a tree in your living room when you could wear one on your head?",
-"url": "https://www.gocalaveras.com/events/holly-jolly-craftpocalypse/"
-},
-{
-"date": "2026-12-11",
-"time": "6:00 pm to 8:00 pm",
-"title": "Live Music @ Boyle Winery",
-"venue": "Boyle MacDonald Tasting Room",
+"title": "Play: An Act of God",
+"venue": "Murphys Creek Theatre",
 "town": "Murphys",
-"blurb": "Happy Autumn from the ElderBerries! We are looking forward to seeing your smiling faces across the foothills",
-"url": "https://www.gocalaveras.com/events/live-music-boyle-winery/"
-},
-{
-"date": "2026-12-11",
-"time": "7:00 pm",
-"title": "The Nutcracker a Off the Wall Youth Theatre Troupe Musical",
-"venue": "Mother Lode Theatrical Alliance",
-"town": "Calaveras County",
-"blurb": "Children's musical of the story of the Nutcracker Off the Wall Youth Theatre Troupe presents the musical, The Nutcracker at the Mother Lode Theatrical Alliance. (Not a ballet)",
-"url": "https://www.gocalaveras.com/events/the-nutcracker-a-off-the-wall-youth-theatre-troupe-musical-4/"
-},
-{
-"date": "2026-12-11",
-"time": "6:00 pm to 8:00 pm",
-"title": "The Story Behind Calaveras Water",
-"venue": "La Contenta Golf Club",
-"town": "Valley Springs",
-"blurb": "We hope you'll join us for this special look back at 80 years of community history, as we explore the story of how the voters of Calaveras County came together",
-"url": "https://www.gocalaveras.com/events/the-story-behind-calaveras-water/"
+"blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
+"url": "https://mymotherlode.com/community/events/play-an-act-of-god-5",
+"src": "mymotherlode",
+"end": "2026-12-12"
 },
 {
 "date": "2026-12-12",
@@ -61,6 +40,15 @@
 "town": "West Point",
 "blurb": "Blue Mountain Players in West Point presents Christmas Belles running December 4th - December 20th. It’s about the Futrelle sisters in Fayro, Texas trying to put on a Christmas play",
 "url": "https://www.gocalaveras.com/events/christmas-belles-a-christmas-play-5/"
+},
+{
+"date": "2026-12-12",
+"time": "7:00 pm to 10:00 pm",
+"title": "Live Music @ Murphys Irish Pub",
+"venue": "Murphys Irish Pub",
+"town": "Murphys",
+"blurb": "",
+"url": "https://www.gocalaveras.com/events/live-music-murphys-irish-pub-2/"
 },
 {
 "date": "2026-12-12",
@@ -127,6 +115,15 @@
 },
 {
 "date": "2026-12-13",
+"time": "4:00 pm to 6:00 pm",
+"title": "Live Music @ Murphys Irish Pub",
+"venue": "Murphys Irish Pub",
+"town": "Murphys",
+"blurb": "",
+"url": "https://www.gocalaveras.com/events/live-music-murphys-irish-pub-3/"
+},
+{
+"date": "2026-12-13",
 "time": "1:00 pm to 4:00 pm",
 "title": "Live Music @ Stevenot Winery",
 "venue": "Stevenot Winery Tasting Room",
@@ -171,6 +168,16 @@
 "url": "https://www.gocalaveras.com/events/winter-peacock-painting-party/"
 },
 {
+"date": "2026-12-13",
+"time": "2:00 pm",
+"title": "Play: An Act of God",
+"venue": "Murphys Creek Theatre",
+"town": "Murphys",
+"blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
+"url": "https://mymotherlode.com/community/events/play-an-act-of-god-6",
+"src": "mymotherlode"
+},
+{
 "date": "2026-12-16",
 "time": "6:00 pm to 9:00 pm",
 "title": "Murphys School of Music Presents : 8th annual Santa's Village",
@@ -178,6 +185,15 @@
 "town": "Murphys",
 "blurb": "8th annual Santa's Village. Wednesday December 16th 6-8:30 migh5 go until 9 pm depending on how many students perform. Raffle Prizes Bake good competition (anyone can enter!!) Roasting marshmallows",
 "url": "https://www.gocalaveras.com/events/murphys-school-of-music-presents-8th-annual-santas-village/"
+},
+{
+"date": "2026-12-16",
+"time": "5:00 pm to 6:45 pm",
+"title": "Sound Bath & Sip",
+"venue": "",
+"town": "Calaveras County",
+"blurb": "",
+"url": "https://www.gocalaveras.com/events/sound-bath-sip/"
 },
 {
 "date": "2026-12-17",
@@ -214,6 +230,17 @@
 "town": "Murphys",
 "blurb": "🍷 Thirsty Thursday Trivia at Murphy’s Wine Bar & Beer Garden! 🧠 Join us on the first and third Thursday of every month for an evening of fun, friendly",
 "url": "https://www.gocalaveras.com/events/thirsty-thursday-trivia-murphys-wine-bar-beer-garden-3/"
+},
+{
+"date": "2026-12-17",
+"time": "7:00 pm",
+"title": "Studio 4 Holiday Showcase 2026",
+"venue": "Bret Harte Theate",
+"town": "Angels Camp",
+"blurb": "Studio 4 Dance Theater presents a magical celebration of Nutcracker classics and holiday favorites in contemporary, jazz, and hip-hop styles.",
+"url": "https://mymotherlode.com/community/events/studio-4-holiday-showcase-2026",
+"src": "mymotherlode",
+"end": "2026-12-19"
 },
 {
 "date": "2026-12-18",
@@ -261,6 +288,27 @@
 "url": "https://www.gocalaveras.com/events/vintage-holiday-cookie-swap-party/"
 },
 {
+"date": "2026-12-18",
+"time": "7:30 pm",
+"title": "Play: An Act of God",
+"venue": "Murphys Creek Theatre",
+"town": "Murphys",
+"blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
+"url": "https://mymotherlode.com/community/events/play-an-act-of-god-7",
+"src": "mymotherlode",
+"end": "2026-12-19"
+},
+{
+"date": "2026-12-18",
+"time": "4:30 pm",
+"title": "The Longest Night Service",
+"venue": "Open Door United Church of CHrist",
+"town": "Murphys",
+"blurb": "For those who feel sad during the holidays, for those who mourn the darkness of the lengthening nights and the shortness of the days, we offer “The Longest Night” service on December 18th .",
+"url": "https://mymotherlode.com/community/events/the-longest-night-service",
+"src": "mymotherlode"
+},
+{
 "date": "2026-12-19",
 "time": "7:30 pm",
 "title": "An Act of God @ Murphys Creek Theater",
@@ -304,6 +352,27 @@
 "town": "Murphys",
 "blurb": "If a picture with Santa is on your holiday to-do list, Newsome-Harlow is the place to go! Santa is making his list now, so bring the kids by to see",
 "url": "https://www.gocalaveras.com/events/visit-with-santa-newsome-harlow-tasting-room-2/"
+},
+{
+"date": "2026-12-19",
+"time": "2:00 pm",
+"title": "Play: An Act of God",
+"venue": "Murphys Creek Theatre",
+"town": "Murphys",
+"blurb": "AN ACT OF GOD | A Wickedly Funny Broadway Comedy | Nov 27 – Dec 20 GOD HAS RETURNED! AND HE HAS NOTES.",
+"url": "https://mymotherlode.com/community/events/play-an-act-of-god-8",
+"src": "mymotherlode",
+"end": "2026-12-20"
+},
+{
+"date": "2026-12-19",
+"time": "11:00 am",
+"title": "WOTM Santa's Workshop-Arnold",
+"venue": "Ebbetts Pass Moose Lodge",
+"town": "Arnold",
+"blurb": "WOTM Annual Santa's Workshop Saturday, Dec. 19th. OPEN to the PUBLIC. Kids ages babies to 10 years old. Take a photo with Santa. Face painting, decorate cookies, make crafts.",
+"url": "https://mymotherlode.com/community/events/wotm-santas-workshop-arnold",
+"src": "mymotherlode"
 },
 {
 "date": "2026-12-20",
@@ -439,6 +508,16 @@
 "town": "Burson",
 "blurb": "🎉 BURSON BINGO – EVERY SECOND FRIDAY OF THE MONTH! 🎉 Come join us for a fun evening of bingo, dinner, prizes, and community fellowship at the Burson Community",
 "url": "https://www.gocalaveras.com/events/burson-bingo/"
+},
+{
+"date": "2027-01-09",
+"time": "5:00 pm",
+"title": "TJ Wenhold Memorial Scholarship Event",
+"venue": "San Andreas Town Hall",
+"town": "San Andreas",
+"blurb": "The TJ Wenhold Memorial Scholarship Event - Never Forgotten - Carry His Legacy Forward When: Saturday, January 9th, 2027 Where: San Andrea Town Hall Time: Doors Open 5pm, Dinner at 6pm Up Country...",
+"url": "https://mymotherlode.com/community/events/tj-wenhold-memorial-scholarship-event",
+"src": "mymotherlode"
 },
 {
 "date": "2027-01-10",
