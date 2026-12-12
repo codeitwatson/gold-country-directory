@@ -6,6 +6,7 @@ from PIL import Image, ImageChops
 sys.path.insert(0, os.path.dirname(__file__))
 from process import clean, polish
 import textfix
+import subtypes
 
 DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']
 DAYPAT = r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
@@ -146,6 +147,7 @@ def build(county):
         seen[sid] = 1
         hz = parse_hours(r.get('hours', ''))
         if hz: parsed += 1
+        r['cat'] = subtypes.recat(r['cat'], r['name'])
         rec = {'id': sid, 'name': r['name'], 'town': r['town'], 'cat': r['cat'], 'intro': textfix.tidy(r['intro'].replace('—', ', ')) or r['intro']}
         soc = SOCIAL.get(re.sub(r'^https?://(www\.)?', '', (r.get('website') or '').lower()).rstrip('/'), {})
         if not r.get('facebook'):
@@ -171,6 +173,8 @@ def build(county):
                     rec[k] = tc.sub('', rec[k]).strip()
                     if rec[k]: rec[k] = rec[k][0].upper() + rec[k][1:]
         if r.get('logo'): rec['logo'] = idx[r['logo']]
+        ty = subtypes.subtype(r['cat'], r['name'], r.get('intro', ''), r.get('desc', ''))
+        if ty: rec['ty'] = ty
         pub.append(rec)
     textfix.drop_shared(pub)
     json.dump(pub, open(f'{out_dir}/businesses.json', 'w'), ensure_ascii=False, separators=(',', ':'))
@@ -185,9 +189,10 @@ def build(county):
     ev_src = f'build/events_{county}.json' if os.path.exists(f'build/events_{county}.json') else f'raw/events_{county}.json'
     events = [textfix.tidy_event(e) for e in json.load(open(ev_src))]
     json.dump(events, open(f'{out_dir}/events.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-    meta = {'updated': datetime.date.today().isoformat(), 'businesses': len(pub), 'events': len(events), 'logos': len(used), 'hours_structured': parsed}
+    meta = {'updated': datetime.date.today().isoformat(), 'businesses': len(pub), 'events': len(events), 'logos': len(used), 'hours_structured': parsed,
+            'types': {c: [[k, subtypes.LABELS[c][k]] for k in ks] for c, ks in subtypes.ORDER.items()}}
     json.dump(meta, open(f'{out_dir}/meta.json', 'w'))
-    print(county, meta)
+    print(county, {k: v for k, v in meta.items() if k != 'types'})
 
 if __name__ == '__main__':
     for c in sys.argv[1:] or ['amador', 'calaveras', 'tuolumne']:

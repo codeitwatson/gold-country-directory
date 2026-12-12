@@ -1,6 +1,6 @@
 # Tuolumne Local
 
-> The free, independent guide to local businesses and events in Tuolumne County, California. 2,289 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Tuolumne County, California. 2,290 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yosemite National Park. Known for Columbia State Historic Park, Railtown 1897 State Historic Park in Jamestown, the Highway 120 gateway to Yosemite, Pinecrest Lake, Dodge Ridge and the Stanislaus National Forest. The county seat is Sonora.
 
@@ -28,18 +28,18 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Wineries & Tasting Rooms](https://tuolumnelocal.com/type?id=wine): 12 listings
 - [Restaurants & Cafes](https://tuolumnelocal.com/type?id=dining): 169 listings
 - [Lodging & Camping](https://tuolumnelocal.com/type?id=lodging): 192 listings
-- [Shopping & Antiques](https://tuolumnelocal.com/type?id=shopping): 145 listings
+- [Shopping & Antiques](https://tuolumnelocal.com/type?id=shopping): 142 listings
 - [Attractions, Arts & Recreation](https://tuolumnelocal.com/type?id=attractions): 105 listings
 - [Breweries, Bars & Nightlife](https://tuolumnelocal.com/type?id=drinks): 52 listings
 - [Groceries & Specialty Food](https://tuolumnelocal.com/type?id=food): 50 listings
-- [Health, Beauty & Wellness](https://tuolumnelocal.com/type?id=wellness): 259 listings
+- [Health, Beauty & Wellness](https://tuolumnelocal.com/type?id=wellness): 271 listings
 - [Home & Trade Services](https://tuolumnelocal.com/type?id=home): 764 listings
-- [Professional & Financial Services](https://tuolumnelocal.com/type?id=pro): 274 listings
+- [Professional & Financial Services](https://tuolumnelocal.com/type?id=pro): 256 listings
 - [Real Estate](https://tuolumnelocal.com/type?id=realestate): 63 listings
-- [Auto & Transportation](https://tuolumnelocal.com/type?id=auto): 78 listings
+- [Auto & Transportation](https://tuolumnelocal.com/type?id=auto): 81 listings
 - [Events, Weddings & Catering](https://tuolumnelocal.com/type?id=events): 40 listings
-- [Pets & Animals](https://tuolumnelocal.com/type?id=pets): 33 listings
-- [Community & Nonprofits](https://tuolumnelocal.com/type?id=community): 53 listings
+- [Pets & Animals](https://tuolumnelocal.com/type?id=pets): 34 listings
+- [Community & Nonprofits](https://tuolumnelocal.com/type?id=community): 59 listings
 
 ## More
 - [Every business in plain text](https://goldcountrylocal.com/llms/tuolumne.txt)
@@ -48,7 +48,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 ## Network
 - [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides
 
-## Upcoming events (as of 2026-12-12)
+## Upcoming events (as of 2026-12-11)
 - 2026-11-06 to 2026-12-19: Aloft Art Gallery 12 Days of Christmas Prize Give-Away, Sonora (11:00 AM to 5:00 PM)
 - 2026-11-14 to 2026-12-12: Aloft Art Gallery 2nd Saturday Holiday Art Nights, Sonora (5:00 to 8:00 PM)
 - 2026-11-25 to 2026-12-20: Christmas Town Sonora List of Events and Activities, Sonora
@@ -946,7 +946,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Anderson Auto Body & Restoration](https://tuolumnelocal.com/business?id=anderson-auto-body-restoration): Auto & Transportation | 14969 Camage Ave, Sonora | (209) 532-9060
 - [Anderson Landscaping](https://tuolumnelocal.com/business?id=anderson-landscaping): Home & Trade Services | 18850 Rugged Trail, Sonora | (209) 532-4418
 - [Anderson's Plumbing & Drain](https://tuolumnelocal.com/business?id=anderson-s-plumbing-drain): Home & Trade Services | 14043 Grey Fox Rd, Sonora | (209) 536-9557
-- [Andrew K. Hall, DC](https://tuolumnelocal.com/business?id=andrew-k-hall-dc): Professional & Financial Services | 19515 Village Dr, Sonora | (209) 588-8700
+- [Andrew K. Hall, DC](https://tuolumnelocal.com/business?id=andrew-k-hall-dc): Health, Beauty & Wellness | 19515 Village Dr, Sonora | (209) 588-8700
 - [Andrew Lo, MD](https://tuolumnelocal.com/business?id=andrew-lo-md): Health, Beauty & Wellness | 690 Guzzi Ln Ste C, Sonora | (209) 536-3820 | https://mychart.adventisthealth.org/MyChart/app/providers/AndrewLoMD/WP-24goX-2F01cTjsTgPjB-2BPEZ2xA-3D-3D-24DseZAvvHU1ICQHtAyNiaY9ucsovQdgnFP2N7vLfpxv8-3D
 - [Angel Kisses Esthetics](https://tuolumnelocal.com/business?id=angel-kisses-esthetics): Health, Beauty & Wellness | 83 S Stewart St, Sonora
 - [Angel Mahnke Holistic Health](https://tuolumnelocal.com/business?id=angel-mahnke-holistic-health): Health, Beauty & Wellness | 14317 Mono Way, Sonora | (209) 345-9125
@@ -971,7 +971,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Athena's Closet Vintage & Thrift](https://tuolumnelocal.com/business?id=athena-s-closet-vintage-thrift): Shopping & Antiques | 20031 CA-108, Sonora | (209) 532-5321
 - [Atherton & Associates, LLP](https://tuolumnelocal.com/business?id=atherton-associates-llp): Professional & Financial Services | 945 Morning Star Dr, Sonora | (209) 536-1218 | https://athertoncpas.com
 - [Atomic Babes Salon](https://tuolumnelocal.com/business?id=atomic-babes-salon): Health, Beauty & Wellness | 105 S Forest Rd, Sonora | (209) 559-8355
-- [Atwood Littles Daycare](https://tuolumnelocal.com/business?id=atwood-littles-daycare): Professional & Financial Services | 17844 Good Shepherd Dr, Sonora | (530) 718-4433 | https://atwoodlittlesdaycare.com/?utm_source=gmb&utm_medium=referral
+- [Atwood Littles Daycare](https://tuolumnelocal.com/business?id=atwood-littles-daycare): Community & Nonprofits | 17844 Good Shepherd Dr, Sonora | (530) 718-4433 | https://atwoodlittlesdaycare.com/?utm_source=gmb&utm_medium=referral
 - [Austin C. Davis, EA](https://tuolumnelocal.com/business?id=austin-c-davis-ea): Professional & Financial Services | 641 Woods Creek Dr # B, Sonora | (209) 532-5548 | https://adavisea.com
 - [Auto Tech & Tires](https://tuolumnelocal.com/business?id=auto-tech-tires): Auto & Transportation | 18899 Microtronics Way, Sonora | (209) 532-6830 | https://www.autotechsonora.com/home2.html
 - [Auto-B-Craft](https://tuolumnelocal.com/business?id=auto-b-craft): Auto & Transportation | 1230 Sanguinetti Rd, Sonora | (209) 532-3755 | https://www.auto-b-craft.com
@@ -997,7 +997,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Beautiful You](https://tuolumnelocal.com/business?id=beautiful-you): Health, Beauty & Wellness
 - [Beauty Mark Ink'd](https://tuolumnelocal.com/business?id=beauty-mark-ink-d): Health, Beauty & Wellness | 422 S Washington St, Sonora | (209) 753-7262
 - [Beauty Nails II](https://tuolumnelocal.com/business?id=beauty-nails-ii): Health, Beauty & Wellness | 13757 Mono Way # C, Sonora | (209) 533-1635 | https://www.beautynailsonora.com
-- [Bee Back Motors](https://tuolumnelocal.com/business?id=bee-back-motors): Shopping & Antiques | 400 S Washington St, Sonora | (209) 533-4966 | https://www.beebackmotors.net
+- [Bee Back Motors](https://tuolumnelocal.com/business?id=bee-back-motors): Auto & Transportation | 400 S Washington St, Sonora | (209) 533-4966 | https://www.beebackmotors.net
 - [Belle's Lasting Impression Salon](https://tuolumnelocal.com/business?id=belle-s-lasting-impression-salon): Health, Beauty & Wellness | 231 W Stockton Rd rd, Sonora | (209) 206-0567
 - [Benjamin Fig - Metaphysical Gifts & Global Décor](https://tuolumnelocal.com/business?id=benjamin-fig-metaphysical-gifts-global-decor): Shopping & Antiques | 129 S Washington St, Sonora | (209) 532-5081
 - [Benton Roberson CPA's, LLP](https://tuolumnelocal.com/business?id=benton-roberson-cpa-s-llp): Professional & Financial Services | 13919 Mono Way, Sonora | (209) 586-5236 | https://www.br-cpa.net
@@ -1021,7 +1021,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Bolton Feed](https://tuolumnelocal.com/business?id=bolton-feed): Pets & Animals | 20117 CA-108, Sonora | (209) 533-2083
 - [Boone J M and Sons](https://tuolumnelocal.com/business?id=boone-j-m-and-sons): Home & Trade Services | (209) 532-2506
 - [Borgen Electric](https://tuolumnelocal.com/business?id=borgen-electric): Home & Trade Services | (408) 966-5267
-- [Bosch Kathy J DC](https://tuolumnelocal.com/business?id=bosch-kathy-j-dc): Professional & Financial Services | 19515 Village Dr, Sonora | (209) 533-4330
+- [Bosch Kathy J DC](https://tuolumnelocal.com/business?id=bosch-kathy-j-dc): Health, Beauty & Wellness | 19515 Village Dr, Sonora | (209) 533-4330
 - [Bourbon Barrel](https://tuolumnelocal.com/business?id=bourbon-barrel): Breweries, Bars & Nightlife | 208 S Green St, Sonora | (209) 288-2644 | https://armorysonora.com
 - [Boynton, Suzanne L DDS](https://tuolumnelocal.com/business?id=boynton-suzanne-l-dds): Health, Beauty & Wellness | 940 Sylva Ln Ste c, Sonora | (209) 532-6931
 - [Bradford Place Inn & Gardens](https://tuolumnelocal.com/business?id=bradford-place-inn-gardens): Lodging & Camping | 56 Bradford St, Sonora | (209) 536-6075 | https://admin.bookdirect.net/hs4/api/v1/clones/1348/lodgings/512760/redirect.json?link_type_id=5&click_source_id=15&rooms=1&adults=2&kids=0&edate=2026-12-16&sdate=2026-12-09&group_id=61598&clone_id=1348
@@ -1029,7 +1029,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Bronze Buckled Beauties Tanning & Gift Shop](https://tuolumnelocal.com/business?id=bronze-buckled-beauties-tanning-gift-shop): Shopping & Antiques | 20005 CA-108, Sonora | (209) 768-2181
 - [Brooke Battle Photography](https://tuolumnelocal.com/business?id=brooke-battle-photography): Events, Weddings & Catering | 85 N Washington St., Sonora | (209) 770-8856 | https://www.brookebattlephotography.com
 - [Brooke Flynn - Keller Williams Realty](https://tuolumnelocal.com/business?id=brooke-flynn-keller-williams-realty): Real Estate | 8 S Washington St, Sonora | (831) 747-0542 | https://brookeflynnrealtor.kw.com
-- [Buck's Body Shop](https://tuolumnelocal.com/business?id=buck-s-body-shop): Shopping & Antiques | 12748 Mono Way, Sonora | (209) 532-5505
+- [Buck's Body Shop](https://tuolumnelocal.com/business?id=buck-s-body-shop): Auto & Transportation | 12748 Mono Way, Sonora | (209) 532-5505
 - [Buck's Construction](https://tuolumnelocal.com/business?id=buck-s-construction): Home & Trade Services | 18420 Henry D Ct, Sonora | (209) 770-5455
 - [Buds Heating and Air](https://tuolumnelocal.com/business?id=buds-heating-and-air): Home & Trade Services | 19431 Village Dr, Sonora | (209) 857-0438 | https://budsheatingandair.com
 - [Bufords Best Feed and Tallow](https://tuolumnelocal.com/business?id=bufords-best-feed-and-tallow): Shopping & Antiques | 11951 Appey Way, Sonora | (209) 678-8904
@@ -1133,7 +1133,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Dambacher Family Farms](https://tuolumnelocal.com/business?id=dambacher-family-farms): Professional & Financial Services | 14740 Peaceful Valley Rd, Sonora | (209) 559-3946
 - [Dambacher Trujillo & Associates, APLC](https://tuolumnelocal.com/business?id=dambacher-trujillo-associates-aplc): Professional & Financial Services | 32 N Washington St, Sonora | (209) 533-1883
 - [Dandelions Consignment](https://tuolumnelocal.com/business?id=dandelions-consignment): Shopping & Antiques | 14697 Mono Way, Sonora | (209) 532-9597
-- [Daniel O. Watson, DC](https://tuolumnelocal.com/business?id=daniel-o-watson-dc): Professional & Financial Services | 20415 Sunny Ridge Ln, Sonora | (209) 532-7535
+- [Daniel O. Watson, DC](https://tuolumnelocal.com/business?id=daniel-o-watson-dc): Health, Beauty & Wellness | 20415 Sunny Ridge Ln, Sonora | (209) 532-7535
 - [Daniel Peterson Tax Preparer](https://tuolumnelocal.com/business?id=daniel-peterson-tax-preparer): Professional & Financial Services | 6 S Washington St #11, Sonora | (209) 822-5997
 - [DanyelleDee Photography](https://tuolumnelocal.com/business?id=danyelledee-photography): Events, Weddings & Catering | 14335 Cuesta Ct, Sonora | (209) 484-8308
 - [Dan’s Barber Shop](https://tuolumnelocal.com/business?id=dans-barber-shop): Health, Beauty & Wellness | 14751 Mono Way, Sonora | (209) 396-1910
@@ -1270,7 +1270,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [GENERAL SUPPLY CO](https://tuolumnelocal.com/business?id=general-supply-co): Shopping & Antiques | 14185 Mono Way, Sonora | (209) 532-5576 | https://www.genwesupply.com
 - [Gentis Construction](https://tuolumnelocal.com/business?id=gentis-construction): Home & Trade Services | (209) 532-6615
 - [Gentis Plumbing](https://tuolumnelocal.com/business?id=gentis-plumbing): Home & Trade Services | 16715 Primrose Ln, Sonora | (209) 768-6058
-- [George L. Balcarcel, DC](https://tuolumnelocal.com/business?id=george-l-balcarcel-dc): Professional & Financial Services | 14855 Mono Way #108, Sonora | (209) 536-0733
+- [George L. Balcarcel, DC](https://tuolumnelocal.com/business?id=george-l-balcarcel-dc): Health, Beauty & Wellness | 14855 Mono Way #108, Sonora | (209) 536-0733
 - [GERMAIN LAW](https://tuolumnelocal.com/business?id=germain-law): Professional & Financial Services | 945 Morning Star Dr, Sonora | (209) 536-9577 | https://germain-law.com
 - [Gianelli/Friedman/Jeffries](https://tuolumnelocal.com/business?id=gianelli-friedman-jeffries): Professional & Financial Services | 13931 Mono Way, Sonora | (209) 533-2233 | https://www.gianelli-law.com
 - [Gibson Custom Landscape](https://tuolumnelocal.com/business?id=gibson-custom-landscape): Home & Trade Services | 20370 E Walnut Dr, Sonora | (209) 984-9166 | https://gibsoncustomlandscape.net
@@ -1389,7 +1389,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Jennifer Neufeld-Trujillo, MD](https://tuolumnelocal.com/business?id=jennifer-neufeld-trujillo-md): Health, Beauty & Wellness | 193 S Fairview Ln, Sonora | (209) 536-5120 | https://mychart.adventisthealth.org/MyChart/app/providers/JenniferNeufeld-TrujilloMD/WP-24os9ZHZ6GsfPsv5DVOL0SDg-3D-3D-24aoIn4ylbsLo128F0Lw5CIOhmOfmfmI6zC23sgcy3e6o-3D
 - [Jennifer Rapoza Photography](https://tuolumnelocal.com/business?id=jennifer-rapoza-photography): Events, Weddings & Catering | 14346 Sandy Ct, Sonora | (209) 613-4476 | https://www.jenniferrapozaphotography.com
 - [Jesse Jones Tile](https://tuolumnelocal.com/business?id=jesse-jones-tile): Home & Trade Services | 18955 Rugged Trail, Sonora | (209) 206-8845 | https://www.jessejonestile.com
-- [Jessica's Daycare](https://tuolumnelocal.com/business?id=jessica-s-daycare): Professional & Financial Services | 19150 Hillsdale Dr, Sonora | (209) 288-9437 | https://upwards.com/daycare/jessicas?utm_source=gmb&utm_medium=organic&utm_campaign=gmb-listing
+- [Jessica's Daycare](https://tuolumnelocal.com/business?id=jessica-s-daycare): Community & Nonprofits | 19150 Hillsdale Dr, Sonora | (209) 288-9437 | https://upwards.com/daycare/jessicas?utm_source=gmb&utm_medium=organic&utm_campaign=gmb-listing
 - [Jim Brosnan Construction](https://tuolumnelocal.com/business?id=jim-brosnan-construction): Home & Trade Services | (209) 559-0843
 - [Jim's Automotive /Opie's Garage](https://tuolumnelocal.com/business?id=jim-s-automotive-opie-s-garage): Auto & Transportation | 668 Shaws Flat Rd, Sonora | (209) 532-3624 | https://opies-garage.com
 - [Jimenez Mariana](https://tuolumnelocal.com/business?id=jimenez-mariana): Restaurants & Cafes | 20131 CA Hwy 108, Sonora
@@ -1398,9 +1398,9 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Joel Hicks General Contractor](https://tuolumnelocal.com/business?id=joel-hicks-general-contractor): Home & Trade Services | (209) 743-5322
 - [John Diehl Electric](https://tuolumnelocal.com/business?id=john-diehl-electric): Home & Trade Services | 19696 Whitto Mine Rd, Sonora | (209) 532-5232
 - [John E. Wanzo, DDS](https://tuolumnelocal.com/business?id=john-e-wanzo-dds): Health, Beauty & Wellness | 193 S Fairview Ln, Sonora | (209) 536-5140 | https://www.adventisthealth.org/sonora-regional/provider/john-e-wanzo---dds
-- [John F. Sousa, DC](https://tuolumnelocal.com/business?id=john-f-sousa-dc): Professional & Financial Services | 20860 Mechanical Dr, Sonora | (209) 532-3900
+- [John F. Sousa, DC](https://tuolumnelocal.com/business?id=john-f-sousa-dc): Health, Beauty & Wellness | 20860 Mechanical Dr, Sonora | (209) 532-3900
 - [John Griffin Construction](https://tuolumnelocal.com/business?id=john-griffin-construction): Home & Trade Services | (209) 743-2396
-- [John Kramer, DC](https://tuolumnelocal.com/business?id=john-kramer-dc): Professional & Financial Services | 20049 CA-108, Sonora | (209) 532-3246
+- [John Kramer, DC](https://tuolumnelocal.com/business?id=john-kramer-dc): Health, Beauty & Wellness | 20049 CA-108, Sonora | (209) 532-3246
 - [John Latorre Construction](https://tuolumnelocal.com/business?id=john-latorre-construction): Home & Trade Services | (209) 743-8091
 - [John Nelligan, MD](https://tuolumnelocal.com/business?id=john-nelligan-md): Health, Beauty & Wellness | 680 Guzzi Ln Ste 102, Sonora | (209) 536-5795 | https://doctors.adventisthealth.org/provider/John+P+Nelligan/1341857
 - [Johnson Gutter Company](https://tuolumnelocal.com/business?id=johnson-gutter-company): Professional & Financial Services | 781 S Washington St #3813, Sonora | (209) 454-0705 | https://johnsonguttercompany.com
@@ -1489,7 +1489,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Level One Web Design](https://tuolumnelocal.com/business?id=level-one-web-design): Professional & Financial Services | 6 S Washington St #4, Sonora | (209) 432-3770 | https://levelonewebdesign.com
 - [Lewellen Excavation](https://tuolumnelocal.com/business?id=lewellen-excavation): Home & Trade Services | (209) 768-8652
 - [Life of Riley Travels](https://tuolumnelocal.com/business?id=life-of-riley-travels): Attractions, Arts & Recreation | 20512 phoenix lake road, Sonora | (480) 828-5585
-- [Lil Munchkins Daycare](https://tuolumnelocal.com/business?id=lil-munchkins-daycare): Professional & Financial Services | 20001 CA-108, Sonora | (209) 532-0899
+- [Lil Munchkins Daycare](https://tuolumnelocal.com/business?id=lil-munchkins-daycare): Community & Nonprofits | 20001 CA-108, Sonora | (209) 532-0899
 - [Lindahn Enterprises](https://tuolumnelocal.com/business?id=lindahn-enterprises): Home & Trade Services | (408) 839-8562
 - [Liquor Junction](https://tuolumnelocal.com/business?id=liquor-junction): Groceries & Specialty Food | 14709 Mono Wy, Sonora
 - [Lisa Nails & Spa](https://tuolumnelocal.com/business?id=lisa-nails-spa): Health, Beauty & Wellness | 768 Mono Way, Sonora | (209) 533-4828
@@ -1522,7 +1522,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Marc Mathis](https://tuolumnelocal.com/business?id=marc-mathis): Home & Trade Services | (209) 743-2807
 - [Mark Twain Boat & RV Storage](https://tuolumnelocal.com/business?id=mark-twain-boat-rv-storage): Home & Trade Services | 7787 Reynolds Ferry Rd, Sonora | (209) 532-5845
 - [Mark Twain Cabin](https://tuolumnelocal.com/business?id=mark-twain-cabin): Lodging & Camping | 20788 Jackass Hill Rd, Sonora | (800) 446-1333
-- [Mary Gough Cmt](https://tuolumnelocal.com/business?id=mary-gough-cmt): Professional & Financial Services | 14819 Mono Way, Sonora
+- [Mary Gough Cmt](https://tuolumnelocal.com/business?id=mary-gough-cmt): Health, Beauty & Wellness | 14819 Mono Way, Sonora
 - [Massey Tile & Marble](https://tuolumnelocal.com/business?id=massey-tile-marble): Home & Trade Services | (209) 768-7763
 - [Mathea Salas, DO](https://tuolumnelocal.com/business?id=mathea-salas-do): Health, Beauty & Wellness | 19747 Greenley Rd s2, Sonora | (209) 536-3320 | https://mychart.adventisthealth.org/MyChart/app/providers/MatheaSalasDO/WP-24Zfuo0PLUfmE9pmppqSY7Sg-3D-3D-24xYVJKDraJX7DUP9hRTAOiXzXER8cMJz67yuLVjr1HdQ-3D
 - [Matt Burgess Construction](https://tuolumnelocal.com/business?id=matt-burgess-construction): Home & Trade Services | (209) 768-0224
@@ -1539,7 +1539,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Merrihews Automotive Machine](https://tuolumnelocal.com/business?id=merrihews-automotive-machine): Auto & Transportation | 20743 Longeway Rd, Sonora | (209) 532-7147
 - [MeyerPink Law](https://tuolumnelocal.com/business?id=meyerpink-law): Professional & Financial Services | 945 Morning Star Drive, Sonora | (209) 694-3085 | https://MeyerPink.com
 - [Michael James Landscaping](https://tuolumnelocal.com/business?id=michael-james-landscaping): Home & Trade Services | 19815 Whitto Mine Rd, Sonora | (209) 454-9676 | https://www.michaeljameslandscaping.com
-- [Michael L. Arnold, DC](https://tuolumnelocal.com/business?id=michael-l-arnold-dc): Professional & Financial Services | 1005 Mono Way, Sonora | (209) 536-2700
+- [Michael L. Arnold, DC](https://tuolumnelocal.com/business?id=michael-l-arnold-dc): Health, Beauty & Wellness | 1005 Mono Way, Sonora | (209) 536-2700
 - [Michael Portillo, MD](https://tuolumnelocal.com/business?id=michael-portillo-md): Health, Beauty & Wellness | 900 Mono Way, Sonora | (209) 536-6925 | https://mychart.adventisthealth.org/MyChart/app/providers/MichaelPortilloMD/WP-24tQBeNrVDuaEgc2ZTq5WxFg-3D-3D-24HbwL7H0S7T3iPnbfm0VavfoxIvEosYRPYfSTSJk9oAQ-3D
 - [Michelle Dean Insurance & Financial Solutions](https://tuolumnelocal.com/business?id=michelle-dean-insurance-financial-solutions): Professional & Financial Services | 20227 Gibbs Dr, Sonora | (209) 743-2223 | https://www.michelledeanifs.com
 - [Michelle E Benton Accountancy](https://tuolumnelocal.com/business?id=michelle-e-benton-accountancy): Professional & Financial Services | 16355 Yosemite Rd, Sonora | (209) 928-1901
@@ -1582,18 +1582,18 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [MotherLode Car Wash](https://tuolumnelocal.com/business?id=motherlode-car-wash): Auto & Transportation | 14500 Mono Way, Sonora | (209) 288-2621 | https://carwashsonora.com
 - [Motherlode Escape Rooms](https://tuolumnelocal.com/business?id=motherlode-escape-rooms): Attractions, Arts & Recreation | 440 S Washington St, Sonora | (209) 588-3861 | https://motherlodeescaperooms.com
 - [Motherlode Precision Painting](https://tuolumnelocal.com/business?id=motherlode-precision-painting): Home & Trade Services | (209) 559-9742
-- [Mothership Daycare](https://tuolumnelocal.com/business?id=mothership-daycare): Professional & Financial Services | 20105 Woodduck Ln, Sonora | (209) 588-6134 | https://upwards.com/daycare/mothership-daycare?utm_source=gmb&utm_medium=organic&utm_campaign=gmb-listing
+- [Mothership Daycare](https://tuolumnelocal.com/business?id=mothership-daycare): Community & Nonprofits | 20105 Woodduck Ln, Sonora | (209) 588-6134 | https://upwards.com/daycare/mothership-daycare?utm_source=gmb&utm_medium=organic&utm_campaign=gmb-listing
 - [Mount Brow Vineyard](https://tuolumnelocal.com/business?id=mount-brow-vineyard): Wineries & Tasting Rooms | 10850 Mountain Brow Rd, Sonora | (209) 770-6702 | https://admin.bookdirect.net/hs4/api/v1/clones/1348/lodgings/532742/redirect.json?link_type_id=5&click_source_id=15&rooms=1&adults=2&kids=0&edate=2026-12-16&sdate=2026-12-09&group_id=61598&clone_id=1348
 - [Mountain Bookshop](https://tuolumnelocal.com/business?id=mountain-bookshop): Shopping & Antiques | 13769 Mono Way, Sonora | (209) 532-6117
 - [Mountain Echo Sound](https://tuolumnelocal.com/business?id=mountain-echo-sound): Events, Weddings & Catering | (209) 694-9090
 - [Mountain Home Gifts - Rustic Cabin Décor & Souvenirs](https://tuolumnelocal.com/business?id=mountain-home-gifts-rustic-cabin-decor-souvenirs): Lodging & Camping | 87 S Washington St, Sonora | (209) 591-7839 | https://mountainhomeshop.com
-- [Mountain Jeep Shop](https://tuolumnelocal.com/business?id=mountain-jeep-shop): Shopping & Antiques | 14396 Tuolumne Rd, Sonora | (209) 288-2067
+- [Mountain Jeep Shop](https://tuolumnelocal.com/business?id=mountain-jeep-shop): Auto & Transportation | 14396 Tuolumne Rd, Sonora | (209) 288-2067
 - [Mountain Oasis Purified Water](https://tuolumnelocal.com/business?id=mountain-oasis-purified-water): Professional & Financial Services | 14216 Tuolumne Rd. #2 Sonora | (209) 533-9000 | https://mountainoasiswater.com
 - [Mountain Treasures](https://tuolumnelocal.com/business?id=mountain-treasures): Shopping & Antiques | 13643 Tuolumne Rd, Sonora | (209) 532-3356 | https://www.mountaintreasuressonora.com
 - [Mountain Wellness](https://tuolumnelocal.com/business?id=mountain-wellness): Health, Beauty & Wellness | (209) 454-0010 | https://mountain-wellness209.square.site
 - [Mr Bathtub](https://tuolumnelocal.com/business?id=mr-bathtub): Home & Trade Services | (650) 871-7893
 - [Mr clean house keeping](https://tuolumnelocal.com/business?id=mr-clean-house-keeping): Professional & Financial Services | 22110 Becky River Ln, Sonora | (209) 588-6271
-- [Mrs. Autumn’s Daycare Page](https://tuolumnelocal.com/business?id=mrs-autumns-daycare-page): Professional & Financial Services | 589 E Bald Mountain Rd, Sonora | (530) 410-3790
+- [Mrs. Autumn’s Daycare Page](https://tuolumnelocal.com/business?id=mrs-autumns-daycare-page): Community & Nonprofits | 589 E Bald Mountain Rd, Sonora | (530) 410-3790
 - [MTS Brazilian Jiu-Jitsu](https://tuolumnelocal.com/business?id=mts-brazilian-jiu-jitsu): Professional & Financial Services | 19074 Standard Rd, Sonora | (209) 750-9515 | https://www.mts-bjj.com
 - [Munchkin Land](https://tuolumnelocal.com/business?id=munchkin-land): Professional & Financial Services | 20105 Woodduck Ln, Sonora | (209) 588-6134
 - [Murray carpet cleaning](https://tuolumnelocal.com/business?id=murray-carpet-cleaning): Home & Trade Services | 14690 Tuolumne Rd, Sonora | (209) 770-0533
@@ -1627,7 +1627,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [O'Connor Electric](https://tuolumnelocal.com/business?id=o-connor-electric): Home & Trade Services | 14999 Camage Ave, Sonora | (209) 533-4751
 - [Oak Valley Community Bank](https://tuolumnelocal.com/business?id=oak-valley-community-bank): Professional & Financial Services | (209) 396-7720 | https://www.ovcb.com
 - [Oddacie](https://tuolumnelocal.com/business?id=oddacie): Auto & Transportation | 16626 Allison Way, Sonora
-- [Off The Beaten Path Doggie Daycare and Vacation Boarding](https://tuolumnelocal.com/business?id=off-the-beaten-path-doggie-daycare-and-vacation-boarding): Professional & Financial Services | 21030 Old Phoenix Lake Rd, Sonora | (408) 859-3874
+- [Off The Beaten Path Doggie Daycare and Vacation Boarding](https://tuolumnelocal.com/business?id=off-the-beaten-path-doggie-daycare-and-vacation-boarding): Pets & Animals | 21030 Old Phoenix Lake Rd, Sonora | (408) 859-3874
 - [Old Oak Ranch](https://tuolumnelocal.com/business?id=old-oak-ranch): Lodging & Camping | 15250 Old Oak Ranch Rd, Sonora | (209) 591-7010 | https://oldoakranch.org
 - [Olsen Excavation & Grading](https://tuolumnelocal.com/business?id=olsen-excavation-grading): Home & Trade Services | 21162 Longeway Rd, Sonora | (209) 768-3000 | https://www.olsenexcavation.com
 - [On-Point Exteriors](https://tuolumnelocal.com/business?id=on-point-exteriors): Professional & Financial Services | 21481 Phoenix Lake Rd, Sonora | (209) 200-4009 | https://onpointxteriors.com
@@ -1714,7 +1714,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Revive Coffee](https://tuolumnelocal.com/business?id=revive-coffee): Restaurants & Cafes | 81 S Washington St, Sonora | (209) 536-4420 | https://www.revivecoffee.co | Mon-Fri 7am-3pm; Sat 7am-5pm
 - [Rhianna Puma](https://tuolumnelocal.com/business?id=rhianna-puma): Health, Beauty & Wellness | 13769 Mono Way, Sonora | (209) 213-8784 | https://www.styleseat.com/m/v/rhiannapuma3
 - [Rich's Auto Repair & Smog](https://tuolumnelocal.com/business?id=rich-s-auto-repair-smog): Auto & Transportation | 14330 Mono Way, Sonora | (209) 532-1548 | https://autosmogsonora.com
-- [Richard Shuey DC](https://tuolumnelocal.com/business?id=richard-shuey-dc): Professional & Financial Services | 14647 Mono Way, Sonora | (209) 770-5844 | https://docshuey.com
+- [Richard Shuey DC](https://tuolumnelocal.com/business?id=richard-shuey-dc): Health, Beauty & Wellness | 14647 Mono Way, Sonora | (209) 770-5844 | https://docshuey.com
 - [Richie Foundation](https://tuolumnelocal.com/business?id=richie-foundation): Community & Nonprofits | 124 Tidwall St, Sonora
 - [Rick Bacon's Customs And Collision](https://tuolumnelocal.com/business?id=rick-bacon-s-customs-and-collision): Auto & Transportation | 19070 Standard Rd, Sonora | (209) 532-5588 | https://rickbaconscustomsandcollision.com
 - [Rick Christiansen Construction](https://tuolumnelocal.com/business?id=rick-christiansen-construction): Home & Trade Services | (209) 595-4861
@@ -1769,7 +1769,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Sears Appliance Repair](https://tuolumnelocal.com/business?id=sears-appliance-repair): Home & Trade Services | 14691 Mono Way, Sonora | (209) 454-0499 | https://www.searshomeservices.com/locations/appliance-repair/ca-sonora/14691-mono-way?utm_source=GMBlisting&utm_medium=organic&utm_campaign=GMBinhomerepair
 - [Seldon Construction](https://tuolumnelocal.com/business?id=seldon-construction): Home & Trade Services | 21865 Sawmill Flat Rd, Sonora | (209) 753-8578 | https://www.seldon-construction.com
 - [Semsen John Landscaping Co](https://tuolumnelocal.com/business?id=semsen-john-landscaping-co): Home & Trade Services | (209) 743-6809
-- [Senior/Youth Partnership](https://tuolumnelocal.com/business?id=senior-youth-partnership): Professional & Financial Services | 81 N Washington St, Sonora | (209) 533-5641
+- [Senior/Youth Partnership](https://tuolumnelocal.com/business?id=senior-youth-partnership): Community & Nonprofits | 81 N Washington St, Sonora | (209) 533-5641
 - [Serene Creek Escape | SPA•Arcade•Yosemite•14 guest](https://tuolumnelocal.com/business?id=serene-creek-escape-spaarcadeyosemite14-guest): Health, Beauty & Wellness
 - [serenewithangie](https://tuolumnelocal.com/business?id=serenewithangie): Professional & Financial Services | 14649 Mono Way, Sonora | (209) 206-6422 | https://mysticmountainsalon.glossgenius.com/services?team_member_token=10017-1aab2165-b7eb-4b91-aaa1-bdb8e318af1e
 - [Sergio’s Taquería and Catering](https://tuolumnelocal.com/business?id=sergios-taqueria-and-catering): Events, Weddings & Catering | 20131 CA-108, Sonora | (209) 399-1846 | https://sergiostaqueriaandcateringca.com
@@ -1936,7 +1936,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Taylor Rector](https://tuolumnelocal.com/business?id=taylor-rector): Professional & Financial Services | 84 N Washington St, Sonora | (209) 206-0787
 - [Telele Business Office](https://tuolumnelocal.com/business?id=telele-business-office): Professional & Financial Services
 - [Teleli Golf Club](https://tuolumnelocal.com/business?id=teleli-golf-club): Attractions, Arts & Recreation | 17566 Lime Kiln Rd, Sonora | (209) 532-1000 | https://www.teleligolfclub.com
-- [Teresa L Padovan CMT](https://tuolumnelocal.com/business?id=teresa-l-padovan-cmt): Professional & Financial Services | 70 S Stewart St # A, Sonora | (209) 588-3662
+- [Teresa L Padovan CMT](https://tuolumnelocal.com/business?id=teresa-l-padovan-cmt): Health, Beauty & Wellness | 70 S Stewart St # A, Sonora | (209) 588-3662
 - [Terrazas Pete Construction](https://tuolumnelocal.com/business?id=terrazas-pete-construction): Home & Trade Services | (209) 768-9394
 - [Terry Miller Bookkeeping & Tax](https://tuolumnelocal.com/business?id=terry-miller-bookkeeping-tax): Professional & Financial Services | 22766 Lazy Z Ln, Sonora | (209) 770-6498
 - [Terzich & Wilson Cremation-Funeral Home](https://tuolumnelocal.com/business?id=terzich-wilson-cremation-funeral-home): Health, Beauty & Wellness | 225 East Rose Street at, Sonora | (209) 532-3131 | https://terzichandwilson.com
@@ -2029,7 +2029,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Valadez Tree Service](https://tuolumnelocal.com/business?id=valadez-tree-service): Home & Trade Services | (209) 206-8591
 - [Vann Excavating](https://tuolumnelocal.com/business?id=vann-excavating): Home & Trade Services | (209) 743-2788
 - [Vann's Mechanical](https://tuolumnelocal.com/business?id=vann-s-mechanical): Home & Trade Services | (209) 352-2286
-- [Vanover Richard D OD](https://tuolumnelocal.com/business?id=vanover-richard-d-od): Professional & Financial Services | 940 Sylva Ln, Sonora | (209) 532-4123
+- [Vanover Richard D OD](https://tuolumnelocal.com/business?id=vanover-richard-d-od): Health, Beauty & Wellness | 940 Sylva Ln, Sonora | (209) 532-4123
 - [Vaughn Construction](https://tuolumnelocal.com/business?id=vaughn-construction): Home & Trade Services | (530) 441-7359
 - [VB Skin Co.](https://tuolumnelocal.com/business?id=vb-skin-co): Attractions, Arts & Recreation | 108 S Washington St, Sonora | (209) 703-0415 | https://vbskinco.com
 - [Verceles Construction](https://tuolumnelocal.com/business?id=verceles-construction): Home & Trade Services | (209) 743-9780
@@ -2068,7 +2068,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Wildflower Nails](https://tuolumnelocal.com/business?id=wildflower-nails): Health, Beauty & Wellness | 19416 Village Dr, Sonora | (209) 770-3945
 - [Wildflower Property Services](https://tuolumnelocal.com/business?id=wildflower-property-services): Home & Trade Services | 11829 Campo Seco Rd, Sonora | (209) 532-6980 | https://www.wildflowerpropertyservices.com
 - [Wilkinson Portables Inc](https://tuolumnelocal.com/business?id=wilkinson-portables-inc): Home & Trade Services | 3005 Venture Rd Suite A, Sonora | (530) 622-6169 | https://wilkinsonportables.com/?utm_source=Google+Places&utm_medium=GMB&utm_campaign=GMB+Website+Button
-- [William Springer, OD](https://tuolumnelocal.com/business?id=william-springer-od): Professional & Financial Services | 1101 Sanguinetti Rd, Sonora | (209) 533-9433
+- [William Springer, OD](https://tuolumnelocal.com/business?id=william-springer-od): Health, Beauty & Wellness | 1101 Sanguinetti Rd, Sonora | (209) 533-9433
 - [Willow Wisp Café](https://tuolumnelocal.com/business?id=willow-wisp-cafe): Restaurants & Cafes | 1210 Sanguinetti Rd #6200, Sonora | (209) 532-2011
 - [Wilsons Backhoe](https://tuolumnelocal.com/business?id=wilsons-backhoe): Home & Trade Services | (209) 532-6012
 - [Winters Cleaning Services](https://tuolumnelocal.com/business?id=winters-cleaning-services): Home & Trade Services | 14266 Tuolumne Rd, Sonora | (209) 532-5700 | https://www.winterscleaning.com
@@ -2466,6 +2466,7 @@ Tuolumne County is in California's Gold Country, east of Modesto, reaching to Yo
 - [Chipmunk Flat Campground](https://tuolumnelocal.com/business?id=chipmunk-flat-campground): Lodging & Camping
 - [Clark Fork Campground](https://tuolumnelocal.com/business?id=clark-fork-campground): Lodging & Camping
 - [Conness Campfire Circle](https://tuolumnelocal.com/business?id=conness-campfire-circle): Attractions, Arts & Recreation
+- [CoreMap Builds](https://tuolumnelocal.com/business?id=coremap-builds): Professional & Financial Services | (916) 398-3980 | https://www.coremapbuilds.com
 - [Crabtree Camp](https://tuolumnelocal.com/business?id=crabtree-camp): Lodging & Camping
 - [Dana Campfire Circle](https://tuolumnelocal.com/business?id=dana-campfire-circle): Attractions, Arts & Recreation
 - [Deadman Campground](https://tuolumnelocal.com/business?id=deadman-campground): Lodging & Camping

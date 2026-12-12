@@ -268,6 +268,8 @@ SKIP = re.compile(r'board of supervisors|planning commission|city council|counci
                   r'treatment center|staff meeting|early release|vacation|field trip|holiday office|wine club\b|\bmtg\b|al-anon|alcoholics anonymous|narcotics anonymous|\bAA meeting|grief support|support group', re.I)
 OUTSIDE = re.compile(r'\b(?:CA|California)\b[ ,]*\d{5}|\b\d{5}\b|,\s*(?:CA|California)\b', re.I)
 
+FAR = re.compile(r'\b(Sacramento|Stockton|Lodi|Modesto|Elk Grove|Folsom|Roseville|Placerville|Rancho Cordova|Galt|Manteca|Oakdale|Turlock|Merced|Fresno|San Jose|San Francisco|Oakland|Bay Area|Reno|Tahoe)\b')
+
 
 def _clean(s):
     s = H.unescape(re.sub(r'<[^>]+>', ' ', s or ''))
@@ -314,6 +316,8 @@ def _where(text, default_county=None, city=''):
 def _keep(title):
     """False for titles we never list, and for titles that name a town outside the three counties ("Festival of Grapes, San Jose, CA")."""
     if not title or SKIP.search(title):
+        return False
+    if FAR.search(title):
         return False
     m = re.search(r'([A-Z][a-z]+(?: [A-Z][a-z]+)?),? (?:CA|California)\b', title)
     return not m or bool(_where(m.group(1) + ', CA', None)[0])
@@ -553,20 +557,46 @@ def _key(title):
     return re.sub(r'[^a-z0-9]', '', t)
 
 
+STOP = set('the a an at in of and for with on to by from our your its is are presents present live music annual day days event events night'.split())
+
+
+def _words(title):
+    t = re.sub(r'&#?\w+;', ' ', title.lower())
+    return [w for w in re.findall(r'[a-z0-9]+', t) if w not in STOP and not re.fullmatch(r'\d+(st|nd|rd|th)?', w)]
+
+
+def _same(a, b, town_a='', town_b=''):
+    """True when two titles on the same day are the same event.
+    Either one simplified title contains the other's first 14 letters, or (same town) at least
+    half of the shorter title's words appear in the other, counting an acronym such as TCCC as the words it stands for."""
+    ka, kb = _key(a), _key(b)
+    if ka == kb or (len(ka) >= 10 and len(kb) >= 10 and (ka[:14] in kb or kb[:14] in ka)):
+        return True
+    if not town_a or town_a != town_b:
+        return False
+    wa, wb = _words(a), _words(b)
+    if not wa or not wb:
+        return False
+    if len(wa) > len(wb):
+        wa, wb = wb, wa
+    initials = ''.join(w[0] for w in wb)
+    hit = sum(1 for w in wa if w in wb or (2 < len(w) < 6 and w.isalpha() and w in initials))
+    return hit >= 2 and hit * 2 >= len(wa)
+
+
 def dedupe(ev):
     """One row per event per day. The same event listed by two calendars ('Holiday Market at Vino Noceto' and
-    'Vino Noceto - Holiday Market') counts once: same date and one simplified title contains the other's first 14 letters."""
+    'Vino Noceto - Holiday Market', 'TCCC Holiday Mixer' and 'Tuolumne County Chamber of Commerce Holiday Mixer')
+    counts once; the tourism calendar's listing wins."""
     by_day = {}
     for e in sorted(ev, key=lambda e: (e['date'], PRIORITY.get(e.get('src'), 3), e['title'])):
         if not e['title']:
             continue
-        k = _key(e['title'])
         day = by_day.setdefault(e['date'], [])
-        if any(k == j or (len(k) >= 10 and len(j) >= 10 and (k[:14] in j or j[:14] in k)) for j, _ in day):
+        if any(_same(e['title'], o['title'], e.get('town') or '', o.get('town') or '') for o in day):
             continue
-        day.append((k, e))
-    return [e for d in sorted(by_day) for _, e in by_day[d]]
-
+        day.append(e)
+    return [e for d in sorted(by_day) for e in by_day[d]]
 
 if __name__ == '__main__':
     apply_local()

@@ -153,12 +153,14 @@ function param() {
 }
 
 /* data */
-let SPOT = [], DATA = [], EVENTS = [], SPRITE = {cols: 20, rows: 1}, META = {};
+let SPOT = [], DATA = [], EVENTS = [], SPRITE = {cols: 20, rows: 1}, META = {}, TYL = {};
+const tyLabel = r => (r.ty && TYL[r.cat]?.[r.ty]) || '';
 const PAL = {amador: ['#6b1734','#b08528','#6f7f4e','#46566b','#8a5a3b','#9c3b54','#5e6b3a','#7a4a2a'], calaveras: ['#2f5a3c','#b5763a','#4a6b80','#8a7660','#5b7a3f','#6e5a4a','#3e5f63','#9a5f34'], tuolumne: ['#24506e','#c56a45','#5e7a4a','#7d6a58','#3d6a7d','#a4573a','#4d5f73','#8b6d3f']}[CFG.county];
 async function load() {
   const j = p => fetch(CFG.data + p, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(p); return r.json() });
   const [b, e, s, m] = await Promise.all([j('businesses.json'), j('events.json').catch(() => []), j('sprite.json').catch(() => ({cols: 20, rows: 1})), j('meta.json').catch(() => ({}))]);
-  DATA = b.map(r => ({...r, _s: [r.name, r.town, CATMAP[r.cat]?.[1], r.intro, r.address].join(' ').toLowerCase()}));
+  TYL = Object.fromEntries(Object.entries(m.types || {}).map(([c, ts]) => [c, Object.fromEntries(ts)]));
+  DATA = b.map(r => ({...r, _s: [r.name, r.town, CATMAP[r.cat]?.[1], tyLabel(r), r.intro, r.address].join(' ').toLowerCase()}));
   EVENTS = e; SPRITE = s; META = m;
   SPOT = await j('spotlight.json').catch(() => []);
   CREDITS = await fetch(CFG.photos + 'credits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
@@ -201,7 +203,7 @@ function heart(r) { const on = saved().includes(r.id); return `<button class="he
 function openBadge(r) { const o = openState(r); return o ? `<span class="badge ${o.open ? 'open' : 'closed'}"><span class="dt"></span>${esc(o.label)}</span>` : ''; }
 function card(r, i = 0) {
   return `<article class="bc" style="animation-delay:${Math.min(i, 12) * 25}ms">
-    <div class="top">${logo(r)}<div><h3><a href="${url('business', r.id)}">${esc(r.name)}</a></h3><div class="meta"><span class="cattag">${esc(CATMAP[r.cat]?.[1] || '')}</span><span>${esc(r.town)}</span></div></div></div>
+    <div class="top">${logo(r)}<div><h3><a href="${url('business', r.id)}">${esc(r.name)}</a></h3><div class="meta"><span class="cattag">${esc(tyLabel(r) || CATMAP[r.cat]?.[1] || '')}</span><span>${esc(r.town)}</span></div></div></div>
     <p class="in">${esc(r.intro)}</p>${r.tc ? `<p class="tcn">${svg('phone', 14)} Shown online as closed, which may be out of date. Call ahead.</p>` : ''}
     <div class="ft">${openBadge(r)}${r.phone ? `<a class="ph" href="tel:+1${r.phone.replace(/\D/g, '')}">${esc(r.phone)}</a>` : ''}<span class="sv">${heart(r)}</span></div></article>`;
 }
@@ -388,7 +390,7 @@ function home() {
 
 function directory(opts = {}) {
   const q0 = new URLSearchParams(location.search).get('q') || (location.hash.startsWith('#q=') ? decodeURIComponent(location.hash.slice(3)) : '');
-  const st = Object.assign({q: q0, towns: [], cats: [], open: false, web: false, logo: false, sort: 'rel', view: store.get('view', 'grid'), n: 24}, opts.state || {});
+  const st = Object.assign({q: q0, towns: [], cats: [], tys: [], open: false, web: false, logo: false, sort: 'rel', view: store.get('view', 'grid'), n: 24}, opts.state || {});
   const fixed = opts.fixed || {};
   const title = opts.title || 'Business directory';
   const sub = opts.sub || `Every listing in ${COUNTY.name}, searchable and filterable. ${DATA.length.toLocaleString()} businesses and organizations.`;
@@ -403,23 +405,38 @@ function directory(opts = {}) {
         <select class="sel" data-sort aria-label="Sort"><option value="rel">Best match</option><option value="az">A to Z</option><option value="rich">Most complete</option><option value="town">By town</option></select>
         <div class="seg" role="group" aria-label="View"><button type="button" data-view="grid" aria-pressed="${st.view === 'grid'}" aria-label="Grid view">${svg('grid', 18)}</button><button type="button" data-view="list" aria-pressed="${st.view === 'list'}" aria-label="List view">${svg('list', 18)}</button></div>
         <button class="btn fbtn" type="button" data-sheet>${svg('filter', 18)} Filters</button></div>
-      <div class="active" data-active></div><div data-results></div><div class="more" data-morewrap></div></div></div>`;
+      <div class="types" data-types role="group" aria-label="Filter by type"></div><div class="active" data-active></div><div data-results></div><div class="more" data-morewrap></div></div></div>`;
   const after = () => {
     const side = $('.side');
+    let cur = [];
+    const scope = () => fixed.cat || (st.cats.length === 1 ? st.cats[0] : '');
+    const moreBtn = () => { $('[data-morewrap]').innerHTML = cur.length > st.n ? `<button class="btn" type="button" data-more>Show more (${(cur.length - st.n).toLocaleString()} left)</button>` : '';
+      io && io.disconnect(); const m = $('[data-more]'); if (m) { io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) more(); }, {rootMargin: '600px'}); io.observe(m); } };
+    /* Show more adds the next cards to the end of the list. It never redraws the cards already on screen, so nothing flickers or jumps while you scroll. */
+    const more = () => { const g = $('[data-results] .grid'); if (!g || cur.length <= st.n) return; const from = st.n; st.n += 24;
+      g.insertAdjacentHTML('beforeend', cur.slice(from, st.n).map((r, i) => card(r, i)).join('')); moreBtn(); };
     const sync = () => {
       const q = st.q.trim().toLowerCase(), w = q.split(/\s+/).filter(Boolean);
       const os = r => openState(r);
+      const sc = scope(); if (!sc && st.tys.length) st.tys = [];
       let rs = DATA.filter(r => (!fixed.town || r.town === fixed.town) && (!fixed.cat || r.cat === fixed.cat) && (!st.towns.length || st.towns.includes(r.town)) && (!st.cats.length || st.cats.includes(r.cat)) && (!st.web || r.website) && (!st.logo || r.logo !== undefined) && (!st.open || os(r)?.open) && w.every(x => r._s.includes(x)));
+      const tl = sc ? (META.types?.[sc] || []) : [];
+      const tc = rs.reduce((a, r) => (a[r.ty || 'other'] = (a[r.ty || 'other'] || 0) + 1, a), {});
+      const shown = [...tl.filter(([k]) => tc[k] || st.tys.includes(k)).sort((x, y) => (tc[y[0]] || 0) - (tc[x[0]] || 0)), ...(tc.other || st.tys.includes('other') ? [['other', 'Other']] : [])];
+      const TOP = 10, cut = !st.tyAll && shown.length > TOP + 2 && !matchMedia('(max-width:760px)').matches;
+      const vis = cut ? shown.filter(([k], i) => i < TOP || st.tys.includes(k)) : shown;
+      $('[data-types]').innerHTML = sc && shown.length > 2 ? `<span class="tyl">Type</span><button class="chip" type="button" data-ty="" aria-pressed="${!st.tys.length}">All <b>${rs.length.toLocaleString()}</b></button>` + vis.map(([k, l]) => `<button class="chip" type="button" data-ty="${k}" aria-pressed="${st.tys.includes(k)}">${esc(l)} <b>${tc[k] || 0}</b></button>`).join('') + (cut ? `<button class="chip tym" type="button" data-tymore aria-expanded="false">+ ${shown.length - vis.length} more types</button>` : shown.length > TOP + 2 && st.tyAll ? `<button class="chip tym" type="button" data-tymore aria-expanded="true">Fewer types</button>` : '') : '';
+      if (st.tys.length) rs = rs.filter(r => st.tys.includes(r.ty || 'other'));
       const score = r => (r.logo !== undefined ? 2 : 0) + (r.hours ? 2 : 0) + (r.website ? 1 : 0) + (r.phone ? 1 : 0) + (r.email ? 1 : 0) + (r.address ? 1 : 0);
       const rel = r => (q && r.name.toLowerCase().startsWith(q) ? 20 : 0) + (q && r.name.toLowerCase().includes(q) ? 10 : 0) + score(r);
       const S = {rel: (a, b) => rel(b) - rel(a) || a.name.localeCompare(b.name), az: (a, b) => a.name.localeCompare(b.name), rich: (a, b) => score(b) - score(a) || a.name.localeCompare(b.name), town: (a, b) => a.town.localeCompare(b.town) || a.name.localeCompare(b.name)}[st.sort];
-      rs.sort(S);
-      const chips = [...st.towns.map(t => ['town', t, t]), ...st.cats.map(c => ['cat', c, CATMAP[c][1]]), ...(st.open ? [['f', 'open', 'Open now']] : []), ...(st.web ? [['f', 'web', 'Has a website']] : []), ...(st.logo ? [['f', 'logo', 'Has a logo']] : [])];
+      rs.sort(S); cur = rs;
+      const tyName = k => k === 'other' ? 'Other' : (TYL[sc]?.[k] || k);
+      const chips = [...st.towns.map(t => ['town', t, t]), ...st.cats.map(c => ['cat', c, CATMAP[c][1]]), ...st.tys.map(k => ['ty', k, tyName(k)]), ...(st.open ? [['f', 'open', 'Open now']] : []), ...(st.web ? [['f', 'web', 'Has a website']] : []), ...(st.logo ? [['f', 'logo', 'Has a logo']] : [])];
       $('[data-active]').innerHTML = chips.map(([k, v, l]) => `<button class="chip" type="button" aria-pressed="true" data-rm="${k}" data-v="${esc(v)}">${esc(l)} ${svg('x', 14, 2.2)}</button>`).join('') + (chips.length ? `<button class="chip" type="button" data-clear>Clear all</button>` : '') + `<span class="count" aria-live="polite">${rs.length.toLocaleString()} result${rs.length === 1 ? '' : 's'}</span>`;
       $('[data-results]').innerHTML = rs.length ? `<div class="grid${st.view === 'list' ? ' list' : ''}">${rs.slice(0, st.n).map(card).join('')}</div>` : `<div class="empty"><h3>No matches yet</h3><p>Try a shorter word, a different town, or clear the filters.</p></div>`;
-      $('[data-morewrap]').innerHTML = rs.length > st.n ? `<button class="btn" type="button" data-more>Show more (${rs.length - st.n} left)</button>` : '';
+      moreBtn();
       if (!opts.noURL) { const p = new URLSearchParams(location.search); st.q ? p.set('q', st.q) : p.delete('q'); if (!CFG.hashMode) history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') ); }
-      io && io.disconnect(); const m = $('[data-more]'); if (m) { io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { st.n += 24; sync(); } }, {rootMargin: '600px'}); io.observe(m); }
     };
     let io = null, tm;
     $('[data-sort]').value = st.sort;
@@ -428,9 +445,11 @@ function directory(opts = {}) {
     side.addEventListener('change', e => { const t = e.target; if (t.dataset.town !== undefined) { st.towns = $$('[data-town]').filter(x => x.checked).map(x => x.dataset.town); } else if (t.dataset.cat !== undefined) { st.cats = $$('[data-cat]').filter(x => x.checked).map(x => x.dataset.cat); } else if (t.dataset.f) { st[t.dataset.f] = t.checked; } st.n = 24; sync(); });
     root.addEventListener('click', e => {
       const v = e.target.closest('[data-view]'); if (v) { st.view = v.dataset.view; store.set('view', st.view); $$('[data-view]').forEach(b => b.setAttribute('aria-pressed', b === v)); sync(); }
-      const rm = e.target.closest('[data-rm]'); if (rm) { const k = rm.dataset.rm, val = rm.dataset.v; if (k === 'town') st.towns = st.towns.filter(x => x !== val); if (k === 'cat') st.cats = st.cats.filter(x => x !== val); if (k === 'f') st[val] = false; reflect(); sync(); }
-      if (e.target.closest('[data-clear]')) { st.towns = []; st.cats = []; st.open = st.web = st.logo = false; reflect(); sync(); }
-      if (e.target.closest('[data-more]')) { st.n += 24; sync(); }
+      const rm = e.target.closest('[data-rm]'); if (rm) { const k = rm.dataset.rm, val = rm.dataset.v; if (k === 'town') st.towns = st.towns.filter(x => x !== val); if (k === 'cat') st.cats = st.cats.filter(x => x !== val); if (k === 'ty') st.tys = st.tys.filter(x => x !== val); if (k === 'f') st[val] = false; reflect(); sync(); }
+      if (e.target.closest('[data-clear]')) { st.towns = []; st.cats = []; st.tys = []; st.open = st.web = st.logo = false; reflect(); sync(); }
+      if (e.target.closest('[data-more]')) more();
+      if (e.target.closest('[data-tymore]')) { st.tyAll = !st.tyAll; sync(); const t = $('[data-tymore]'); t && t.focus({preventScroll: true}); }
+      const ty = e.target.closest('[data-ty]'); if (ty) { const k = ty.dataset.ty; st.tys = !k ? [] : st.tys.includes(k) ? st.tys.filter(x => x !== k) : [...st.tys, k]; st.n = 24; sync(); }
       if (e.target.closest('[data-sheet]')) side.classList.add('sheet');
       if (e.target.closest('[data-sheetclose]')) side.classList.remove('sheet');
     });

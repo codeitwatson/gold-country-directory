@@ -1,6 +1,6 @@
 # Amador Local
 
-> The free, independent guide to local businesses and events in Amador County, California. 1,848 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Amador County, California. 1,849 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Amador County is in the Sierra Nevada foothills of California's Gold Country, about an hour southeast of Sacramento along Highway 49. Known for Shenandoah Valley wineries and old-vine Zinfandel, the Gold Rush main streets of Sutter Creek, Amador City and Jackson, Black Chasm Cavern, Indian Grinding Rock State Historic Park, and Highway 88 to Kirkwood. The county seat is Jackson.
 
@@ -12,7 +12,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [About and add a listing](https://amadorlocal.com/about)
 
 ## Towns
-- [Jackson](https://amadorlocal.com/town?id=Jackson): 581 listings
+- [Jackson](https://amadorlocal.com/town?id=Jackson): 582 listings
 - [Sutter Creek](https://amadorlocal.com/town?id=Sutter%20Creek): 279 listings
 - [Ione](https://amadorlocal.com/town?id=Ione): 234 listings
 - [Plymouth](https://amadorlocal.com/town?id=Plymouth): 172 listings
@@ -28,18 +28,18 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Wineries & Tasting Rooms](https://amadorlocal.com/type?id=wine): 113 listings
 - [Restaurants & Cafes](https://amadorlocal.com/type?id=dining): 131 listings
 - [Lodging & Camping](https://amadorlocal.com/type?id=lodging): 87 listings
-- [Shopping & Antiques](https://amadorlocal.com/type?id=shopping): 155 listings
+- [Shopping & Antiques](https://amadorlocal.com/type?id=shopping): 153 listings
 - [Attractions, Arts & Recreation](https://amadorlocal.com/type?id=attractions): 88 listings
 - [Breweries, Bars & Nightlife](https://amadorlocal.com/type?id=drinks): 33 listings
 - [Groceries & Specialty Food](https://amadorlocal.com/type?id=food): 49 listings
-- [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 204 listings
-- [Home & Trade Services](https://amadorlocal.com/type?id=home): 531 listings
-- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 226 listings
-- [Real Estate](https://amadorlocal.com/type?id=realestate): 52 listings
-- [Auto & Transportation](https://amadorlocal.com/type?id=auto): 66 listings
+- [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 213 listings
+- [Home & Trade Services](https://amadorlocal.com/type?id=home): 539 listings
+- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 201 listings
+- [Real Estate](https://amadorlocal.com/type?id=realestate): 55 listings
+- [Auto & Transportation](https://amadorlocal.com/type?id=auto): 69 listings
 - [Events, Weddings & Catering](https://amadorlocal.com/type?id=events): 32 listings
-- [Pets & Animals](https://amadorlocal.com/type?id=pets): 26 listings
-- [Community & Nonprofits](https://amadorlocal.com/type?id=community): 55 listings
+- [Pets & Animals](https://amadorlocal.com/type?id=pets): 28 listings
+- [Community & Nonprofits](https://amadorlocal.com/type?id=community): 58 listings
 
 ## Full listing data
 - [Every business in plain text](https://goldcountrylocal.com/llms/amador.txt)

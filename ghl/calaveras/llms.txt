@@ -1,6 +1,6 @@
 # Calaveras Local
 
-> The free, independent guide to local businesses and events in Calaveras County, California. 2,076 listings across 18 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Calaveras County, California. 2,077 listings across 18 towns, refreshed monthly; events refreshed daily.
 
 Calaveras County is in the central Sierra Nevada foothills of California's Gold Country, east of Stockton. Known for the giant sequoias of Calaveras Big Trees State Park, Mark Twain's Jumping Frog story and the Jumping Frog Jubilee in Angels Camp, the tasting rooms of Murphys, Moaning Cavern and California Cavern, and New Melones Lake. The county seat is San Andreas.
 
@@ -35,18 +35,18 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Wineries & Tasting Rooms](https://calaveraslocal.com/type?id=wine): 69 listings
 - [Restaurants & Cafes](https://calaveraslocal.com/type?id=dining): 143 listings
 - [Lodging & Camping](https://calaveraslocal.com/type?id=lodging): 127 listings
-- [Shopping & Antiques](https://calaveraslocal.com/type?id=shopping): 132 listings
+- [Shopping & Antiques](https://calaveraslocal.com/type?id=shopping): 129 listings
 - [Attractions, Arts & Recreation](https://calaveraslocal.com/type?id=attractions): 112 listings
 - [Breweries, Bars & Nightlife](https://calaveraslocal.com/type?id=drinks): 22 listings
 - [Groceries & Specialty Food](https://calaveraslocal.com/type?id=food): 42 listings
-- [Health, Beauty & Wellness](https://calaveraslocal.com/type?id=wellness): 174 listings
-- [Home & Trade Services](https://calaveraslocal.com/type?id=home): 761 listings
-- [Professional & Financial Services](https://calaveraslocal.com/type?id=pro): 249 listings
-- [Real Estate](https://calaveraslocal.com/type?id=realestate): 69 listings
-- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 53 listings
-- [Events, Weddings & Catering](https://calaveraslocal.com/type?id=events): 49 listings
-- [Pets & Animals](https://calaveraslocal.com/type?id=pets): 21 listings
-- [Community & Nonprofits](https://calaveraslocal.com/type?id=community): 53 listings
+- [Health, Beauty & Wellness](https://calaveraslocal.com/type?id=wellness): 183 listings
+- [Home & Trade Services](https://calaveraslocal.com/type?id=home): 766 listings
+- [Professional & Financial Services](https://calaveraslocal.com/type?id=pro): 209 listings
+- [Real Estate](https://calaveraslocal.com/type?id=realestate): 70 listings
+- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 57 listings
+- [Events, Weddings & Catering](https://calaveraslocal.com/type?id=events): 51 listings
+- [Pets & Animals](https://calaveraslocal.com/type?id=pets): 24 listings
+- [Community & Nonprofits](https://calaveraslocal.com/type?id=community): 73 listings
 
 ## Full listing data
 - [Every business in plain text](https://goldcountrylocal.com/llms/calaveras.txt)

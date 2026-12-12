@@ -1,6 +1,6 @@
 # Calaveras Local
 
-> The free, independent guide to local businesses and events in Calaveras County, California. 2,076 listings across 18 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Calaveras County, California. 2,077 listings across 18 towns, refreshed monthly; events refreshed daily.
 
 Calaveras County is in the central Sierra Nevada foothills of California's Gold Country, east of Stockton. Known for the giant sequoias of Calaveras Big Trees State Park, Mark Twain's Jumping Frog story and the Jumping Frog Jubilee in Angels Camp, the tasting rooms of Murphys, Moaning Cavern and California Cavern, and New Melones Lake. The county seat is San Andreas.
 
@@ -35,18 +35,18 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Wineries & Tasting Rooms](https://calaveraslocal.com/type?id=wine): 69 listings
 - [Restaurants & Cafes](https://calaveraslocal.com/type?id=dining): 143 listings
 - [Lodging & Camping](https://calaveraslocal.com/type?id=lodging): 127 listings
-- [Shopping & Antiques](https://calaveraslocal.com/type?id=shopping): 132 listings
+- [Shopping & Antiques](https://calaveraslocal.com/type?id=shopping): 129 listings
 - [Attractions, Arts & Recreation](https://calaveraslocal.com/type?id=attractions): 112 listings
 - [Breweries, Bars & Nightlife](https://calaveraslocal.com/type?id=drinks): 22 listings
 - [Groceries & Specialty Food](https://calaveraslocal.com/type?id=food): 42 listings
-- [Health, Beauty & Wellness](https://calaveraslocal.com/type?id=wellness): 174 listings
-- [Home & Trade Services](https://calaveraslocal.com/type?id=home): 761 listings
-- [Professional & Financial Services](https://calaveraslocal.com/type?id=pro): 249 listings
-- [Real Estate](https://calaveraslocal.com/type?id=realestate): 69 listings
-- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 53 listings
-- [Events, Weddings & Catering](https://calaveraslocal.com/type?id=events): 49 listings
-- [Pets & Animals](https://calaveraslocal.com/type?id=pets): 21 listings
-- [Community & Nonprofits](https://calaveraslocal.com/type?id=community): 53 listings
+- [Health, Beauty & Wellness](https://calaveraslocal.com/type?id=wellness): 183 listings
+- [Home & Trade Services](https://calaveraslocal.com/type?id=home): 766 listings
+- [Professional & Financial Services](https://calaveraslocal.com/type?id=pro): 209 listings
+- [Real Estate](https://calaveraslocal.com/type?id=realestate): 70 listings
+- [Auto & Transportation](https://calaveraslocal.com/type?id=auto): 57 listings
+- [Events, Weddings & Catering](https://calaveraslocal.com/type?id=events): 51 listings
+- [Pets & Animals](https://calaveraslocal.com/type?id=pets): 24 listings
+- [Community & Nonprofits](https://calaveraslocal.com/type?id=community): 73 listings
 
 ## More
 - [Every business in plain text](https://goldcountrylocal.com/llms/calaveras.txt)
@@ -55,7 +55,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 ## Network
 - [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides
 
-## Upcoming events (as of 2026-12-12)
+## Upcoming events (as of 2026-12-11)
 - 2026-11-22 to 2026-12-13: Blessing Tree 2026, Angels Camp (9:00 am)
 - 2026-12-04 to 2026-12-19: Holiday Market & Open House, San Andreas (11:00 am)
 - 2026-12-05 to 2026-12-23: Calaveras Pregnancy Center See's Candy Booth, Angels Camp (10:00 am)
@@ -200,7 +200,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Ace & Olive](https://calaveraslocal.com/business?id=ace-olive): Real Estate | 701 Selkirk Ranch Rd, Angels Camp | (650) 888-8748 | https://aceandolive.com
 - [Acupuncture Wellness Center](https://calaveraslocal.com/business?id=acupuncture-wellness-center): Health, Beauty & Wellness | 571 Stanislaus Ave # J, Angels Camp | (209) 736-9484 | https://acupuncturecalaveras.com/contact
 - [Adams Construction](https://calaveraslocal.com/business?id=adams-construction): Home & Trade Services | (209) 814-7654
-- [Adams Craig w OD](https://calaveraslocal.com/business?id=adams-craig-w-od): Professional & Financial Services | 595 Stanislaus Ave, Angels Camp | (209) 736-0908 | https://angelscampoptometry.com
+- [Adams Craig w OD](https://calaveraslocal.com/business?id=adams-craig-w-od): Health, Beauty & Wellness | 595 Stanislaus Ave, Angels Camp | (209) 736-0908 | https://angelscampoptometry.com
 - [Air One H V a C Systems](https://calaveraslocal.com/business?id=air-one-h-v-a-c-systems): Home & Trade Services | (925) 207-5005
 - [Airola Road Vineyards](https://calaveraslocal.com/business?id=airola-road-vineyards): Wineries & Tasting Rooms | 8330 Airola Road, Angels Camp | https://www.airolaweddings.com
 - [Aix Sponsa](https://calaveraslocal.com/business?id=aix-sponsa): Groceries & Specialty Food | 1151 Dogtown Rd, Angels Camp
@@ -214,7 +214,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Angel's Court RV Park](https://calaveraslocal.com/business?id=angel-s-court-rv-park): Lodging & Camping | 303 N Baker St, Angels Camp | (209) 736-4900
 - [Angel's Nail](https://calaveraslocal.com/business?id=angel-s-nail): Health, Beauty & Wellness | 246 S Main St, Angels Camp | (209) 736-0329
 - [Angels 6 Theatres](https://calaveraslocal.com/business?id=angels-6-theatres): Attractions, Arts & Recreation | 1228 S Main St, Angels Camp | (209) 736-2472 | https://www.cinemawest.com/locations/angels-theatre | Mon-Thu 12pm-8pm, Fri-Sat 12pm-10pm, Sun 12pm-8pm
-- [Angels Camp Body Shop](https://calaveraslocal.com/business?id=angels-camp-body-shop): Shopping & Antiques | 1270 S Main St, Angels Camp | (209) 213-9753 | https://angelscampbodyshop.com | Mon 6am-5:30pm, Tue 8:30am-5:30pm, Wed 6am-5:30pm, Thu 8:30am-5:30pm, Fri 6am-9:30am, Sat-Sun Closed
+- [Angels Camp Body Shop](https://calaveraslocal.com/business?id=angels-camp-body-shop): Auto & Transportation | 1270 S Main St, Angels Camp | (209) 213-9753 | https://angelscampbodyshop.com | Mon 6am-5:30pm, Tue 8:30am-5:30pm, Wed 6am-5:30pm, Thu 8:30am-5:30pm, Fri 6am-9:30am, Sat-Sun Closed
 - [Angels Camp Business Association](https://calaveraslocal.com/business?id=angels-camp-business-association): Community & Nonprofits | 300 S. Main Street, Angels Camp | (209) 822-8707 | https://www.angelscampbusiness.com/events/angels-camp-farmers-market
 - [Angels Camp Chevron](https://calaveraslocal.com/business?id=angels-camp-chevron): Groceries & Specialty Food | 686 S Main St, Angels Camp
 - [Angels Camp Family Medical Center](https://calaveraslocal.com/business?id=angels-camp-family-medical-center): Health, Beauty & Wellness | 445 S Main St, Angels Camp | (209) 736-0249 | https://www.adventisthealth.org/?utm_source=local&utm_medium=organic&utm_campaign=gmb
@@ -374,7 +374,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Main Street Technologies](https://calaveraslocal.com/business?id=main-street-technologies): Shopping & Antiques | 954 Bret Harte Dr, Angels Camp | (209) 736-2712 | https://www.main-street-tech.com
 - [Manes on Main](https://calaveraslocal.com/business?id=manes-on-main): Health, Beauty & Wellness | 520 N Main St #209, Angels Camp | (209) 419-3258
 - [Mark Baymiller](https://calaveraslocal.com/business?id=mark-baymiller): Home & Trade Services | (209) 969-1148
-- [Mark Twain Extended Day Program](https://calaveraslocal.com/business?id=mark-twain-extended-day-program): Professional & Financial Services | 646 Stanislaus Ave, Angels Camp | (209) 736-2790 | https://www.ccoe.k12.ca.us
+- [Mark Twain Extended Day Program](https://calaveraslocal.com/business?id=mark-twain-extended-day-program): Community & Nonprofits | 646 Stanislaus Ave, Angels Camp | (209) 736-2790 | https://www.ccoe.k12.ca.us
 - [Mark Twain Insurance](https://calaveraslocal.com/business?id=mark-twain-insurance): Professional & Financial Services | 178 N Main St, Angels Camp | (209) 954-1000 | https://www.marktwainins.com
 - [Mary's Taco Truck](https://calaveraslocal.com/business?id=mary-s-taco-truck): Restaurants & Cafes | 300 N Main St, Angels Camp | (209) 822-0843 | https://sites.google.com/view/marystacos/home
 - [Matison Roofing Co.](https://calaveraslocal.com/business?id=matison-roofing-co): Home & Trade Services | 6787 Tapadero Street | (209) 785-2666 | https://www.matisonroofingco.com
@@ -448,7 +448,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [San Francisco Vintage](https://calaveraslocal.com/business?id=san-francisco-vintage): Shopping & Antiques | 1260 South Main Street, Angels Camp | (415) 905-0265 | https://sanfranciscovintage.com
 - [Sandra Shetzline, DO](https://calaveraslocal.com/business?id=sandra-shetzline-do): Health, Beauty & Wellness | 445 S Main St, Angels Camp | (209) 736-0249 | https://mychart.adventisthealth.org/MyChart/app/providers/SandraShetzlineDO/WP-24-2Bfzc1vTnhlOA7SW9TbVwaQ-3D-3D-24A3SRMSk2wtuSrxCAPMy8x-2FWbvz-2BGz0fbpynoBhMjtsE-3D
 - [Sanguinetti & Co. Insurance Brokers](https://calaveraslocal.com/business?id=sanguinetti-co-insurance-brokers): Professional & Financial Services | 7337 Pacific Avenue, Angels Camp | (209) 954-1000 | https://www.sanguinettico.com
-- [Sarah Kelly's Child Care and Learning Center](https://calaveraslocal.com/business?id=sarah-kelly-s-child-care-and-learning-center): Professional & Financial Services | 4423 6 Mile Rd, Angels Camp | (209) 263-2295
+- [Sarah Kelly's Child Care and Learning Center](https://calaveraslocal.com/business?id=sarah-kelly-s-child-care-and-learning-center): Community & Nonprofits | 4423 6 Mile Rd, Angels Camp | (209) 263-2295
 - [Sarah Oskey, Edward Jones](https://calaveraslocal.com/business?id=sarah-oskey-edward-jones): Professional & Financial Services | 1300 Kurt Dr Ste 101, Angels Camp | (209) 890-7592 | https://www.edwardjones.com/us-en/financial-advisor/sarah-oskey
 - [Sarott Construction Company](https://calaveraslocal.com/business?id=sarott-construction-company): Home & Trade Services | (925) 381-9714
 - [Saul Law Firm](https://calaveraslocal.com/business?id=saul-law-firm): Professional & Financial Services | 319 Prospect Ct, Angels Camp | (415) 453-2000
@@ -486,7 +486,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [The Cafecito Bar](https://calaveraslocal.com/business?id=the-cafecito-bar): Restaurants & Cafes | 1104 S Main St, Angels Camp | (407) 675-9480
 - [The Frog Hollow Green Group INC](https://calaveraslocal.com/business?id=the-frog-hollow-green-group-inc): Home & Trade Services | (209) 736-0924
 - [The Get Smart Group LLC](https://calaveraslocal.com/business?id=the-get-smart-group-llc): Professional & Financial Services | 80 S Main St, Angels Camp | (415) 800-2040 | https://thegetsmartgroup.com
-- [The Grand Adventure Daycare](https://calaveraslocal.com/business?id=the-grand-adventure-daycare): Professional & Financial Services | 613 Alpine Ave, Angels Camp
+- [The Grand Adventure Daycare](https://calaveraslocal.com/business?id=the-grand-adventure-daycare): Community & Nonprofits | 613 Alpine Ave, Angels Camp
 - [The Grizzly Bear 1](https://calaveraslocal.com/business?id=the-grizzly-bear-1): Groceries & Specialty Food | 36 N Main St, Angels Camp
 - [The Ministry House](https://calaveraslocal.com/business?id=the-ministry-house): Community & Nonprofits | 4549 CA-4, Angels Camp
 - [The Quarry At Aloria Vineyards](https://calaveraslocal.com/business?id=the-quarry-at-aloria-vineyards): Wineries & Tasting Rooms | 8050 Airola Rd, Angels Camp | (209) 728-2314
@@ -676,7 +676,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Hancock's Mountain Masonry](https://calaveraslocal.com/business?id=hancock-s-mountain-masonry): Home & Trade Services | (209) 768-1807
 - [Hanshaw Floors](https://calaveraslocal.com/business?id=hanshaw-floors): Home & Trade Services | (209) 272-9336
 - [Hard Rock Landscaping](https://calaveraslocal.com/business?id=hard-rock-landscaping): Home & Trade Services | (707) 763-7148
-- [Hazel Fischer Extended Day](https://calaveraslocal.com/business?id=hazel-fischer-extended-day): Professional & Financial Services | 1605 Blagen Rd, Arnold | (209) 795-1033
+- [Hazel Fischer Extended Day](https://calaveraslocal.com/business?id=hazel-fischer-extended-day): Community & Nonprofits | 1605 Blagen Rd, Arnold | (209) 795-1033
 - [Heart & Soul Country Kitchen](https://calaveraslocal.com/business?id=heart-soul-country-kitchen): Restaurants & Cafes | 2182 CA-4, Arnold | (209) 419-2362 | https://heartandsoulcountrykitchen.restaurants-us.com
 - [Heritage Self Storage Arnold with 24-Hour Access and Onsite Managers](https://calaveraslocal.com/business?id=heritage-self-storage-arnold-with-24-hour-access-and-onsite-managers): Home & Trade Services | 1038 Fir St, Arnold | (209) 795-0805 | https://heritagestorageunits.com/arnold-ca-self-storage
 - [High Country Construction](https://calaveraslocal.com/business?id=high-country-construction): Home & Trade Services | (209) 431-9060
@@ -711,14 +711,14 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Leavitt Paula](https://calaveraslocal.com/business?id=leavitt-paula): Professional & Financial Services | 1232 Oak Cir, Arnold | (209) 770-4664
 - [Lewis Custom Building](https://calaveraslocal.com/business?id=lewis-custom-building): Home & Trade Services | (415) 225-3133
 - [Lil Pumpkins Jen's](https://calaveraslocal.com/business?id=lil-pumpkins-jen-s): Home & Trade Services | 5836 Wrangler Rd, Arnold | (209) 795-7472
-- [Little Casita Daycare](https://calaveraslocal.com/business?id=little-casita-daycare): Professional & Financial Services
+- [Little Casita Daycare](https://calaveraslocal.com/business?id=little-casita-daycare): Community & Nonprofits
 - [Lodgepole Group Campground](https://calaveraslocal.com/business?id=lodgepole-group-campground): Lodging & Camping | 2280 CA-207, Arnold | (209) 795-1381 | https://www.fs.usda.gov/recarea/stanislaus/recarea/?recid=7
 - [Love Creek Cabin](https://calaveraslocal.com/business?id=love-creek-cabin): Lodging & Camping | https://airbnb.com/h/lovecreek
 - [Lucido Drilling](https://calaveraslocal.com/business?id=lucido-drilling): Home & Trade Services | (925) 584-1141
 - [Mark Hunter Construction](https://calaveraslocal.com/business?id=mark-hunter-construction): Home & Trade Services | (650) 465-9157
 - [Marshall Charles T DDS](https://calaveraslocal.com/business?id=marshall-charles-t-dds): Health, Beauty & Wellness | 2720 CA-4, Arnold | (209) 795-1535
 - [Martin Tubb](https://calaveraslocal.com/business?id=martin-tubb): Home & Trade Services | (925) 642-3670
-- [Maryal Concepcion, MD](https://calaveraslocal.com/business?id=maryal-concepcion-md): Professional & Financial Services | 2855 Mc Kenzie Ave, Arnold | (209) 653-2135 | https://bigtreesmd.com
+- [Maryal Concepcion, MD](https://calaveraslocal.com/business?id=maryal-concepcion-md): Health, Beauty & Wellness | 2855 Mc Kenzie Ave, Arnold | (209) 653-2135 | https://bigtreesmd.com
 - [Maul Electric](https://calaveraslocal.com/business?id=maul-electric): Home & Trade Services | (209) 404-0260
 - [Mc Tague Excavating](https://calaveraslocal.com/business?id=mc-tague-excavating): Home & Trade Services | (209) 795-7642
 - [Meadow View Center](https://calaveraslocal.com/business?id=meadow-view-center): Groceries & Specialty Food
@@ -758,8 +758,8 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Peterson Kai](https://calaveraslocal.com/business?id=peterson-kai): Health, Beauty & Wellness | 1250 Oak Cir, Arnold | (209) 795-1334
 - [Pizza Factory](https://calaveraslocal.com/business?id=pizza-factory): Restaurants & Cafes | 2182 CA-4 C-250, Arnold | (209) 890-3401 | https://www.pizzafactory.com/arnold | Mon-Sat 11am-9pm, Sun 11am-8pm
 - [Poppies and Pines](https://calaveraslocal.com/business?id=poppies-and-pines): Health, Beauty & Wellness | 728 CA-4, Arnold | (209) 454-1496 | https://poppiesnpines.com
-- [Puddle Pals Preschool](https://calaveraslocal.com/business?id=puddle-pals-preschool): Professional & Financial Services | (775) 376-4712
-- [Rachaels In Home Child Care](https://calaveraslocal.com/business?id=rachaels-in-home-child-care): Professional & Financial Services | 2263 Camanche Dr, Arnold | (209) 795-7280
+- [Puddle Pals Preschool](https://calaveraslocal.com/business?id=puddle-pals-preschool): Community & Nonprofits | (775) 376-4712
+- [Rachaels In Home Child Care](https://calaveraslocal.com/business?id=rachaels-in-home-child-care): Community & Nonprofits | 2263 Camanche Dr, Arnold | (209) 795-7280
 - [Ratkowski tree service](https://calaveraslocal.com/business?id=ratkowski-tree-service): Attractions, Arts & Recreation | 2367 Hangtree Trail, Arnold | (209) 795-4366
 - [RE/MAX Gold: Renée Carter](https://calaveraslocal.com/business?id=re-max-gold-renee-carter): Real Estate | 2075 CA-4, Arnold | (800) 438-7363 | https://www.getrenee.com
 - [Reba's Toll House Cafe](https://calaveraslocal.com/business?id=reba-s-toll-house-cafe): Restaurants & Cafes | 1 Bear Valley Rd, Arnold | (209) 753-2834 | https://www.bvadventures.com/rebas-cafe
@@ -864,7 +864,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Next Level Plastering](https://calaveraslocal.com/business?id=next-level-plastering): Home & Trade Services | (209) 200-1906
 - [North State Landscape & Supply](https://calaveraslocal.com/business?id=north-state-landscape-supply): Home & Trade Services | 2700 CA-12, Burson | (209) 772-8989 | https://northstate-landscapematerials.com
 - [Power One Painting](https://calaveraslocal.com/business?id=power-one-painting): Home & Trade Services | (209) 622-8364
-- [Richard's Yard & Garden](https://calaveraslocal.com/business?id=richard-s-yard-garden): Professional & Financial Services | 3333 W Hwy 12, Burson | (209) 772-2424
+- [Richard's Yard & Garden](https://calaveraslocal.com/business?id=richard-s-yard-garden): Home & Trade Services | 3333 W Hwy 12, Burson | (209) 772-2424
 - [Sks Energy](https://calaveraslocal.com/business?id=sks-energy): Home & Trade Services | (209) 603-0267
 - [West Construction](https://calaveraslocal.com/business?id=west-construction): Home & Trade Services | (209) 479-9378
 - [Willow Tree Farm](https://calaveraslocal.com/business?id=willow-tree-farm): Professional & Financial Services | 3663 CA-12, Burson | (209) 772-0145
@@ -913,9 +913,9 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [California Drilling & Blasting](https://calaveraslocal.com/business?id=california-drilling-blasting): Home & Trade Services | 751 O'Byrnes Ferry Rd, Copperopolis | (209) 785-1650 | https://www.cadrillnblast.com
 - [Canyon Plumbing Company](https://calaveraslocal.com/business?id=canyon-plumbing-company): Home & Trade Services | 423 Poker Flat Rd, Copperopolis | (510) 621-8237 | https://bilcanplumb.com
 - [Canyon View Construction](https://calaveraslocal.com/business?id=canyon-view-construction): Home & Trade Services | (209) 613-4240
-- [Carol A Santos, Owner/Broker Associate](https://calaveraslocal.com/business?id=carol-a-santos-owner-broker-associate): Professional & Financial Services | 3505 Spangler Ln Ste 103, Copperopolis | (209) 222-0386 | https://www.copperopolisteam.com
+- [Carol A Santos, Owner/Broker Associate](https://calaveraslocal.com/business?id=carol-a-santos-owner-broker-associate): Real Estate | 3505 Spangler Ln Ste 103, Copperopolis | (209) 222-0386 | https://www.copperopolisteam.com
 - [Castle & Cooke](https://calaveraslocal.com/business?id=castle-cooke): Attractions, Arts & Recreation | 100 Town Square Rd, Copperopolis | (209) 785-8550 | https://www.castlecooke.com
-- [Chey’s Body Shop](https://calaveraslocal.com/business?id=cheys-body-shop): Shopping & Antiques | 171 Town Square Rd, Copperopolis | (209) 916-5949 | https://www.fresha.com/a/cheys-body-shop-create-beauty-health-and-wellness-spa-copperopolis-171-town-square-road-szbufcjj | Mon-Sun 8am-6pm
+- [Chey’s Body Shop](https://calaveraslocal.com/business?id=cheys-body-shop): Auto & Transportation | 171 Town Square Rd, Copperopolis | (209) 916-5949 | https://www.fresha.com/a/cheys-body-shop-create-beauty-health-and-wellness-spa-copperopolis-171-town-square-road-szbufcjj | Mon-Sun 8am-6pm
 - [Chris Kristy's Nails](https://calaveraslocal.com/business?id=chris-kristy-s-nails): Health, Beauty & Wellness | 315 Main St, Copperopolis
 - [Chris Pinney Construction](https://calaveraslocal.com/business?id=chris-pinney-construction): Home & Trade Services | (510) 614-5527
 - [Cisco Fire Sprinklers](https://calaveraslocal.com/business?id=cisco-fire-sprinklers): Home & Trade Services | (209) 785-2643
@@ -1030,7 +1030,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Soulier Sanitation](https://calaveraslocal.com/business?id=soulier-sanitation): Home & Trade Services | (209) 736-5781
 - [Spectacular Copperopolis home situated on a golfcourse near Yosemite](https://calaveraslocal.com/business?id=spectacular-copperopolis-home-situated-on-a-golfcourse-near-yosemite): Lodging & Camping | https://www.bluepillow.com/search/67a4af9a064d51dcdc8ae1f2?dest=bpex&cat=House&lat=37.91616&lng=-120.6399&language=en
 - [Steven Marks James](https://calaveraslocal.com/business?id=steven-marks-james): Home & Trade Services | (209) 770-0397
-- [Stilleys Mobile Detailing](https://calaveraslocal.com/business?id=stilleys-mobile-detailing): Professional & Financial Services | 3634 Snowbird Ct, Copperopolis | (209) 765-4406
+- [Stilleys Mobile Detailing](https://calaveraslocal.com/business?id=stilleys-mobile-detailing): Auto & Transportation | 3634 Snowbird Ct, Copperopolis | (209) 765-4406
 - [StorQuest Self Storage](https://calaveraslocal.com/business?id=storquest-self-storage): Home & Trade Services | 33 Copper Cove Dr, Copperopolis | (209) 730-0963 | https://www.storquest.com/self-storage/ca/copperopolis/33-copper-cove-drive/?utm_source=GBP&utm_medium=organic
 - [Sun Valley Heating & Air Conditioning](https://calaveraslocal.com/business?id=sun-valley-heating-air-conditioning): Home & Trade Services | (925) 254-8810
 - [Sunset Tree Service](https://calaveraslocal.com/business?id=sunset-tree-service): Home & Trade Services | (650) 868-0595
@@ -1116,7 +1116,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Next Level Construction](https://calaveraslocal.com/business?id=next-level-construction): Home & Trade Services | (209) 620-0107
 - [NICKEL ELECTRIC](https://calaveraslocal.com/business?id=nickel-electric): Home & Trade Services | 12405 State Rte 26, Mokelumne Hill | (209) 559-0671 | https://nickelelectric.co
 - [Ohana Grove](https://calaveraslocal.com/business?id=ohana-grove): Events, Weddings & Catering | 15381 Jesus Maria Road, Mokelumne Hill | (209) 559-4159 | https://www.ohanagrove.com
-- [P.A.U.S.E Tutoring](https://calaveraslocal.com/business?id=p-a-u-s-e-tutoring): Professional & Financial Services | (209) 304-5718
+- [P.A.U.S.E Tutoring](https://calaveraslocal.com/business?id=p-a-u-s-e-tutoring): Community & Nonprofits | (209) 304-5718
 - [Pare Angela](https://calaveraslocal.com/business?id=pare-angela): Restaurants & Cafes | 8085 Highway 26, Mokelumne Hill
 - [Pat Murphy Plumbing & Backhoe, Inc.](https://calaveraslocal.com/business?id=pat-murphy-plumbing-backhoe-inc): Home & Trade Services | 10934 State Rte 26, Mokelumne Hill | (209) 754-4277 | https://www.patmurphyplumbing.com
 - [Petroglyphe Gallery](https://calaveraslocal.com/business?id=petroglyphe-gallery): Attractions, Arts & Recreation | 8317 Main St, Mokelumne Hill | (209) 286-1387 | https://www.gallerypetroglyphe.com
@@ -1189,7 +1189,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [A M D Construction](https://calaveraslocal.com/business?id=a-m-d-construction): Home & Trade Services | (209) 768-4879
 - [Aces Painting and Fine Finishes](https://calaveraslocal.com/business?id=aces-painting-and-fine-finishes): Home & Trade Services | (209) 728-8464
 - [Adam's Asphalt](https://calaveraslocal.com/business?id=adam-s-asphalt): Home & Trade Services | 4667 French Gulch Rd, Murphys | (209) 540-7496 | https://adamsasphaltca.com
-- [Albert Michelson Extended Day](https://calaveraslocal.com/business?id=albert-michelson-extended-day): Professional & Financial Services | 196 Pennsylvania Gulch Rd, Murphys | (209) 728-8143 | https://www.ccoe.k12.ca.us
+- [Albert Michelson Extended Day](https://calaveraslocal.com/business?id=albert-michelson-extended-day): Community & Nonprofits | 196 Pennsylvania Gulch Rd, Murphys | (209) 728-8143 | https://www.ccoe.k12.ca.us
 - [Alchemy Cafã](https://calaveraslocal.com/business?id=alchemy-cafa): Restaurants & Cafes | 191 Main St, Murphys
 - [Alchemy Market & Cafe](https://calaveraslocal.com/business?id=alchemy-market-cafe): Restaurants & Cafes | 191 Main St, Murphys | (209) 728-0700 | https://alchemymurphys.com | Mon-Tue Closed, Wed-Thu 5-8pm, Fri-Sun 11:30am-3pm
 - [Ali Eats](https://calaveraslocal.com/business?id=ali-eats): Events, Weddings & Catering | 772 Murphys Creek Rd suite d | (415) 505-7105 | https://www.aliseats.com
@@ -1231,7 +1231,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Broll Mountain Vineyards](https://calaveraslocal.com/business?id=broll-mountain-vineyards): Wineries & Tasting Rooms | 454 Main St, Murphys | (209) 728-9750 | https://www.brollwine.com | Mon 12pm-5pm, Tue-Wed Closed, Thu-Sun 12pm-5pm
 - [Bruce Calderwood, Family Law Attorney](https://calaveraslocal.com/business?id=bruce-calderwood-family-law-attorney): Professional & Financial Services | 97 Scott St, Murphys | (209) 728-2033 | https://calderwoodlaw.com
 - [Bruce Tallakson Tax Services](https://calaveraslocal.com/business?id=bruce-tallakson-tax-services): Professional & Financial Services | 90 Big Trees Rd, Murphys | (209) 795-5888
-- [Busy Bees Childcare Preschool](https://calaveraslocal.com/business?id=busy-bees-childcare-preschool): Professional & Financial Services | 536 Surrey Ct, Murphys | (209) 405-9199
+- [Busy Bees Childcare Preschool](https://calaveraslocal.com/business?id=busy-bees-childcare-preschool): Community & Nonprofits | 536 Surrey Ct, Murphys | (209) 405-9199
 - [By the Creek- NEW LISTING!](https://calaveraslocal.com/business?id=by-the-creek-new-listing): Lodging & Camping
 - [C D K Electric](https://calaveraslocal.com/business?id=c-d-k-electric): Home & Trade Services | (925) 409-0346
 - [Cabin Photographer](https://calaveraslocal.com/business?id=cabin-photographer): Lodging & Camping | 203 Sweetwater Dr, Murphys | (209) 288-4111 | https://cabinphotographer.com
@@ -1243,10 +1243,10 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Cappelli House Murphys Vacation Rental](https://calaveraslocal.com/business?id=cappelli-house-murphys-vacation-rental): Lodging & Camping | 104 Jones Street, Murphys | (707) 225-6439 | https://www.vrbo.com/314252
 - [Cedar Creek Realty, Lisa Clark](https://calaveraslocal.com/business?id=cedar-creek-realty-lisa-clark): Real Estate | 415 Main St, Murphys | (209) 630-1893 | https://murphyshomes.com/?utm_source=gbp&utm_medium=organic
 - [Chateau De Ireys](https://calaveraslocal.com/business?id=chateau-de-ireys): Wineries & Tasting Rooms | 263 Main St Ste a, Murphys
-- [Cheryl Draper, CMP](https://calaveraslocal.com/business?id=cheryl-draper-cmp): Professional & Financial Services | 245 Tom Bell Rd c, Murphys | (209) 728-1207 | https://cheryldraper.massagetherapy.com
+- [Cheryl Draper, CMP](https://calaveraslocal.com/business?id=cheryl-draper-cmp): Events, Weddings & Catering | 245 Tom Bell Rd c, Murphys | (209) 728-1207 | https://cheryldraper.massagetherapy.com
 - [Chloe & Co.](https://calaveraslocal.com/business?id=chloe-co): Shopping & Antiques | 470 Main St, Murphys | (209) 770-9072 | https://chloeandcoboutique.com
 - [Cole Br Construction](https://calaveraslocal.com/business?id=cole-br-construction): Home & Trade Services | (408) 640-8587
-- [Comco Underground Utilities](https://calaveraslocal.com/business?id=comco-underground-utilities): Professional & Financial Services | 831 Rocky Hill Rd, Murphys | (866) 587-8202 | https://comcounderground.com/contact-comco-underground-utilities
+- [Comco Underground Utilities](https://calaveraslocal.com/business?id=comco-underground-utilities): Home & Trade Services | 831 Rocky Hill Rd, Murphys | (866) 587-8202 | https://comcounderground.com/contact-comco-underground-utilities
 - [Cottages at La Honda Park](https://calaveraslocal.com/business?id=cottages-at-la-honda-park): Lodging & Camping | 2455 Murphys Grade Rd | (209) 736-0153 | https://www.lahondapark.com
 - [Country Coop](https://calaveraslocal.com/business?id=country-coop): Shopping & Antiques | 402 Main St, Murphys | (209) 890-3386
 - [Country Flower Hutch Weddings](https://calaveraslocal.com/business?id=country-flower-hutch-weddings): Events, Weddings & Catering | 271 Main St, Murphys | (209) 728-9001 | https://www.countryflowerhutch.com | Mon Closed, Tue-Sat 11am-5pm, Sun Closed
@@ -1278,7 +1278,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [El Dorado Savings Bank](https://calaveraslocal.com/business?id=el-dorado-savings-bank): Professional & Financial Services
 - [Element Building Solutions](https://calaveraslocal.com/business?id=element-building-solutions): Home & Trade Services | (831) 359-0006
 - [Elements Day Spa](https://calaveraslocal.com/business?id=elements-day-spa): Health, Beauty & Wellness | 245 Tom Bell Road, Murphys | (209) 728-5515 | https://www.elements-murphys.com | Monday-Thursday, Saturday 11:00 am - 6:00 pm; Closed Friday
-- [Erin Betts Events](https://calaveraslocal.com/business?id=erin-betts-events): Professional & Financial Services | 545 Williams St, Murphys | (209) 405-1164 | https://erinbettsevents.com
+- [Erin Betts Events](https://calaveraslocal.com/business?id=erin-betts-events): Events, Weddings & Catering | 545 Williams St, Murphys | (209) 405-1164 | https://erinbettsevents.com
 - [Fillmore Construction](https://calaveraslocal.com/business?id=fillmore-construction): Home & Trade Services | (209) 768-6899
 - [Firewood](https://calaveraslocal.com/business?id=firewood): Restaurants & Cafes | 420 Main St, Murphys | (209) 728-3248 | https://firewoodeats.com | Mon-Thu 11am-8:30pm, Fri-Sat 11am-9pm, Sun 11am-8:30pm
 - [Flip'd Out](https://calaveraslocal.com/business?id=flip-d-out): Restaurants & Cafes
@@ -1319,7 +1319,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Ironstone Amphitheatre](https://calaveraslocal.com/business?id=ironstone-amphitheatre): Attractions, Arts & Recreation | 1894 Six Mile Road, Murphys
 - [Ironstone Vineyards Delicatessen](https://calaveraslocal.com/business?id=ironstone-vineyards-delicatessen): Wineries & Tasting Rooms | 1894 Six Mile Road, Murphys | (209) 728-1251 | https://www.ironstonevineyards.com
 - [Jackson Painting](https://calaveraslocal.com/business?id=jackson-painting): Home & Trade Services | (209) 728-8401
-- [Jamie Wilson Cmt](https://calaveraslocal.com/business?id=jamie-wilson-cmt): Professional & Financial Services | 230 Big Trees Rd, Murphys | (209) 728-8784
+- [Jamie Wilson Cmt](https://calaveraslocal.com/business?id=jamie-wilson-cmt): Health, Beauty & Wellness | 230 Big Trees Rd, Murphys | (209) 728-8784
 - [Jane & Jean Boutique](https://calaveraslocal.com/business?id=jane-jean-boutique): Shopping & Antiques | 207 Main St, Murphys | (530) 249-1777
 - [Jazz Cellars](https://calaveraslocal.com/business?id=jazz-cellars): Wineries & Tasting Rooms | 380 Main St, Murphys | (209) 297-3058 | https://www.jazzcellars.com | Friday - Sunday 12:00 pm
 - [Jeff Nolan Construction](https://calaveraslocal.com/business?id=jeff-nolan-construction): Home & Trade Services | (209) 419-1067
@@ -1411,7 +1411,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Murphys Vacation Rentals](https://calaveraslocal.com/business?id=murphys-vacation-rentals): Lodging & Camping | 549 S Algiers St, Murphys | (209) 736-9372 | https://www.murphysvacationrentals.com
 - [Murphys Village Toy Store](https://calaveraslocal.com/business?id=murphys-village-toy-store): Shopping & Antiques | 402 Main St, Murphys | (209) 728-8517 | https://www.murphysvillagetoystore.com | Mon-Sun 11am-5pm
 - [Murphys Wine Bar and Beer Garden](https://calaveraslocal.com/business?id=murphys-wine-bar-and-beer-garden): Wineries & Tasting Rooms | 472 Main Street, Murphys | (831) 359-6729 | https://murphyswinebar.com
-- [Murphys-Angels Lion Hut](https://calaveraslocal.com/business?id=murphys-angels-lion-hut): Professional & Financial Services | 98 School St, Murphys
+- [Murphys-Angels Lion Hut](https://calaveraslocal.com/business?id=murphys-angels-lion-hut): Community & Nonprofits | 98 School St, Murphys
 - [My Wines Direct](https://calaveraslocal.com/business?id=my-wines-direct): Wineries & Tasting Rooms | 1894 6 Mile Rd, Murphys
 - [Myers S J Construction](https://calaveraslocal.com/business?id=myers-s-j-construction): Home & Trade Services | (209) 728-8197
 - [Nancy's Jewelry, Gifts, and Boutique](https://calaveraslocal.com/business?id=nancy-s-jewelry-gifts-and-boutique): Shopping & Antiques
@@ -1471,7 +1471,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [SST Sierra Insurance Brokers](https://calaveraslocal.com/business?id=sst-sierra-insurance-brokers): Professional & Financial Services | 735 Anrey Ct, Murphys | (209) 768-8264
 - [Stagecoach Limousine](https://calaveraslocal.com/business?id=stagecoach-limousine): Auto & Transportation | (209) 736-9226 | https://www.stagecoach-limo.com
 - [Star Dog Custom Painting](https://calaveraslocal.com/business?id=star-dog-custom-painting): Pets & Animals | (209) 588-6777
-- [Sullivan Andrea DC](https://calaveraslocal.com/business?id=sullivan-andrea-dc): Professional & Financial Services | 488 Main St #101, Murphys | (209) 727-4775 | https://andreasullivandc.com
+- [Sullivan Andrea DC](https://calaveraslocal.com/business?id=sullivan-andrea-dc): Health, Beauty & Wellness | 488 Main St #101, Murphys | (209) 727-4775 | https://andreasullivandc.com
 - [Summit Construction](https://calaveraslocal.com/business?id=summit-construction): Home & Trade Services | (209) 728-1526
 - [Susanna's](https://calaveraslocal.com/business?id=susanna-s): Shopping & Antiques | 458 Main St, Murphys | (209) 890-7519
 - [Sweetwater Photography](https://calaveraslocal.com/business?id=sweetwater-photography): Events, Weddings & Catering | 203 Sweetwater Dr, Murphys | (209) 288-4111 | https://sweetwaterphoto.com
@@ -1508,7 +1508,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Watering Hole](https://calaveraslocal.com/business?id=watering-hole): Restaurants & Cafes | 223 Big Trees Rd, Murphys | (209) 890-7146 | https://murphyswateringhole.com | Mon-Tue 11am-8pm, Wed Closed, Thu 11am-8pm, Fri-Sat 11am-8:30pm, Sun 11am-8pm
 - [Waterman Construction](https://calaveraslocal.com/business?id=waterman-construction): Home & Trade Services | (831) 588-9343
 - [Whim Mobile Paint Parties](https://calaveraslocal.com/business?id=whim-mobile-paint-parties): Events, Weddings & Catering | (209) 770-5818
-- [Whole Life Therapies](https://calaveraslocal.com/business?id=whole-life-therapies): Professional & Financial Services | 426 Main St, Murphys | (209) 728-1109 | https://wholelifetherapies.com
+- [Whole Life Therapies](https://calaveraslocal.com/business?id=whole-life-therapies): Health, Beauty & Wellness | 426 Main St, Murphys | (209) 728-1109 | https://wholelifetherapies.com
 - [Willow Antiques](https://calaveraslocal.com/business?id=willow-antiques): Shopping & Antiques | 458 Main St, Murphys | (408) 781-1661
 - [Wren Catering & Events](https://calaveraslocal.com/business?id=wren-catering-events): Events, Weddings & Catering | (209) 728-9736 | https://www.wrencatering.com
 - [Yosemite Flight Tours](https://calaveraslocal.com/business?id=yosemite-flight-tours): Attractions, Arts & Recreation | (209) 532-2345 | https://www.yosemiteflighttours.com
@@ -1565,7 +1565,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Calaveras County Historical Museum](https://calaveraslocal.com/business?id=calaveras-county-historical-museum): Attractions, Arts & Recreation | 30 North Main Street, San Andreas | (209) 754-1058 | https://www.calaverascohistorical.com
 - [Calaveras County Legal Documents](https://calaveraslocal.com/business?id=calaveras-county-legal-documents): Professional & Financial Services | 48 Main St, San Andreas | (209) 536-1103 | https://www.realestatemediation.org
 - [Calaveras County Master Gardener Display Garden](https://calaveraslocal.com/business?id=calaveras-county-master-gardener-display-garden): Professional & Financial Services | (209) 754-2880 | https://ucanr.edu/sites/CalaverasCountyMasterGardeners
-- [Calaveras County Resource Conservation District](https://calaveraslocal.com/business?id=calaveras-county-resource-conservation-district): Professional & Financial Services | 423 E St, San Andreas | (209) 743-8799 | https://www.calaverasrcd.org/contact-us
+- [Calaveras County Resource Conservation District](https://calaveraslocal.com/business?id=calaveras-county-resource-conservation-district): Community & Nonprofits | 423 E St, San Andreas | (209) 743-8799 | https://www.calaverasrcd.org/contact-us
 - [Calaveras Cuts & Shaves](https://calaveraslocal.com/business?id=calaveras-cuts-shaves): Health, Beauty & Wellness | 57 E St, San Andreas | (209) 660-0655 | https://calaverascutsshaves.booksy.com
 - [Calaveras Enterprise](https://calaveraslocal.com/business?id=calaveras-enterprise): Professional & Financial Services | 15 N. Main St, San Andreas | (209) 754-3861 | https://www.calaverasenterprise.com
 - [Calaveras Garden Supply](https://calaveraslocal.com/business?id=calaveras-garden-supply): Shopping & Antiques | 709 Pool Station Rd, San Andreas | (209) 674-8080 | https://indoorsunhydro.com
@@ -1573,11 +1573,11 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Calaveras grange hall](https://calaveraslocal.com/business?id=calaveras-grange-hall): Community & Nonprofits | 376 Russell Rd, San Andreas
 - [Calaveras Mini Storage](https://calaveraslocal.com/business?id=calaveras-mini-storage): Home & Trade Services | 1031 CA-49, San Andreas | (209) 754-3243 | https://www.calamini.com
 - [Calaveras Performing Arts Center](https://calaveraslocal.com/business?id=calaveras-performing-arts-center): Events, Weddings & Catering | 350 High School St, San Andreas | (209) 754-1811 | https://cpac.custudents.net
-- [Calaveras Senior Center](https://calaveraslocal.com/business?id=calaveras-senior-center): Professional & Financial Services | 956 Mountain Ranch Rd, San Andreas | (209) 754-3967 | https://www.calaverasseniorcenter.org
+- [Calaveras Senior Center](https://calaveraslocal.com/business?id=calaveras-senior-center): Community & Nonprofits | 956 Mountain Ranch Rd, San Andreas | (209) 754-3967 | https://www.calaverasseniorcenter.org
 - [Calaveras Tires & Auto](https://calaveraslocal.com/business?id=calaveras-tires-auto): Auto & Transportation | 282 E St, San Andreas | (209) 674-8033
 - [Calaveras Veterinary Clinic](https://calaveraslocal.com/business?id=calaveras-veterinary-clinic): Pets & Animals | 1910 Gold Strike Rd, San Andreas | (209) 754-5123 | https://www.calaverasvetclinic.org
 - [Calaveras Volunteer Center](https://calaveraslocal.com/business?id=calaveras-volunteer-center): Community & Nonprofits | 325 Lewis Ave, San Andreas | (209) 754-1699 | https://www.calaverasvolunteer.com
-- [Calaveras Women's Crisis](https://calaveraslocal.com/business?id=calaveras-women-s-crisis): Professional & Financial Services | (209) 736-4011
+- [Calaveras Women's Crisis](https://calaveraslocal.com/business?id=calaveras-women-s-crisis): Community & Nonprofits | (209) 736-4011
 - [Carmen's Cafeteria](https://calaveraslocal.com/business?id=carmen-s-cafeteria): Restaurants & Cafes | 768 Mountain Ranch Rd, San Andreas
 - [Catano Winery](https://calaveraslocal.com/business?id=catano-winery): Wineries & Tasting Rooms | 2861 Murray Ridge Rd, San Andreas | (209) 610-0980
 - [Central State Credit Union - San Andreas](https://calaveraslocal.com/business?id=central-state-credit-union-san-andreas): Professional & Financial Services | 462 W St, San Andreas | (209) 444-5300 | https://www.centralstatecu.org
@@ -1631,14 +1631,14 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Golden San Andreas Care Center](https://calaveraslocal.com/business?id=golden-san-andreas-care-center): Health, Beauty & Wellness | 900 Mountain Ranch Rd, San Andreas | (209) 754-3823 | https://evergreenhcg.com/locations/golden-sanandreas-care-center
 - [Goldvine](https://calaveraslocal.com/business?id=goldvine): Wineries & Tasting Rooms | 1033 Highway 49, San Andreas
 - [Gooney's Bar and Grill](https://calaveraslocal.com/business?id=gooney-s-bar-and-grill): Breweries, Bars & Nightlife | 6 Main Street, San Andreas | (209) 754-9115 | Open daily at 4:00 pm
-- [Gregory Plaugher, DC](https://calaveraslocal.com/business?id=gregory-plaugher-dc): Professional & Financial Services | 2188 Leonard Rd, San Andreas | (415) 412-5930
+- [Gregory Plaugher, DC](https://calaveraslocal.com/business?id=gregory-plaugher-dc): Health, Beauty & Wellness | 2188 Leonard Rd, San Andreas | (415) 412-5930
 - [Griffin William MD](https://calaveraslocal.com/business?id=griffin-william-md): Health, Beauty & Wellness | 768 Mountain Ranch Rd, San Andreas | (209) 754-3521
 - [Handymatt Construction](https://calaveraslocal.com/business?id=handymatt-construction): Home & Trade Services | (925) 497-6800
 - [Hanford Bartlett Jay](https://calaveraslocal.com/business?id=hanford-bartlett-jay): Home & Trade Services | (209) 415-7757
 - [Haustier Kennel](https://calaveraslocal.com/business?id=haustier-kennel): Pets & Animals | 1907 Toll Bridge Rd, San Andreas | (209) 754-3431
 - [Hazelwood Boutique](https://calaveraslocal.com/business?id=hazelwood-boutique): Shopping & Antiques | 57 E St, San Andreas | (209) 418-7318 | https://www.hazelwood-boutique.com
 - [Hdz Drywall Inc](https://calaveraslocal.com/business?id=hdz-drywall-inc): Home & Trade Services | 511 Toyanza St, San Andreas | (209) 501-9790 | https://www.hdzdrywall.co
-- [Herds Machine & Welding](https://calaveraslocal.com/business?id=herds-machine-welding): Professional & Financial Services | 182 California St, San Andreas | (209) 754-3565
+- [Herds Machine & Welding](https://calaveraslocal.com/business?id=herds-machine-welding): Home & Trade Services | 182 California St, San Andreas | (209) 754-3565
 - [Hillsdale Home Service Company](https://calaveraslocal.com/business?id=hillsdale-home-service-company): Home & Trade Services | (209) 304-9771
 - [Historic Calaveras County Courthouse](https://calaveraslocal.com/business?id=historic-calaveras-county-courthouse): Attractions, Arts & Recreation | 30 Main St, San Andreas
 - [Homes Are Us](https://calaveraslocal.com/business?id=homes-are-us): Home & Trade Services | (209) 559-9138
@@ -1706,7 +1706,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Prestidge Gallery & Frame Shop](https://calaveraslocal.com/business?id=prestidge-gallery-frame-shop): Shopping & Antiques | 2194 Highway 49, San Andreas | (209) 736-6846
 - [Quick's Grooming](https://calaveraslocal.com/business?id=quick-s-grooming): Pets & Animals | 650 Pope St, San Andreas | (916) 380-7324
 - [Red Barn Museum](https://calaveraslocal.com/business?id=red-barn-museum): Attractions, Arts & Recreation | 891 Mountain Ranch Road, San Andreas | (209) 754-0800 | https://www.calaverascohistorical.com/exhibits/redbarn.html | Thursday - Sunday: 10:00 am - 4:00 pm; Closed Monday
-- [red mountain canine](https://calaveraslocal.com/business?id=red-mountain-canine): Professional & Financial Services | (408) 370-8478 | https://www.redmountaincanine.com
+- [red mountain canine](https://calaveraslocal.com/business?id=red-mountain-canine): Pets & Animals | (408) 370-8478 | https://www.redmountaincanine.com
 - [Robins Nest](https://calaveraslocal.com/business?id=robins-nest): Lodging & Camping | 247 W St, San Andreas | (209) 498-2080 | https://www.robinest.com
 - [Rockhammer Road Garage](https://calaveraslocal.com/business?id=rockhammer-road-garage): Auto & Transportation | 682 E St, San Andreas | (209) 674-8006
 - [Rolling Dough Take & Bake Pizza](https://calaveraslocal.com/business?id=rolling-dough-take-bake-pizza): Restaurants & Cafes | 164 E St, San Andreas | (209) 754-4489 | https://rollingdoughpizza.food-places.com | Mon Closed, Tue-Sat 11am-8pm, Sun Closed
@@ -1729,18 +1729,18 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Schar Custom Homes and Remodeling](https://calaveraslocal.com/business?id=schar-custom-homes-and-remodeling): Home & Trade Services | (925) 324-0004
 - [Second Goose Designs](https://calaveraslocal.com/business?id=second-goose-designs): Professional & Financial Services | 1460 CA-49, San Andreas
 - [Self Help Legal Aid](https://calaveraslocal.com/business?id=self-help-legal-aid): Professional & Financial Services | 111 E St, San Andreas | (209) 754-0484
-- [Self-Help Center-County Courthouse](https://calaveraslocal.com/business?id=self-help-center-county-courthouse): Professional & Financial Services | 400 Government Center Dr, San Andreas | (209) 754-1443 | https://www.calaveras.courts.ca.gov/self-help
-- [Sierra Child & Family Services](https://calaveraslocal.com/business?id=sierra-child-family-services): Professional & Financial Services | 564 Mountain Ranch Rd, San Andreas
+- [Self-Help Center-County Courthouse](https://calaveraslocal.com/business?id=self-help-center-county-courthouse): Community & Nonprofits | 400 Government Center Dr, San Andreas | (209) 754-1443 | https://www.calaveras.courts.ca.gov/self-help
+- [Sierra Child & Family Services](https://calaveraslocal.com/business?id=sierra-child-family-services): Community & Nonprofits | 564 Mountain Ranch Rd, San Andreas
 - [Sierra Inn](https://calaveraslocal.com/business?id=sierra-inn): Lodging & Camping | 5 W. St., San Andreas | (209) 754-3808 | https://blackbartinn.net/hotel-contacts.html
 - [Simmons-Tressler Civil Construction](https://calaveraslocal.com/business?id=simmons-tressler-civil-construction): Home & Trade Services | (209) 256-1136
 - [Siriphongs Daniel C DDS](https://calaveraslocal.com/business?id=siriphongs-daniel-c-dds): Health, Beauty & Wellness | 372 Luddy Ln, San Andreas | (209) 754-3864
 - [SKN+BOD Aesthetics Anti-Aging Medicine + Wellness](https://calaveraslocal.com/business?id=skn-bod-aesthetics-anti-aging-medicine-wellness): Health, Beauty & Wellness | (916) 407-2105 | https://sknbodaesthetics.com
-- [Sky Bridge Child and Family Services](https://calaveraslocal.com/business?id=sky-bridge-child-and-family-services): Professional & Financial Services | 486 W St, San Andreas
+- [Sky Bridge Child and Family Services](https://calaveraslocal.com/business?id=sky-bridge-child-and-family-services): Community & Nonprofits | 486 W St, San Andreas
 - [St. Matthew’s Episcopal Church](https://calaveraslocal.com/business?id=st-matthews-episcopal-church): Community & Nonprofits | 414 Oak St., San Andreas | (209) 754-3878 | https://www.stmatthewssanandreas.org
 - [Star Donuts](https://calaveraslocal.com/business?id=star-donuts): Restaurants & Cafes | 37 W St, San Andreas | (209) 498-2111
 - [Suburban Designs Landscaping](https://calaveraslocal.com/business?id=suburban-designs-landscaping): Home & Trade Services | (650) 400-3336
 - [Sunset Automotive Repair](https://calaveraslocal.com/business?id=sunset-automotive-repair): Auto & Transportation | 760 Industrial Way, San Andreas | (209) 754-1226
-- [Swarbrick Civil Engineers](https://calaveraslocal.com/business?id=swarbrick-civil-engineers): Professional & Financial Services | 468 Oak Pl, San Andreas | (209) 754-5218
+- [Swarbrick Civil Engineers](https://calaveraslocal.com/business?id=swarbrick-civil-engineers): Home & Trade Services | 468 Oak Pl, San Andreas | (209) 754-5218
 - [Sweet Septic Sys Inc](https://calaveraslocal.com/business?id=sweet-septic-sys-inc): Home & Trade Services | 806 Pool Station Rd, San Andreas | (209) 754-4981
 - [Tara-Lu Construction inc](https://calaveraslocal.com/business?id=tara-lu-construction-inc): Home & Trade Services | 1448 Calaveritas Rd, San Andreas | (916) 335-7697
 - [The Barn Artisan & Farmers Market](https://calaveraslocal.com/business?id=the-barn-artisan-farmers-market): Groceries & Specialty Food | 20 W St, San Andreas | (209) 988-3905 | https://www.sanandreasbarn.com
@@ -1872,11 +1872,11 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Camanche Recreation Company - South Shore](https://calaveraslocal.com/business?id=camanche-recreation-company-south-shore): Lodging & Camping | 11700 Wade Ln, Valley Springs | (209) 763-5912 | https://www.golakecamanche.com
 - [Cams Ranch](https://calaveraslocal.com/business?id=cams-ranch): Attractions, Arts & Recreation | 1043 Quartz Hill Drive, Valley Springs | (209) 712-3505
 - [Candace's Cleaning](https://calaveraslocal.com/business?id=candace-s-cleaning): Home & Trade Services | (209) 772-9769
-- [Canine Partnerships](https://calaveraslocal.com/business?id=canine-partnerships): Professional & Financial Services | 9338 Southworth Rd, Valley Springs | (209) 256-1853 | https://caninepartnerships-us.com
+- [Canine Partnerships](https://calaveraslocal.com/business?id=canine-partnerships): Pets & Animals | 9338 Southworth Rd, Valley Springs | (209) 256-1853 | https://caninepartnerships-us.com
 - [Carl’s Handyman Service](https://calaveraslocal.com/business?id=carls-handyman-service): Home & Trade Services | 7438 Baldwin St, Valley Springs | (916) 761-7445
 - [Castle Cabinetry](https://calaveraslocal.com/business?id=castle-cabinetry): Lodging & Camping | (925) 490-6269
 - [CC Electrical](https://calaveraslocal.com/business?id=cc-electrical): Home & Trade Services | 8116 State Rte 26, Valley Springs | (209) 603-4605 | https://ccelectrical24.com | Tue-Fri 8am-5pm
-- [center for integrative medicine](https://calaveraslocal.com/business?id=center-for-integrative-medicine): Professional & Financial Services | 55 State Rte 26, Valley Springs | (209) 772-8906
+- [center for integrative medicine](https://calaveraslocal.com/business?id=center-for-integrative-medicine): Health, Beauty & Wellness | 55 State Rte 26, Valley Springs | (209) 772-8906
 - [Central Foothill Electric](https://calaveraslocal.com/business?id=central-foothill-electric): Home & Trade Services | (925) 437-2682
 - [Central Valley Bark Busters](https://calaveraslocal.com/business?id=central-valley-bark-busters): Pets & Animals | https://www.barkbusters.com/dog-training/stockton-centralvalley
 - [Century 21 Tri-Dam Realty](https://calaveraslocal.com/business?id=century-21-tri-dam-realty): Real Estate | 6 California St, Valley Springs | (209) 772-1323 | https://www.century21.com/real-estate-office/profile/tri-dam-realty-10010426
@@ -1923,7 +1923,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [El Torero - Mexican Dining and Cantina](https://calaveraslocal.com/business?id=el-torero-mexican-dining-and-cantina): Restaurants & Cafes | 2869 W Hwy 12, Valley Springs | (209) 772-8995
 - [Electrified Inc](https://calaveraslocal.com/business?id=electrified-inc): Home & Trade Services | 6401 Gwin St, Valley Springs | (833) 275-8446 | https://www.electrifiedinc.us
 - [Elite Nails & Spa](https://calaveraslocal.com/business?id=elite-nails-spa): Health, Beauty & Wellness | 10 Nove Way # J, Valley Springs | (209) 772-7300
-- [Elite Shine Mobile Detailing - Paint Corrections & Ceramic coatings](https://calaveraslocal.com/business?id=elite-shine-mobile-detailing-paint-corrections-ceramic-coatings): Professional & Financial Services | 4 Jean St, Valley Springs | (209) 304-0109
+- [Elite Shine Mobile Detailing - Paint Corrections & Ceramic coatings](https://calaveraslocal.com/business?id=elite-shine-mobile-detailing-paint-corrections-ceramic-coatings): Auto & Transportation | 4 Jean St, Valley Springs | (209) 304-0109
 - [Elliott Cosmetology](https://calaveraslocal.com/business?id=elliott-cosmetology): Health, Beauty & Wellness | 55 State Rte 26 #3, Valley Springs | (209) 920-7127 | https://www.vagaro.com/elliottcosmetology
 - [Farmers Insurance - H Dwayne Mullins](https://calaveraslocal.com/business?id=farmers-insurance-h-dwayne-mullins): Professional & Financial Services | 1919 Vista Del Lago Dr #6, Valley Springs | (209) 772-1055 | https://agents.farmers.com/ca/valley-springs/travis-witt?SourceID=AMPALFGMAG&utm_source=GMB&utm_medium=Local&y_source=1_Mjk5Mjg4NS03MTUtbG9jYXRpb24ud2Vic2l0ZQ==
 - [Finish Line Design](https://calaveraslocal.com/business?id=finish-line-design): Home & Trade Services | (408) 612-2968
@@ -1935,7 +1935,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Free Flow Plumbing & Construction](https://calaveraslocal.com/business?id=free-flow-plumbing-construction): Home & Trade Services | 1221 Watertown Rd, Valley Springs | (209) 772-0625
 - [Free Will Organization](https://calaveraslocal.com/business?id=free-will-organization): Professional & Financial Services | 512 Hogan Dam Rd, Valley Springs | (209) 584-9006 | https://www.freewillorg.org
 - [FUR LIVES MATTER INC.](https://calaveraslocal.com/business?id=fur-lives-matter-inc): Professional & Financial Services | 39 California St #138, Valley Springs | https://www.furlivesmatter.org
-- [FurEver Pomeranians](https://calaveraslocal.com/business?id=furever-pomeranians): Professional & Financial Services | 7049 Westhill Rd, Valley Springs | (209) 986-8139 | https://www.fureverpoms.com
+- [FurEver Pomeranians](https://calaveraslocal.com/business?id=furever-pomeranians): Pets & Animals | 7049 Westhill Rd, Valley Springs | (209) 986-8139 | https://www.fureverpoms.com
 - [Fusion Grill](https://calaveraslocal.com/business?id=fusion-grill): Restaurants & Cafes | 1906 Vista Del Lago Drive, Valley Springs | (209) 772-1182 | https://www.fusiongrillvalleysprings.com | Open 7 days per week: Monday - Friday: LUNCH 11:00 am - 3:00 pm
 - [G & B Compactor Services](https://calaveraslocal.com/business?id=g-b-compactor-services): Home & Trade Services | (209) 649-3510
 - [Gamma Concrete](https://calaveraslocal.com/business?id=gamma-concrete): Home & Trade Services | (209) 277-3600
@@ -1967,7 +1967,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Iron Bear Strength and Conditioning](https://calaveraslocal.com/business?id=iron-bear-strength-and-conditioning): Health, Beauty & Wellness | 94 Main St, Valley Springs | (209) 304-4726 | https://www.ironbearstrength.com
 - [Iron Rose Photography](https://calaveraslocal.com/business?id=iron-rose-photography): Events, Weddings & Catering | 9480 Johnson Trail, Valley Springs | (209) 419-2343 | https://www.ironrosephotography.com
 - [Iron Skillet Cafe](https://calaveraslocal.com/business?id=iron-skillet-cafe): Attractions, Arts & Recreation | 200 CA-12, Valley Springs | (209) 772-2220
-- [J C M Concrete & Framing](https://calaveraslocal.com/business?id=j-c-m-concrete-framing): Shopping & Antiques | (209) 401-8453
+- [J C M Concrete & Framing](https://calaveraslocal.com/business?id=j-c-m-concrete-framing): Home & Trade Services | (209) 401-8453
 - [J C S Construction](https://calaveraslocal.com/business?id=j-c-s-construction): Home & Trade Services | (209) 304-7560
 - [J E G Development](https://calaveraslocal.com/business?id=j-e-g-development): Home & Trade Services | (209) 602-6833
 - [J Meeks Construction](https://calaveraslocal.com/business?id=j-meeks-construction): Home & Trade Services | (209) 304-0959
@@ -1984,7 +1984,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [John Daley](https://calaveraslocal.com/business?id=john-daley): Home & Trade Services | (209) 769-1548
 - [John Shandel Construction](https://calaveraslocal.com/business?id=john-shandel-construction): Home & Trade Services | (775) 340-4384
 - [Johnston R Construction](https://calaveraslocal.com/business?id=johnston-r-construction): Home & Trade Services | (209) 772-1238
-- [Jolley Jerry L OD](https://calaveraslocal.com/business?id=jolley-jerry-l-od): Professional & Financial Services | 4 Jean St #1, Valley Springs | (209) 772-9798
+- [Jolley Jerry L OD](https://calaveraslocal.com/business?id=jolley-jerry-l-od): Health, Beauty & Wellness | 4 Jean St #1, Valley Springs | (209) 772-9798
 - [JP NAILS & SPA](https://calaveraslocal.com/business?id=jp-nails-spa): Health, Beauty & Wellness | (209) 920-3378
 - [Kangaroof by UHSC](https://calaveraslocal.com/business?id=kangaroof-by-uhsc): Home & Trade Services | 1906 Vista Del Lago Dr Ste K, Valley Springs | (866) 851-7663
 - [Kayak Camanche](https://calaveraslocal.com/business?id=kayak-camanche): Attractions, Arts & Recreation | 11700 Wade Lane, Valley Springs | (209) 370-4272 | https://www.golakecamanche.com/boat-rentals
@@ -2008,12 +2008,12 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Mainline Plumbing Enterprises](https://calaveraslocal.com/business?id=mainline-plumbing-enterprises): Home & Trade Services | (650) 580-2315
 - [Mar](https://calaveraslocal.com/business?id=mar): Restaurants & Cafes | 55 State Rte 26, Valley Springs | (209) 369-3611 | https://marvalfoodstores.org
 - [Mar-Val Food Stores Inc](https://calaveraslocal.com/business?id=mar-val-food-stores-inc): Shopping & Antiques | 55 State Rte 26, Valley Springs | (209) 772-2393 | https://www.marvalfoodstores.com
-- [Maritime Women Against Sexual Assault](https://calaveraslocal.com/business?id=maritime-women-against-sexual-assault): Professional & Financial Services | 77 E Daphne St, Valley Springs | (209) 584-9002
+- [Maritime Women Against Sexual Assault](https://calaveraslocal.com/business?id=maritime-women-against-sexual-assault): Community & Nonprofits | 77 E Daphne St, Valley Springs | (209) 584-9002
 - [Mark Cimoli Photography](https://calaveraslocal.com/business?id=mark-cimoli-photography): Events, Weddings & Catering | 4200 Dunn Rd, Valley Springs | (209) 890-0779
 - [Masonry Unlimited](https://calaveraslocal.com/business?id=masonry-unlimited): Home & Trade Services | (209) 603-7170
 - [Master Craftsman and Carpentry](https://calaveraslocal.com/business?id=master-craftsman-and-carpentry): Home & Trade Services | (925) 382-8097
 - [Matt McIntosh Painting](https://calaveraslocal.com/business?id=matt-mcintosh-painting): Home & Trade Services | (209) 329-3393
-- [Mc George Janice OD](https://calaveraslocal.com/business?id=mc-george-janice-od): Professional & Financial Services | 4 Jean St #1, Valley Springs | (209) 772-9798
+- [Mc George Janice OD](https://calaveraslocal.com/business?id=mc-george-janice-od): Health, Beauty & Wellness | 4 Jean St #1, Valley Springs | (209) 772-9798
 - [Metal & More](https://calaveraslocal.com/business?id=metal-more): Home & Trade Services | (209) 772-0301
 - [Metal Mike Steel Building Construction](https://calaveraslocal.com/business?id=metal-mike-steel-building-construction): Home & Trade Services | (209) 608-5986
 - [Mi Tierra](https://calaveraslocal.com/business?id=mi-tierra): Restaurants & Cafes | 1900 Vista Del Lago Drive, Valley Springs | (209) 772-2730 | Open 7 days per week: Monday - Sunday: 9:00 am - 9:00 pm
@@ -2112,7 +2112,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Storage Material Installation Specialist](https://calaveraslocal.com/business?id=storage-material-installation-specialist): Home & Trade Services | (209) 772-1535
 - [Studio 42 Salon and Spa](https://calaveraslocal.com/business?id=studio-42-salon-and-spa): Health, Beauty & Wellness | 1906 Vista Del Lago Dr, Valley Springs | (209) 327-9732
 - [Stuebner Construction](https://calaveraslocal.com/business?id=stuebner-construction): Home & Trade Services | (209) 603-5036
-- [Sunny Patch Daycare](https://calaveraslocal.com/business?id=sunny-patch-daycare): Professional & Financial Services | 2269 Danaher Dr, Valley Springs | (209) 772-1217
+- [Sunny Patch Daycare](https://calaveraslocal.com/business?id=sunny-patch-daycare): Community & Nonprofits | 2269 Danaher Dr, Valley Springs | (209) 772-1217
 - [SunnyCal Solar](https://calaveraslocal.com/business?id=sunnycal-solar): Home & Trade Services | 6452 Hogan Dam Rd, Valley Springs | (209) 464-6100 | https://sunnycalsolar.com
 - [T R Construction Co](https://calaveraslocal.com/business?id=t-r-construction-co): Home & Trade Services | (209) 406-1774
 - [Tangles Hair Studio](https://calaveraslocal.com/business?id=tangles-hair-studio): Health, Beauty & Wellness | 133 CA-12, Valley Springs | (209) 772-9949
@@ -2207,7 +2207,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Anderson Construction](https://calaveraslocal.com/business?id=anderson-construction): Home & Trade Services | (209) 293-3399
 - [Bedrock Excavating Inc](https://calaveraslocal.com/business?id=bedrock-excavating-inc): Home & Trade Services | 24247 State Rte 26, West Point | (209) 293-3184
 - [Black Diamond Graphics](https://calaveraslocal.com/business?id=black-diamond-graphics): Professional & Financial Services | 99 Bald Mountain Rd, West Point | (209) 293-7969 | https://blackdiamondgraphics.com
-- [Blue Mountain Coalition For Youth & Families](https://calaveraslocal.com/business?id=blue-mountain-coalition-for-youth-families): Professional & Financial Services | 364 Main St, West Point | (209) 293-4500 | https://bmcyf.org
+- [Blue Mountain Coalition For Youth & Families](https://calaveraslocal.com/business?id=blue-mountain-coalition-for-youth-families): Community & Nonprofits | 364 Main St, West Point | (209) 293-4500 | https://bmcyf.org
 - [Blue Mountain Community Renewal Council](https://calaveraslocal.com/business?id=blue-mountain-community-renewal-council): Community & Nonprofits | (209) 293-2272 | https://www.bmcrc.org
 - [Blue Mountain Community Services](https://calaveraslocal.com/business?id=blue-mountain-community-services): Community & Nonprofits | 291 Main St, West Point | (209) 293-2333
 - [Burleys Cane Corsos](https://calaveraslocal.com/business?id=burleys-cane-corsos): Professional & Financial Services | 1799 Lily Gap Rd, West Point | (209) 419-3053 | https://burleyscanecorsos.com
@@ -2270,6 +2270,7 @@ Calaveras County is in the central Sierra Nevada foothills of California's Gold 
 - [Calaveras Pool Service & Landscape LMS LLC](https://calaveraslocal.com/business?id=calaveras-pool-service-landscape-lms-llc): Home & Trade Services | (209) 754-4925 | https://www.calaveraspoolservice.com
 - [Camp Wolfeboro](https://calaveraslocal.com/business?id=camp-wolfeboro): Lodging & Camping
 - [CASA & Nexus Youth & Family Services](https://calaveraslocal.com/business?id=casa-nexus-youth-family-services): Community & Nonprofits | 601 Court Street, Suite 210 | (209) 257-1980 | https://nexusyfs.org
+- [CoreMap Builds](https://calaveraslocal.com/business?id=coremap-builds): Professional & Financial Services | (916) 398-3980 | https://www.coremapbuilds.com
 - [CPA-ROD](https://calaveraslocal.com/business?id=cpa-rod): Professional & Financial Services | 40 N HWY 49/88 Ste 2A Jackson, | (209) 217-8283 | https://www.cpa-rod.com
 - [Cruise Planners](https://calaveraslocal.com/business?id=cruise-planners): Professional & Financial Services | (408) 205-1552 | https://captainsclubtravel.com
 - [Equipe Hut](https://calaveraslocal.com/business?id=equipe-hut): Lodging & Camping

@@ -1,6 +1,6 @@
 # Amador Local
 
-> The free, independent guide to local businesses and events in Amador County, California. 1,848 listings across 11 towns, refreshed monthly; events refreshed daily.
+> The free, independent guide to local businesses and events in Amador County, California. 1,849 listings across 11 towns, refreshed monthly; events refreshed daily.
 
 Amador County is in the Sierra Nevada foothills of California's Gold Country, about an hour southeast of Sacramento along Highway 49. Known for Shenandoah Valley wineries and old-vine Zinfandel, the Gold Rush main streets of Sutter Creek, Amador City and Jackson, Black Chasm Cavern, Indian Grinding Rock State Historic Park, and Highway 88 to Kirkwood. The county seat is Jackson.
 
@@ -12,7 +12,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [About and add a listing](https://amadorlocal.com/about)
 
 ## Towns
-- [Jackson](https://amadorlocal.com/town?id=Jackson): 581 listings
+- [Jackson](https://amadorlocal.com/town?id=Jackson): 582 listings
 - [Sutter Creek](https://amadorlocal.com/town?id=Sutter%20Creek): 279 listings
 - [Ione](https://amadorlocal.com/town?id=Ione): 234 listings
 - [Plymouth](https://amadorlocal.com/town?id=Plymouth): 172 listings
@@ -28,18 +28,18 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Wineries & Tasting Rooms](https://amadorlocal.com/type?id=wine): 113 listings
 - [Restaurants & Cafes](https://amadorlocal.com/type?id=dining): 131 listings
 - [Lodging & Camping](https://amadorlocal.com/type?id=lodging): 87 listings
-- [Shopping & Antiques](https://amadorlocal.com/type?id=shopping): 155 listings
+- [Shopping & Antiques](https://amadorlocal.com/type?id=shopping): 153 listings
 - [Attractions, Arts & Recreation](https://amadorlocal.com/type?id=attractions): 88 listings
 - [Breweries, Bars & Nightlife](https://amadorlocal.com/type?id=drinks): 33 listings
 - [Groceries & Specialty Food](https://amadorlocal.com/type?id=food): 49 listings
-- [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 204 listings
-- [Home & Trade Services](https://amadorlocal.com/type?id=home): 531 listings
-- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 226 listings
-- [Real Estate](https://amadorlocal.com/type?id=realestate): 52 listings
-- [Auto & Transportation](https://amadorlocal.com/type?id=auto): 66 listings
+- [Health, Beauty & Wellness](https://amadorlocal.com/type?id=wellness): 213 listings
+- [Home & Trade Services](https://amadorlocal.com/type?id=home): 539 listings
+- [Professional & Financial Services](https://amadorlocal.com/type?id=pro): 201 listings
+- [Real Estate](https://amadorlocal.com/type?id=realestate): 55 listings
+- [Auto & Transportation](https://amadorlocal.com/type?id=auto): 69 listings
 - [Events, Weddings & Catering](https://amadorlocal.com/type?id=events): 32 listings
-- [Pets & Animals](https://amadorlocal.com/type?id=pets): 26 listings
-- [Community & Nonprofits](https://amadorlocal.com/type?id=community): 55 listings
+- [Pets & Animals](https://amadorlocal.com/type?id=pets): 28 listings
+- [Community & Nonprofits](https://amadorlocal.com/type?id=community): 58 listings
 
 ## More
 - [Every business in plain text](https://goldcountrylocal.com/llms/amador.txt)
@@ -48,7 +48,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 ## Network
 - [Gold Country Local](https://goldcountrylocal.com/): Amador, Calaveras and Tuolumne county guides
 
-## Upcoming events (as of 2026-12-12)
+## Upcoming events (as of 2026-12-11)
 - 2026-11-12 to 2027-01-14: Open Mic, Second Thursdays, Drytown (6:00 PM to 9:00 PM)
 - 2026-11-27 to 2026-12-13: Tiny Tim's Christmas Carol at Baker Street West, Amador County
 - 2026-12-04 to 2026-12-31: Miracle on Main Street Christmas Bar, Sutter Creek
@@ -299,7 +299,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Fiddletown Cellars](https://amadorlocal.com/business?id=fiddletown-cellars): Wineries & Tasting Rooms | (209) 245-5719 | https://FiddletownCellars.com | open DAILY from 11am to 6pm
 - [Fiddletown Community Center](https://amadorlocal.com/business?id=fiddletown-community-center): Community & Nonprofits | (209) 245-6042
 - [Fiddletown Vineyard Retreat](https://amadorlocal.com/business?id=fiddletown-vineyard-retreat): Wineries & Tasting Rooms | 21441 Amoruso Way, Fiddletown | https://amorusoinn.com
-- [Foothill Equestrian Center](https://amadorlocal.com/business?id=foothill-equestrian-center): Professional & Financial Services | 14704 Fiddletown Rd | (209) 245-4991
+- [Foothill Equestrian Center](https://amadorlocal.com/business?id=foothill-equestrian-center): Pets & Animals | 14704 Fiddletown Rd | (209) 245-4991
 - [Franzi Demolition & Deconstruction](https://amadorlocal.com/business?id=franzi-demolition-deconstruction): Home & Trade Services | (415) 388-4500
 - [Grooming by Lynn](https://amadorlocal.com/business?id=grooming-by-lynn): Pets & Animals | 18600 View Circle Rd, Fiddletown | (805) 835-3111 | https://groomingbylynn.com
 - [Half Full Wine Company](https://amadorlocal.com/business?id=half-full-wine-company): Wineries & Tasting Rooms | 21390 Ostrom Rd, Fiddletown
@@ -317,7 +317,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [2nd Gen Tattoo](https://amadorlocal.com/business?id=2nd-gen-tattoo): Health, Beauty & Wellness | 4419 Camanche Pkwy N, Ione | (209) 260-3798 | https://usametrox.top/details/2nd-gen-tattoo-ChIJY9i
 - [A Zap Electric](https://amadorlocal.com/business?id=a-zap-electric): Home & Trade Services | 3504 Camanche Pkwy N, Ione | (209) 763-5566 | https://www.azapelectric.com
 - [Advanced Hardscapes Concrete](https://amadorlocal.com/business?id=advanced-hardscapes-concrete): Home & Trade Services | (916) 802-2333
-- [Agate Holistics CMT](https://amadorlocal.com/business?id=agate-holistics-cmt): Professional & Financial Services | 24 W Main St, Ione | (650) 400-8107 | https://agateholistics.amtamembers.com
+- [Agate Holistics CMT](https://amadorlocal.com/business?id=agate-holistics-cmt): Health, Beauty & Wellness | 24 W Main St, Ione | (650) 400-8107 | https://agateholistics.amtamembers.com
 - [Air King](https://amadorlocal.com/business?id=air-king): Home & Trade Services | (209) 274-2807
 - [All County Construction](https://amadorlocal.com/business?id=all-county-construction): Home & Trade Services | (209) 256-6679
 - [Amador IT](https://amadorlocal.com/business?id=amador-it): Professional & Financial Services | 529 Castle Oaks Dr, Ione | (209) 245-8899 | https://www.amadorit.com
@@ -383,7 +383,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Enochs Construction](https://amadorlocal.com/business?id=enochs-construction): Home & Trade Services | (209) 419-1902
 - [Evalynn-Bishop Hall](https://amadorlocal.com/business?id=evalynn-bishop-hall): Events, Weddings & Catering | 701 CA-124, Ione
 - [Eye Candy Salon and Boutique](https://amadorlocal.com/business?id=eye-candy-salon-and-boutique): Health, Beauty & Wellness | 18 E Main St, Ione | (209) 400-4530
-- [Finch Body Shop](https://amadorlocal.com/business?id=finch-body-shop): Shopping & Antiques | 313 W Jackson St, Ione | (209) 274-2266
+- [Finch Body Shop](https://amadorlocal.com/business?id=finch-body-shop): Auto & Transportation | 313 W Jackson St, Ione | (209) 274-2266
 - [Fionna's House of Hair](https://amadorlocal.com/business?id=fionna-s-house-of-hair): Health, Beauty & Wellness | 17 S Buena Vista St, Ione | (209) 790-9233 | https://fionnahouse.glossgenius.com
 - [Firstcard ATM](https://amadorlocal.com/business?id=firstcard-atm): Professional & Financial Services | 338 Preston Ave., Ione | (209) 267-2225 | https://firstcardatm.com
 - [Fix it right the first time mobile autorepair](https://amadorlocal.com/business?id=fix-it-right-the-first-time-mobile-autorepair): Auto & Transportation | 4254 Lakeview Dr, Ione | (350) 355-7200
@@ -435,7 +435,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Ione Rose Garden Cottage](https://amadorlocal.com/business?id=ione-rose-garden-cottage): Lodging & Camping | 6251 CA-104, Ione | (209) 321-2820 | https://www.pixymusic.com
 - [Ione Veterans Memorial Park](https://amadorlocal.com/business?id=ione-veterans-memorial-park): Attractions, Arts & Recreation
 - [Iron Mill Gym & Fitness](https://amadorlocal.com/business?id=iron-mill-gym-fitness): Health, Beauty & Wellness | 108 W Main St, Ione | (209) 642-0765 | https://www.ironmillgymfitness.com
-- [J west concrete](https://amadorlocal.com/business?id=j-west-concrete): Professional & Financial Services | (209) 843-8430 | https://www.jwestconcrete.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1437282251913968475
+- [J west concrete](https://amadorlocal.com/business?id=j-west-concrete): Home & Trade Services | (209) 843-8430 | https://www.jwestconcrete.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1437282251913968475
 - [James Ulm Richard](https://amadorlocal.com/business?id=james-ulm-richard): Home & Trade Services | (209) 274-4816
 - [Jason Whites Property Maintenance](https://amadorlocal.com/business?id=jason-whites-property-maintenance): Professional & Financial Services | 153 Oak Ridge Dr, Ione | (209) 217-4901
 - [JLS OUTDOOR SERVICE LLC.](https://amadorlocal.com/business?id=jls-outdoor-service-llc): Home & Trade Services | 745 Preston Ave, Ione | (209) 283-9446 | https://www.jlsoutdoorservices.com
@@ -473,7 +473,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Morgan R.d. Construction](https://amadorlocal.com/business?id=morgan-r-d-construction): Home & Trade Services | (209) 274-0735
 - [Motherlode Maids](https://amadorlocal.com/business?id=motherlode-maids): Professional & Financial Services | 10 Welch Ln, Ione | (209) 781-6964
 - [MR Solar Services](https://amadorlocal.com/business?id=mr-solar-services): Home & Trade Services | 2900 China Gulch Rd, Ione | (209) 332-0688 | https://mrsolarservices.com
-- [Mrs. Erin Tutoring Services](https://amadorlocal.com/business?id=mrs-erin-tutoring-services): Professional & Financial Services | 404 Creekside Ct, Ione | (209) 332-0707 | https://studyingwitherin.com
+- [Mrs. Erin Tutoring Services](https://amadorlocal.com/business?id=mrs-erin-tutoring-services): Community & Nonprofits | 404 Creekside Ct, Ione | (209) 332-0707 | https://studyingwitherin.com
 - [Muckey Mark L DDS](https://amadorlocal.com/business?id=muckey-mark-l-dds): Health, Beauty & Wellness | 201 Waterman Rd, Ione | (209) 274-8130
 - [Nor - Cal Glass](https://amadorlocal.com/business?id=nor-cal-glass): Home & Trade Services | (209) 588-9993
 - [North Shore Mini Storage](https://amadorlocal.com/business?id=north-shore-mini-storage): Home & Trade Services | 4240 Camanche Pkwy N, Ione | (209) 763-5546
@@ -524,7 +524,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Strata Court](https://amadorlocal.com/business?id=strata-court): Attractions, Arts & Recreation
 - [Studio 104 Hair Design](https://amadorlocal.com/business?id=studio-104-hair-design): Health, Beauty & Wellness | 73 S Ione St | (415) 328-2472
 - [Sudsy Buggy](https://amadorlocal.com/business?id=sudsy-buggy): Auto & Transportation
-- [T&E Detailing](https://amadorlocal.com/business?id=t-e-detailing): Professional & Financial Services | 623 Glenbrook Dr, Ione | (209) 304-7288
+- [T&E Detailing](https://amadorlocal.com/business?id=t-e-detailing): Auto & Transportation | 623 Glenbrook Dr, Ione | (209) 304-7288
 - [Tackle Box Café](https://amadorlocal.com/business?id=tackle-box-cafe): Restaurants & Cafes | 7500 Lake Amador Dr, Ione | (209) 274-4739
 - [Tanis Vineyards](https://amadorlocal.com/business?id=tanis-vineyards): Wineries & Tasting Rooms | 13120 Willow Creek Rd., Ione | (209) 274-4807 | https://www.tanisvineyards.com | Friday-Sunday 10 AM - 5:30PM
 - [Tdl Construction](https://amadorlocal.com/business?id=tdl-construction): Home & Trade Services | (916) 897-6989
@@ -644,7 +644,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Book Marketing Done for You](https://amadorlocal.com/business?id=book-marketing-done-for-you): Groceries & Specialty Food | 603 CA-49 #247, Jackson | (831) 260-9578
 - [Brady Shawn MD](https://amadorlocal.com/business?id=brady-shawn-md): Health, Beauty & Wellness | 200 Mission Blvd, Jackson | (209) 223-7500 | https://www.sutteramador.org
 - [Brandy LaRae, Massage & Restorative Experiences](https://amadorlocal.com/business?id=brandy-larae-massage-restorative-experiences): Health, Beauty & Wellness | 1140 Jackson Gate Rd | (209) 304-1415 | https://www.essentialelevations.com
-- [Bree Bree's Daycare](https://amadorlocal.com/business?id=bree-bree-s-daycare): Professional & Financial Services | 10562 Mariposa Ave, Jackson
+- [Bree Bree's Daycare](https://amadorlocal.com/business?id=bree-bree-s-daycare): Community & Nonprofits | 10562 Mariposa Ave, Jackson
 - [Brett Bunte Steven](https://amadorlocal.com/business?id=brett-bunte-steven): Home & Trade Services | (209) 304-7951
 - [Brickhouse Brews](https://amadorlocal.com/business?id=brickhouse-brews): Breweries, Bars & Nightlife
 - [Brilliant Life Chiropractic - Erin Cox, DC](https://amadorlocal.com/business?id=brilliant-life-chiropractic-erin-cox-dc): Health, Beauty & Wellness | 815 Court St #4, Jackson | (209) 217-5084 | https://brilliantlifechiro.com
@@ -681,6 +681,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Comfort Mattress](https://amadorlocal.com/business?id=comfort-mattress): Home & Trade Services
 - [Comfort Solutions, Inc.](https://amadorlocal.com/business?id=comfort-solutions-inc): Home & Trade Services | 10776 Argonaut Ln, Jackson | (209) 223-5543 | https://www.comfortsolutionsinchvac.com
 - [Community Compass](https://amadorlocal.com/business?id=community-compass): Community & Nonprofits | 823 CA-49, Jackson | (209) 223-3845
+- [CoreMap Builds](https://amadorlocal.com/business?id=coremap-builds): Professional & Financial Services | (916) 398-3980 | https://www.coremapbuilds.com
 - [Cost Less Food Company](https://amadorlocal.com/business?id=cost-less-food-company): Groceries & Specialty Food | 555 CA-49, Jackson | (209) 257-0556 | https://costlessfoods.com
 - [Cost-U-Less Insurance Center](https://amadorlocal.com/business?id=cost-u-less-insurance-center): Professional & Financial Services | (323) 417-8099 | https://www.costulessdirect.com
 - [Cover Six Strength](https://amadorlocal.com/business?id=cover-six-strength): Health, Beauty & Wellness | 13204 Jackson Gate Rd | (209) 256-8006 | https://www.coversixstrength.com/contact
@@ -722,7 +723,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Dr. Shane M. Patterson, MD](https://amadorlocal.com/business?id=dr-shane-m-patterson-md): Health, Beauty & Wellness | 255 New York Ranch Rd # C, Jackson | (209) 223-2034
 - [Dr. Thomas A. Bowhay, MD & Gold Country Urgent Care](https://amadorlocal.com/business?id=dr-thomas-a-bowhay-md-gold-country-urgent-care): Attractions, Arts & Recreation | 820 CA-88, Jackson | (209) 223-7040
 - [Dragon Massage](https://amadorlocal.com/business?id=dragon-massage): Health, Beauty & Wellness | (209) 223-0023
-- [Duane P. Gibson, OD](https://amadorlocal.com/business?id=duane-p-gibson-od): Professional & Financial Services | 817 Court St Unit 10, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
+- [Duane P. Gibson, OD](https://amadorlocal.com/business?id=duane-p-gibson-od): Health, Beauty & Wellness | 817 Court St Unit 10, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
 - [Edward Jones](https://amadorlocal.com/business?id=edward-jones): Professional & Financial Services
 - [Eileen M Sullivan CPA](https://amadorlocal.com/business?id=eileen-m-sullivan-cpa): Professional & Financial Services | 440 South Ave, Jackson | (209) 419-2331
 - [El Torero Mexican Restaurant](https://amadorlocal.com/business?id=el-torero-mexican-restaurant): Restaurants & Cafes | 11968 CA-88 #3002, Jackson | (209) 223-0253 | https://eltorerojackson.com
@@ -746,7 +747,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Feed Barn](https://amadorlocal.com/business?id=feed-barn): Shopping & Antiques | 11261 Prospect Dr, Jackson | (209) 223-2809
 - [Ferguson Plumbing Supply](https://amadorlocal.com/business?id=ferguson-plumbing-supply): Home & Trade Services | 12690 Kennedy Flat Rd, Jackson | (209) 223-4545 | https://www.ferguson.com/store/ca/jackson/plumbingpvf-0640?utm_source=google&utm_medium=organic&utm_campaign=rt_lis_listingtraffic&utm_content=listing
 - [Final Touch Auto Detailing](https://amadorlocal.com/business?id=final-touch-auto-detailing): Auto & Transportation | 11400 CA-49, Jackson | (209) 304-2900 | https://finaltouchautodetailing.info/?utm_source=gmb&utm_medium=referral
-- [First American Title](https://amadorlocal.com/business?id=first-american-title): Professional & Financial Services | 12180 Industry Blvd Suite 53, Jackson | (209) 223-0740 | https://local.firstam.com/ca/offices/jackson
+- [First American Title](https://amadorlocal.com/business?id=first-american-title): Real Estate | 12180 Industry Blvd Suite 53, Jackson | (209) 223-0740 | https://local.firstam.com/ca/offices/jackson
 - [Floors To Go](https://amadorlocal.com/business?id=floors-to-go): Shopping & Antiques | 848 CA-88, Jackson | (209) 223-3571 | https://www.jackson.floorstogo.com
 - [Flores Construction](https://amadorlocal.com/business?id=flores-construction): Home & Trade Services | (209) 684-1018
 - [Foothill Appliance](https://amadorlocal.com/business?id=foothill-appliance): Home & Trade Services | 11984 Highway88, Suite 2070, Jackson | (209) 223-2008 | https://Www.foothillappliance.com | Mon-Fri 9am-6pm; Sat 10am-5pm
@@ -841,14 +842,14 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Jackson Waffle](https://amadorlocal.com/business?id=jackson-waffle): Restaurants & Cafes | 543 CA-49, Jackson | (209) 223-4888
 - [James A. McGrath, Attorney](https://amadorlocal.com/business?id=james-a-mcgrath-attorney): Professional & Financial Services | 665 New York Ranch Rd #3, Jackson | (209) 223-2868
 - [Janelle Louanne Foyil, Realtor](https://amadorlocal.com/business?id=janelle-louanne-foyil-realtor): Real Estate | 601 Court St Ste 106, Jackson | (209) 401-9912 | https://www.goldrushrealtygroup.com
-- [Janice M. Mc George, OD](https://amadorlocal.com/business?id=janice-m-mc-george-od): Professional & Financial Services | 817 Court St, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
+- [Janice M. Mc George, OD](https://amadorlocal.com/business?id=janice-m-mc-george-od): Health, Beauty & Wellness | 817 Court St, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
 - [Java Drive](https://amadorlocal.com/business?id=java-drive): Restaurants & Cafes | 10765 Hwy 49, Jackson | (209) 256-5045 | https://www.javadrive.net
 - [Jaw Heating & Air](https://amadorlocal.com/business?id=jaw-heating-air): Home & Trade Services | (209) 223-1152
 - [Jayasree Vasudevan Nair, M.D.](https://amadorlocal.com/business?id=jayasree-vasudevan-nair-m-d): Health, Beauty & Wellness | 100 Mission Blvd #2600, Jackson | (209) 257-1722 | https://www.sutterhealth.org/find-provider/dr-jayasree-vasudevannair-1046246383
 - [JB's Awards & Custom Apparel](https://amadorlocal.com/business?id=jb-s-awards-custom-apparel): Professional & Financial Services | 170 Main Street, Jackson | (800) 556-3110 | https://www.jbawards.com
 - [Jeffrey Votaw Insurance Agency](https://amadorlocal.com/business?id=jeffrey-votaw-insurance-agency): Professional & Financial Services | 201 Clinton Rd #201, Jackson | (209) 223-0111 | https://agents.farmers.com/ca/jackson/jeffrey-votaw?SourceID=AMPALFGMAG&utm_source=GMB&utm_medium=Local&y_source=1_MTU1MTY2NC03MTUtbG9jYXRpb24ud2Vic2l0ZQ==
 - [Jennifer M. Shoemaker, M.D.](https://amadorlocal.com/business?id=jennifer-m-shoemaker-m-d): Health, Beauty & Wellness | 815 Court St #7, Jackson | (209) 223-2034 | https://www.sutterhealth.org/find-provider/dr-jennifer-m-shoemaker-1046237575
-- [Jerry L. Jolley, OD](https://amadorlocal.com/business?id=jerry-l-jolley-od): Professional & Financial Services | 817 Court St, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
+- [Jerry L. Jolley, OD](https://amadorlocal.com/business?id=jerry-l-jolley-od): Health, Beauty & Wellness | 817 Court St, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
 - [Joe Bender's Counter Design](https://amadorlocal.com/business?id=joe-bender-s-counter-design): Home & Trade Services | (209) 304-6281
 - [John A. Runte Attorney at Law](https://amadorlocal.com/business?id=john-a-runte-attorney-at-law): Professional & Financial Services | 713 Court St, Jackson | (209) 257-1898
 - [John Gonsalves General Contractor](https://amadorlocal.com/business?id=john-gonsalves-general-contractor): Home & Trade Services | (209) 304-5187
@@ -866,7 +867,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Kennedy Flat Mini Storage](https://amadorlocal.com/business?id=kennedy-flat-mini-storage): Home & Trade Services | 10790 CA-49, Jackson | (209) 223-7867 | https://www.kennedyflatministorage.com
 - [Kennedy Mine Foundation](https://amadorlocal.com/business?id=kennedy-mine-foundation): Attractions, Arts & Recreation | 12594 Kennedy Mine Rd, Jackson | (209) 223-9542 | https://www.kennedygoldmine.com | March- October. Open Saturday, Sunday and Holidays 10 AM to 3 PM. November- February, second Saturdays.
 - [Kit Carson Mountain Men](https://amadorlocal.com/business?id=kit-carson-mountain-men): Attractions, Arts & Recreation
-- [Kit Carson Nursing & Rehabilitation Center](https://amadorlocal.com/business?id=kit-carson-nursing-rehabilitation-center): Professional & Financial Services | 811 Court St, Jackson | (209) 223-2231 | https://kitcarsonnr.com
+- [Kit Carson Nursing & Rehabilitation Center](https://amadorlocal.com/business?id=kit-carson-nursing-rehabilitation-center): Health, Beauty & Wellness | 811 Court St, Jackson | (209) 223-2231 | https://kitcarsonnr.com
 - [Ko Woojong J DDS](https://amadorlocal.com/business?id=ko-woojong-j-dds): Health, Beauty & Wellness | 12150 New York Ranch Rd, Jackson | (209) 257-2400
 - [Kreationz Ink](https://amadorlocal.com/business?id=kreationz-ink): Shopping & Antiques | 845 E, Jackson | (209) 256-8101 | https://www.kreationzink.com
 - [KVGC 1340 AM](https://amadorlocal.com/business?id=kvgc-1340-am): Professional & Financial Services | 163 Main St, Jackson | (209) 223-0026 | https://kvgcradio.com
@@ -955,7 +956,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [PetVet Vaccination Clinic](https://amadorlocal.com/business?id=petvet-vaccination-clinic): Health, Beauty & Wellness | 773 CA-49, Jackson | (800) 427-7973 | https://locations.petvet.vippetcare.com/ca/jackson/773-s.-state-hwy-49/686/?utm_source=gbp&utm_medium=website_button&utm_campaign=gbp_website_clicks
 - [Pho Royal | Vietnamese Cuisine](https://amadorlocal.com/business?id=pho-royal-vietnamese-cuisine): Restaurants & Cafes | 12240 Industry Blvd, Jackson | (916) 699-8307
 - [Picture Place](https://amadorlocal.com/business?id=picture-place): Professional & Financial Services | 316 Water St, Jackson | (209) 223-2139
-- [Placer Title](https://amadorlocal.com/business?id=placer-title): Professional & Financial Services | 11321 Prospect Drive #1, Jackson | (209) 223-3592 | https://www.placertitle.com
+- [Placer Title](https://amadorlocal.com/business?id=placer-title): Real Estate | 11321 Prospect Drive #1, Jackson | (209) 223-3592 | https://www.placertitle.com
 - [Plaitano Leonard J DDS](https://amadorlocal.com/business?id=plaitano-leonard-j-dds): Health, Beauty & Wellness | 655 New York Ranch Rd, Jackson | (209) 223-3992
 - [Powers Electric and Solar Energy Solutions](https://amadorlocal.com/business?id=powers-electric-and-solar-energy-solutions): Home & Trade Services | 164 Main St, Jackson | (209) 268-8009 | https://powers-electric.com
 - [Prabjit Singh](https://amadorlocal.com/business?id=prabjit-singh): Health, Beauty & Wellness | 200 Mission Blvd, Jackson | (209) 223-7494 | https://www.sutterhealth.org/amador/find-doctor/dr-prabjit-singh-2?q=Prabjit&location=Jackson%252C+CA+95642&zip=95642&lat=38.3488023&lng=-120.7741018&medical-group=sutter-amador-hospital&health-plan=&health-plan-product=
@@ -976,7 +977,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Richard A Ciummo & Associates](https://amadorlocal.com/business?id=richard-a-ciummo-associates): Professional & Financial Services | 201 Clinton Rd #202, Jackson | (209) 223-0877
 - [Richard and Sherry's Trading Company](https://amadorlocal.com/business?id=richard-and-sherry-s-trading-company): Shopping & Antiques | 148 Main St, Jackson | (209) 257-1005
 - [Richard H. Vanbuskirk, OD](https://amadorlocal.com/business?id=richard-h-vanbuskirk-od): Attractions, Arts & Recreation | 817 Court St Unit 10, Jackson | (209) 223-2020
-- [Ridgecrest Bird Dogs](https://amadorlocal.com/business?id=ridgecrest-bird-dogs): Professional & Financial Services | 424 Sutter St #784, Jackson | (209) 222-8108 | https://ridgecrestbirddogs.com
+- [Ridgecrest Bird Dogs](https://amadorlocal.com/business?id=ridgecrest-bird-dogs): Pets & Animals | 424 Sutter St #784, Jackson | (209) 222-8108 | https://ridgecrestbirddogs.com
 - [Rio Vista Electric](https://amadorlocal.com/business?id=rio-vista-electric): Home & Trade Services | (209) 482-2159
 - [Rising Moon Landscape Services](https://amadorlocal.com/business?id=rising-moon-landscape-services): Home & Trade Services | 39 Main St, Jackson | (209) 296-5335
 - [RLM](https://amadorlocal.com/business?id=rlm): Home & Trade Services | 827 CA-49, Jackson | (530) 510-4599
@@ -1038,7 +1039,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [State Farm Insurance / Anne Lintz](https://amadorlocal.com/business?id=state-farm-insurance-anne-lintz): Professional & Financial Services | 15 N Hwy 49, Jackson | (209) 223-2000 | https://annelintz.com
 - [Steele Environmental Services](https://amadorlocal.com/business?id=steele-environmental-services): Home & Trade Services | (209) 223-4423
 - [Stephens Electric](https://amadorlocal.com/business?id=stephens-electric): Home & Trade Services | 415 S Broadway, Jackson | (209) 770-1342
-- [Steven J. Fronk, OD](https://amadorlocal.com/business?id=steven-j-fronk-od): Professional & Financial Services | 817 Court St Unit 10, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
+- [Steven J. Fronk, OD](https://amadorlocal.com/business?id=steven-j-fronk-od): Health, Beauty & Wellness | 817 Court St Unit 10, Jackson | (209) 223-2020 | https://www.sierraeyecare.com
 - [Stonemill Construction](https://amadorlocal.com/business?id=stonemill-construction): Home & Trade Services | (209) 304-5395
 - [Stoney Creek Ranch Stables](https://amadorlocal.com/business?id=stoney-creek-ranch-stables): Attractions, Arts & Recreation | 7000 Stony Creek Rd, Jackson | (209) 772-0661
 - [Straight Line Roofing](https://amadorlocal.com/business?id=straight-line-roofing): Home & Trade Services | 615 CA-49 #112, Jackson | (209) 223-9995 | https://www.straightlineroofing.com
@@ -1047,7 +1048,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Sue's Shoppe](https://amadorlocal.com/business?id=sue-s-shoppe): Shopping & Antiques | 154 Main Street, Jackson | (209) 223-2112 | Mon - Sat: 10:00am - 5:30pm, Sun: 11:30am -5:00pm; s
 - [Suite Life Barber Shop](https://amadorlocal.com/business?id=suite-life-barber-shop): Health, Beauty & Wellness | 42 Main St., Jackson | (916) 955-6760
 - [Sullivan Christine A](https://amadorlocal.com/business?id=sullivan-christine-a): Health, Beauty & Wellness | 200 Mission Blvd, Jackson | (209) 223-7500 | https://www.sutteramador.org
-- [Sunny Hill Home Daycare](https://amadorlocal.com/business?id=sunny-hill-home-daycare): Professional & Financial Services | 235 Boarman St, Jackson | (209) 765-6413
+- [Sunny Hill Home Daycare](https://amadorlocal.com/business?id=sunny-hill-home-daycare): Community & Nonprofits | 235 Boarman St, Jackson | (209) 765-6413
 - [Sunshine Massage](https://amadorlocal.com/business?id=sunshine-massage): Health, Beauty & Wellness | 12275 Martell Rd Unit 15, Jackson | (209) 498-8033 | https://www.sunshinemassagejackson.com
 - [Surgical Affiliates of California - Sutter Amador Clinic](https://amadorlocal.com/business?id=surgical-affiliates-of-california-sutter-amador-clinic): Health, Beauty & Wellness | 815 Court St #4, Jackson | (209) 217-8416 | https://www.samgi.com
 - [Sutter Family Medicine, Jackson](https://amadorlocal.com/business?id=sutter-family-medicine-jackson): Professional & Financial Services | 815 Court St #7, Jackson | (209) 223-2034 | https://www.sutterhealth.org/find-location/facility/sutter-family-medicine-jackson-1043246686
@@ -1150,7 +1151,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 ### Pine Grove
 - [49er Mini Storage and 49er Metal Detectors and Mining Supplies](https://amadorlocal.com/business?id=49er-mini-storage-and-49er-metal-detectors-and-mining-supplies): Home & Trade Services | 14093 Irish Town Rd Ste C, Pine Grove | (209) 296-3544 | https://www.49er-gold.com
 - [88 Giant Burgers](https://amadorlocal.com/business?id=88-giant-burgers): Restaurants & Cafes | 19845 CA-88, Pine Grove | (209) 296-7277 | MON - SUN 11AM to 8PM
-- [88trailersandhauling.com](https://amadorlocal.com/business?id=88trailersandhauling-com): Professional & Financial Services | 20855 Palamino Rd, Pine Grove | (209) 273-7503 | https://www.88haulingandtrailers.com
+- [88trailersandhauling.com](https://amadorlocal.com/business?id=88trailersandhauling-com): Home & Trade Services | 20855 Palamino Rd, Pine Grove | (209) 273-7503 | https://www.88haulingandtrailers.com
 - [A C Sealant](https://amadorlocal.com/business?id=a-c-sealant): Home & Trade Services | (209) 296-4531
 - [A R J Painting](https://amadorlocal.com/business?id=a-r-j-painting): Home & Trade Services | (209) 295-6707
 - [Access Sewer](https://amadorlocal.com/business?id=access-sewer): Home & Trade Services | (916) 605-8643
@@ -1170,7 +1171,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Ar Technologies](https://amadorlocal.com/business?id=ar-technologies): Home & Trade Services | (209) 418-5736
 - [Arno E. Sullivan, D](https://amadorlocal.com/business?id=arno-e-sullivan-d): Professional & Financial Services | 20104 CA-88, Pine Grove | (209) 296-5755
 - [Asphalt Sealcoat Service](https://amadorlocal.com/business?id=asphalt-sealcoat-service): Home & Trade Services | (209) 223-2906
-- [Austins Mobile Welding](https://amadorlocal.com/business?id=austins-mobile-welding): Professional & Financial Services | 11110 Clinton Bar Rd, Pine Grove | (209) 304-6761
+- [Austins Mobile Welding](https://amadorlocal.com/business?id=austins-mobile-welding): Home & Trade Services | 11110 Clinton Bar Rd, Pine Grove | (209) 304-6761
 - [Bank of Stockton](https://amadorlocal.com/business?id=bank-of-stockton): Professional & Financial Services | 20004 Highway 88, Pine Grove | (209) 296-7084 | https://bankofstockton.com
 - [Belinda & Steve's Feed Seed & Supply](https://amadorlocal.com/business?id=belinda-steve-s-feed-seed-supply): Shopping & Antiques | 20200 CA-88 Ste 1 Suite 1, Pine Grove | (209) 296-8944 | https://belindaandsteves.com
 - [Bella Rose Children’s Boutique](https://amadorlocal.com/business?id=bella-rose-childrens-boutique): Shopping & Antiques | 19698 CA-88, Pine Grove | (209) 395-8853
@@ -1189,7 +1190,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Christian Builders Inc](https://amadorlocal.com/business?id=christian-builders-inc): Home & Trade Services | 20100 S Cedar Ln, Pine Grove | (209) 296-4425
 - [Clinton Alan J Construction](https://amadorlocal.com/business?id=clinton-alan-j-construction): Home & Trade Services | (209) 418-8536
 - [Coffee Tree](https://amadorlocal.com/business?id=coffee-tree): Restaurants & Cafes | 19660 CA-88, Pine Grove | (530) 663-8000
-- [Col Peter R OD](https://amadorlocal.com/business?id=col-peter-r-od): Professional & Financial Services | 13828 Gold Mine Rd # 2, Pine Grove | (209) 296-5565
+- [Col Peter R OD](https://amadorlocal.com/business?id=col-peter-r-od): Health, Beauty & Wellness | 13828 Gold Mine Rd # 2, Pine Grove | (209) 296-5565
 - [Custom Knitting & Gifts by Claudia](https://amadorlocal.com/business?id=custom-knitting-gifts-by-claudia): Shopping & Antiques | 20108 CA-88, Pine Grove | (209) 283-4355
 - [D & K Electric](https://amadorlocal.com/business?id=d-k-electric): Home & Trade Services | 13707 Petersen Ranch Dr, Pine Grove | (209) 296-2776 | https://www.electricianincalifornia.com/electrician-in-pine-grove
 - [D' Mean Bean](https://amadorlocal.com/business?id=d-mean-bean): Restaurants & Cafes
@@ -1237,7 +1238,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Kirkpatrick Painting](https://amadorlocal.com/business?id=kirkpatrick-painting): Home & Trade Services | (209) 770-0712
 - [KK Enterprises](https://amadorlocal.com/business?id=kk-enterprises): Home & Trade Services | 14070 Spring Canyon Ln, Pine Grove | (209) 419-0971
 - [Koko Roofing](https://amadorlocal.com/business?id=koko-roofing): Home & Trade Services | (209) 223-0990
-- [Konieczka Concrete](https://amadorlocal.com/business?id=konieczka-concrete): Professional & Financial Services | (209) 296-3414
+- [Konieczka Concrete](https://amadorlocal.com/business?id=konieczka-concrete): Home & Trade Services | (209) 296-3414
 - [Ks Pro Remodeling](https://amadorlocal.com/business?id=ks-pro-remodeling): Home & Trade Services | (916) 533-1946
 - [L&D Payne's Pioneer Glass](https://amadorlocal.com/business?id=l-d-payne-s-pioneer-glass): Home & Trade Services | 19698 CA-88, Pine Grove | (209) 296-1500
 - [Las Minas Mexican Restaurant](https://amadorlocal.com/business?id=las-minas-mexican-restaurant): Restaurants & Cafes | 20220 CA-88, Pine Grove | (209) 296-6400 | https://www.lasminasrestaurant.com.mx
@@ -1255,7 +1256,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Michael Konieczka Steven](https://amadorlocal.com/business?id=michael-konieczka-steven): Home & Trade Services | (209) 418-8581
 - [Mountain Air](https://amadorlocal.com/business?id=mountain-air): Home & Trade Services | 14441 Spurlock Ln Unit A, Pine Grove | (209) 296-7497 | https://www.mountainairca.com
 - [Mozac Home Renovation & Ideas](https://amadorlocal.com/business?id=mozac-home-renovation-ideas): Home & Trade Services | (209) 598-7138
-- [MTE Welding & Fabrication](https://amadorlocal.com/business?id=mte-welding-fabrication): Professional & Financial Services | 14955 Ponderosa Way, Pine Grove | (209) 296-6895 | https://www.mteengineering.com
+- [MTE Welding & Fabrication](https://amadorlocal.com/business?id=mte-welding-fabrication): Home & Trade Services | 14955 Ponderosa Way, Pine Grove | (209) 296-6895 | https://www.mteengineering.com
 - [Munnerlyn's Ice Creamery](https://amadorlocal.com/business?id=munnerlyn-s-ice-creamery): Restaurants & Cafes | 20145 Hwy 88, Pine Grove | (209) 296-4400
 - [N6](https://amadorlocal.com/business?id=n6): Home & Trade Services | (209) 996-2073
 - [Nixon Mary Louise CPA](https://amadorlocal.com/business?id=nixon-mary-louise-cpa): Professional & Financial Services | 20124 CA-88, Pine Grove | (209) 296-7500
@@ -1353,7 +1354,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Camp Winton BSA](https://amadorlocal.com/business?id=camp-winton-bsa): Professional & Financial Services | 40800 CA-88, Pioneer | (916) 929-1417 | https://www.gec-bsa.org/camping
 - [Canyon View Venue](https://amadorlocal.com/business?id=canyon-view-venue): Events, Weddings & Catering | 24380 Red Corral Rd, Pioneer | (209) 401-7184 | https://thecanyonview.net
 - [Cheryl Weatherford Yoga](https://amadorlocal.com/business?id=cheryl-weatherford-yoga): Health, Beauty & Wellness | 36649 Tiger Creek Rd, Pioneer | (510) 882-8302
-- [Chip Watson Concrete](https://amadorlocal.com/business?id=chip-watson-concrete): Professional & Financial Services | (209) 295-4767
+- [Chip Watson Concrete](https://amadorlocal.com/business?id=chip-watson-concrete): Home & Trade Services | (209) 295-4767
 - [Chris Mova](https://amadorlocal.com/business?id=chris-mova): Professional & Financial Services | 24146 CA-88, Pioneer
 - [Chris Reis Construction](https://amadorlocal.com/business?id=chris-reis-construction): Home & Trade Services | (209) 295-1259
 - [Christopher Parkey](https://amadorlocal.com/business?id=christopher-parkey): Home & Trade Services | (209) 223-2255
@@ -1424,7 +1425,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Pine Grove Tire - Independent Automotive Service Center](https://amadorlocal.com/business?id=pine-grove-tire-independent-automotive-service-center): Auto & Transportation | 24460 CA-88, Pioneer | (209) 295-3788
 - [Pinnacle Painting](https://amadorlocal.com/business?id=pinnacle-painting): Home & Trade Services | 16970 Pine Needle Dr, Pioneer | (209) 295-5166
 - [Pioneer Community Veterans Hall](https://amadorlocal.com/business?id=pioneer-community-veterans-hall): Community & Nonprofits | 25100 Buckhorn Ridge Road, Pioneer | (209) 295-3377 | starting March 2, 2024: Daily - 10:0
-- [Pioneer Family Practice](https://amadorlocal.com/business?id=pioneer-family-practice): Professional & Financial Services | 24685 CA-88, Pioneer | (209) 295-5544 | https://www.sutteramador.org
+- [Pioneer Family Practice](https://amadorlocal.com/business?id=pioneer-family-practice): Health, Beauty & Wellness | 24685 CA-88, Pioneer | (209) 295-5544 | https://www.sutteramador.org
 - [Pioneer Gcm](https://amadorlocal.com/business?id=pioneer-gcm): Groceries & Specialty Food | 26810 Silver Dr, Pioneer
 - [Pioneer Hardware - Rural Home & Property Supplier](https://amadorlocal.com/business?id=pioneer-hardware-rural-home-property-supplier): Home & Trade Services | 24480 CA-88, Pioneer | (209) 295-7084 | https://www.pioneerhardware.com
 - [Pioneer Mart](https://amadorlocal.com/business?id=pioneer-mart): Groceries & Specialty Food | 24140 Highway 88, Pioneer
@@ -1614,7 +1615,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Schmitz Wines](https://amadorlocal.com/business?id=schmitz-wines): Wineries & Tasting Rooms | 17585 State Highway 49, Plymouth
 - [Scott Harvey Tasting Room](https://amadorlocal.com/business?id=scott-harvey-tasting-room): Wineries & Tasting Rooms | 10861 Shenandoah Road, Plymouth | (209) 245-3670 | https://scottharveywines.com | Daily 11:00 AM - 5:00 PM; Scott Harvey Winery & Tasting Room
 - [Sera Fina Cellars](https://amadorlocal.com/business?id=sera-fina-cellars): Wineries & Tasting Rooms | 17000 Latrobe Rd, Plymouth | (209) 267-0900 | https://serafinacellars.com
-- [Shades Window and Mini-Blind Cleaners](https://amadorlocal.com/business?id=shades-window-and-mini-blind-cleaners): Professional & Financial Services | (530) 621-1672
+- [Shades Window and Mini-Blind Cleaners](https://amadorlocal.com/business?id=shades-window-and-mini-blind-cleaners): Home & Trade Services | (530) 621-1672
 - [Shenadoah Nursery & Landscaping](https://amadorlocal.com/business?id=shenadoah-nursery-landscaping): Home & Trade Services | (209) 245-6794
 - [Shenandoah Investment Properties](https://amadorlocal.com/business?id=shenandoah-investment-properties): Real Estate | 12455 Steiner Rd, Plymouth
 - [Shenandoah Nursery & Landscaping](https://amadorlocal.com/business?id=shenandoah-nursery-landscaping): Home & Trade Services | (209) 607-3025
@@ -1776,7 +1777,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Highway 49 Market and Fuel - Sutter Hill Station](https://amadorlocal.com/business?id=highway-49-market-and-fuel-sutter-hill-station): Groceries & Specialty Food | 4 Ridge Rd, Sutter Creek | (209) 560-3008 | https://www.76.com/station/U76-HIGHWAY-49-MARKET-N-FUEL-0000907245
 - [Home Inspired](https://amadorlocal.com/business?id=home-inspired): Restaurants & Cafes | 85 Main Street, Sutter Creek | (916) 204-0226 | Thursday - Sunday 10 am - 5pm
 - [Hotel Sutter](https://amadorlocal.com/business?id=hotel-sutter): Lodging & Camping | 53 Main St, Sutter Creek | (209) 267-0242 | https://www.hotelsutter.com
-- [Howard's Body Shop](https://amadorlocal.com/business?id=howard-s-body-shop): Shopping & Antiques | 380 Spanish St, Sutter Creek | (209) 267-5538 | https://howardsbodyshopsuttercreek.com
+- [Howard's Body Shop](https://amadorlocal.com/business?id=howard-s-body-shop): Auto & Transportation | 380 Spanish St, Sutter Creek | (209) 267-5538 | https://howardsbodyshopsuttercreek.com
 - [Inn at 161](https://amadorlocal.com/business?id=inn-at-161): Lodging & Camping | 161 Hanford Street, Sutter Creek | (209) 267-1039 | https://innat161.com
 - [InnLight Marketing](https://amadorlocal.com/business?id=innlight-marketing): Groceries & Specialty Food | (831) 241-2243 | https://innlightmarketing.com
 - [Italian Benevolent Society](https://amadorlocal.com/business?id=italian-benevolent-society): Restaurants & Cafes | 581 Hwy 49, Sutter Creek | (209) 781-5388 | https://www.italianbenevolentsociety.com
@@ -1900,7 +1901,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Sweet Pea Septic Service](https://amadorlocal.com/business?id=sweet-pea-septic-service): Home & Trade Services | 11761 Sweet Pea Way, Sutter Creek | (209) 296-7730 | https://www.sweetpeaseptic.com
 - [Taylered Marketing](https://amadorlocal.com/business?id=taylered-marketing): Groceries & Specialty Food | (209) 361-4203
 - [Taylor Landscaping](https://amadorlocal.com/business?id=taylor-landscaping): Home & Trade Services | (209) 304-7100
-- [Terry F. Holland, DC](https://amadorlocal.com/business?id=terry-f-holland-dc): Professional & Financial Services | 14 Bryson Dr, Sutter Creek | (209) 223-2307
+- [Terry F. Holland, DC](https://amadorlocal.com/business?id=terry-f-holland-dc): Health, Beauty & Wellness | 14 Bryson Dr, Sutter Creek | (209) 223-2307
 - [The Antique Gardener](https://amadorlocal.com/business?id=the-antique-gardener): Shopping & Antiques | 80 Main St, Sutter Creek | (209) 267-5551 | Wednesday - Monday from 11 a.m. to 5 p.m.
 - [The Arc of Amador & Calaveras](https://amadorlocal.com/business?id=the-arc-of-amador-calaveras): Professional & Financial Services | 75 Academy Drive, Sutter Creek | (209) 267-5996 | https://arcofamador.org
 - [The Blonde Desperado](https://amadorlocal.com/business?id=the-blonde-desperado): Shopping & Antiques | 47 Main Street, Sutter Creek | (209) 559-0067
@@ -1922,7 +1923,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Underground MMA and Amador gym and fitness](https://amadorlocal.com/business?id=underground-mma-and-amador-gym-and-fitness): Health, Beauty & Wellness | 130 Lincoln Ave, Sutter Creek | (209) 304-6349
 - [Unique Boutique for U](https://amadorlocal.com/business?id=unique-boutique-for-u): Shopping & Antiques | 16 Eureka St, Sutter Creek | (209) 267-1806 | Mon - Sun: 11:00am - 5:00pm; Closed
 - [Uphill Vineyards](https://amadorlocal.com/business?id=uphill-vineyards): Wineries & Tasting Rooms | 46 Main Street, Sutter Creek | (707) 718-1121 | https://www.uphillvineyards.com | Friday, noon to 6, Saturday and Sunday, 11 to 6; Monday, noon to 6
-- [Vanessa Floyd DRE#02142041](https://amadorlocal.com/business?id=vanessa-floyd-dre-02142041): Professional & Financial Services | 54 Main St, Sutter Creek | (209) 217-4356 | https://www.sothebysrealty.com/eng/associate/180-a-df21082017481050962/vanessa-floyd
+- [Vanessa Floyd DRE#02142041](https://amadorlocal.com/business?id=vanessa-floyd-dre-02142041): Real Estate | 54 Main St, Sutter Creek | (209) 217-4356 | https://www.sothebysrealty.com/eng/associate/180-a-df21082017481050962/vanessa-floyd
 - [Vicari Electric](https://amadorlocal.com/business?id=vicari-electric): Home & Trade Services | 10850 Sutter Cir, Sutter Creek | (916) 801-9226 | https://www.vicarielectric.com
 - [Village Builders](https://amadorlocal.com/business?id=village-builders): Home & Trade Services | (209) 419-0254
 - [Village Real Estate](https://amadorlocal.com/business?id=village-real-estate): Real Estate | 52 Main St, Sutter Creek | (209) 267-5280 | https://www.villagerealestate4u.com
@@ -2062,7 +2063,7 @@ Amador County is in the Sierra Nevada foothills of California's Gold Country, ab
 - [Rich Hoffman Gallery](https://amadorlocal.com/business?id=rich-hoffman-gallery): Attractions, Arts & Recreation | (209) 304-3730
 - [RJ PRO Tech Group, Inc](https://amadorlocal.com/business?id=rj-pro-tech-group-inc): Professional & Financial Services | 1919 Vista Del Lago Dr suite 3 Valley Springs | (209) 920-4077 | https://www.rj-pro.net
 - [Rocky Mountain Elk Foundation](https://amadorlocal.com/business?id=rocky-mountain-elk-foundation): Community & Nonprofits | (530) 919-4255 | https://www.rmef.org
-- [Rogue Metalworking](https://amadorlocal.com/business?id=rogue-metalworking): Professional & Financial Services | https://Roguemetalworking.com
+- [Rogue Metalworking](https://amadorlocal.com/business?id=rogue-metalworking): Home & Trade Services | https://Roguemetalworking.com
 - [Round Table Pizza](https://amadorlocal.com/business?id=round-table-pizza): Restaurants & Cafes | (209) 223-1232 | https://ordering.roundtablepizza.com/site/gl
 - [Sagebrook Ledger](https://amadorlocal.com/business?id=sagebrook-ledger): Professional & Financial Services | https://sagebrookledger.com
 - [Savvy Ninja Marketing](https://amadorlocal.com/business?id=savvy-ninja-marketing): Professional & Financial Services | (209) 332-8269 | https://savvyninjamarketing.com
