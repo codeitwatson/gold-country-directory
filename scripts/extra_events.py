@@ -3,6 +3,9 @@
   events.csv        hand-added events (one-offs and weekly repeats), edited in the repo
   casino_events()   Jackson Rancheria, Acorn Ridge, Black Oak and Chicken Ranch, read from their own sites every morning.
                   Harrah's Northern California blocks automated reads, so its lineup is added to events.csv by hand.
+  community_events() public calendars with machine-readable feeds: Amador Vintners, Sutter Creek Theatre and
+                  the myMotherLode.com community calendar (see COMMUNITY). Visit Murphys answers automated reads with a
+                  bot check, so it is not read; its bigger events reach us through GoCalaveras and myMotherLode.
 
 scrape.py events adds both to each county's list; apply_local() re-applies events.csv to the
 current files without any network access (handy right after editing the CSV)."""
@@ -253,6 +256,177 @@ def casino_events(county, get, today, horizon):
     return out
 
 
+# ------------------------------------------------------------------ community calendars
+# Public calendars that publish machine-readable events (The Events Calendar REST API, iCal, or schema.org JSON-LD).
+# Each event is placed in the county whose town list matches its venue; events outside the three counties are dropped.
+SKIP = re.compile(r'board of supervisors|planning commission|city council|council meeting|town hall meeting|committee meeting|'
+                  r'agenda|public hearing|memorial service|celebration of life|funeral|obituar|\bcanceled\b|\bcancelled\b|\bpostponed\b', re.I)
+
+
+def _clean(s):
+    s = H.unescape(re.sub(r'<[^>]+>', ' ', s or ''))
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def _blurb(s, n=200):
+    t = _clean(s)
+    parts = re.split(r'(?<=[.!?])\s+(?=[A-Z])', t)
+    out = ''
+    for p in parts:
+        if len(out) + len(p) > n and out:
+            break
+        out = (out + ' ' + p).strip()
+    if len(out) > n:
+        out = out[:n].rsplit(' ', 1)[0] + '...'
+    return out.replace('—', ', ')
+
+
+def _time(hhmm):
+    m = re.match(r'(\d\d):(\d\d)', hhmm or '')
+    if not m or hhmm.startswith('00:00'):
+        return ''
+    h = int(m.group(1))
+    return f'{(h - 1) % 12 + 1}:{m.group(2)} {"pm" if h >= 12 else "am"}'
+
+
+def _place(text, default_county=None):
+    """(county, town) for a venue/address string, or (default_county, '') when nothing matches."""
+    from process import find_town
+    for c in ('amador', 'calaveras', 'tuolumne'):
+        t = find_town(text, c)
+        if t:
+            return c, t
+    return default_county, ''
+
+
+def _keep(title):
+    return title and not SKIP.search(title)
+
+
+def tribe_calendar(get, base, src, today, horizon, default_county=None, default_town=''):
+    """Sites running The Events Calendar (WordPress) expose /wp-json/tribe/events/v1/events."""
+    out, page = {'amador': [], 'calaveras': [], 'tuolumne': []}, 1
+    while page <= 20:
+        r = get(f'{base}/wp-json/tribe/events/v1/events', params={'start_date': today, 'end_date': horizon, 'per_page': 50, 'page': page})
+        if not r or r.status_code != 200:
+            print(f'  {src}: page {page} failed', r.status_code if r else 'no response')
+            break
+        j = r.json()
+        for e in j.get('events', []):
+            title = _clean(e.get('title'))
+            if not _keep(title):
+                continue
+            v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
+            where = ' '.join(filter(None, [v.get('venue'), v.get('address'), v.get('city'), v.get('zip')]))
+            county, town = _place(where, default_county)
+            if not county:
+                continue
+            ev = _ev(title, e['start_date'][:10], '' if e.get('all_day') else _time(e['start_date'][11:16]),
+                     _clean(v.get('venue')) or town or default_town, town or default_town, _blurb(e.get('description') or e.get('excerpt')),
+                     e.get('website') or e.get('url') or '', e.get('end_date', '')[:10], src=src)
+            out[county].append(ev)
+        if not j.get('next_rest_url'):
+            break
+        page += 1
+    return out
+
+
+def ical_calendar(get, url, src, today, horizon, default_county=None):
+    """A plain iCal feed. Recurring rules are not expanded (these feeds list each occurrence)."""
+    out = {'amador': [], 'calaveras': [], 'tuolumne': []}
+    r = get(url, timeout=90)
+    if r is not None:
+        r.encoding = 'utf-8'
+    if not r or r.status_code != 200 or 'BEGIN:VCALENDAR' not in r.text[:2000]:
+        print(f'  {src}: feed failed', r.status_code if r else 'no response')
+        return out
+    text = re.sub(r'\r?\n[ \t]', '', r.text)  # unfold long lines
+    for block in text.split('BEGIN:VEVENT')[1:]:
+        f = {}
+        for line in block.split('\n'):
+            m = re.match(r'([A-Z-]+)(;[^:]*)?:(.*)', line.strip())
+            if m and m.group(1) not in f:
+                f[m.group(1)] = (m.group(2) or '', m.group(3))
+        st = f.get('DTSTART', ('', ''))[1]
+        if not re.match(r'\d{8}', st):
+            continue
+        date = f'{st[:4]}-{st[4:6]}-{st[6:8]}'
+        en = f.get('DTEND', ('', ''))[1]
+        end = f'{en[:4]}-{en[4:6]}-{en[6:8]}' if re.match(r'\d{8}', en) else ''
+        if 'VALUE=DATE' in f.get('DTEND', ('', ''))[0] and end:  # all-day DTEND is exclusive
+            end = (_d(end) - datetime.timedelta(days=1)).isoformat()
+        if (end or date) < today or date > horizon:
+            continue
+        unesc = lambda s: s.replace('\\n', ' ').replace('\\,', ',').replace('\\;', ';').replace('\\\\', '\\')
+        title = _clean(unesc(f.get('SUMMARY', ('', ''))[1]))
+        if not _keep(title):
+            continue
+        loc = _clean(unesc(f.get('LOCATION', ('', ''))[1]))
+        county, town = _place(loc, default_county)
+        if not county:
+            continue
+        tm = _time(st[9:11] + ':' + st[11:13]) if 'T' in st and 'VALUE=DATE' not in f['DTSTART'][0] else ''
+        venue = loc.split(',')[0].strip() if loc else town
+        out[county].append(_ev(title, date, tm, venue[:80], town, _blurb(unesc(f.get('DESCRIPTION', ('', ''))[1])),
+                               f.get('URL', ('', ''))[1].strip(), end, src=src))
+    return out
+
+
+def jsonld_calendar(get, url, src, county, town, venue, today, horizon):
+    out = {'amador': [], 'calaveras': [], 'tuolumne': []}
+    r = get(url)
+    if not r or r.status_code != 200:
+        print(f'  {src}: page failed', r.status_code if r else 'no response')
+        return out
+    stack, page = [], r.content.decode('utf-8', 'replace')
+    for blob in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page, re.S):
+        try:
+            stack.append(json.loads(blob.strip()))
+        except ValueError:
+            pass
+    while stack:
+        x = stack.pop()
+        if isinstance(x, list):
+            stack += x
+            continue
+        if not isinstance(x, dict):
+            continue
+        stack += [v for v in x.values() if isinstance(v, (list, dict))]
+        if 'Event' not in str(x.get('@type', '')) or not x.get('startDate'):
+            continue
+        title = _clean(x.get('name'))
+        date = x['startDate'][:10]
+        if not _keep(title) or date < today or date > horizon:
+            continue
+        out[county].append(_ev(title, date, _time(x['startDate'][11:16]), venue, town, _blurb(x.get('description')), x.get('url') or url, src=src))
+    return out
+
+
+COMMUNITY = [
+    # (label, function) ; each function returns {county: [events]}
+    ('Amador Vintners (amadorwine.com)', lambda g, t, h: tribe_calendar(g, 'https://amadorwine.com', 'amadorwine', t, h, 'amador')),
+    ('Sutter Creek Theatre', lambda g, t, h: jsonld_calendar(g, 'https://suttercreektheatre.com/', 'suttercreektheatre', 'amador', 'Sutter Creek', 'Sutter Creek Theatre', t, h)),
+    ('myMotherLode.com community calendar', lambda g, t, h: ical_calendar(g, 'https://www.mymotherlode.com/events/?ical=1', 'mymotherlode', t, h)),
+]
+_community_cache = {}
+
+
+def community_events(county, get, today, horizon):
+    """Read every community calendar once per run (they can cover several counties) and return this county's events."""
+    if not _community_cache:
+        for label, fn in COMMUNITY:
+            try:
+                got = fn(get, today, horizon)
+                print(f'  {label}: ' + ', '.join(f'{c} {len(v)}' for c, v in got.items()))
+            except Exception as ex:
+                print(f'  {label}: failed', ex)
+                got = {}
+            for c, v in got.items():
+                _community_cache.setdefault(c, []).extend(v)
+        _community_cache.setdefault('_done', [])
+    return list(_community_cache.get(county, []))
+
+
 # ------------------------------------------------------------------ local re-apply
 def apply_local():
     """Swap the hand-added rows in raw/ and build/ events files for the current events.csv. No network."""
@@ -268,15 +442,28 @@ def apply_local():
             print(p, len(ev))
 
 
+PRIORITY = {'': 0, None: 0, 'casino': 1, 'manual': 2}  # tourism calendars win, community calendars last
+
+
+def _key(title):
+    t = re.sub(r'&#?\w+;', '', title.lower())
+    t = re.sub(r'\b(the|a|an|at|in|of|and|presents?|live music|annual|\d+(st|nd|rd|th))\b', ' ', t)
+    return re.sub(r'[^a-z0-9]', '', t)
+
+
 def dedupe(ev):
-    seen, uniq = set(), []
-    for e in sorted(ev, key=lambda e: (e['date'], e['title'])):
-        k = (e['date'], re.sub(r'[^a-z0-9]', '', e['title'].lower()))
-        if k in seen or not e['title']:
+    """One row per event per day. The same event listed by two calendars ('Holiday Market at Vino Noceto' and
+    'Vino Noceto - Holiday Market') counts once: same date and one simplified title contains the other's first 14 letters."""
+    by_day = {}
+    for e in sorted(ev, key=lambda e: (e['date'], PRIORITY.get(e.get('src'), 3), e['title'])):
+        if not e['title']:
             continue
-        seen.add(k)
-        uniq.append(e)
-    return uniq
+        k = _key(e['title'])
+        day = by_day.setdefault(e['date'], [])
+        if any(k == j or (len(k) >= 10 and len(j) >= 10 and (k[:14] in j or j[:14] in k)) for j, _ in day):
+            continue
+        day.append((k, e))
+    return [e for d in sorted(by_day) for _, e in by_day[d]]
 
 
 if __name__ == '__main__':

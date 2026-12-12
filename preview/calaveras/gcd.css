@@ -652,3 +652,83 @@ html.gcd-site #gcd~*:not(script):not(style):not(link):not(.toast):not([data-gcd-
 @media (max-width:860px){.gcd .faqw{grid-template-columns:1fr}}
 .gcd .cal .more{align-self:flex-start;margin-top:2px;padding:4px 8px;border:0;border-radius:6px;background:transparent;color:var(--dom);font:600 12px/1.2 var(--sans);cursor:pointer;text-decoration:underline;text-underline-offset:2px;min-height:24px}
 .gcd .cal .more:hover{background:var(--domsoft)}
+.gcd .form .seg{border:0;padding:0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:8px;height:auto;overflow:visible;min-width:0}
+.gcd .form .seg legend{font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);margin-bottom:10px;padding:0}
+.gcd .form .seg label{display:inline-flex;flex-direction:row;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--line);border-radius:99px;cursor:pointer;font:500 14px/1.2 var(--sans);text-transform:none;letter-spacing:0;color:var(--ink);background:#fff}
+.gcd .form .seg label:has(input:checked){border-color:var(--dom);background:var(--domsoft)}
+.gcd .form .seg input{accent-color:var(--dom);margin:0;width:16px;height:16px;padding:0;border:0;background:none;box-shadow:none;appearance:auto;-webkit-appearance:radio;flex:none}
+.gcd .form .fsub{font:600 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin:10px 0 0}
+.gcd .form [data-addok].err{color:#a3261f}
+.gcd .form [aria-invalid]{border-color:#a3261f}
+
+/* CONTRAST: text that sits on photos. Each scrim is tuned so text still passes WCAG AA even on a pure white photo
+   (snow, sky, bright paper), so no photo swap can make the words hard to read. */
+.gcd .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.58) 24%,color-mix(in srgb,var(--night) 74%,transparent) 44%,color-mix(in srgb,var(--night) 90%,transparent) 68%,color-mix(in srgb,var(--night) 96%,transparent) 100%)}
+.gcd .hero .kick,.gcd .phero .kick{color:#fff}
+.gcd .hero .kick::before,.gcd .phero .kick::before{background:var(--acc2)}
+.gcd .hero h1,.gcd .hero .lede,.gcd .phero h1,.gcd .phero p.sub,.gcd .pc h3,.gcd .evf h3,.gcd .ndc h3,.gcd .mt.ph h3,.gcd .lxs figcaption,.gcd .cta h2{text-shadow:0 1px 2px rgba(0,0,0,.35),0 2px 18px rgba(0,0,0,.35)}
+.gcd .hero .lede{color:rgba(255,255,255,.92)}
+.gcd .qp a{background:rgba(0,0,0,.4);border-color:rgba(255,255,255,.3)}
+.gcd .phero::before{background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.55) 26%,color-mix(in srgb,var(--night) 78%,transparent) 48%,color-mix(in srgb,var(--night) 92%,transparent) 76%,color-mix(in srgb,var(--night) 96%,transparent) 100%)}
+.gcd .phero p.sub,.gcd .phero .meta{color:rgba(255,255,255,.92)}
+.gcd .pc::before{background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.12) 20%,rgba(0,0,0,.12) 38%,rgba(0,0,0,.7) 62%,rgba(0,0,0,.9) 100%)}
+.gcd .pc .no{opacity:1}
+.gcd .mt.ph::before{background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.15) 28%,rgba(0,0,0,.5) 52%,rgba(0,0,0,.86) 78%,rgba(0,0,0,.9) 100%)}
+.gcd .mt.ph .ct{opacity:1}
+.gcd .mt.ph p{color:rgba(255,255,255,.9)}
+.gcd .evf::before{background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.45) 18%,color-mix(in srgb,var(--night) 84%,transparent) 36%,color-mix(in srgb,var(--night) 94%,transparent) 60%,var(--night) 100%)}
+.gcd .evf p{color:rgba(255,255,255,.9)}
+.gcd .lxs::after{height:62%;background:linear-gradient(transparent,rgba(0,0,0,.6) 45%,rgba(0,0,0,.88))}
+.gcd .lxcr{color:rgba(255,255,255,.88)}
+.gcd .ndc::before{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.6) 32%,rgba(0,0,0,.86) 58%,rgba(0,0,0,.92) 100%)}
+.gcd .ndc .kick{opacity:1}
+.gcd .ndc h3 em{opacity:1}
+.gcd .ndc p{color:rgba(255,255,255,.9)}
+.gcd .cta p{color:rgba(255,255,255,.9)}
+@media (max-width:900px){.gcd .cta::before{background:linear-gradient(180deg,color-mix(in srgb,var(--night) 80%,transparent),color-mix(in srgb,var(--night) 88%,transparent))}}
+.gcd .hdr:not(.ov) .kpill.adv{color:var(--dom)}
+.gcd .pc::before{background:linear-gradient(180deg,rgba(0,0,0,.74) 0%,rgba(0,0,0,.45) 13%,rgba(0,0,0,.1) 28%,rgba(0,0,0,.12) 38%,rgba(0,0,0,.7) 62%,rgba(0,0,0,.9) 100%)}
+.gcd .mt.ph::before{background:linear-gradient(180deg,rgba(0,0,0,.74) 0%,rgba(0,0,0,.45) 16%,rgba(0,0,0,.15) 30%,rgba(0,0,0,.5) 52%,rgba(0,0,0,.86) 78%,rgba(0,0,0,.9) 100%)}
+.gcd .pc .no,.gcd .mt.ph .ct{text-shadow:0 1px 3px rgba(0,0,0,.5)}
+/* phones: the featured event photo sits above its text instead of behind it */
+@media (max-width:900px){
+ .gcd .evf{min-height:0;padding-top:calc(56vw - 6px);background:var(--night)}
+ .gcd .evf img{bottom:auto;height:56vw}
+ .gcd .evf::before{background:linear-gradient(180deg,transparent 0,transparent calc(56vw - 140px),color-mix(in srgb,var(--night) 70%,transparent) calc(56vw - 60px),var(--night) 56vw,var(--night) 100%)}
+}
+.gcd .foot .base{color:rgba(246,239,230,.68)}
+@media (max-width:900px){.gcd .phero.room .wrap{padding-bottom:132px}}
+.gcd .night .legend{color:rgba(246,239,230,.78)}
+.gcd .mt.ph .ct,.gcd .pc .no{padding:5px 10px;border-radius:99px;background:rgba(0,0,0,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);line-height:1}
+.gcd .pc .no{top:14px;left:14px}
+.gcd .mt.ph .ct{top:12px;right:12px}
+/* phones: the slideshow gets its own clear window at the top, with its caption on the photo; the words sit below it */
+@media (max-width:860px){
+ .gcd .hero{min-height:0;justify-content:flex-start;--win:max(340px,min(62svh,520px))}
+ .gcd .hero .slides{bottom:auto;height:var(--win)}
+ .gcd .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 120px,rgba(0,0,0,0) calc(var(--win) - 230px),color-mix(in srgb,var(--night) 62%,transparent) calc(var(--win) - 110px),color-mix(in srgb,var(--night) 92%,transparent) calc(var(--win) - 30px),var(--night) var(--win),var(--night) 100%)}
+ .gcd .hero .in{padding-top:calc(var(--win) - 118px)}
+ .gcd .hero .in .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .gcd .hero .in .wrap>*{min-width:0}
+ .gcd .hero .cap{order:-1;min-width:0;margin-bottom:38px;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+ .gcd .hero .cap b{font-size:26px}
+ .gcd .hero h1{margin-top:18px}
+}
+@media (max-width:380px){.gcd .wm{gap:8px}.gcd .wm em{font-size:21px}.gcd .wm b{letter-spacing:.18em;padding-left:8px}}
+.gcd .hdr.ov:not(.sc){background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.18) 70%,transparent)}
+.gcd .hdr.ov .wm b{opacity:1}
+@media (max-width:860px){.gcd .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.6) 0,rgba(0,0,0,.32) 80px,rgba(0,0,0,0) 150px,rgba(0,0,0,0) calc(var(--win) - 230px),color-mix(in srgb,var(--night) 62%,transparent) calc(var(--win) - 110px),color-mix(in srgb,var(--night) 92%,transparent) calc(var(--win) - 30px),var(--night) var(--win),var(--night) 100%)}}
+.gcd .hdr.ov:not(.sc) .kpill.adv{color:var(--acc2)}
+.gcd .tcn{display:flex;align-items:center;gap:7px;margin-top:10px;font:600 12.5px/1.3 var(--sans);color:var(--dom)}
+.gcd .tcp{border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card))}
+.gcd .tcp h2{font-size:22px}
+.gcd .tcp p{color:var(--ink2)}
+/* event submission */
+.gcd #addevent{scroll-margin-top:calc(var(--hdr) + 16px)}
+.gcd .aesteps{list-style:none;counter-reset:s;padding:0;margin:26px 0;display:grid;gap:16px}
+.gcd .aesteps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;font-size:17px;color:var(--ink2)}
+.gcd .aesteps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--domsoft);color:var(--dom);font:600 18px var(--serif)}
+.gcd .aesteps b{color:var(--ink);font-weight:600}
+.gcd .calbar [data-goadd]{margin-left:auto}
+@media (max-width:640px){.gcd .calbar [data-goadd]{margin-left:0;width:100%;justify-content:center}}
+@media (max-width:520px){.gcd .form .row2{grid-template-columns:1fr}}

@@ -657,7 +657,6 @@ html.gcd-site #gcd~*:not(script):not(style):not(link):not(.toast):not([data-gcd-
 .gcd .form .seg label{display:inline-flex;flex-direction:row;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--line);border-radius:99px;cursor:pointer;font:500 14px/1.2 var(--sans);text-transform:none;letter-spacing:0;color:var(--ink);background:#fff}
 .gcd .form .seg label:has(input:checked){border-color:var(--dom);background:var(--domsoft)}
 .gcd .form .seg input{accent-color:var(--dom);margin:0;width:16px;height:16px;padding:0;border:0;background:none;box-shadow:none;appearance:auto;-webkit-appearance:radio;flex:none}
-.gcd .form .opt{font-weight:400;color:var(--ink3)}
 .gcd .form .fsub{font:600 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin:10px 0 0}
 .gcd .form [data-addok].err{color:#a3261f}
 .gcd .form [aria-invalid]{border-color:#a3261f}
@@ -724,3 +723,12 @@ html.gcd-site #gcd~*:not(script):not(style):not(link):not(.toast):not([data-gcd-
 .gcd .tcp{border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card))}
 .gcd .tcp h2{font-size:22px}
 .gcd .tcp p{color:var(--ink2)}
+/* event submission */
+.gcd #addevent{scroll-margin-top:calc(var(--hdr) + 16px)}
+.gcd .aesteps{list-style:none;counter-reset:s;padding:0;margin:26px 0;display:grid;gap:16px}
+.gcd .aesteps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;font-size:17px;color:var(--ink2)}
+.gcd .aesteps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--domsoft);color:var(--dom);font:600 18px var(--serif)}
+.gcd .aesteps b{color:var(--ink);font-weight:600}
+.gcd .calbar [data-goadd]{margin-left:auto}
+@media (max-width:640px){.gcd .calbar [data-goadd]{margin-left:0;width:100%;justify-content:center}}
+@media (max-width:520px){.gcd .form .row2{grid-template-columns:1fr}}

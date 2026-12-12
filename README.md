@@ -87,7 +87,11 @@ Privacy: the sites use no advertising or cross-site cookies, so there is no cook
 
 `events.csv` holds events that aren't on the county tourism calendars (a bar's karaoke night, a Chamber newsletter event). One row per event; for something weekly, put the first date in `date` and `weekly` in `repeat` (optional `until`). The daily run adds these to the calendar, and one-off rows drop off once they pass. To apply an edit right away without scraping, run `python scripts/extra_events.py` and rebuild.
 
-Casino events (Jackson Rancheria, Acorn Ridge, Black Oak, Chicken Ranch) are read from the casinos' own pages every morning by `scripts/extra_events.py`. Harrah's Northern California blocks automated reads, so its monthly Louie's lineup goes in `events.csv` by hand. Calaveras County has no casino.
+Casino events (Jackson Rancheria, Acorn Ridge, Black Oak, Chicken Ranch) are read from the casinos' own pages every morning by `scripts/extra_events.py`.
+
+Community calendars are read the same way: Amador Vintners (amadorwine.com), Sutter Creek Theatre, and the myMotherLode.com community calendar (Tuolumne and Calaveras). Each event lands in the county whose town list matches its venue; government meetings, memorial services and canceled events are skipped. When the same event is on two calendars on the same day, the county tourism listing wins. To add another source, see `COMMUNITY` in `scripts/extra_events.py`. Visit Murphys is not read because it answers automated requests with a bot check.
+
+**Event submissions.** The Events page on each county site has an "Add your event" form. It posts to the county's GHL webhook with `type=event`; the GHL workflow tags the contact `event submission` and emails Mindy the details ("Event submission: ..."). A scheduled job reads those emails each evening, checks each event is real, and adds it to `events.csv`. Harrah's Northern California blocks automated reads, so its monthly Louie's lineup goes in `events.csv` by hand. Calaveras County has no casino.
 
 ## Facebook and Instagram
 

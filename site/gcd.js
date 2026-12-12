@@ -123,7 +123,7 @@ const IC = {
   clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 4.5V12l3 2', phone:'M6.6 3.5 9 3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2-.5 2.4A2.5 2.5 0 0 1 18 19.5 15.5 15.5 0 0 1 4.5 6 2.5 2.5 0 0 1 6.6 3.5Z',
   mail:'M3.5 6h17v12h-17zM3.5 6l8.5 7 8.5-7', ig:'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4ZM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM17.2 6.8h.01', fb:'M14 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5H17V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8.2v3H11V21', web:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18',
   share:'M12 3v12M7 8l5-5 5 5M5 13v6h14v-6', arrow:'M5 12h14m-5-5 5 5-5 5', grid:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', list:'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01',
-  filter:'M4 6h16M7 12h10M10 18h4', cal:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4', chev:'M9 6l6 6-6 6', chevl:'M15 6l-6 6 6 6', dir:'M12 2 2 12l10 10 10-10Zm-2 13v-3h4l-1.5-1.5L14 9', copy:'M8 8h12v12H8zM4 16V4h12',
+  filter:'M4 6h16M7 12h10M10 18h4', cal:'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4', chev:'M9 6l6 6-6 6', chevl:'M15 6l-6 6 6 6',plus:'M12 5v14M5 12h14', dir:'M12 2 2 12l10 10 10-10Zm-2 13v-3h4l-1.5-1.5L14 9', copy:'M8 8h12v12H8zM4 16V4h12',
   wine:'M8 2h8l-.6 6.5a3.4 3.4 0 0 1-6.8 0L8 2Zm4 10.5V20m-4 0h8', dining:'M6 2v8a2 2 0 0 0 4 0V2M8 2v20M17 2c-2.2 2.3-2.2 7.5 0 9.5V22', drinks:'M5 4h12l-1.2 15.2A2 2 0 0 1 13.8 21H8.2a2 2 0 0 1-2-1.8L5 4Zm12 4h2a2.5 2.5 0 0 1 0 5h-2.4',
   lodging:'M3 20V8.5L12 3l9 5.5V20M9 20v-6h6v6', shopping:'M5 8h14l-1.2 13H6.2L5 8Zm4 0V6a3 3 0 0 1 6 0v2', food:'M4 10h16l-2 10H6L4 10Zm4-5 2.5 5M16 5l-2.5 5',
   attractions:'M3 20 9 9l4 6 3-4 5 9H3Zm13.5-13a2 2 0 1 0 0-.1', wellness:'M12 21s-8-5-8-11a4.2 4.2 0 0 1 8-1.8A4.2 4.2 0 0 1 20 10c0 6-8 11-8 11Z',
@@ -525,9 +525,43 @@ function events() {
   let cur = new Date(ty, tm - 1, 1); let townF = ''; const openDays = new Set();
   const towns = [...new Set(EVENTS.map(e => e.town))].sort();
   const html = `${pageHero({photo: PH.ev_, crumbs: [[url('home'), 'Home'], ['', 'Events']], kick: 'Updated every morning', title: `What's on in <em>${esc(COUNTY.short)}</em>`, sub: 'Concerts, winery dinners, theater, markets and holiday traditions, pulled daily from local event calendars.', meta: `<span><b>${upcomingEvents().length}</b>upcoming events</span>`})}
-    <div class="wrap" style="padding-top:clamp(40px,5vw,70px);padding-bottom:100px"><div class="calbar"><h2 data-mt></h2><select class="sel" data-et aria-label="Filter by town"><option value="">All towns</option>${towns.map(x => `<option>${esc(x)}</option>`).join('')}</select><button class="ibtn" type="button" data-pm aria-label="Previous month">${svg('chevl', 18)}</button><button class="btn sm" type="button" data-tm>Today</button><button class="ibtn" type="button" data-nm aria-label="Next month">${svg('chev', 18)}</button></div>
-    <div class="cal" data-cal></div><p class="nbev">Also happening next door: ${NET.filter(n => n[0] !== CFG.county).map(([k, n]) => `<a class="lk" href="${CFG.net[k]}${CFG.hashMode ? '' : 'events'}">${n} events ${svg('arrow', 14, 2)}</a>`).join(' ')}</p><h2 style="font-size:26px;margin-top:40px" data-agh>Agenda</h2><div class="agenda" data-ag></div><p class="note">Dates and times come from each organizer's public listing. Please confirm with the venue before you go.</p></div>`;
+    <div class="wrap" style="padding-top:clamp(40px,5vw,70px);padding-bottom:100px"><div class="calbar"><h2 data-mt></h2><select class="sel" data-et aria-label="Filter by town"><option value="">All towns</option>${towns.map(x => `<option>${esc(x)}</option>`).join('')}</select><button class="ibtn" type="button" data-pm aria-label="Previous month">${svg('chevl', 18)}</button><button class="btn sm" type="button" data-tm>Today</button><button class="ibtn" type="button" data-nm aria-label="Next month">${svg('chev', 18)}</button><button class="btn sm pri" type="button" data-goadd>${svg('plus', 16, 2.2)} Add your event</button></div>
+    <div class="cal" data-cal></div><p class="nbev">Also happening next door: ${NET.filter(n => n[0] !== CFG.county).map(([k, n]) => `<a class="lk" href="${CFG.net[k]}${CFG.hashMode ? '' : 'events'}">${n} events ${svg('arrow', 14, 2)}</a>`).join(' ')}</p><h2 style="font-size:26px;margin-top:40px" data-agh>Agenda</h2><div class="agenda" data-ag></div><p class="note">Dates and times come from each organizer's public listing. Please confirm with the venue before you go.</p></div>
+    <section class="sec alt" id="addevent" aria-labelledby="aeh"><div class="wrap alay" style="padding-top:0;padding-bottom:0">
+      <div class="prose"><span class="kick">Free, always</span><h2 id="aeh" style="font-size:clamp(36px,4.4vw,60px);margin:14px 0 20px">Hosting something in <em>${esc(COUNTY.short)}</em>?</h2>
+        <p>Put it on the calendar. Concerts, fundraisers, markets, classes, church dinners, club meetings that welcome the public: if it is happening in ${esc(COUNTY.name)} and anyone can come, we want it here.</p>
+        <ol class="aesteps"><li><span><b>Tell us about it.</b> The form takes about two minutes. Recurring events only need to be sent once.</span></li><li><span><b>We check it.</b> A real person looks at every submission before it goes live.</span></li><li><span><b>It goes on the calendar.</b> Usually within a day, and the best ones land in the Monday ${esc(COUNTY.brand)} Weekly too.</span></li></ol>
+        <p class="muted" style="font-size:15px">Already posted it on Facebook? Paste that link in the form and we will take it from there.</p></div>
+      <section class="panel" aria-label="Add your event"><h2>Add your <em>event</em></h2><form class="form" data-evform novalidate>
+        <fieldset class="seg"><legend>How often does it happen?</legend>${['One time', 'Weekly', 'Monthly', 'Several dates'].map((o, i) => `<label><input type="radio" name="repeat" value="${o}"${i ? '' : ' checked'}> ${o}</label>`).join('')}</fieldset>
+        <label>Event name<input name="event_title" required maxlength="120"></label>
+        <div class="row2"><label>Date<input name="event_date" type="date" required min="${t}"></label><label>End date (multi-day)<input name="event_end" type="date" min="${t}"></label></div>
+        <div class="row2"><label>Time<input name="event_time" placeholder="7:00 pm to 9:00 pm"></label><label>Cost<input name="cost" placeholder="Free, $20, $10 kids"></label></div>
+        <div class="row2"><label>Venue<input name="venue" placeholder="Hall, park, winery..."></label><label>Town<input name="event_town" list="gcdevtowns"></label></div>
+        <datalist id="gcdevtowns">${townsList().map(x => `<option value="${esc(x[0])}">`).join('')}</datalist>
+        <label>Street address<input name="address" autocomplete="off"></label>
+        <label>Link<input name="event_link" type="url" placeholder="Tickets, website or Facebook event (https://...)"></label>
+        <label>What should people know?<textarea name="details" rows="4" placeholder="What it is, who it's for, anything to bring. For several dates, list them here."></textarea></label>
+        <h3 class="fsub">Who should we contact with questions?</h3>
+        <div class="row2"><label>Your name<input name="first_name" required autocomplete="name"></label><label>Your email<input name="email" type="email" required autocomplete="email"></label></div>
+        <label>Your phone<input name="phone" type="tel" autocomplete="tel" placeholder="Optional"></label>
+        <button class="btn pri" type="submit">Send my event ${svg('arrow', 16, 2)}</button>
+        <p class="note" data-evok role="status" aria-live="polite">Your contact details are only used to ask about the event. They are never published.</p></form></section>
+    </div></section>`;
   const after = () => {
+    const ef = $('[data-evform]'), eok = $('[data-evok]');
+    $('[data-goadd]').onclick = () => { $('#addevent').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); setTimeout(() => ef.elements.event_title.focus({preventScroll: true}), 450); };
+    ef.addEventListener('submit', async e => { e.preventDefault();
+      const need = ['event_title', 'event_date', 'first_name', 'email'].map(n => ef.elements[n]);
+      need.forEach(x => x.toggleAttribute('aria-invalid', !x.value.trim() || !x.checkValidity()));
+      const bad = need.find(x => x.hasAttribute('aria-invalid'));
+      if (bad) { eok.textContent = 'Please add the event name, its date, your name and a valid email.'; eok.classList.add('err'); bad.focus(); return; }
+      const d = Object.fromEntries(new FormData(ef).entries());
+      if (d.event_end && d.event_end < d.event_date) d.event_end = '';
+      const btn = ef.querySelector('button[type=submit]'); btn.disabled = true; const res = await sendLead('event', d).catch(() => 'err'); btn.disabled = false;
+      eok.classList.toggle('err', res === 'err');
+      eok.textContent = res === 'err' ? 'Something went wrong. Please email the details to ' + CFG.contact + '.' : res === 'mail' ? 'Opening your email app with the details filled in.' : 'Thank you! ' + d.event_title + ' is on its way. We check every event and usually post it within a day.' + (res === 'preview' ? ' (Preview mode)' : '');
+      if (res !== 'err' && res !== 'mail') { ef.reset(); eok.setAttribute('tabindex', '-1'); eok.focus(); } });
     const draw = () => {
       const y = cur.getFullYear(), m = cur.getMonth(); const ev = EVENTS.filter(e => !townF || e.town === townF);
       $('[data-mt]').textContent = cur.toLocaleString('en-US', {month: 'long', year: 'numeric'});
@@ -571,10 +605,10 @@ function signupBand() {
 }
 async function sendLead(kind, data) {
   const ep = kind === 'advertise' ? (CFG.inquiry || CFG.signup) : CFG.signup;
-  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : kind === 'listing' ? `listing-request,listing-${CFG.county}` : kind === 'spotlight' ? `spotlight-nomination,spotlight-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
+  const body = {...data, county: COUNTY.name, site: COUNTY.brand, page: CFG.page, type: kind, tags: kind === 'advertise' ? `advertiser,advertiser-${CFG.county}` : kind === 'listing' ? `listing-request,listing-${CFG.county}` : kind === 'spotlight' ? `spotlight-nomination,spotlight-${CFG.county}` : kind === 'event' ? `event-submission,event-${CFG.county}` : `newsletter,newsletter-${CFG.county}`, submitted: new Date().toISOString()};
   if (ep) { await fetch(ep, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(body).toString()}); return 'sent'; }
   if (CFG.hashMode) return 'preview';
-  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : kind === 'listing' ? 'Listing request: ' : kind === 'spotlight' ? 'Local of the month nomination: ' : 'Newsletter sign-up: ') + (data.business || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
+  location.href = `mailto:${CFG.contact}?subject=${encodeURIComponent((kind === 'advertise' ? 'Advertising: ' : kind === 'listing' ? 'Listing request: ' : kind === 'spotlight' ? 'Local of the month nomination: ' : kind === 'event' ? 'Event submission: ' : 'Newsletter sign-up: ') + (data.business || data.event_title || data.email || '') + ' (' + COUNTY.short + ')')}&body=${encodeURIComponent(Object.entries(body).map(([k, v]) => k + ': ' + v).join('\n'))}`;
   return 'mail';
 }
 function thisWeek() {
