@@ -364,7 +364,7 @@ function home() {
     <section class="sec"><div class="wrap">
       <div class="sh2" data-rv><div><span class="kick">What are you after?</span><h2>Eat, drink, stay &amp; <em>explore</em></h2></div><a class="lk" href="${url('categories')}">All categories ${svg('arrow', 16, 2)}</a></div>
       <div class="mosaic">${pc.map((c, i) => `<a class="mt ph${i > 1 ? ' t' : ''}" href="${url('category', c[0])}" data-rv style="--d:${i * 80}ms">${img(catPhoto(c[0]), '')}<span class="ic">${svg(c[0], 22)}</span><span class="ct">${c[3]}</span><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p></a>`).join('')}
-        ${rest.map((c, i) => `<a class="mt" href="${url('category', c[0])}" data-rv style="--d:${i * 50}ms"><span class="ic">${svg(c[0], 22)}</span><span class="ct">${c[3]}</span><h3>${esc(c[1])}</h3></a>`).join('')}</div>
+        ${rest.map((c, i) => `<a class="mt ph sm" href="${url('category', c[0])}" data-rv style="--d:${i * 50}ms">${img(catPhoto(c[0]), '')}<span class="ic">${svg(c[0], 22)}</span><span class="ct">${c[3]}</span><h3>${esc(c[1])}</h3></a>`).join('')}</div>
     </div></section>
 
     ${fe ? `<section class="sec night grain">${sparks(18)}<div class="wrap">
