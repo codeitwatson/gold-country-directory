@@ -3,7 +3,7 @@ and write photos/credits.json. Run by the 'Fetch photos' GitHub Action (the phot
 import json, os, io, time, requests
 from urllib.parse import quote
 from PIL import Image
-S = requests.Session(); S.headers['User-Agent'] = 'GoldCountryDirectory/1.0 (https://github.com/codeitwatson/gold-country-directory; mindy@coremapbuilds.com)'
+S = requests.Session(); S.headers['User-Agent'] = 'GoldCountryDirectoryBot/1.0 (+https://goldcountrylocal.com)'
 items = json.load(open('photos/photos.json'))
 credits = {}
 for pid, title, artist, lic in items:
