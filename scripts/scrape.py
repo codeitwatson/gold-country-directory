@@ -1,6 +1,6 @@
 """Scrapers for the Gold Country Directory. Run by GitHub Actions.
 
-  python scripts/scrape.py events       daily: county tourism calendars + casinos (extra_events.py) + events.csv -> build/events_<county>.json
+  python scripts/scrape.py events       daily: county tourism calendars + casinos + community calendars (extra_events.py) + events.csv -> build/events_<county>.json
   python scripts/scrape.py businesses   monthly: all four business sources -> raw/*.json, plus logos and site icons
   python scripts/scrape.py enrich       monthly: read business websites for missing storefront addresses -> raw/enrich.json
 
@@ -16,7 +16,7 @@ S = requests.Session(); S.headers.update(UA)
 def get(url, tries=4, delay=0.4, **kw):
     for a in range(tries):
         try:
-            r = S.get(url, timeout=30, **kw)
+            r = S.get(url, **{'timeout': 30, **kw})
             if r.status_code == 429:
                 time.sleep(6 * (a + 1)); continue
             time.sleep(delay)
@@ -580,7 +580,7 @@ def events():
             ev = fn(today)
         except Exception as e:
             print(c, 'events failed', e); continue
-        from extra_events import manual_events, casino_events, dedupe
+        from extra_events import manual_events, casino_events, community_events, dedupe
         if len(ev) < 5 and os.path.exists(f'raw/events_{c}.json'):
             # the tourism calendar came back (nearly) empty: keep yesterday's listings instead of wiping them
             prev = [e for e in json.load(open(f'raw/events_{c}.json')) if not e.get('src') and (e.get('end') or e['date']) >= today]
@@ -588,6 +588,7 @@ def events():
                 print(c, 'calendar returned', len(ev), 'events; keeping', len(prev), 'from the last good run')
                 ev = prev
         ev += casino_events(c, get, today, horizon)
+        ev += community_events(c, get, today, horizon)
         ev += manual_events(c, today, horizon)
         uniq = dedupe([e for e in ev if e['date'] <= horizon and e['title']])
         if len(uniq) >= 3:
