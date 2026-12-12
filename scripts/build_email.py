@@ -183,6 +183,11 @@ def welcome(county):
 <tr><td style="padding:36px 40px 6px">
   <p style="margin:0 0 16px;font:21px/1.4 {SERIF};color:#17120f">Hi {{{{contact.first_name}}}},</p>
   <p style="margin:0 0 24px;font:16px/1.65 {SANS};color:#4d4540">Thanks for signing up! Every Monday morning the {c['brand']} Weekly lands in your inbox with one local business in the spotlight and everything happening around {c['name']} County that week.</p>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 28px"><tr><td style="background:#faf6ee;border-left:4px solid {c['acc']};border-radius:0 12px 12px 0;padding:20px 22px">
+    <p style="margin:0 0 8px;font:600 11px/1.4 {SANS};letter-spacing:.14em;text-transform:uppercase;color:{c['dom']}">One quick favor</p>
+    <p style="margin:0 0 12px;font:16px/1.6 {SANS};color:#17120f">I want to make sure your favorite places are on {c['brand']}. <strong>Just hit reply and tell me: what's your favorite small business around here?</strong> It takes ten seconds, and every answer helps build this guide for all of us.</p>
+    <p style="margin:0;font:15px/1.6 {SANS};color:#4d4540">And please add <a href="mailto:mindy@{county}local.com" style="color:{c['dom']};font-weight:600;text-decoration:none">mindy@{county}local.com</a> to your contacts so Monday's issue lands in your inbox, not your spam folder. It helps me more than you'd think!</p>
+  </td></tr></table>
   <p style="margin:0 0 14px;font:600 11px/1.4 {SANS};letter-spacing:.14em;text-transform:uppercase;color:{c['dom']}">What you'll get</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
     {item('A Business Spotlight.', 'The story behind one local shop, winery, kitchen or trade, and why it is worth a visit.')}
