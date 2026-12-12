@@ -257,10 +257,16 @@ def casino_events(county, get, today, horizon):
 
 
 # ------------------------------------------------------------------ community calendars
-# Public calendars that publish machine-readable events (The Events Calendar REST API, iCal, or schema.org JSON-LD).
-# Each event is placed in the county whose town list matches its venue; events outside the three counties are dropped.
-SKIP = re.compile(r'board of supervisors|planning commission|city council|council meeting|town hall meeting|committee meeting|'
-                  r'agenda|public hearing|memorial service|celebration of life|funeral|obituar|\bcanceled\b|\bcancelled\b|\bpostponed\b', re.I)
+# Public calendars that publish machine-readable events. The list lives in event_sources.csv (repo root):
+#   type: tribe (The Events Calendar REST API), ics (iCal feed), jsonld (schema.org Event markup on a page),
+#         squarespace (Squarespace events collection ?format=json), ledger (BLOX newspaper calendar page)
+#   county/town/venue: used when an event gives no location (a single business's own calendar). Events whose
+#         location is outside the three counties are dropped.
+SKIP = re.compile(r'board of supervisors|planning commission|city council|council meeting|town hall meeting|committee meeting|board meeting|'
+                  r'agenda|public hearing|memorial service|celebration of life|funeral|obituar|\bcanceled\b|\bcancelled\b|\bpostponed\b|'
+                  r'wine club (?:party|pick-?up|release)|club members?\b|members only|member event|\bclosed\b|closes at|sponsorship|'
+                  r'treatment center|staff meeting|early release|vacation|field trip|holiday office|wine club\b|\bmtg\b|al-anon|alcoholics anonymous|narcotics anonymous|\bAA meeting|grief support|support group', re.I)
+OUTSIDE = re.compile(r'\b(?:CA|California)\b[ ,]*\d{5}|\b\d{5}\b|,\s*(?:CA|California)\b', re.I)
 
 
 def _clean(s):
@@ -278,7 +284,7 @@ def _blurb(s, n=200):
         out = (out + ' ' + p).strip()
     if len(out) > n:
         out = out[:n].rsplit(' ', 1)[0] + '...'
-    return out.replace('—', ', ')
+    return out.replace('\u2014', ', ')
 
 
 def _time(hhmm):
@@ -289,58 +295,77 @@ def _time(hhmm):
     return f'{(h - 1) % 12 + 1}:{m.group(2)} {"pm" if h >= 12 else "am"}'
 
 
-def _place(text, default_county=None):
-    """(county, town) for a venue/address string, or (default_county, '') when nothing matches."""
+def _where(text, default_county=None, city=''):
+    """(county, town) for an event location; (None, '') when it is outside the three counties.
+    city: an explicit locality from the feed. text: venue name and address. With neither, use default_county."""
     from process import find_town
-    for c in ('amador', 'calaveras', 'tuolumne'):
-        t = find_town(text, c)
-        if t:
-            return c, t
+    for probe in ([city] if city else []) + [text]:
+        if not probe:
+            continue
+        for c in ('amador', 'calaveras', 'tuolumne'):
+            t = find_town(probe, c)
+            if t:
+                return c, t
+    if city or (text and OUTSIDE.search(text)):
+        return None, ''
     return default_county, ''
 
 
 def _keep(title):
-    return title and not SKIP.search(title)
+    """False for titles we never list, and for titles that name a town outside the three counties ("Festival of Grapes, San Jose, CA")."""
+    if not title or SKIP.search(title):
+        return False
+    m = re.search(r'([A-Z][a-z]+(?: [A-Z][a-z]+)?),? (?:CA|California)\b', title)
+    return not m or bool(_where(m.group(1) + ', CA', None)[0])
 
 
-def tribe_calendar(get, base, src, today, horizon, default_county=None, default_town=''):
+def _bucket():
+    return {'amador': [], 'calaveras': [], 'tuolumne': []}
+
+
+def tribe_calendar(get, base, src, today, horizon, default_county=None, default_town='', default_venue=''):
     """Sites running The Events Calendar (WordPress) expose /wp-json/tribe/events/v1/events."""
-    out, page = {'amador': [], 'calaveras': [], 'tuolumne': []}, 1
+    out, page = _bucket(), 1
+    base = base.rstrip('/')
     while page <= 20:
         r = get(f'{base}/wp-json/tribe/events/v1/events', params={'start_date': today, 'end_date': horizon, 'per_page': 50, 'page': page})
         if not r or r.status_code != 200:
             print(f'  {src}: page {page} failed', r.status_code if r else 'no response')
             break
-        j = r.json()
+        try:
+            j = r.json()
+        except ValueError:
+            print(f'  {src}: not JSON')
+            break
         for e in j.get('events', []):
             title = _clean(e.get('title'))
             if not _keep(title):
                 continue
             v = e.get('venue') if isinstance(e.get('venue'), dict) else {}
             where = ' '.join(filter(None, [v.get('venue'), v.get('address'), v.get('city'), v.get('zip')]))
-            county, town = _place(where, default_county)
+            county, town = _where(where, default_county, v.get('city', ''))
             if not county:
                 continue
-            ev = _ev(title, e['start_date'][:10], '' if e.get('all_day') else _time(e['start_date'][11:16]),
-                     _clean(v.get('venue')) or town or default_town, town or default_town, _blurb(e.get('description') or e.get('excerpt')),
-                     e.get('website') or e.get('url') or '', e.get('end_date', '')[:10], src=src)
-            out[county].append(ev)
+            out[county].append(_ev(title, e['start_date'][:10], '' if e.get('all_day') else _time(e['start_date'][11:16]),
+                                   _clean(v.get('venue')) or default_venue or town or default_town, town or default_town,
+                                   _blurb(e.get('description') or e.get('excerpt')), e.get('website') or e.get('url') or '', e.get('end_date', '')[:10], src=src))
         if not j.get('next_rest_url'):
             break
         page += 1
     return out
 
 
-def ical_calendar(get, url, src, today, horizon, default_county=None):
+def ical_calendar(get, url, src, today, horizon, default_county=None, default_town='', default_venue=''):
     """A plain iCal feed. Recurring rules are not expanded (these feeds list each occurrence)."""
-    out = {'amador': [], 'calaveras': [], 'tuolumne': []}
+    out = _bucket()
     r = get(url, timeout=90)
     if r is not None:
         r.encoding = 'utf-8'
-    if not r or r.status_code != 200 or 'BEGIN:VCALENDAR' not in r.text[:2000]:
+    if not r or r.status_code != 200 or 'BEGIN:VCALENDAR' not in r.text[:3000]:
         print(f'  {src}: feed failed', r.status_code if r else 'no response')
         return out
     text = re.sub(r'\r?\n[ \t]', '', r.text)  # unfold long lines
+    unesc = lambda s: s.replace('\\n', ' ').replace('\\,', ',').replace('\\;', ';').replace('\\\\', '\\')
     for block in text.split('BEGIN:VEVENT')[1:]:
         f = {}
         for line in block.split('\n'):
@@ -357,23 +382,22 @@ def ical_calendar(get, url, src, today, horizon, default_county=None):
             end = (_d(end) - datetime.timedelta(days=1)).isoformat()
         if (end or date) < today or date > horizon:
             continue
-        unesc = lambda s: s.replace('\\n', ' ').replace('\\,', ',').replace('\\;', ';').replace('\\\\', '\\')
         title = _clean(unesc(f.get('SUMMARY', ('', ''))[1]))
         if not _keep(title):
             continue
         loc = _clean(unesc(f.get('LOCATION', ('', ''))[1]))
-        county, town = _place(loc, default_county)
+        county, town = _where(loc, default_county)
         if not county:
             continue
         tm = _time(st[9:11] + ':' + st[11:13]) if 'T' in st and 'VALUE=DATE' not in f['DTSTART'][0] else ''
-        venue = loc.split(',')[0].strip() if loc else town
-        out[county].append(_ev(title, date, tm, venue[:80], town, _blurb(unesc(f.get('DESCRIPTION', ('', ''))[1])),
+        venue = (loc.split(',')[0].strip() if loc else '') or default_venue or town or default_town
+        out[county].append(_ev(title, date, tm, venue[:80], town or default_town, _blurb(unesc(f.get('DESCRIPTION', ('', ''))[1])),
                                f.get('URL', ('', ''))[1].strip(), end, src=src))
     return out
 
 
-def jsonld_calendar(get, url, src, county, town, venue, today, horizon):
-    out = {'amador': [], 'calaveras': [], 'tuolumne': []}
+def jsonld_calendar(get, url, src, today, horizon, default_county=None, default_town='', default_venue=''):
+    out = _bucket()
     r = get(url)
     if not r or r.status_code != 200:
         print(f'  {src}: page failed', r.status_code if r else 'no response')
@@ -384,6 +408,7 @@ def jsonld_calendar(get, url, src, county, town, venue, today, horizon):
             stack.append(json.loads(blob.strip()))
         except ValueError:
             pass
+    seen = set()
     while stack:
         x = stack.pop()
         if isinstance(x, list):
@@ -395,29 +420,106 @@ def jsonld_calendar(get, url, src, county, town, venue, today, horizon):
         if 'Event' not in str(x.get('@type', '')) or not x.get('startDate'):
             continue
         title = _clean(x.get('name'))
-        date = x['startDate'][:10]
-        if not _keep(title) or date < today or date > horizon:
+        date = str(x['startDate'])[:10]
+        if not _keep(title) or date < today or date > horizon or (title, date) in seen:
             continue
-        out[county].append(_ev(title, date, _time(x['startDate'][11:16]), venue, town, _blurb(x.get('description')), x.get('url') or url, src=src))
+        seen.add((title, date))
+        loc = x.get('location') or {}
+        loc = loc[0] if isinstance(loc, list) and loc else loc
+        lname, addr, city = '', '', ''
+        if isinstance(loc, dict):
+            lname = _clean(str(loc.get('name', '')))
+            a = loc.get('address') or ''
+            if isinstance(a, dict):
+                city = str(a.get('addressLocality', ''))
+                a = ' '.join(str(a.get(k, '')) for k in ('streetAddress', 'addressLocality', 'addressRegion', 'postalCode'))
+            addr = _clean(str(a))
+        county, town = _where(lname + ' ' + addr, default_county, city)
+        if not county:
+            continue
+        out[county].append(_ev(title, date, _time(str(x['startDate'])[11:16]), lname or default_venue or town or default_town, town or default_town,
+                               _blurb(x.get('description')), x.get('url') or url, str(x.get('endDate', ''))[:10], src=src))
     return out
 
 
-COMMUNITY = [
-    # (label, function) ; each function returns {county: [events]}
-    ('Amador Vintners (amadorwine.com)', lambda g, t, h: tribe_calendar(g, 'https://amadorwine.com', 'amadorwine', t, h, 'amador')),
-    ('Sutter Creek Theatre', lambda g, t, h: jsonld_calendar(g, 'https://suttercreektheatre.com/', 'suttercreektheatre', 'amador', 'Sutter Creek', 'Sutter Creek Theatre', t, h)),
-    ('myMotherLode.com community calendar', lambda g, t, h: ical_calendar(g, 'https://www.mymotherlode.com/events/?ical=1', 'mymotherlode', t, h)),
-]
+def squarespace_calendar(get, url, src, today, horizon, default_county=None, default_town='', default_venue=''):
+    """Squarespace event collections: <collection url>?format=json lists upcoming events."""
+    out = _bucket()
+    r = get(url)
+    try:
+        j = r.json() if r and r.status_code == 200 else None
+    except ValueError:
+        j = None
+    if not j:
+        print(f'  {src}: feed failed', r.status_code if r else 'no response')
+        return out
+    root = re.match(r'https?://[^/]+', url).group(0)
+    tz = datetime.timezone(datetime.timedelta(hours=-8))
+    for e in j.get('upcoming', []):
+        title = _clean(e.get('title'))
+        st = datetime.datetime.fromtimestamp(e.get('startDate', 0) / 1000, tz)
+        en = datetime.datetime.fromtimestamp(e.get('endDate', 0) / 1000, tz) if e.get('endDate') else None
+        date = st.date().isoformat()
+        if not _keep(title) or date < today or date > horizon:
+            continue
+        loc = e.get('location') or {}
+        where = ' '.join(str(loc.get(k, '')) for k in ('addressTitle', 'addressLine1', 'addressLine2'))
+        county, town = _where(where, default_county)
+        if not county:
+            continue
+        tm = st.strftime('%H:%M')
+        out[county].append(_ev(title, date, _time(tm), _clean(loc.get('addressTitle', '')) or default_venue or town or default_town, town or default_town,
+                               _blurb(e.get('excerpt') or e.get('body')), root + (e.get('fullUrl') or ''), en.date().isoformat() if en else '', src=src))
+    return out
+
+
+def ledger_calendar(get, url, src, today, horizon, default_county=None, default_town='', default_venue=''):
+    """BLOX newspaper calendar page (ledger.news/calendar/): one page read per day, no detail pages
+    (the site rate-limits rapid requests). Each card has a title, an ISO start time and a short lead."""
+    out = _bucket()
+    r = get(url)
+    if not r or r.status_code != 200:
+        print(f'  {src}: page failed', r.status_code if r else 'no response')
+        return out
+    page = r.content.decode('utf-8', 'replace')
+    seen = set()
+    for art in re.findall(r'<article[^>]*>(.*?)</article>', page, re.S):
+        a = re.search(r'href="([^"]*/calendar/[^"]*event_[0-9a-f-]+\.html)"[^>]*aria-label="([^"]+)"', art)
+        dt = re.search(r'datetime="(\d{4}-\d\d-\d\d)T(\d\d:\d\d)', art)
+        if not a or not dt:
+            continue
+        title, date = _clean(a.group(2)), dt.group(1)
+        if (title, date) in seen or not _keep(title) or date < today or date > horizon:
+            continue
+        seen.add((title, date))
+        lead = re.search(r'class="card-lead"[^>]*>(.*?)</div>', art, re.S)
+        lead = _clean(lead.group(1)) if lead else ''
+        county, town = _where(title + ' ' + lead, default_county)
+        if not county:
+            continue
+        out[county].append(_ev(title, date, _time(dt.group(2)), default_venue or town, town or default_town, _blurb(lead), urljoin(url, a.group(1)), src=src))
+    return out
+
+
+READERS = {'tribe': tribe_calendar, 'ics': ical_calendar, 'jsonld': jsonld_calendar, 'squarespace': squarespace_calendar, 'ledger': ledger_calendar}
 _community_cache = {}
+
+
+def sources():
+    path = os.path.join(ROOT, 'event_sources.csv')
+    return [r for r in csv.DictReader(l for l in open(path, encoding='utf-8') if not l.startswith('#')) if (r.get('type') or '').strip() in READERS]
 
 
 def community_events(county, get, today, horizon):
     """Read every community calendar once per run (they can cover several counties) and return this county's events."""
     if not _community_cache:
-        for label, fn in COMMUNITY:
+        for s in sources():
+            label = s.get('name') or s['url']
+            src = re.sub(r'^(?:https?://)?(?:www\.)?', '', s['url']).split('/')[0]
             try:
-                got = fn(get, today, horizon)
-                print(f'  {label}: ' + ', '.join(f'{c} {len(v)}' for c, v in got.items()))
+                got = READERS[s['type'].strip()](get, s['url'].strip(), src, today, horizon, (s.get('county') or '').strip() or None,
+                                                 (s.get('town') or '').strip(), (s.get('venue') or '').strip())
+                print(f'  {label}: ' + ', '.join(f'{c} {len(v)}' for c, v in got.items() if v) or f'  {label}: none')
             except Exception as ex:
                 print(f'  {label}: failed', ex)
                 got = {}
